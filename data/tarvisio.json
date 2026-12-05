@@ -2,7 +2,14 @@
   "id": "tarvisio",
   "name": "Tarvisio - Monte Lussari",
   "country": "Italy",
+  "countryCode": "IT",
   "flag": "🇮🇹",
+  "timezone": "Europe/Rome",
+  "season": {
+    "start": "12-01",
+    "end": "04-15",
+    "source": "Ventana genérica del 1 de diciembre al 15 de abril, sin fechas propias de la estación"
+  },
   "bounds": [
     [
       46.471,
@@ -14,1651 +21,897 @@
     ]
   ],
   "center": [
-    46.4963,
-    13.5522
+    46.4962,
+    13.552
   ],
   "stats": {
-    "slopes": "24.0 km",
-    "lifts": 17,
-    "elevation": "754m - 1760m",
-    "drop": "1006m"
+    "slopes": "21.7 km",
+    "lifts": 16,
+    "elevation": "748m - 1773m",
+    "drop": "1025m"
+  },
+  "sources": {
+    "osm": "2026-12-03T01:52:59Z",
+    "elevation": "Copernicus GLO-30",
+    "elevationNotice": "produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.",
+    "generated": "2026-12-03"
   },
   "nodes": [
     {
       "id": "node_0",
-      "name": "Seggiovia Hütte (Base)",
-      "lat": 46.477481,
-      "lng": 13.53723,
-      "type": "station"
+      "name": "Junction #1",
+      "lat": 46.480663,
+      "lng": 13.523061,
+      "type": "intersection",
+      "ele": 1755
     },
     {
       "id": "node_1",
-      "name": "Seggiovia Hütte (Summit / Top)",
-      "lat": 46.486104,
-      "lng": 13.546853,
-      "type": "station"
-    },
-    {
-      "id": "node_2",
-      "name": "Skilift Campo Scuola (Base)",
-      "lat": 46.504864,
-      "lng": 13.567771,
-      "type": "station"
-    },
-    {
-      "id": "node_3",
-      "name": "Skilift Campo Scuola (Summit / Top)",
-      "lat": 46.502007,
-      "lng": 13.563357,
-      "type": "station"
-    },
-    {
-      "id": "node_4",
-      "name": "Seggiovia Duca d'Aosta (Base)",
-      "lat": 46.50379,
-      "lng": 13.57101,
-      "type": "station"
-    },
-    {
-      "id": "node_5",
-      "name": "Seggiovia Duca d'Aosta (Summit / Top)",
-      "lat": 46.500535,
-      "lng": 13.568123,
-      "type": "station"
-    },
-    {
-      "id": "node_6",
-      "name": "Seggiovia Florianca (Base)",
-      "lat": 46.491214,
-      "lng": 13.564604,
-      "type": "station"
-    },
-    {
-      "id": "node_7",
-      "name": "Seggiovia Florianca (Summit / Top)",
-      "lat": 46.485619,
-      "lng": 13.546863,
-      "type": "station"
-    },
-    {
-      "id": "node_8",
-      "name": "Seggiovia Priesnig (Base)",
-      "lat": 46.504348,
-      "lng": 13.561518,
-      "type": "station"
-    },
-    {
-      "id": "node_9",
-      "name": "Seggiovia Priesnig (Summit / Top)",
-      "lat": 46.489131,
-      "lng": 13.558009,
-      "type": "station"
-    },
-    {
-      "id": "node_10",
-      "name": "Seggiovia Nuova Tarvisio (Base)",
-      "lat": 46.503022,
-      "lng": 13.56766,
-      "type": "station"
-    },
-    {
-      "id": "node_11",
-      "name": "Seggiovia Nuova Tarvisio (Summit / Top)",
-      "lat": 46.49827,
-      "lng": 13.563886,
-      "type": "station"
-    },
-    {
-      "id": "node_12",
-      "name": "Seggiovia Tschopfen (Summit / Top)",
-      "lat": 46.501385,
-      "lng": 13.562697,
-      "type": "station"
-    },
-    {
-      "id": "node_13",
-      "name": "Seggiovia dell'Angelo (Base)",
-      "lat": 46.505851,
-      "lng": 13.552578,
-      "type": "station"
-    },
-    {
-      "id": "node_14",
-      "name": "Seggiovia dell'Angelo (Summit / Top)",
-      "lat": 46.502807,
-      "lng": 13.550134,
-      "type": "station"
-    },
-    {
-      "id": "node_15",
-      "name": "Tappeto Campo Scuola (Base)",
-      "lat": 46.504261,
-      "lng": 13.568328,
-      "type": "station"
-    },
-    {
-      "id": "node_16",
-      "name": "Tappeto Campo Scuola (Summit / Top)",
-      "lat": 46.503581,
-      "lng": 13.567073,
-      "type": "station"
-    },
-    {
-      "id": "node_17",
-      "name": "Tappeto Valle 2 (Base)",
-      "lat": 46.504047,
-      "lng": 13.561193,
-      "type": "station"
-    },
-    {
-      "id": "node_18",
-      "name": "Tappeto Valle 2 (Summit / Top)",
-      "lat": 46.503202,
-      "lng": 13.561893,
-      "type": "station"
-    },
-    {
-      "id": "node_19",
-      "name": "Tappeto Valle 1 (Base)",
-      "lat": 46.504212,
-      "lng": 13.560424,
-      "type": "station"
-    },
-    {
-      "id": "node_20",
-      "name": "Tappeto Valle 1 (Summit / Top)",
-      "lat": 46.503551,
-      "lng": 13.557153,
-      "type": "station"
-    },
-    {
-      "id": "node_21",
-      "name": "Telecabina Monte Lussari (Base)",
-      "lat": 46.506558,
-      "lng": 13.534895,
-      "type": "station"
-    },
-    {
-      "id": "node_22",
-      "name": "Telecabina Monte Lussari (Summit / Top)",
-      "lat": 46.481744,
-      "lng": 13.520789,
-      "type": "station"
-    },
-    {
-      "id": "node_23",
-      "name": "Seggiovia Prasnig (Base)",
-      "lat": 46.477003,
-      "lng": 13.536653,
-      "type": "station"
-    },
-    {
-      "id": "node_24",
-      "name": "Seggiovia Prasnig (Summit / Top)",
-      "lat": 46.477906,
-      "lng": 13.525939,
-      "type": "station"
-    },
-    {
-      "id": "node_25",
-      "name": "Tappeto Campo Scuola (Summit / Top)",
-      "lat": 46.504024,
-      "lng": 13.568083,
-      "type": "station"
-    },
-    {
-      "id": "node_26",
-      "name": "Tappeto Parco Giochi 1 (Base)",
-      "lat": 46.505963,
-      "lng": 13.555658,
-      "type": "station"
-    },
-    {
-      "id": "node_27",
-      "name": "Tappeto Parco Giochi 2 (Mid-Station / Hub)",
-      "lat": 46.505148,
-      "lng": 13.556305,
-      "type": "station"
-    },
-    {
-      "id": "node_28",
-      "name": "Tappeto Parco Giochi 2 (Summit / Top)",
-      "lat": 46.504647,
-      "lng": 13.55666,
-      "type": "station"
-    },
-    {
-      "id": "node_29",
-      "name": "Tappeto Campo Scuola Evoland (Summit / Top)",
-      "lat": 46.50409,
-      "lng": 13.559863,
-      "type": "station"
-    },
-    {
-      "id": "node_30",
-      "name": "Junction #31",
-      "lat": 46.480663,
-      "lng": 13.523061,
-      "type": "intersection"
-    },
-    {
-      "id": "node_31",
       "name": "Junction: Di Prampero alta",
       "lat": 46.481354,
       "lng": 13.521501,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1736
     },
     {
-      "id": "node_32",
+      "id": "node_2",
       "name": "Junction: Variante Dell'Angelo",
       "lat": 46.505467,
       "lng": 13.553956,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 794
     },
     {
-      "id": "node_33",
+      "id": "node_3",
+      "name": "Seggiovia dell'Angelo (Base)",
+      "lat": 46.505851,
+      "lng": 13.552578,
+      "type": "station",
+      "ele": 788
+    },
+    {
+      "id": "node_4",
+      "name": "Seggiovia Florianca (Base)",
+      "lat": 46.491214,
+      "lng": 13.564604,
+      "type": "station",
+      "ele": 1319
+    },
+    {
+      "id": "node_5",
       "name": "Junction: \"A\"",
       "lat": 46.491308,
       "lng": 13.565399,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1317
     },
     {
-      "id": "node_34",
+      "id": "node_6",
       "name": "Junction: \"A\"",
       "lat": 46.492525,
       "lng": 13.571287,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1270
     },
     {
-      "id": "node_35",
+      "id": "node_7",
       "name": "Junction: \"A\"",
       "lat": 46.491104,
       "lng": 13.579018,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1029
     },
     {
-      "id": "node_36",
-      "name": "Junction: \"A\"",
-      "lat": 46.500549,
-      "lng": 13.567883,
-      "type": "intersection"
+      "id": "node_8",
+      "name": "Seggiovia Duca d'Aosta (Summit / Top)",
+      "lat": 46.500536,
+      "lng": 13.567884,
+      "type": "station",
+      "ele": 832
     },
     {
-      "id": "node_37",
+      "id": "node_9",
       "name": "Junction: \"A\"",
       "lat": 46.490848,
       "lng": 13.578688,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1027
     },
     {
-      "id": "node_38",
+      "id": "node_10",
       "name": "Junction: Duca d'Aosta",
-      "lat": 46.500982,
-      "lng": 13.567841,
-      "type": "intersection"
+      "lat": 46.500992,
+      "lng": 13.567823,
+      "type": "intersection",
+      "ele": 818
     },
     {
-      "id": "node_39",
+      "id": "node_11",
       "name": "Junction: Duca d'Aosta",
       "lat": 46.501273,
       "lng": 13.568018,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 810
     },
     {
-      "id": "node_40",
-      "name": "Junction #41",
-      "lat": 46.502708,
-      "lng": 13.568166,
-      "type": "intersection"
+      "id": "node_12",
+      "name": "Seggiovia Nuova Tarvisio (Base)",
+      "lat": 46.502929,
+      "lng": 13.567866,
+      "type": "station",
+      "ele": 782
     },
     {
-      "id": "node_41",
-      "name": "Junction: Campo Scuola",
-      "lat": 46.503668,
-      "lng": 13.56735,
-      "type": "intersection"
+      "id": "node_13",
+      "name": "Junction: \"C2\"",
+      "lat": 46.503311,
+      "lng": 13.567395,
+      "type": "intersection",
+      "ele": 778
     },
     {
-      "id": "node_42",
+      "id": "node_14",
       "name": "Junction: Variante \"B\"",
       "lat": 46.499372,
       "lng": 13.558847,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 965
     },
     {
-      "id": "node_43",
+      "id": "node_15",
       "name": "Junction: Variante \"B\"",
       "lat": 46.500477,
       "lng": 13.56233,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 874
     },
     {
-      "id": "node_44",
+      "id": "node_16",
       "name": "Junction: \"B\"",
       "lat": 46.489781,
       "lng": 13.559035,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1409
     },
     {
-      "id": "node_45",
+      "id": "node_17",
       "name": "Junction: \"B\"",
       "lat": 46.4993,
       "lng": 13.558537,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 969
     },
     {
-      "id": "node_46",
+      "id": "node_18",
       "name": "Junction: \"B\"",
       "lat": 46.501389,
       "lng": 13.559623,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 888
     },
     {
-      "id": "node_47",
-      "name": "Junction #48",
+      "id": "node_19",
+      "name": "Tappeto Valle 2 (Base)",
+      "lat": 46.504047,
+      "lng": 13.561193,
+      "type": "station",
+      "ele": 799
+    },
+    {
+      "id": "node_20",
+      "name": "Seggiovia Priesnig (Summit / Top)",
+      "lat": 46.489131,
+      "lng": 13.558009,
+      "type": "station",
+      "ele": 1439
+    },
+    {
+      "id": "node_21",
+      "name": "Junction #22",
       "lat": 46.489527,
       "lng": 13.558526,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1424
     },
     {
-      "id": "node_48",
+      "id": "node_22",
+      "name": "Seggiovia Nuova Tarvisio (Summit / Top)",
+      "lat": 46.49827,
+      "lng": 13.563886,
+      "type": "station",
+      "ele": 974
+    },
+    {
+      "id": "node_23",
       "name": "Junction: \"D\"",
       "lat": 46.500798,
       "lng": 13.562831,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 866
     },
     {
-      "id": "node_49",
+      "id": "node_24",
       "name": "Junction: \"D\"",
       "lat": 46.501484,
       "lng": 13.564478,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 835
     },
     {
-      "id": "node_50",
+      "id": "node_25",
       "name": "Junction: \"D\"",
       "lat": 46.502932,
       "lng": 13.566368,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 791
     },
     {
-      "id": "node_51",
+      "id": "node_26",
       "name": "Junction: \"C\"",
       "lat": 46.499286,
       "lng": 13.563711,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 934
     },
     {
-      "id": "node_52",
+      "id": "node_27",
+      "name": "Telecabina Monte Lussari (Summit / Top)",
+      "lat": 46.481744,
+      "lng": 13.520789,
+      "type": "station",
+      "ele": 1751
+    },
+    {
+      "id": "node_28",
       "name": "Junction: Misconca",
-      "lat": 46.482416,
-      "lng": 13.520617,
-      "type": "intersection"
+      "lat": 46.482376,
+      "lng": 13.520662,
+      "type": "intersection",
+      "ele": 1751
     },
     {
-      "id": "node_53",
-      "name": "Junction: Campo Scuola",
-      "lat": 46.504331,
-      "lng": 13.568004,
-      "type": "intersection"
-    },
-    {
-      "id": "node_54",
+      "id": "node_29",
       "name": "Junction: Dell'Angelo",
       "lat": 46.502772,
       "lng": 13.552299,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 926
     },
     {
-      "id": "node_55",
+      "id": "node_30",
       "name": "Junction: Dell'Angelo",
       "lat": 46.504724,
       "lng": 13.555747,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 809
     },
     {
-      "id": "node_56",
+      "id": "node_31",
+      "name": "Seggiovia dell'Angelo (Summit / Top)",
+      "lat": 46.502807,
+      "lng": 13.550134,
+      "type": "station",
+      "ele": 946
+    },
+    {
+      "id": "node_32",
       "name": "Junction: Dell'Angelo",
       "lat": 46.502831,
       "lng": 13.551821,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 932
     },
     {
-      "id": "node_57",
+      "id": "node_33",
       "name": "Junction: Di Prampero bassa",
       "lat": 46.493542,
       "lng": 13.528479,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1288
     },
     {
-      "id": "node_58",
+      "id": "node_34",
       "name": "Junction: Di Prampero bassa",
       "lat": 46.499001,
       "lng": 13.530698,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1068
     },
     {
-      "id": "node_59",
+      "id": "node_35",
       "name": "Junction: Di Prampero bassa",
       "lat": 46.501119,
       "lng": 13.534186,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 988
     },
     {
-      "id": "node_60",
+      "id": "node_36",
       "name": "Junction: Di Prampero bassa",
       "lat": 46.503995,
       "lng": 13.536342,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 899
     },
     {
-      "id": "node_61",
+      "id": "node_37",
       "name": "Junction: Di Prampero bassa",
       "lat": 46.506367,
       "lng": 13.535545,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 811
     },
     {
-      "id": "node_62",
+      "id": "node_38",
       "name": "Junction: Di Prampero alta",
       "lat": 46.481485,
       "lng": 13.521118,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1744
     },
     {
-      "id": "node_63",
+      "id": "node_39",
       "name": "Junction: Di Prampero alta",
       "lat": 46.485044,
       "lng": 13.52354,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1560
     },
     {
-      "id": "node_64",
+      "id": "node_40",
       "name": "Junction: Di Prampero alta",
       "lat": 46.493422,
       "lng": 13.52808,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1291
     },
     {
-      "id": "node_65",
+      "id": "node_41",
+      "name": "Junction: Duca d'Aosta",
+      "lat": 46.500533,
+      "lng": 13.568121,
+      "type": "intersection",
+      "ele": 832
+    },
+    {
+      "id": "node_42",
       "name": "Junction: Duca d'Aosta",
       "lat": 46.502484,
       "lng": 13.569353,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 777
     },
     {
-      "id": "node_66",
+      "id": "node_43",
+      "name": "Seggiovia Duca d'Aosta (Base)",
+      "lat": 46.50379,
+      "lng": 13.57101,
+      "type": "station",
+      "ele": 748
+    },
+    {
+      "id": "node_44",
       "name": "Junction: Florianca",
       "lat": 46.490226,
       "lng": 13.562112,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1349
     },
     {
-      "id": "node_67",
+      "id": "node_45",
       "name": "Junction: Florianca",
       "lat": 46.491139,
       "lng": 13.565096,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1320
     },
     {
-      "id": "node_68",
+      "id": "node_46",
       "name": "Junction: Florianca",
-      "lat": 46.485751,
-      "lng": 13.547529,
-      "type": "intersection"
+      "lat": 46.485688,
+      "lng": 13.546703,
+      "type": "intersection",
+      "ele": 1652
     },
     {
-      "id": "node_69",
+      "id": "node_47",
+      "name": "Junction: Florianca",
+      "lat": 46.485736,
+      "lng": 13.547475,
+      "type": "intersection",
+      "ele": 1648
+    },
+    {
+      "id": "node_48",
       "name": "Junction: Florianca",
       "lat": 46.488888,
       "lng": 13.556997,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1451
     },
     {
-      "id": "node_70",
+      "id": "node_49",
       "name": "Junction: Florianca",
       "lat": 46.489151,
       "lng": 13.558742,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1434
     },
     {
-      "id": "node_71",
+      "id": "node_50",
+      "name": "Seggiovia Hütte (Summit / Top)",
+      "lat": 46.48613,
+      "lng": 13.546849,
+      "type": "station",
+      "ele": 1655
+    },
+    {
+      "id": "node_51",
       "name": "Junction: Foresta",
-      "lat": 46.485649,
-      "lng": 13.546316,
-      "type": "intersection"
+      "lat": 46.485662,
+      "lng": 13.546,
+      "type": "intersection",
+      "ele": 1647
     },
     {
-      "id": "node_72",
+      "id": "node_52",
+      "name": "Seggiovia Hütte (Base)",
+      "lat": 46.477481,
+      "lng": 13.53723,
+      "type": "station",
+      "ele": 1554
+    },
+    {
+      "id": "node_53",
       "name": "Junction: Rio Argento",
       "lat": 46.503872,
       "lng": 13.544157,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 869
     },
     {
-      "id": "node_73",
+      "id": "node_54",
+      "name": "Skilift Campo Scuola (Base)",
+      "lat": 46.50488,
+      "lng": 13.567753,
+      "type": "station",
+      "ele": 765
+    },
+    {
+      "id": "node_55",
+      "name": "Skilift Campo Scuola (Summit / Top)",
+      "lat": 46.502007,
+      "lng": 13.563357,
+      "type": "station",
+      "ele": 835
+    },
+    {
+      "id": "node_56",
+      "name": "Seggiovia Florianca (Summit / Top)",
+      "lat": 46.485545,
+      "lng": 13.5469,
+      "type": "station",
+      "ele": 1652
+    },
+    {
+      "id": "node_57",
+      "name": "Seggiovia Priesnig (Base)",
+      "lat": 46.504348,
+      "lng": 13.561518,
+      "type": "station",
+      "ele": 798
+    },
+    {
+      "id": "node_58",
+      "name": "Seggiovia Tschopfen (Summit / Top)",
+      "lat": 46.501385,
+      "lng": 13.562697,
+      "type": "station",
+      "ele": 854
+    },
+    {
+      "id": "node_59",
+      "name": "Tappeto Campo Scuola (Base)",
+      "lat": 46.504536,
+      "lng": 13.56796,
+      "type": "station",
+      "ele": 766
+    },
+    {
+      "id": "node_60",
+      "name": "Tappeto Campo Scuola (Summit / Top)",
+      "lat": 46.503845,
+      "lng": 13.567181,
+      "type": "station",
+      "ele": 776
+    },
+    {
+      "id": "node_61",
+      "name": "Tappeto Valle 2 (Summit / Top)",
+      "lat": 46.503202,
+      "lng": 13.561893,
+      "type": "station",
+      "ele": 816
+    },
+    {
+      "id": "node_62",
+      "name": "Tappeto Valle 1 (Base)",
+      "lat": 46.504208,
+      "lng": 13.560422,
+      "type": "station",
+      "ele": 799
+    },
+    {
+      "id": "node_63",
+      "name": "Tappeto Valle 1 (Summit / Top)",
+      "lat": 46.503551,
+      "lng": 13.557153,
+      "type": "station",
+      "ele": 830
+    },
+    {
+      "id": "node_64",
+      "name": "Telecabina Monte Lussari (Base)",
+      "lat": 46.506558,
+      "lng": 13.534895,
+      "type": "station",
+      "ele": 810
+    },
+    {
+      "id": "node_65",
       "name": "Junction: Skiweg dell'Angelo - \"B\"",
       "lat": 46.5037,
       "lng": 13.557906,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 826
     },
     {
-      "id": "node_74",
+      "id": "node_66",
       "name": "Junction: Skiweg dell'Angelo - \"B\"",
       "lat": 46.503826,
       "lng": 13.558904,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 816
     },
     {
-      "id": "node_75",
+      "id": "node_67",
+      "name": "Junction: Skiweg dell'Angelo - \"B\"",
+      "lat": 46.503958,
+      "lng": 13.560169,
+      "type": "intersection",
+      "ele": 801
+    },
+    {
+      "id": "node_68",
       "name": "Junction: Skiweg \"B\"",
       "lat": 46.502065,
       "lng": 13.562999,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 837
     },
     {
-      "id": "node_76",
+      "id": "node_69",
       "name": "Junction: Skiweg Tarvisio - Di Prampero",
       "lat": 46.50486,
       "lng": 13.540004,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 840
     },
     {
-      "id": "node_77",
+      "id": "node_70",
       "name": "Junction: Rio Argento",
       "lat": 46.505438,
       "lng": 13.547431,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 808
     },
     {
-      "id": "node_78",
+      "id": "node_71",
       "name": "Junction: Rio Argento",
       "lat": 46.505926,
       "lng": 13.55222,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 790
     },
     {
-      "id": "node_79",
+      "id": "node_72",
       "name": "Junction: Malga",
       "lat": 46.476007,
       "lng": 13.533558,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1575
     },
     {
-      "id": "node_80",
+      "id": "node_73",
+      "name": "Seggiovia Prasnig (Base)",
+      "lat": 46.477003,
+      "lng": 13.536653,
+      "type": "station",
+      "ele": 1555
+    },
+    {
+      "id": "node_74",
       "name": "Junction: Variante dell'Angelo",
       "lat": 46.503606,
       "lng": 13.556707,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 830
     },
     {
-      "id": "node_81",
+      "id": "node_75",
       "name": "Junction: Variante dell'Angelo",
       "lat": 46.504068,
       "lng": 13.556535,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 826
     },
     {
-      "id": "node_82",
+      "id": "node_76",
       "name": "Junction: Skiweg \"B\" - dell'Angelo",
       "lat": 46.502933,
       "lng": 13.557201,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 840
     },
     {
-      "id": "node_83",
+      "id": "node_77",
       "name": "Junction: Skiweg Di Prampero - Tarvisio 1",
       "lat": 46.504735,
       "lng": 13.539955,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 843
     },
     {
-      "id": "node_84",
+      "id": "node_78",
       "name": "Junction: Campo Scuola Duca d'Aosta",
       "lat": 46.501619,
       "lng": 13.56327,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 845
     },
     {
-      "id": "node_85",
+      "id": "node_79",
       "name": "Junction: Campo Scuola Duca d'Aosta",
       "lat": 46.503715,
       "lng": 13.566444,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 783
     },
     {
-      "id": "node_86",
+      "id": "node_80",
       "name": "Junction: Campo Scuola Duca d'Aosta",
-      "lat": 46.504202,
-      "lng": 13.567253,
-      "type": "intersection"
+      "lat": 46.504265,
+      "lng": 13.567281,
+      "type": "intersection",
+      "ele": 772
     },
     {
-      "id": "node_87",
+      "id": "node_81",
       "name": "Junction: Skiweg Di Prampero - Tarvisio 2",
       "lat": 46.504649,
       "lng": 13.540611,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 841
     },
     {
-      "id": "node_88",
+      "id": "node_82",
       "name": "Junction: Skiweg Campo Scuola",
       "lat": 46.503277,
       "lng": 13.564121,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 808
     },
     {
-      "id": "node_89",
+      "id": "node_83",
       "name": "Junction: Campo Scuola Duca d'Aosta",
       "lat": 46.502249,
       "lng": 13.563787,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 826
     },
     {
-      "id": "node_90",
-      "name": "Junction #91",
+      "id": "node_84",
+      "name": "Junction #85",
       "lat": 46.477039,
       "lng": 13.537053,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1557
     },
     {
-      "id": "node_91",
+      "id": "node_85",
+      "name": "Seggiovia Prasnig (Summit / Top)",
+      "lat": 46.477906,
+      "lng": 13.525939,
+      "type": "station",
+      "ele": 1773
+    },
+    {
+      "id": "node_86",
       "name": "Junction: Malga",
       "lat": 46.476584,
       "lng": 13.526197,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1716
     },
     {
-      "id": "node_92",
+      "id": "node_87",
       "name": "Junction: Malga",
       "lat": 46.476483,
       "lng": 13.526713,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1707
     },
     {
-      "id": "node_93",
+      "id": "node_88",
       "name": "Junction: Malga",
       "lat": 46.478764,
       "lng": 13.524641,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1750
     },
     {
-      "id": "node_94",
+      "id": "node_89",
       "name": "Junction: Misconca",
       "lat": 46.48276,
       "lng": 13.520594,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1735
     },
     {
-      "id": "node_95",
+      "id": "node_90",
       "name": "Junction: Misconca",
       "lat": 46.485595,
       "lng": 13.521305,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1612
+    },
+    {
+      "id": "node_91",
+      "name": "Junction #92",
+      "lat": 46.480191,
+      "lng": 13.524412,
+      "type": "intersection",
+      "ele": 1751
+    },
+    {
+      "id": "node_92",
+      "name": "Junction #93",
+      "lat": 46.48053,
+      "lng": 13.523397,
+      "type": "intersection",
+      "ele": 1756
+    },
+    {
+      "id": "node_93",
+      "name": "Junction #94",
+      "lat": 46.484899,
+      "lng": 13.522412,
+      "type": "intersection",
+      "ele": 1585
+    },
+    {
+      "id": "node_94",
+      "name": "Junction #95",
+      "lat": 46.47918,
+      "lng": 13.524658,
+      "type": "intersection",
+      "ele": 1755
+    },
+    {
+      "id": "node_95",
+      "name": "Tappeto Campo Scuola (Summit / Top)",
+      "lat": 46.503892,
+      "lng": 13.568107,
+      "type": "station",
+      "ele": 769
     },
     {
       "id": "node_96",
-      "name": "Junction #97",
-      "lat": 46.480191,
-      "lng": 13.524412,
-      "type": "intersection"
+      "name": "Tappeto Parco Giochi 1 (Base)",
+      "lat": 46.505963,
+      "lng": 13.555658,
+      "type": "station",
+      "ele": 795
     },
     {
       "id": "node_97",
-      "name": "Junction #98",
-      "lat": 46.48053,
-      "lng": 13.523397,
-      "type": "intersection"
+      "name": "Tappeto Parco Giochi 2 (Mid-Station / Hub)",
+      "lat": 46.505148,
+      "lng": 13.556305,
+      "type": "station",
+      "ele": 808
     },
     {
       "id": "node_98",
-      "name": "Junction #99",
-      "lat": 46.484899,
-      "lng": 13.522412,
-      "type": "intersection"
+      "name": "Tappeto Parco Giochi 2 (Summit / Top)",
+      "lat": 46.504647,
+      "lng": 13.55666,
+      "type": "station",
+      "ele": 816
     },
     {
       "id": "node_99",
-      "name": "Junction #100",
-      "lat": 46.47918,
-      "lng": 13.524658,
-      "type": "intersection"
-    },
-    {
-      "id": "node_100",
       "name": "Junction: Skiweg Campo Scuola",
       "lat": 46.502582,
       "lng": 13.563491,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 825
+    },
+    {
+      "id": "node_100",
+      "name": "Junction #101",
+      "lat": 46.503615,
+      "lng": 13.567114,
+      "type": "intersection",
+      "ele": 778
     },
     {
       "id": "node_101",
       "name": "Junction #102",
       "lat": 46.501559,
       "lng": 13.564095,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 838
     },
     {
       "id": "node_102",
       "name": "Junction #103",
       "lat": 46.503454,
       "lng": 13.568088,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 772
     },
     {
       "id": "node_103",
       "name": "Junction: \"A\"",
       "lat": 46.500582,
       "lng": 13.567372,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 833
     },
     {
       "id": "node_104",
       "name": "Junction #105",
       "lat": 46.498987,
       "lng": 13.563754,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 948
     },
     {
       "id": "node_105",
       "name": "Junction #106",
       "lat": 46.50176,
       "lng": 13.562621,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 845
     },
     {
       "id": "node_106",
-      "name": "Junction #107",
+      "name": "Junction: Campo Scuola Evoland",
+      "lat": 46.504163,
+      "lng": 13.559699,
+      "type": "intersection",
+      "ele": 804
+    },
+    {
+      "id": "node_107",
+      "name": "Junction #108",
       "lat": 46.489114,
       "lng": 13.557566,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1441
     }
   ],
   "edges": [
     {
-      "id": "lift_196797647",
-      "name": "Seggiovia Hütte",
-      "type": "lift",
+      "id": "piste_117577831_2",
+      "name": "",
+      "type": "slope",
       "from": "node_0",
       "to": "node_1",
-      "distance": 1.2,
-      "duration": 4,
-      "elevation": 264,
-      "geometry": [
-        [
-          46.477551,
-          13.537365
-        ],
-        [
-          46.477661,
-          13.537485
-        ],
-        [
-          46.477947,
-          13.537797
-        ],
-        [
-          46.478177,
-          13.538052
-        ],
-        [
-          46.478753,
-          13.538678
-        ],
-        [
-          46.479579,
-          13.539575
-        ],
-        [
-          46.48051,
-          13.540586
-        ],
-        [
-          46.481211,
-          13.54135
-        ],
-        [
-          46.481923,
-          13.542125
-        ],
-        [
-          46.482145,
-          13.542367
-        ],
-        [
-          46.482973,
-          13.543261
-        ],
-        [
-          46.483499,
-          13.543835
-        ],
-        [
-          46.483998,
-          13.544379
-        ],
-        [
-          46.484313,
-          13.544724
-        ],
-        [
-          46.485363,
-          13.54587
-        ],
-        [
-          46.48573,
-          13.546271
-        ],
-        [
-          46.486,
-          13.546566
-        ],
-        [
-          46.486164,
-          13.546744
-        ]
-      ],
-      "subtype": "chair_lift",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_196797660",
-      "name": "Skilift Campo Scuola",
-      "type": "lift",
-      "from": "node_2",
-      "to": "node_3",
-      "distance": 0.47,
-      "duration": 2,
-      "elevation": 103,
-      "geometry": [
-        [
-          46.504943,
-          13.567698
-        ],
-        [
-          46.504496,
-          13.567038
-        ],
-        [
-          46.503789,
-          13.565979
-        ],
-        [
-          46.502995,
-          13.564811
-        ],
-        [
-          46.502385,
-          13.563914
-        ],
-        [
-          46.502254,
-          13.563722
-        ],
-        [
-          46.502044,
-          13.563413
-        ],
-        [
-          46.502007,
-          13.563357
-        ]
-      ],
-      "subtype": "platter",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_196797661",
-      "name": "Seggiovia Duca d'Aosta",
-      "type": "lift",
-      "from": "node_4",
-      "to": "node_5",
-      "distance": 0.42,
-      "duration": 2,
-      "elevation": 92,
-      "geometry": [
-        [
-          46.503784,
-          13.570822
-        ],
-        [
-          46.503708,
-          13.570759
-        ],
-        [
-          46.503369,
-          13.570477
-        ],
-        [
-          46.502778,
-          13.569986
-        ],
-        [
-          46.501957,
-          13.569304
-        ],
-        [
-          46.501257,
-          13.568723
-        ],
-        [
-          46.5006,
-          13.568177
-        ],
-        [
-          46.500541,
-          13.568127
-        ]
-      ],
-      "subtype": "chair_lift",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_196797662",
-      "name": "Seggiovia Florianca",
-      "type": "lift",
-      "from": "node_6",
-      "to": "node_7",
-      "distance": 1.48,
-      "duration": 5,
-      "elevation": 325,
-      "geometry": [
-        [
-          46.49119,
-          13.564533
-        ],
-        [
-          46.491133,
-          13.564362
-        ],
-        [
-          46.491115,
-          13.564306
-        ],
-        [
-          46.490826,
-          13.563436
-        ],
-        [
-          46.490217,
-          13.561599
-        ],
-        [
-          46.489622,
-          13.559808
-        ],
-        [
-          46.489245,
-          13.558669
-        ],
-        [
-          46.488641,
-          13.556849
-        ],
-        [
-          46.487616,
-          13.553765
-        ],
-        [
-          46.487049,
-          13.55206
-        ],
-        [
-          46.486545,
-          13.550531
-        ],
-        [
-          46.485982,
-          13.548847
-        ],
-        [
-          46.48553,
-          13.547494
-        ],
-        [
-          46.485396,
-          13.547093
-        ]
-      ],
-      "subtype": "chair_lift",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_196797663",
-      "name": "Seggiovia Priesnig",
-      "type": "lift",
-      "from": "node_8",
-      "to": "node_9",
-      "distance": 1.7,
-      "duration": 6,
-      "elevation": 374,
-      "geometry": [
-        [
-          46.504305,
-          13.561557
-        ],
-        [
-          46.504125,
-          13.561513
-        ],
-        [
-          46.503663,
-          13.561399
-        ],
-        [
-          46.502455,
-          13.561102
-        ],
-        [
-          46.501711,
-          13.560918
-        ],
-        [
-          46.500427,
-          13.560602
-        ],
-        [
-          46.500336,
-          13.560579
-        ],
-        [
-          46.499527,
-          13.560378
-        ],
-        [
-          46.498616,
-          13.560153
-        ],
-        [
-          46.498196,
-          13.560049
-        ],
-        [
-          46.497178,
-          13.559798
-        ],
-        [
-          46.497129,
-          13.559786
-        ],
-        [
-          46.49687,
-          13.559722
-        ],
-        [
-          46.496812,
-          13.559708
-        ],
-        [
-          46.495819,
-          13.559462
-        ],
-        [
-          46.495419,
-          13.559362
-        ],
-        [
-          46.494529,
-          13.559142
-        ],
-        [
-          46.493574,
-          13.558906
-        ],
-        [
-          46.492591,
-          13.558662
-        ],
-        [
-          46.491287,
-          13.558338
-        ],
-        [
-          46.490612,
-          13.558172
-        ],
-        [
-          46.490554,
-          13.558158
-        ],
-        [
-          46.490056,
-          13.558035
-        ],
-        [
-          46.489577,
-          13.557917
-        ],
-        [
-          46.489526,
-          13.557905
-        ],
-        [
-          46.489463,
-          13.557889
-        ],
-        [
-          46.489233,
-          13.557833
-        ]
-      ],
-      "subtype": "chair_lift",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_196797664",
-      "name": "Seggiovia Nuova Tarvisio",
-      "type": "lift",
-      "from": "node_10",
-      "to": "node_11",
-      "distance": 0.59,
-      "duration": 2,
-      "elevation": 129,
-      "geometry": [
-        [
-          46.502945,
-          13.567638
-        ],
-        [
-          46.502821,
-          13.567541
-        ],
-        [
-          46.502374,
-          13.567195
-        ],
-        [
-          46.501462,
-          13.566489
-        ],
-        [
-          46.500234,
-          13.565538
-        ],
-        [
-          46.498909,
-          13.564512
-        ],
-        [
-          46.498406,
-          13.564122
-        ],
-        [
-          46.498263,
-          13.564011
-        ]
-      ],
-      "subtype": "chair_lift",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_196797665",
-      "name": "Seggiovia Tschopfen",
-      "type": "lift",
-      "from": "node_2",
-      "to": "node_12",
-      "distance": 0.53,
-      "duration": 2,
-      "elevation": 116,
-      "geometry": [
-        [
-          46.504793,
-          13.567655
-        ],
-        [
-          46.504713,
-          13.567538
-        ],
-        [
-          46.504511,
-          13.567238
-        ],
-        [
-          46.503935,
-          13.566385
-        ],
-        [
-          46.503299,
-          13.565443
-        ],
-        [
-          46.502669,
-          13.564511
-        ],
-        [
-          46.502029,
-          13.563562
-        ],
-        [
-          46.501555,
-          13.562861
-        ],
-        [
-          46.501426,
-          13.562669
-        ]
-      ],
-      "subtype": "chair_lift",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_196797666",
-      "name": "Seggiovia dell'Angelo",
-      "type": "lift",
-      "from": "node_13",
-      "to": "node_14",
-      "distance": 0.37,
-      "duration": 2,
-      "elevation": 81,
-      "geometry": [
-        [
-          46.505838,
-          13.552362
-        ],
-        [
-          46.505704,
-          13.552262
-        ],
-        [
-          46.505611,
-          13.552193
-        ],
-        [
-          46.505274,
-          13.551941
-        ],
-        [
-          46.504546,
-          13.5514
-        ],
-        [
-          46.504165,
-          13.551116
-        ],
-        [
-          46.503842,
-          13.550875
-        ],
-        [
-          46.503273,
-          13.550451
-        ],
-        [
-          46.503018,
-          13.550261
-        ],
-        [
-          46.502841,
-          13.550129
-        ]
-      ],
-      "subtype": "chair_lift",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_196797667",
-      "name": "Tappeto Campo Scuola",
-      "type": "lift",
-      "from": "node_15",
-      "to": "node_16",
-      "distance": 0.11,
-      "duration": 2,
-      "elevation": 24,
-      "geometry": [
-        [
-          46.504342,
-          13.568304
-        ],
-        [
-          46.503639,
-          13.567373
-        ]
-      ],
-      "subtype": "magic_carpet",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_196797669",
-      "name": "Tappeto Valle 2",
-      "type": "lift",
-      "from": "node_17",
-      "to": "node_18",
-      "distance": 0.1,
-      "duration": 2,
-      "elevation": 22,
-      "geometry": [
-        [
-          46.503998,
-          13.561274
-        ],
-        [
-          46.503204,
-          13.561932
-        ]
-      ],
-      "subtype": "magic_carpet",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_196797670",
-      "name": "Tappeto Valle 1",
-      "type": "lift",
-      "from": "node_19",
-      "to": "node_20",
-      "distance": 0.26,
-      "duration": 2,
-      "elevation": 57,
-      "geometry": [
-        [
-          46.504228,
-          13.560366
-        ],
-        [
-          46.50366,
-          13.557136
-        ]
-      ],
-      "subtype": "magic_carpet",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_196797673",
-      "name": "Telecabina Monte Lussari",
-      "type": "lift",
-      "from": "node_21",
-      "to": "node_22",
-      "distance": 2.94,
-      "duration": 8,
-      "elevation": 646,
-      "geometry": [
-        [
-          46.506495,
-          13.534639
-        ],
-        [
-          46.506345,
-          13.53457
-        ],
-        [
-          46.506164,
-          13.534487
-        ],
-        [
-          46.505605,
-          13.53423
-        ],
-        [
-          46.505008,
-          13.533955
-        ],
-        [
-          46.504122,
-          13.533546
-        ],
-        [
-          46.502511,
-          13.532804
-        ],
-        [
-          46.501652,
-          13.532409
-        ],
-        [
-          46.500373,
-          13.531819
-        ],
-        [
-          46.49769,
-          13.530584
-        ],
-        [
-          46.496218,
-          13.529906
-        ],
-        [
-          46.495746,
-          13.529689
-        ],
-        [
-          46.493764,
-          13.528776
-        ],
-        [
-          46.493707,
-          13.52875
-        ],
-        [
-          46.493298,
-          13.528561
-        ],
-        [
-          46.492991,
-          13.528352
-        ],
-        [
-          46.492928,
-          13.52831
-        ],
-        [
-          46.49288,
-          13.528277
-        ],
-        [
-          46.49245,
-          13.527985
-        ],
-        [
-          46.49239,
-          13.527944
-        ],
-        [
-          46.491458,
-          13.52731
-        ],
-        [
-          46.489462,
-          13.525953
-        ],
-        [
-          46.488205,
-          13.525099
-        ],
-        [
-          46.486229,
-          13.523755
-        ],
-        [
-          46.484175,
-          13.522359
-        ],
-        [
-          46.483966,
-          13.522217
-        ],
-        [
-          46.483926,
-          13.52219
-        ],
-        [
-          46.482796,
-          13.521422
-        ],
-        [
-          46.482358,
-          13.521124
-        ],
-        [
-          46.482323,
-          13.5211
-        ],
-        [
-          46.482266,
-          13.521061
-        ],
-        [
-          46.482211,
-          13.521024
-        ],
-        [
-          46.481856,
-          13.520783
-        ]
-      ],
-      "subtype": "gondola",
-      "bidirectional": true,
-      "operatingHours": "08:30-17:00"
-    },
-    {
-      "id": "lift_207601638",
-      "name": "Seggiovia Prasnig",
-      "type": "lift",
-      "from": "node_23",
-      "to": "node_24",
-      "distance": 0.79,
-      "duration": 3,
-      "elevation": 173,
-      "geometry": [
-        [
-          46.47706,
-          13.536346
-        ],
-        [
-          46.477097,
-          13.53588
-        ],
-        [
-          46.477236,
-          13.534146
-        ],
-        [
-          46.47732,
-          13.533091
-        ],
-        [
-          46.477468,
-          13.531252
-        ],
-        [
-          46.477577,
-          13.529885
-        ],
-        [
-          46.477703,
-          13.528323
-        ],
-        [
-          46.47782,
-          13.526855
-        ],
-        [
-          46.477857,
-          13.526398
-        ],
-        [
-          46.477879,
-          13.526127
-        ]
-      ],
-      "subtype": "chair_lift",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_1095120988",
-      "name": "Tappeto Campo Scuola",
-      "type": "lift",
-      "from": "node_15",
-      "to": "node_25",
-      "distance": 0.05,
-      "duration": 2,
-      "elevation": 11,
-      "geometry": [
-        [
-          46.50418,
-          13.568353
-        ],
-        [
-          46.503892,
-          13.568107
-        ]
-      ],
-      "subtype": "magic_carpet",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_1095122337",
-      "name": "Tappeto Parco Giochi 1",
-      "type": "lift",
-      "from": "node_26",
-      "to": "node_27",
-      "distance": 0.1,
-      "duration": 2,
-      "elevation": 22,
-      "geometry": [
-        [
-          46.505963,
-          13.555658
-        ],
-        [
-          46.505201,
-          13.556357
-        ]
-      ],
-      "subtype": "magic_carpet",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_1095122338",
-      "name": "Tappeto Parco Giochi 2",
-      "type": "lift",
-      "from": "node_27",
-      "to": "node_28",
-      "distance": 0.06,
-      "duration": 2,
-      "elevation": 13,
-      "geometry": [
-        [
-          46.505094,
-          13.556253
-        ],
-        [
-          46.504647,
-          13.55666
-        ]
-      ],
-      "subtype": "magic_carpet",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_1471916710",
-      "name": "Tappeto Campo Scuola Evoland",
-      "type": "lift",
-      "from": "node_19",
-      "to": "node_29",
-      "distance": 0.06,
-      "duration": 2,
-      "elevation": 13,
-      "geometry": [
-        [
-          46.50429,
-          13.560465
-        ],
-        [
-          46.504157,
-          13.55967
-        ]
-      ],
-      "subtype": "magic_carpet",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "piste_117577831_2",
-      "name": "Piste 117577831",
-      "type": "slope",
-      "from": "node_30",
-      "to": "node_31",
       "distance": 0.1,
       "duration": 1,
-      "elevation": -16,
+      "elevation": -19,
       "geometry": [
         [
           46.480716,
@@ -1695,11 +948,11 @@
       "id": "piste_185446082_1",
       "name": "Variante Dell'Angelo",
       "type": "slope",
-      "from": "node_32",
-      "to": "node_13",
+      "from": "node_2",
+      "to": "node_3",
       "distance": 0.09,
       "duration": 1,
-      "elevation": -14,
+      "elevation": -6,
       "geometry": [
         [
           46.505522,
@@ -1736,11 +989,11 @@
       "id": "piste_196797579_2",
       "name": "\"A\"",
       "type": "slope",
-      "from": "node_33",
-      "to": "node_34",
+      "from": "node_5",
+      "to": "node_6",
       "distance": 0.58,
       "duration": 1,
-      "elevation": -92,
+      "elevation": -47,
       "geometry": [
         [
           46.491374,
@@ -1853,11 +1106,11 @@
       "id": "piste_196797584_1",
       "name": "\"A\"",
       "type": "slope",
-      "from": "node_35",
-      "to": "node_36",
+      "from": "node_7",
+      "to": "node_8",
       "distance": 1.39,
       "duration": 2,
-      "elevation": -222,
+      "elevation": -197,
       "geometry": [
         [
           46.491217,
@@ -2094,11 +1347,11 @@
       "id": "piste_196797591_0",
       "name": "\"A\"",
       "type": "slope",
-      "from": "node_34",
-      "to": "node_37",
+      "from": "node_6",
+      "to": "node_9",
       "distance": 0.69,
       "duration": 1,
-      "elevation": -110,
+      "elevation": -243,
       "geometry": [
         [
           46.492525,
@@ -2279,11 +1532,11 @@
       "id": "piste_196797591_2",
       "name": "\"A\"",
       "type": "slope",
-      "from": "node_37",
-      "to": "node_35",
-      "distance": 0.05,
+      "from": "node_9",
+      "to": "node_7",
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": 2,
       "geometry": [
         [
           46.490869,
@@ -2298,11 +1551,11 @@
     },
     {
       "id": "piste_196797597_2",
-      "name": "Piste 196797597",
+      "name": "",
       "type": "slope",
-      "from": "node_38",
-      "to": "node_39",
-      "distance": 0.05,
+      "from": "node_10",
+      "to": "node_11",
+      "distance": 0.02,
       "duration": 1,
       "elevation": -8,
       "geometry": [
@@ -2315,17 +1568,17 @@
           13.567857
         ]
       ],
-      "difficulty": "blue"
+      "difficulty": "red"
     },
     {
       "id": "piste_196797597_3",
-      "name": "Piste 196797597",
+      "name": "",
       "type": "slope",
-      "from": "node_39",
-      "to": "node_40",
+      "from": "node_11",
+      "to": "node_12",
       "distance": 0.15,
       "duration": 1,
-      "elevation": -24,
+      "elevation": -28,
       "geometry": [
         [
           46.501293,
@@ -2348,59 +1601,38 @@
           13.568197
         ]
       ],
-      "difficulty": "blue"
+      "difficulty": "red"
     },
     {
-      "id": "piste_196797597_5",
-      "name": "Piste 196797597",
+      "id": "piste_196797597_8",
+      "name": "",
       "type": "slope",
-      "from": "node_40",
-      "to": "node_10",
-      "distance": 0.05,
+      "from": "node_12",
+      "to": "node_13",
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -4,
       "geometry": [
         [
-          46.502793,
-          13.568145
+          46.503092,
+          13.567802
         ],
-        [
-          46.502962,
-          13.567979
-        ]
-      ],
-      "difficulty": "blue"
-    },
-    {
-      "id": "piste_196797597_9",
-      "name": "Piste 196797597",
-      "type": "slope",
-      "from": "node_10",
-      "to": "node_41",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": -8,
-      "geometry": [
         [
           46.503189,
           13.56754
-        ],
-        [
-          46.503284,
-          13.567358
         ]
       ],
-      "difficulty": "blue"
+      "difficulty": "red"
     },
     {
       "id": "piste_196797600_1",
       "name": "Variante \"B\"",
       "type": "slope",
-      "from": "node_42",
-      "to": "node_43",
+      "from": "node_14",
+      "to": "node_15",
       "distance": 0.32,
       "duration": 1,
-      "elevation": -51,
+      "elevation": -91,
       "geometry": [
         [
           46.499366,
@@ -2469,11 +1701,11 @@
       "id": "piste_196797604_0",
       "name": "\"B\"",
       "type": "slope",
-      "from": "node_44",
-      "to": "node_45",
+      "from": "node_16",
+      "to": "node_17",
       "distance": 1.13,
-      "duration": 1,
-      "elevation": -180,
+      "duration": 2,
+      "elevation": -440,
       "geometry": [
         [
           46.489781,
@@ -2610,11 +1842,11 @@
       "id": "piste_196797604_2",
       "name": "\"B\"",
       "type": "slope",
-      "from": "node_45",
-      "to": "node_46",
+      "from": "node_17",
+      "to": "node_18",
       "distance": 0.22,
       "duration": 1,
-      "elevation": -35,
+      "elevation": -81,
       "geometry": [
         [
           46.499385,
@@ -2647,11 +1879,11 @@
       "id": "piste_196797604_5",
       "name": "\"B\"",
       "type": "slope",
-      "from": "node_46",
-      "to": "node_17",
+      "from": "node_18",
+      "to": "node_19",
       "distance": 0.29,
       "duration": 1,
-      "elevation": -46,
+      "elevation": -89,
       "geometry": [
         [
           46.501491,
@@ -2694,13 +1926,13 @@
     },
     {
       "id": "piste_196797610_7",
-      "name": "Piste 196797610",
+      "name": "",
       "type": "slope",
-      "from": "node_9",
-      "to": "node_47",
-      "distance": 0.05,
+      "from": "node_20",
+      "to": "node_21",
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -15,
       "geometry": [
         [
           46.489401,
@@ -2717,11 +1949,11 @@
       "id": "piste_196797618_2",
       "name": "\"D\"",
       "type": "slope",
-      "from": "node_11",
-      "to": "node_43",
+      "from": "node_22",
+      "to": "node_15",
       "distance": 0.31,
       "duration": 1,
-      "elevation": -49,
+      "elevation": -100,
       "geometry": [
         [
           46.498163,
@@ -2770,9 +2002,9 @@
       "id": "piste_196797618_3",
       "name": "\"D\"",
       "type": "slope",
-      "from": "node_43",
-      "to": "node_48",
-      "distance": 0.05,
+      "from": "node_15",
+      "to": "node_23",
+      "distance": 0.04,
       "duration": 1,
       "elevation": -8,
       "geometry": [
@@ -2791,11 +2023,11 @@
       "id": "piste_196797618_5",
       "name": "\"D\"",
       "type": "slope",
-      "from": "node_48",
-      "to": "node_49",
+      "from": "node_23",
+      "to": "node_24",
       "distance": 0.14,
       "duration": 1,
-      "elevation": -22,
+      "elevation": -31,
       "geometry": [
         [
           46.500826,
@@ -2820,11 +2052,11 @@
       "id": "piste_196797618_6",
       "name": "\"D\"",
       "type": "slope",
-      "from": "node_49",
-      "to": "node_50",
+      "from": "node_24",
+      "to": "node_25",
       "distance": 0.2,
       "duration": 1,
-      "elevation": -32,
+      "elevation": -44,
       "geometry": [
         [
           46.501575,
@@ -2845,11 +2077,11 @@
       "id": "piste_196797620_2",
       "name": "\"C\"",
       "type": "slope",
-      "from": "node_51",
-      "to": "node_49",
+      "from": "node_26",
+      "to": "node_24",
       "distance": 0.24,
       "duration": 1,
-      "elevation": -38,
+      "elevation": -99,
       "geometry": [
         [
           46.499434,
@@ -2898,11 +2130,11 @@
       "id": "piste_196797620_3",
       "name": "\"C\"",
       "type": "slope",
-      "from": "node_49",
-      "to": "node_50",
+      "from": "node_24",
+      "to": "node_25",
       "distance": 0.23,
       "duration": 1,
-      "elevation": -36,
+      "elevation": -44,
       "geometry": [
         [
           46.501393,
@@ -2939,11 +2171,11 @@
       "id": "piste_196797621_0",
       "name": "\"C2\"",
       "type": "slope",
-      "from": "node_51",
-      "to": "node_10",
+      "from": "node_26",
+      "to": "node_13",
       "distance": 0.51,
       "duration": 1,
-      "elevation": -81,
+      "elevation": -156,
       "geometry": [
         [
           46.499151,
@@ -3020,11 +2252,11 @@
       "id": "piste_196797626_4",
       "name": "Misconca",
       "type": "slope",
-      "from": "node_22",
-      "to": "node_52",
-      "distance": 0.05,
+      "from": "node_27",
+      "to": "node_28",
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": 0,
       "geometry": [
         [
           46.482103,
@@ -3042,77 +2274,14 @@
       "difficulty": "black"
     },
     {
-      "id": "piste_196797627_4",
-      "name": "Campo Scuola",
-      "type": "slope",
-      "from": "node_41",
-      "to": "node_53",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": -8,
-      "geometry": [
-        [
-          46.50399,
-          13.567499
-        ],
-        [
-          46.504059,
-          13.567583
-        ]
-      ],
-      "difficulty": "green"
-    },
-    {
-      "id": "piste_196797627_16",
-      "name": "Campo Scuola",
-      "type": "slope",
-      "from": "node_53",
-      "to": "node_25",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": -8,
-      "geometry": [
-        [
-          46.504255,
-          13.568343
-        ],
-        [
-          46.504183,
-          13.568292
-        ]
-      ],
-      "difficulty": "green"
-    },
-    {
-      "id": "piste_196797627_22",
-      "name": "Campo Scuola",
-      "type": "slope",
-      "from": "node_25",
-      "to": "node_41",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": -8,
-      "geometry": [
-        [
-          46.50384,
-          13.56788
-        ],
-        [
-          46.503775,
-          13.567783
-        ]
-      ],
-      "difficulty": "green"
-    },
-    {
       "id": "piste_196797629_1",
       "name": "Dell'Angelo",
       "type": "slope",
-      "from": "node_54",
-      "to": "node_55",
+      "from": "node_29",
+      "to": "node_30",
       "distance": 0.41,
       "duration": 1,
-      "elevation": -65,
+      "elevation": -117,
       "geometry": [
         [
           46.502846,
@@ -3193,8 +2362,8 @@
       "id": "piste_196797630_4",
       "name": "Dell'Angelo",
       "type": "slope",
-      "from": "node_14",
-      "to": "node_56",
+      "from": "node_31",
+      "to": "node_32",
       "distance": 0.09,
       "duration": 1,
       "elevation": -14,
@@ -3218,11 +2387,11 @@
       "id": "piste_196797631_0",
       "name": "Di Prampero bassa",
       "type": "slope",
-      "from": "node_57",
-      "to": "node_58",
+      "from": "node_33",
+      "to": "node_34",
       "distance": 0.67,
       "duration": 1,
-      "elevation": -107,
+      "elevation": -220,
       "geometry": [
         [
           46.493777,
@@ -3331,11 +2500,11 @@
       "id": "piste_196797631_4",
       "name": "Di Prampero bassa",
       "type": "slope",
-      "from": "node_58",
-      "to": "node_59",
+      "from": "node_34",
+      "to": "node_35",
       "distance": 0.41,
       "duration": 1,
-      "elevation": -65,
+      "elevation": -80,
       "geometry": [
         [
           46.498984,
@@ -3424,11 +2593,11 @@
       "id": "piste_196797631_8",
       "name": "Di Prampero bassa",
       "type": "slope",
-      "from": "node_59",
-      "to": "node_60",
+      "from": "node_35",
+      "to": "node_36",
       "distance": 0.34,
       "duration": 1,
-      "elevation": -54,
+      "elevation": -89,
       "geometry": [
         [
           46.501312,
@@ -3501,11 +2670,11 @@
       "id": "piste_196797631_12",
       "name": "Di Prampero bassa",
       "type": "slope",
-      "from": "node_60",
-      "to": "node_61",
+      "from": "node_36",
+      "to": "node_37",
       "distance": 0.25,
       "duration": 1,
-      "elevation": -40,
+      "elevation": -88,
       "geometry": [
         [
           46.504144,
@@ -3562,11 +2731,11 @@
       "id": "piste_196797633_2",
       "name": "Di Prampero alta",
       "type": "slope",
-      "from": "node_22",
-      "to": "node_62",
-      "distance": 0.05,
+      "from": "node_27",
+      "to": "node_38",
+      "distance": 0.01,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -7,
       "geometry": [
         [
           46.481563,
@@ -3583,9 +2752,9 @@
       "id": "piste_196797633_4",
       "name": "Di Prampero alta",
       "type": "slope",
-      "from": "node_62",
-      "to": "node_31",
-      "distance": 0.05,
+      "from": "node_38",
+      "to": "node_1",
+      "distance": 0.01,
       "duration": 1,
       "elevation": -8,
       "geometry": [
@@ -3604,11 +2773,11 @@
       "id": "piste_196797633_10",
       "name": "Di Prampero alta",
       "type": "slope",
-      "from": "node_31",
-      "to": "node_63",
+      "from": "node_1",
+      "to": "node_39",
       "distance": 0.4,
       "duration": 1,
-      "elevation": -64,
+      "elevation": -176,
       "geometry": [
         [
           46.481544,
@@ -3681,11 +2850,11 @@
       "id": "piste_196797633_13",
       "name": "Di Prampero alta",
       "type": "slope",
-      "from": "node_63",
-      "to": "node_64",
+      "from": "node_39",
+      "to": "node_40",
       "distance": 1.0,
-      "duration": 1,
-      "elevation": -160,
+      "duration": 2,
+      "elevation": -269,
       "geometry": [
         [
           46.485139,
@@ -3818,11 +2987,11 @@
       "id": "piste_196797637_1",
       "name": "Duca d'Aosta",
       "type": "slope",
-      "from": "node_5",
-      "to": "node_36",
-      "distance": 0.05,
+      "from": "node_41",
+      "to": "node_8",
+      "distance": 0.01,
       "duration": 1,
-      "elevation": -8,
+      "elevation": 0,
       "geometry": [
         [
           46.500529,
@@ -3839,11 +3008,11 @@
       "id": "piste_196797637_6",
       "name": "Duca d'Aosta",
       "type": "slope",
-      "from": "node_36",
-      "to": "node_38",
-      "distance": 0.05,
+      "from": "node_8",
+      "to": "node_10",
+      "distance": 0.01,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -14,
       "geometry": [
         [
           46.500803,
@@ -3860,9 +3029,9 @@
       "id": "piste_196797637_9",
       "name": "Duca d'Aosta",
       "type": "slope",
-      "from": "node_38",
-      "to": "node_39",
-      "distance": 0.05,
+      "from": "node_10",
+      "to": "node_11",
+      "distance": 0.02,
       "duration": 1,
       "elevation": -8,
       "geometry": [
@@ -3881,11 +3050,11 @@
       "id": "piste_196797637_10",
       "name": "Duca d'Aosta",
       "type": "slope",
-      "from": "node_39",
-      "to": "node_65",
+      "from": "node_11",
+      "to": "node_42",
       "distance": 0.16,
       "duration": 1,
-      "elevation": -25,
+      "elevation": -33,
       "geometry": [
         [
           46.501252,
@@ -3918,11 +3087,11 @@
       "id": "piste_196797637_13",
       "name": "Duca d'Aosta",
       "type": "slope",
-      "from": "node_65",
-      "to": "node_4",
+      "from": "node_42",
+      "to": "node_43",
       "distance": 0.19,
       "duration": 1,
-      "elevation": -30,
+      "elevation": -29,
       "geometry": [
         [
           46.502533,
@@ -3967,11 +3136,11 @@
       "id": "piste_196797640_0",
       "name": "Florianca",
       "type": "slope",
-      "from": "node_66",
-      "to": "node_67",
+      "from": "node_44",
+      "to": "node_45",
       "distance": 0.24,
       "duration": 1,
-      "elevation": -38,
+      "elevation": -29,
       "geometry": [
         [
           46.490226,
@@ -4005,22 +3174,22 @@
       "difficulty": "red"
     },
     {
-      "id": "piste_196797641_5",
+      "id": "piste_196797641_4",
       "name": "Florianca",
       "type": "slope",
-      "from": "node_7",
-      "to": "node_68",
-      "distance": 0.05,
+      "from": "node_46",
+      "to": "node_47",
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -4,
       "geometry": [
+        [
+          46.485652,
+          13.547142
+        ],
         [
           46.485713,
           13.547395
-        ],
-        [
-          46.48577,
-          13.547596
         ]
       ],
       "difficulty": "red"
@@ -4029,11 +3198,11 @@
       "id": "piste_196797641_6",
       "name": "Florianca",
       "type": "slope",
-      "from": "node_68",
-      "to": "node_69",
+      "from": "node_47",
+      "to": "node_48",
       "distance": 0.83,
       "duration": 1,
-      "elevation": -132,
+      "elevation": -197,
       "geometry": [
         [
           46.48577,
@@ -4162,11 +3331,11 @@
       "id": "piste_196797641_7",
       "name": "Florianca",
       "type": "slope",
-      "from": "node_69",
-      "to": "node_9",
+      "from": "node_48",
+      "to": "node_20",
       "distance": 0.05,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -12,
       "geometry": [
         [
           46.488888,
@@ -4183,11 +3352,11 @@
       "id": "piste_196797641_11",
       "name": "Florianca",
       "type": "slope",
-      "from": "node_9",
-      "to": "node_70",
-      "distance": 0.05,
+      "from": "node_20",
+      "to": "node_49",
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -5,
       "geometry": [
         [
           46.489042,
@@ -4204,11 +3373,11 @@
       "id": "piste_196797641_13",
       "name": "Florianca",
       "type": "slope",
-      "from": "node_70",
-      "to": "node_66",
+      "from": "node_49",
+      "to": "node_44",
       "distance": 0.27,
       "duration": 1,
-      "elevation": -43,
+      "elevation": -85,
       "geometry": [
         [
           46.489162,
@@ -4242,64 +3411,43 @@
       "difficulty": "red"
     },
     {
-      "id": "piste_196797642_6",
+      "id": "piste_196797642_5",
       "name": "Foresta",
       "type": "slope",
-      "from": "node_1",
-      "to": "node_7",
-      "distance": 0.05,
+      "from": "node_50",
+      "to": "node_46",
+      "distance": 0.01,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -3,
       "geometry": [
+        [
+          46.486041,
+          13.546911
+        ],
         [
           46.485951,
           13.546882
-        ],
-        [
-          46.485865,
-          13.546824
         ]
       ],
       "difficulty": "blue"
     },
     {
-      "id": "piste_196797645_1",
-      "name": "Piste 196797645",
-      "type": "slope",
-      "from": "node_7",
-      "to": "node_71",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": -8,
-      "geometry": [
-        [
-          46.485572,
-          13.546592
-        ],
-        [
-          46.485619,
-          13.546455
-        ]
-      ],
-      "difficulty": "blue"
-    },
-    {
-      "id": "piste_196797646_3",
+      "id": "piste_196797646_5",
       "name": "Foresta",
       "type": "slope",
-      "from": "node_7",
-      "to": "node_71",
-      "distance": 0.05,
+      "from": "node_46",
+      "to": "node_51",
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -5,
       "geometry": [
         [
-          46.485702,
-          13.546595
+          46.485645,
+          13.546324
         ],
         [
-          46.48567,
-          13.546481
+          46.485662,
+          13.546
         ]
       ],
       "difficulty": "blue"
@@ -4308,11 +3456,11 @@
       "id": "piste_196797646_6",
       "name": "Foresta",
       "type": "slope",
-      "from": "node_71",
-      "to": "node_0",
+      "from": "node_51",
+      "to": "node_52",
       "distance": 1.17,
-      "duration": 2,
-      "elevation": -187,
+      "duration": 3,
+      "elevation": -93,
       "geometry": [
         [
           46.485662,
@@ -4482,14 +3630,100 @@
       "difficulty": "blue"
     },
     {
+      "id": "lift_196797647",
+      "name": "Seggiovia Hütte",
+      "type": "lift",
+      "from": "node_52",
+      "to": "node_50",
+      "distance": 1.2,
+      "duration": 9,
+      "elevation": 101,
+      "geometry": [
+        [
+          46.477551,
+          13.537365
+        ],
+        [
+          46.477661,
+          13.537485
+        ],
+        [
+          46.477947,
+          13.537797
+        ],
+        [
+          46.478177,
+          13.538052
+        ],
+        [
+          46.478753,
+          13.538678
+        ],
+        [
+          46.479579,
+          13.539575
+        ],
+        [
+          46.48051,
+          13.540586
+        ],
+        [
+          46.481211,
+          13.54135
+        ],
+        [
+          46.481923,
+          13.542125
+        ],
+        [
+          46.482145,
+          13.542367
+        ],
+        [
+          46.482973,
+          13.543261
+        ],
+        [
+          46.483499,
+          13.543835
+        ],
+        [
+          46.483998,
+          13.544379
+        ],
+        [
+          46.484313,
+          13.544724
+        ],
+        [
+          46.485363,
+          13.54587
+        ],
+        [
+          46.48573,
+          13.546271
+        ],
+        [
+          46.486,
+          13.546566
+        ],
+        [
+          46.486164,
+          13.546744
+        ]
+      ],
+      "subtype": "chair_lift",
+      "operatingHours": "08:45-16:45"
+    },
+    {
       "id": "piste_196797649_2",
       "name": "Rio Argento",
       "type": "slope",
-      "from": "node_14",
-      "to": "node_72",
+      "from": "node_31",
+      "to": "node_53",
       "distance": 0.44,
       "duration": 1,
-      "elevation": -70,
+      "elevation": -77,
       "geometry": [
         [
           46.502848,
@@ -4555,14 +3789,661 @@
       "difficulty": "blue"
     },
     {
+      "id": "lift_196797660",
+      "name": "Skilift Campo Scuola",
+      "type": "lift",
+      "from": "node_54",
+      "to": "node_55",
+      "distance": 0.47,
+      "duration": 2,
+      "elevation": 70,
+      "geometry": [
+        [
+          46.504943,
+          13.567698
+        ],
+        [
+          46.504496,
+          13.567038
+        ],
+        [
+          46.503789,
+          13.565979
+        ],
+        [
+          46.502995,
+          13.564811
+        ],
+        [
+          46.502385,
+          13.563914
+        ],
+        [
+          46.502254,
+          13.563722
+        ],
+        [
+          46.502044,
+          13.563413
+        ],
+        [
+          46.502007,
+          13.563357
+        ]
+      ],
+      "subtype": "platter",
+      "operatingHours": "08:45-16:45"
+    },
+    {
+      "id": "lift_196797661",
+      "name": "Seggiovia Duca d'Aosta",
+      "type": "lift",
+      "from": "node_43",
+      "to": "node_8",
+      "distance": 0.42,
+      "duration": 5,
+      "elevation": 84,
+      "geometry": [
+        [
+          46.503784,
+          13.570822
+        ],
+        [
+          46.503708,
+          13.570759
+        ],
+        [
+          46.503369,
+          13.570477
+        ],
+        [
+          46.502778,
+          13.569986
+        ],
+        [
+          46.501957,
+          13.569304
+        ],
+        [
+          46.501257,
+          13.568723
+        ],
+        [
+          46.5006,
+          13.568177
+        ],
+        [
+          46.500541,
+          13.568127
+        ]
+      ],
+      "subtype": "chair_lift",
+      "operatingHours": "08:45-16:45"
+    },
+    {
+      "id": "lift_196797662",
+      "name": "Seggiovia Florianca",
+      "type": "lift",
+      "from": "node_4",
+      "to": "node_56",
+      "distance": 1.48,
+      "duration": 7,
+      "elevation": 333,
+      "geometry": [
+        [
+          46.49119,
+          13.564533
+        ],
+        [
+          46.491133,
+          13.564362
+        ],
+        [
+          46.491115,
+          13.564306
+        ],
+        [
+          46.490826,
+          13.563436
+        ],
+        [
+          46.490217,
+          13.561599
+        ],
+        [
+          46.489622,
+          13.559808
+        ],
+        [
+          46.489245,
+          13.558669
+        ],
+        [
+          46.488641,
+          13.556849
+        ],
+        [
+          46.487616,
+          13.553765
+        ],
+        [
+          46.487049,
+          13.55206
+        ],
+        [
+          46.486545,
+          13.550531
+        ],
+        [
+          46.485982,
+          13.548847
+        ],
+        [
+          46.48553,
+          13.547494
+        ],
+        [
+          46.485396,
+          13.547093
+        ]
+      ],
+      "subtype": "chair_lift",
+      "operatingHours": "08:45-16:45"
+    },
+    {
+      "id": "lift_196797663",
+      "name": "Seggiovia Priesnig",
+      "type": "lift",
+      "from": "node_57",
+      "to": "node_20",
+      "distance": 1.7,
+      "duration": 8,
+      "elevation": 641,
+      "geometry": [
+        [
+          46.504305,
+          13.561557
+        ],
+        [
+          46.504125,
+          13.561513
+        ],
+        [
+          46.503663,
+          13.561399
+        ],
+        [
+          46.502455,
+          13.561102
+        ],
+        [
+          46.501711,
+          13.560918
+        ],
+        [
+          46.500427,
+          13.560602
+        ],
+        [
+          46.500336,
+          13.560579
+        ],
+        [
+          46.499527,
+          13.560378
+        ],
+        [
+          46.498616,
+          13.560153
+        ],
+        [
+          46.498196,
+          13.560049
+        ],
+        [
+          46.497178,
+          13.559798
+        ],
+        [
+          46.497129,
+          13.559786
+        ],
+        [
+          46.49687,
+          13.559722
+        ],
+        [
+          46.496812,
+          13.559708
+        ],
+        [
+          46.495819,
+          13.559462
+        ],
+        [
+          46.495419,
+          13.559362
+        ],
+        [
+          46.494529,
+          13.559142
+        ],
+        [
+          46.493574,
+          13.558906
+        ],
+        [
+          46.492591,
+          13.558662
+        ],
+        [
+          46.491287,
+          13.558338
+        ],
+        [
+          46.490612,
+          13.558172
+        ],
+        [
+          46.490554,
+          13.558158
+        ],
+        [
+          46.490056,
+          13.558035
+        ],
+        [
+          46.489577,
+          13.557917
+        ],
+        [
+          46.489526,
+          13.557905
+        ],
+        [
+          46.489463,
+          13.557889
+        ],
+        [
+          46.489233,
+          13.557833
+        ]
+      ],
+      "subtype": "chair_lift",
+      "operatingHours": "08:45-16:45"
+    },
+    {
+      "id": "lift_196797664",
+      "name": "Seggiovia Nuova Tarvisio",
+      "type": "lift",
+      "from": "node_12",
+      "to": "node_22",
+      "distance": 0.59,
+      "duration": 2,
+      "elevation": 192,
+      "geometry": [
+        [
+          46.502945,
+          13.567638
+        ],
+        [
+          46.502821,
+          13.567541
+        ],
+        [
+          46.502374,
+          13.567195
+        ],
+        [
+          46.501462,
+          13.566489
+        ],
+        [
+          46.500234,
+          13.565538
+        ],
+        [
+          46.498909,
+          13.564512
+        ],
+        [
+          46.498406,
+          13.564122
+        ],
+        [
+          46.498263,
+          13.564011
+        ]
+      ],
+      "subtype": "chair_lift",
+      "operatingHours": "08:45-16:45"
+    },
+    {
+      "id": "lift_196797665",
+      "name": "Seggiovia Tschopfen",
+      "type": "lift",
+      "from": "node_54",
+      "to": "node_58",
+      "distance": 0.53,
+      "duration": 2,
+      "elevation": 89,
+      "geometry": [
+        [
+          46.504793,
+          13.567655
+        ],
+        [
+          46.504713,
+          13.567538
+        ],
+        [
+          46.504511,
+          13.567238
+        ],
+        [
+          46.503935,
+          13.566385
+        ],
+        [
+          46.503299,
+          13.565443
+        ],
+        [
+          46.502669,
+          13.564511
+        ],
+        [
+          46.502029,
+          13.563562
+        ],
+        [
+          46.501555,
+          13.562861
+        ],
+        [
+          46.501426,
+          13.562669
+        ]
+      ],
+      "subtype": "chair_lift",
+      "operatingHours": "08:45-16:45"
+    },
+    {
+      "id": "lift_196797666",
+      "name": "Seggiovia dell'Angelo",
+      "type": "lift",
+      "from": "node_3",
+      "to": "node_31",
+      "distance": 0.37,
+      "duration": 2,
+      "elevation": 158,
+      "geometry": [
+        [
+          46.505838,
+          13.552362
+        ],
+        [
+          46.505704,
+          13.552262
+        ],
+        [
+          46.505611,
+          13.552193
+        ],
+        [
+          46.505274,
+          13.551941
+        ],
+        [
+          46.504546,
+          13.5514
+        ],
+        [
+          46.504165,
+          13.551116
+        ],
+        [
+          46.503842,
+          13.550875
+        ],
+        [
+          46.503273,
+          13.550451
+        ],
+        [
+          46.503018,
+          13.550261
+        ],
+        [
+          46.502841,
+          13.550129
+        ]
+      ],
+      "subtype": "chair_lift",
+      "operatingHours": "08:45-16:45"
+    },
+    {
+      "id": "lift_196797667",
+      "name": "Tappeto Campo Scuola",
+      "type": "lift",
+      "from": "node_59",
+      "to": "node_60",
+      "distance": 0.11,
+      "duration": 2,
+      "elevation": 10,
+      "geometry": [
+        [
+          46.504342,
+          13.568304
+        ],
+        [
+          46.503639,
+          13.567373
+        ]
+      ],
+      "subtype": "magic_carpet",
+      "operatingHours": "08:45-16:45"
+    },
+    {
+      "id": "lift_196797669",
+      "name": "Tappeto Valle 2",
+      "type": "lift",
+      "from": "node_19",
+      "to": "node_61",
+      "distance": 0.1,
+      "duration": 2,
+      "elevation": 17,
+      "geometry": [
+        [
+          46.503998,
+          13.561274
+        ],
+        [
+          46.503204,
+          13.561932
+        ]
+      ],
+      "subtype": "magic_carpet",
+      "operatingHours": "08:45-16:45"
+    },
+    {
+      "id": "lift_196797670",
+      "name": "Tappeto Valle 1",
+      "type": "lift",
+      "from": "node_62",
+      "to": "node_63",
+      "distance": 0.26,
+      "duration": 8,
+      "elevation": 31,
+      "geometry": [
+        [
+          46.504228,
+          13.560366
+        ],
+        [
+          46.50366,
+          13.557136
+        ]
+      ],
+      "subtype": "magic_carpet",
+      "operatingHours": "08:45-16:45"
+    },
+    {
+      "id": "lift_196797673",
+      "name": "Telecabina Monte Lussari",
+      "type": "lift",
+      "from": "node_64",
+      "to": "node_27",
+      "distance": 2.94,
+      "duration": 11,
+      "elevation": 941,
+      "geometry": [
+        [
+          46.506495,
+          13.534639
+        ],
+        [
+          46.506345,
+          13.53457
+        ],
+        [
+          46.506164,
+          13.534487
+        ],
+        [
+          46.505605,
+          13.53423
+        ],
+        [
+          46.505008,
+          13.533955
+        ],
+        [
+          46.504122,
+          13.533546
+        ],
+        [
+          46.502511,
+          13.532804
+        ],
+        [
+          46.501652,
+          13.532409
+        ],
+        [
+          46.500373,
+          13.531819
+        ],
+        [
+          46.49769,
+          13.530584
+        ],
+        [
+          46.496218,
+          13.529906
+        ],
+        [
+          46.495746,
+          13.529689
+        ],
+        [
+          46.493764,
+          13.528776
+        ],
+        [
+          46.493707,
+          13.52875
+        ],
+        [
+          46.493298,
+          13.528561
+        ],
+        [
+          46.492991,
+          13.528352
+        ],
+        [
+          46.492928,
+          13.52831
+        ],
+        [
+          46.49288,
+          13.528277
+        ],
+        [
+          46.49245,
+          13.527985
+        ],
+        [
+          46.49239,
+          13.527944
+        ],
+        [
+          46.491458,
+          13.52731
+        ],
+        [
+          46.489462,
+          13.525953
+        ],
+        [
+          46.488205,
+          13.525099
+        ],
+        [
+          46.486229,
+          13.523755
+        ],
+        [
+          46.484175,
+          13.522359
+        ],
+        [
+          46.483966,
+          13.522217
+        ],
+        [
+          46.483926,
+          13.52219
+        ],
+        [
+          46.482796,
+          13.521422
+        ],
+        [
+          46.482358,
+          13.521124
+        ],
+        [
+          46.482323,
+          13.5211
+        ],
+        [
+          46.482266,
+          13.521061
+        ],
+        [
+          46.482211,
+          13.521024
+        ],
+        [
+          46.481856,
+          13.520783
+        ]
+      ],
+      "subtype": "gondola",
+      "bidirectional": true,
+      "operatingHours": "08:30-17:00"
+    },
+    {
       "id": "piste_196797674_1",
       "name": "Variante F.I.S.",
       "type": "slope",
-      "from": "node_58",
-      "to": "node_59",
+      "from": "node_34",
+      "to": "node_35",
       "distance": 0.33,
       "duration": 1,
-      "elevation": -52,
+      "elevation": -80,
       "geometry": [
         [
           46.49903,
@@ -4615,11 +4496,11 @@
       "id": "piste_196797696_1",
       "name": "Skiweg dell'Angelo - \"B\"",
       "type": "slope",
-      "from": "node_73",
-      "to": "node_74",
-      "distance": 0.05,
+      "from": "node_65",
+      "to": "node_66",
+      "distance": 0.04,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -10,
       "geometry": [
         [
           46.503762,
@@ -4640,11 +4521,11 @@
       "id": "piste_196797697_5",
       "name": "Skiweg dell'Angelo - \"B\"",
       "type": "slope",
-      "from": "node_20",
-      "to": "node_73",
-      "distance": 0.05,
+      "from": "node_63",
+      "to": "node_65",
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -4,
       "geometry": [
         [
           46.503594,
@@ -4661,11 +4542,11 @@
       "id": "piste_196797698_2",
       "name": "Skiweg dell'Angelo - \"B\"",
       "type": "slope",
-      "from": "node_74",
-      "to": "node_29",
+      "from": "node_66",
+      "to": "node_67",
       "distance": 0.05,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -15,
       "geometry": [
         [
           46.503824,
@@ -4686,11 +4567,11 @@
       "id": "piste_196797698_5",
       "name": "Skiweg dell'Angelo - \"B\"",
       "type": "slope",
-      "from": "node_29",
-      "to": "node_17",
+      "from": "node_67",
+      "to": "node_19",
       "distance": 0.05,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -2,
       "geometry": [
         [
           46.503995,
@@ -4707,11 +4588,11 @@
       "id": "piste_196797699_0",
       "name": "Skiweg \"B\"",
       "type": "slope",
-      "from": "node_75",
-      "to": "node_18",
+      "from": "node_68",
+      "to": "node_61",
       "distance": 0.17,
       "duration": 1,
-      "elevation": -27,
+      "elevation": -21,
       "geometry": [
         [
           46.501935,
@@ -4732,11 +4613,11 @@
       "id": "piste_196797699_1",
       "name": "Skiweg \"B\"",
       "type": "slope",
-      "from": "node_18",
-      "to": "node_17",
+      "from": "node_61",
+      "to": "node_19",
       "distance": 0.07,
       "duration": 1,
-      "elevation": -11,
+      "elevation": -17,
       "geometry": [
         [
           46.50316,
@@ -4773,11 +4654,11 @@
       "id": "piste_196797700_4",
       "name": "Skiweg Tarvisio - Di Prampero",
       "type": "slope",
-      "from": "node_76",
-      "to": "node_61",
+      "from": "node_69",
+      "to": "node_37",
       "distance": 0.34,
       "duration": 1,
-      "elevation": -54,
+      "elevation": -29,
       "geometry": [
         [
           46.505004,
@@ -4818,11 +4699,11 @@
       "id": "piste_196797774_2",
       "name": "Rio Argento",
       "type": "slope",
-      "from": "node_72",
-      "to": "node_77",
+      "from": "node_53",
+      "to": "node_70",
       "distance": 0.27,
       "duration": 1,
-      "elevation": -43,
+      "elevation": -61,
       "geometry": [
         [
           46.504132,
@@ -4883,11 +4764,11 @@
       "id": "piste_196797774_4",
       "name": "Rio Argento",
       "type": "slope",
-      "from": "node_77",
-      "to": "node_78",
+      "from": "node_70",
+      "to": "node_71",
       "distance": 0.34,
       "duration": 1,
-      "elevation": -54,
+      "elevation": -18,
       "geometry": [
         [
           46.50548,
@@ -4952,11 +4833,11 @@
       "id": "piste_196797786_1",
       "name": "Malga",
       "type": "slope",
-      "from": "node_79",
-      "to": "node_23",
+      "from": "node_72",
+      "to": "node_73",
       "distance": 0.21,
       "duration": 1,
-      "elevation": -33,
+      "elevation": -20,
       "geometry": [
         [
           46.476053,
@@ -4997,11 +4878,11 @@
       "id": "piste_196797797_1",
       "name": "Variante Dell'Angelo",
       "type": "slope",
-      "from": "node_55",
-      "to": "node_32",
+      "from": "node_30",
+      "to": "node_2",
       "distance": 0.13,
       "duration": 1,
-      "elevation": -20,
+      "elevation": -15,
       "geometry": [
         [
           46.5048,
@@ -5034,11 +4915,11 @@
       "id": "piste_196797811_1",
       "name": "Variante dell'Angelo",
       "type": "slope",
-      "from": "node_56",
-      "to": "node_54",
-      "distance": 0.05,
+      "from": "node_32",
+      "to": "node_29",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -6,
       "geometry": [
         [
           46.502792,
@@ -5055,11 +4936,11 @@
       "id": "piste_196797811_2",
       "name": "Variante dell'Angelo",
       "type": "slope",
-      "from": "node_54",
-      "to": "node_80",
+      "from": "node_29",
+      "to": "node_74",
       "distance": 0.43,
       "duration": 1,
-      "elevation": -68,
+      "elevation": -96,
       "geometry": [
         [
           46.502651,
@@ -5148,11 +5029,11 @@
       "id": "piste_196797811_4",
       "name": "Variante dell'Angelo",
       "type": "slope",
-      "from": "node_80",
-      "to": "node_81",
-      "distance": 0.05,
+      "from": "node_74",
+      "to": "node_75",
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -4,
       "geometry": [
         [
           46.503612,
@@ -5169,11 +5050,11 @@
       "id": "piste_196797815_1",
       "name": "Skiweg \"B\" - dell'Angelo",
       "type": "slope",
-      "from": "node_46",
-      "to": "node_82",
+      "from": "node_18",
+      "to": "node_76",
       "distance": 0.23,
       "duration": 1,
-      "elevation": -36,
+      "elevation": -48,
       "geometry": [
         [
           46.501571,
@@ -5222,11 +5103,11 @@
       "id": "piste_196797824_1",
       "name": "Skiweg Di Prampero - Tarvisio 1",
       "type": "slope",
-      "from": "node_60",
-      "to": "node_83",
+      "from": "node_36",
+      "to": "node_77",
       "distance": 0.25,
       "duration": 1,
-      "elevation": -40,
+      "elevation": -56,
       "geometry": [
         [
           46.504113,
@@ -5283,11 +5164,11 @@
       "id": "piste_196797831_5",
       "name": "Campo Scuola Duca d'Aosta",
       "type": "slope",
-      "from": "node_12",
-      "to": "node_84",
-      "distance": 0.05,
+      "from": "node_58",
+      "to": "node_78",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -9,
       "geometry": [
         [
           46.501423,
@@ -5304,11 +5185,11 @@
       "id": "piste_196797831_6",
       "name": "Campo Scuola Duca d'Aosta",
       "type": "slope",
-      "from": "node_84",
-      "to": "node_85",
+      "from": "node_78",
+      "to": "node_79",
       "distance": 0.34,
       "duration": 1,
-      "elevation": -54,
+      "elevation": -62,
       "geometry": [
         [
           46.501568,
@@ -5337,11 +5218,11 @@
       "id": "piste_196797831_7",
       "name": "Campo Scuola Duca d'Aosta",
       "type": "slope",
-      "from": "node_85",
-      "to": "node_86",
+      "from": "node_79",
+      "to": "node_80",
       "distance": 0.08,
       "duration": 1,
-      "elevation": -12,
+      "elevation": -11,
       "geometry": [
         [
           46.503744,
@@ -5362,11 +5243,11 @@
       "id": "piste_196797834_2",
       "name": "Skiweg Di Prampero - Tarvisio 2",
       "type": "slope",
-      "from": "node_87",
-      "to": "node_77",
+      "from": "node_81",
+      "to": "node_70",
       "distance": 0.51,
       "duration": 1,
-      "elevation": -81,
+      "elevation": -33,
       "geometry": [
         [
           46.504726,
@@ -5459,11 +5340,11 @@
       "id": "piste_196797859_1",
       "name": "Skiweg Campo Scuola",
       "type": "slope",
-      "from": "node_18",
-      "to": "node_88",
+      "from": "node_61",
+      "to": "node_82",
       "distance": 0.14,
       "duration": 1,
-      "elevation": -22,
+      "elevation": -8,
       "geometry": [
         [
           46.50324,
@@ -5497,35 +5378,35 @@
       "difficulty": "blue"
     },
     {
-      "id": "piste_196797885_3",
-      "name": "Piste 196797885",
+      "id": "piste_196797885_4",
+      "name": "",
       "type": "slope",
-      "from": "node_41",
-      "to": "node_86",
-      "distance": 0.05,
+      "from": "node_60",
+      "to": "node_80",
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -4,
       "geometry": [
-        [
-          46.503978,
-          13.567169
-        ],
         [
           46.504106,
           13.567211
+        ],
+        [
+          46.504265,
+          13.567281
         ]
       ],
-      "difficulty": "blue"
+      "difficulty": "red"
     },
     {
       "id": "piste_196797889_2",
-      "name": "Piste 196797889",
+      "name": "",
       "type": "slope",
-      "from": "node_57",
-      "to": "node_64",
-      "distance": 0.05,
+      "from": "node_33",
+      "to": "node_40",
+      "distance": 0.01,
       "duration": 1,
-      "elevation": -8,
+      "elevation": 3,
       "geometry": [
         [
           46.493453,
@@ -5540,13 +5421,13 @@
     },
     {
       "id": "piste_207601635_0",
-      "name": "Piste 207601635",
+      "name": "",
       "type": "slope",
-      "from": "node_0",
-      "to": "node_90",
-      "distance": 0.05,
+      "from": "node_52",
+      "to": "node_84",
+      "distance": 0.01,
       "duration": 1,
-      "elevation": -8,
+      "elevation": 3,
       "geometry": [
         [
           46.477203,
@@ -5560,14 +5441,68 @@
       "difficulty": "blue"
     },
     {
+      "id": "lift_207601638",
+      "name": "Seggiovia Prasnig",
+      "type": "lift",
+      "from": "node_73",
+      "to": "node_85",
+      "distance": 0.79,
+      "duration": 6,
+      "elevation": 218,
+      "geometry": [
+        [
+          46.47706,
+          13.536346
+        ],
+        [
+          46.477097,
+          13.53588
+        ],
+        [
+          46.477236,
+          13.534146
+        ],
+        [
+          46.47732,
+          13.533091
+        ],
+        [
+          46.477468,
+          13.531252
+        ],
+        [
+          46.477577,
+          13.529885
+        ],
+        [
+          46.477703,
+          13.528323
+        ],
+        [
+          46.47782,
+          13.526855
+        ],
+        [
+          46.477857,
+          13.526398
+        ],
+        [
+          46.477879,
+          13.526127
+        ]
+      ],
+      "subtype": "chair_lift",
+      "operatingHours": "08:45-16:45"
+    },
+    {
       "id": "piste_207601673_1",
-      "name": "Piste 207601673",
+      "name": "",
       "type": "slope",
-      "from": "node_23",
-      "to": "node_90",
-      "distance": 0.05,
+      "from": "node_73",
+      "to": "node_84",
+      "distance": 0.01,
       "duration": 1,
-      "elevation": -8,
+      "elevation": 2,
       "geometry": [
         [
           46.476897,
@@ -5584,11 +5519,11 @@
       "id": "piste_207601719_2",
       "name": "Malga",
       "type": "slope",
-      "from": "node_91",
-      "to": "node_92",
-      "distance": 0.05,
+      "from": "node_86",
+      "to": "node_87",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -9,
       "geometry": [
         [
           46.476544,
@@ -5605,11 +5540,11 @@
       "id": "piste_207601719_3",
       "name": "Malga",
       "type": "slope",
-      "from": "node_92",
-      "to": "node_79",
+      "from": "node_87",
+      "to": "node_72",
       "distance": 0.51,
       "duration": 1,
-      "elevation": -81,
+      "elevation": -132,
       "geometry": [
         [
           46.476452,
@@ -5738,11 +5673,11 @@
       "id": "piste_207601870_2",
       "name": "Malga",
       "type": "slope",
-      "from": "node_24",
-      "to": "node_93",
+      "from": "node_85",
+      "to": "node_88",
       "distance": 0.1,
       "duration": 1,
-      "elevation": -16,
+      "elevation": -23,
       "geometry": [
         [
           46.477942,
@@ -5767,11 +5702,11 @@
       "id": "piste_219098599_0",
       "name": "Misconca",
       "type": "slope",
-      "from": "node_52",
-      "to": "node_94",
-      "distance": 0.05,
+      "from": "node_28",
+      "to": "node_89",
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -16,
       "geometry": [
         [
           46.48255,
@@ -5788,11 +5723,11 @@
       "id": "piste_219098599_1",
       "name": "Misconca",
       "type": "slope",
-      "from": "node_94",
-      "to": "node_95",
+      "from": "node_89",
+      "to": "node_90",
       "distance": 0.3,
       "duration": 1,
-      "elevation": -48,
+      "elevation": -123,
       "geometry": [
         [
           46.48276,
@@ -5851,13 +5786,13 @@
     },
     {
       "id": "piste_219098603_3",
-      "name": "Piste 219098603",
+      "name": "",
       "type": "slope",
-      "from": "node_7",
-      "to": "node_68",
-      "distance": 0.05,
+      "from": "node_56",
+      "to": "node_47",
+      "distance": 0.01,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -4,
       "geometry": [
         [
           46.485736,
@@ -5872,13 +5807,13 @@
     },
     {
       "id": "piste_219098616_1",
-      "name": "Piste 219098616",
+      "name": "",
       "type": "slope",
-      "from": "node_90",
-      "to": "node_0",
+      "from": "node_84",
+      "to": "node_52",
       "distance": 0.05,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -3,
       "geometry": [
         [
           46.477043,
@@ -5893,13 +5828,13 @@
     },
     {
       "id": "piste_240163587_2",
-      "name": "Piste 240163587",
+      "name": "",
       "type": "slope",
-      "from": "node_64",
-      "to": "node_57",
-      "distance": 0.05,
+      "from": "node_40",
+      "to": "node_33",
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -3,
       "geometry": [
         [
           46.493621,
@@ -5913,35 +5848,14 @@
       "difficulty": "black"
     },
     {
-      "id": "piste_288784236_0",
-      "name": "Piste 288784236",
-      "type": "slope",
-      "from": "node_9",
-      "to": "node_47",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": -8,
-      "geometry": [
-        [
-          46.489042,
-          13.558346
-        ],
-        [
-          46.489452,
-          13.558451
-        ]
-      ],
-      "difficulty": "red"
-    },
-    {
       "id": "piste_288784236_2",
-      "name": "Piste 288784236",
+      "name": "",
       "type": "slope",
-      "from": "node_47",
-      "to": "node_44",
-      "distance": 0.05,
+      "from": "node_21",
+      "to": "node_16",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -15,
       "geometry": [
         [
           46.489639,
@@ -5956,13 +5870,13 @@
     },
     {
       "id": "piste_288784236_3",
-      "name": "Piste 288784236",
+      "name": "",
       "type": "slope",
-      "from": "node_44",
-      "to": "node_66",
+      "from": "node_16",
+      "to": "node_44",
       "distance": 0.24,
       "duration": 1,
-      "elevation": -38,
+      "elevation": -60,
       "geometry": [
         [
           46.489781,
@@ -5984,64 +5898,14 @@
       "difficulty": "red"
     },
     {
-      "id": "piste_329017450_0",
-      "name": "Gold Snowpark",
-      "type": "slope",
-      "from": "node_38",
-      "to": "node_36",
-      "distance": 0.34,
-      "duration": 1,
-      "elevation": -54,
-      "geometry": [
-        [
-          46.500903,
-          13.567979
-        ],
-        [
-          46.502046,
-          13.568846
-        ],
-        [
-          46.501967,
-          13.569083
-        ],
-        [
-          46.500568,
-          13.568019
-        ]
-      ],
-      "difficulty": "red"
-    },
-    {
-      "id": "piste_329017450_2",
-      "name": "Gold Snowpark",
-      "type": "slope",
-      "from": "node_36",
-      "to": "node_38",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": -8,
-      "geometry": [
-        [
-          46.500619,
-          13.567864
-        ],
-        [
-          46.500903,
-          13.567979
-        ]
-      ],
-      "difficulty": "red"
-    },
-    {
       "id": "piste_329017465_6",
-      "name": "Piste 329017465",
+      "name": "",
       "type": "slope",
-      "from": "node_96",
-      "to": "node_97",
+      "from": "node_91",
+      "to": "node_92",
       "distance": 0.06,
       "duration": 1,
-      "elevation": -9,
+      "elevation": 5,
       "geometry": [
         [
           46.480238,
@@ -6084,13 +5948,13 @@
     },
     {
       "id": "piste_329017471_1",
-      "name": "Piste 329017471",
+      "name": "",
       "type": "slope",
-      "from": "node_95",
-      "to": "node_98",
+      "from": "node_90",
+      "to": "node_93",
       "distance": 0.08,
       "duration": 1,
-      "elevation": -12,
+      "elevation": -27,
       "geometry": [
         [
           46.48552,
@@ -6113,13 +5977,13 @@
     },
     {
       "id": "piste_329017484_1",
-      "name": "Piste 329017484",
+      "name": "",
       "type": "slope",
-      "from": "node_98",
-      "to": "node_63",
+      "from": "node_93",
+      "to": "node_39",
       "distance": 0.08,
       "duration": 1,
-      "elevation": -12,
+      "elevation": -25,
       "geometry": [
         [
           46.484878,
@@ -6140,11 +6004,11 @@
       "id": "piste_329017486_1",
       "name": "Malga",
       "type": "slope",
-      "from": "node_93",
-      "to": "node_91",
+      "from": "node_88",
+      "to": "node_86",
       "distance": 0.25,
       "duration": 1,
-      "elevation": -40,
+      "elevation": -34,
       "geometry": [
         [
           46.478507,
@@ -6207,13 +6071,13 @@
     },
     {
       "id": "piste_940526658_2",
-      "name": "Piste 940526658",
+      "name": "",
       "type": "slope",
-      "from": "node_93",
-      "to": "node_99",
-      "distance": 0.05,
+      "from": "node_88",
+      "to": "node_94",
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": 5,
       "geometry": [
         [
           46.479041,
@@ -6228,13 +6092,13 @@
     },
     {
       "id": "piste_940526658_3",
-      "name": "Piste 940526658",
+      "name": "",
       "type": "slope",
-      "from": "node_99",
-      "to": "node_96",
+      "from": "node_94",
+      "to": "node_91",
       "distance": 0.09,
       "duration": 1,
-      "elevation": -14,
+      "elevation": -4,
       "geometry": [
         [
           46.47918,
@@ -6268,14 +6132,80 @@
       "difficulty": "red"
     },
     {
+      "id": "lift_1095120988",
+      "name": "Tappeto Campo Scuola",
+      "type": "lift",
+      "from": "node_59",
+      "to": "node_95",
+      "distance": 0.04,
+      "duration": 2,
+      "elevation": 3,
+      "geometry": [
+        [
+          46.50418,
+          13.568353
+        ],
+        [
+          46.503892,
+          13.568107
+        ]
+      ],
+      "subtype": "magic_carpet",
+      "operatingHours": "08:45-16:45"
+    },
+    {
+      "id": "lift_1095122337",
+      "name": "Tappeto Parco Giochi 1",
+      "type": "lift",
+      "from": "node_96",
+      "to": "node_97",
+      "distance": 0.1,
+      "duration": 2,
+      "elevation": 13,
+      "geometry": [
+        [
+          46.505963,
+          13.555658
+        ],
+        [
+          46.505201,
+          13.556357
+        ]
+      ],
+      "subtype": "magic_carpet",
+      "operatingHours": "08:45-16:45"
+    },
+    {
+      "id": "lift_1095122338",
+      "name": "Tappeto Parco Giochi 2",
+      "type": "lift",
+      "from": "node_97",
+      "to": "node_98",
+      "distance": 0.06,
+      "duration": 2,
+      "elevation": 8,
+      "geometry": [
+        [
+          46.505094,
+          13.556253
+        ],
+        [
+          46.504647,
+          13.55666
+        ]
+      ],
+      "subtype": "magic_carpet",
+      "operatingHours": "08:45-16:45"
+    },
+    {
       "id": "piste_1130954875_0",
-      "name": "Piste 1130954875",
+      "name": "",
       "type": "slope",
-      "from": "node_75",
-      "to": "node_84",
+      "from": "node_68",
+      "to": "node_78",
       "distance": 0.06,
       "duration": 1,
-      "elevation": -9,
+      "elevation": 8,
       "geometry": [
         [
           46.501935,
@@ -6292,11 +6222,11 @@
       "id": "piste_1130954876_1",
       "name": "Skiweg Campo Scuola",
       "type": "slope",
-      "from": "node_88",
-      "to": "node_2",
+      "from": "node_82",
+      "to": "node_54",
       "distance": 0.3,
       "duration": 1,
-      "elevation": -48,
+      "elevation": -43,
       "geometry": [
         [
           46.503308,
@@ -6369,11 +6299,11 @@
       "id": "piste_1130954877_2",
       "name": "Skiweg Campo Scuola",
       "type": "slope",
-      "from": "node_75",
-      "to": "node_100",
-      "distance": 0.05,
+      "from": "node_68",
+      "to": "node_99",
+      "distance": 0.04,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -12,
       "geometry": [
         [
           46.50228,
@@ -6390,11 +6320,11 @@
       "id": "piste_1130954877_3",
       "name": "Skiweg Campo Scuola",
       "type": "slope",
-      "from": "node_100",
-      "to": "node_88",
+      "from": "node_99",
+      "to": "node_82",
       "distance": 0.07,
       "duration": 1,
-      "elevation": -11,
+      "elevation": -17,
       "geometry": [
         [
           46.502582,
@@ -6411,11 +6341,11 @@
       "id": "piste_1130954879_3",
       "name": "Variante dell'Angelo",
       "type": "slope",
-      "from": "node_81",
-      "to": "node_55",
+      "from": "node_75",
+      "to": "node_30",
       "distance": 0.07,
       "duration": 1,
-      "elevation": -11,
+      "elevation": -17,
       "geometry": [
         [
           46.504257,
@@ -6438,13 +6368,13 @@
     },
     {
       "id": "piste_1132045299_0",
-      "name": "Piste 1132045299",
+      "name": "",
       "type": "slope",
-      "from": "node_85",
-      "to": "node_16",
-      "distance": 0.05,
+      "from": "node_79",
+      "to": "node_100",
+      "distance": 0.04,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -5,
       "geometry": [
         [
           46.503658,
@@ -6458,35 +6388,35 @@
       "difficulty": "blue"
     },
     {
-      "id": "piste_1132045299_1",
-      "name": "Piste 1132045299",
+      "id": "piste_1132045299_2",
+      "name": "",
       "type": "slope",
-      "from": "node_16",
-      "to": "node_41",
-      "distance": 0.05,
+      "from": "node_100",
+      "to": "node_13",
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": 0,
       "geometry": [
-        [
-          46.503552,
-          13.566923
-        ],
         [
           46.503507,
           13.567159
+        ],
+        [
+          46.503435,
+          13.567412
         ]
       ],
       "difficulty": "blue"
     },
     {
       "id": "piste_1132045299_3",
-      "name": "Piste 1132045299",
+      "name": "",
       "type": "slope",
-      "from": "node_41",
-      "to": "node_65",
+      "from": "node_13",
+      "to": "node_42",
       "distance": 0.16,
       "duration": 1,
-      "elevation": -25,
+      "elevation": -1,
       "geometry": [
         [
           46.503435,
@@ -6535,11 +6465,11 @@
       "id": "piste_1238001844_0",
       "name": "Skiweg \"B\" - dell'Angelo",
       "type": "slope",
-      "from": "node_82",
-      "to": "node_20",
-      "distance": 0.05,
+      "from": "node_76",
+      "to": "node_63",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -10,
       "geometry": [
         [
           46.503036,
@@ -6556,11 +6486,11 @@
       "id": "piste_1238001844_2",
       "name": "Skiweg \"B\" - dell'Angelo",
       "type": "slope",
-      "from": "node_20",
-      "to": "node_80",
-      "distance": 0.05,
+      "from": "node_63",
+      "to": "node_74",
+      "distance": 0.01,
       "duration": 1,
-      "elevation": -8,
+      "elevation": 0,
       "geometry": [
         [
           46.503384,
@@ -6575,13 +6505,13 @@
     },
     {
       "id": "piste_1392307640_0",
-      "name": "Piste 1392307640",
+      "name": "",
       "type": "slope",
-      "from": "node_50",
-      "to": "node_41",
+      "from": "node_25",
+      "to": "node_13",
       "distance": 0.08,
       "duration": 1,
-      "elevation": -12,
+      "elevation": -13,
       "geometry": [
         [
           46.502949,
@@ -6595,14 +6525,35 @@
       "difficulty": "blue"
     },
     {
-      "id": "piste_1392307641_0",
-      "name": "Piste 1392307641",
+      "id": "piste_1392307640_1",
+      "name": "",
       "type": "slope",
-      "from": "node_84",
-      "to": "node_101",
-      "distance": 0.05,
+      "from": "node_13",
+      "to": "node_100",
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": 0,
+      "geometry": [
+        [
+          46.503507,
+          13.567159
+        ],
+        [
+          46.503686,
+          13.567306
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_1392307641_0",
+      "name": "",
+      "type": "slope",
+      "from": "node_78",
+      "to": "node_101",
+      "distance": 0.04,
+      "duration": 1,
+      "elevation": -7,
       "geometry": [
         [
           46.501568,
@@ -6619,11 +6570,11 @@
       "id": "piste_1392316989_0",
       "name": "Skiweg \"B\"",
       "type": "slope",
-      "from": "node_48",
-      "to": "node_12",
+      "from": "node_23",
+      "to": "node_58",
       "distance": 0.06,
       "duration": 1,
-      "elevation": -9,
+      "elevation": -12,
       "geometry": [
         [
           46.500779,
@@ -6638,13 +6589,13 @@
     },
     {
       "id": "piste_1392318604_0",
-      "name": "Piste 1392318604",
+      "name": "",
       "type": "slope",
-      "from": "node_50",
-      "to": "node_41",
+      "from": "node_25",
+      "to": "node_100",
       "distance": 0.09,
       "duration": 1,
-      "elevation": -14,
+      "elevation": -13,
       "geometry": [
         [
           46.502909,
@@ -6659,13 +6610,13 @@
     },
     {
       "id": "piste_1392320450_0",
-      "name": "Piste 1392320450",
+      "name": "",
       "type": "slope",
-      "from": "node_12",
-      "to": "node_84",
-      "distance": 0.05,
+      "from": "node_58",
+      "to": "node_78",
+      "distance": 0.04,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -9,
       "geometry": [
         [
           46.501423,
@@ -6680,11 +6631,11 @@
     },
     {
       "id": "piste_1392320450_1",
-      "name": "Piste 1392320450",
+      "name": "",
       "type": "slope",
-      "from": "node_84",
-      "to": "node_75",
-      "distance": 0.05,
+      "from": "node_78",
+      "to": "node_68",
+      "distance": 0.03,
       "duration": 1,
       "elevation": -8,
       "geometry": [
@@ -6701,13 +6652,13 @@
     },
     {
       "id": "piste_1396181803_0",
-      "name": "Piste 1396181803",
+      "name": "",
       "type": "slope",
-      "from": "node_20",
-      "to": "node_80",
-      "distance": 0.05,
+      "from": "node_63",
+      "to": "node_74",
+      "distance": 0.01,
       "duration": 1,
-      "elevation": -8,
+      "elevation": 0,
       "geometry": [
         [
           46.50366,
@@ -6724,11 +6675,11 @@
       "id": "piste_1423272478_1",
       "name": "Di Prampero",
       "type": "slope",
-      "from": "node_64",
-      "to": "node_57",
-      "distance": 0.05,
+      "from": "node_40",
+      "to": "node_33",
+      "distance": 0.04,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -3,
       "geometry": [
         [
           46.493519,
@@ -6743,13 +6694,13 @@
     },
     {
       "id": "piste_1423282909_2",
-      "name": "Piste 1423282909",
+      "name": "",
       "type": "slope",
-      "from": "node_17",
-      "to": "node_8",
-      "distance": 0.05,
+      "from": "node_19",
+      "to": "node_57",
+      "distance": 0.01,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -1,
       "geometry": [
         [
           46.504319,
@@ -6764,13 +6715,13 @@
     },
     {
       "id": "piste_1423284535_2",
-      "name": "Piste 1423284535",
+      "name": "",
       "type": "slope",
-      "from": "node_61",
-      "to": "node_21",
-      "distance": 0.05,
+      "from": "node_37",
+      "to": "node_64",
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -1,
       "geometry": [
         [
           46.506487,
@@ -6784,56 +6735,14 @@
       "difficulty": "blue"
     },
     {
-      "id": "piste_1423308581_0",
-      "name": "Piste 1423308581",
-      "type": "slope",
-      "from": "node_25",
-      "to": "node_53",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": -8,
-      "geometry": [
-        [
-          46.504319,
-          13.567949
-        ],
-        [
-          46.504493,
-          13.567966
-        ]
-      ],
-      "difficulty": "green"
-    },
-    {
-      "id": "piste_1423308581_2",
-      "name": "Piste 1423308581",
-      "type": "slope",
-      "from": "node_53",
-      "to": "node_2",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": -8,
-      "geometry": [
-        [
-          46.504612,
-          13.567961
-        ],
-        [
-          46.504702,
-          13.56794
-        ]
-      ],
-      "difficulty": "green"
-    },
-    {
       "id": "piste_1423308583_2",
-      "name": "Piste 1423308583",
+      "name": "",
       "type": "slope",
-      "from": "node_41",
+      "from": "node_13",
       "to": "node_102",
-      "distance": 0.05,
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -6,
       "geometry": [
         [
           46.503497,
@@ -6850,11 +6759,11 @@
       "id": "piste_1423317784_0",
       "name": "\"A\"",
       "type": "slope",
-      "from": "node_36",
+      "from": "node_8",
       "to": "node_103",
-      "distance": 0.05,
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": 1,
       "geometry": [
         [
           46.500329,
@@ -6869,13 +6778,13 @@
     },
     {
       "id": "piste_1431136283_3",
-      "name": "Piste 1431136283",
+      "name": "",
       "type": "slope",
-      "from": "node_11",
+      "from": "node_22",
       "to": "node_104",
       "distance": 0.05,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -26,
       "geometry": [
         [
           46.498424,
@@ -6900,11 +6809,11 @@
       "id": "piste_1431141031_0",
       "name": "Campo Scuola Duca d'Aosta",
       "type": "slope",
-      "from": "node_86",
-      "to": "node_53",
-      "distance": 0.05,
+      "from": "node_80",
+      "to": "node_59",
+      "distance": 0.04,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -6,
       "geometry": [
         [
           46.504265,
@@ -6918,35 +6827,14 @@
       "difficulty": "blue"
     },
     {
-      "id": "piste_1431141031_1",
-      "name": "Campo Scuola Duca d'Aosta",
-      "type": "slope",
-      "from": "node_53",
-      "to": "node_2",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": -8,
-      "geometry": [
-        [
-          46.504515,
-          13.56765
-        ],
-        [
-          46.504702,
-          13.56794
-        ]
-      ],
-      "difficulty": "blue"
-    },
-    {
       "id": "piste_1431174691_0",
       "name": "Skiweg Di Prampero - Tarvisio 2",
       "type": "slope",
-      "from": "node_76",
-      "to": "node_87",
-      "distance": 0.05,
+      "from": "node_69",
+      "to": "node_81",
+      "distance": 0.01,
       "duration": 1,
-      "elevation": -8,
+      "elevation": 1,
       "geometry": [
         [
           46.504764,
@@ -6963,11 +6851,11 @@
       "id": "piste_1431174692_1",
       "name": "Skiweg Tarvisio - Di Prampero",
       "type": "slope",
-      "from": "node_72",
-      "to": "node_87",
+      "from": "node_53",
+      "to": "node_81",
       "distance": 0.25,
       "duration": 1,
-      "elevation": -40,
+      "elevation": -28,
       "geometry": [
         [
           46.5039,
@@ -7012,11 +6900,11 @@
       "id": "piste_1431174693_0",
       "name": "Skiweg Tarvisio - Di Prampero",
       "type": "slope",
-      "from": "node_87",
-      "to": "node_83",
-      "distance": 0.05,
+      "from": "node_81",
+      "to": "node_77",
+      "distance": 0.01,
       "duration": 1,
-      "elevation": -8,
+      "elevation": 2,
       "geometry": [
         [
           46.504678,
@@ -7031,13 +6919,13 @@
     },
     {
       "id": "piste_1431189021_1",
-      "name": "Piste 1431189021",
+      "name": "",
       "type": "slope",
-      "from": "node_12",
+      "from": "node_58",
       "to": "node_105",
-      "distance": 0.05,
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -9,
       "geometry": [
         [
           46.501559,
@@ -7052,11 +6940,11 @@
     },
     {
       "id": "piste_1431189021_3",
-      "name": "Piste 1431189021",
+      "name": "",
       "type": "slope",
       "from": "node_105",
-      "to": "node_75",
-      "distance": 0.05,
+      "to": "node_68",
+      "distance": 0.02,
       "duration": 1,
       "elevation": -8,
       "geometry": [
@@ -7075,11 +6963,11 @@
       "id": "piste_1463177086_2",
       "name": "Skiweg Campo Scuola",
       "type": "slope",
-      "from": "node_89",
-      "to": "node_100",
-      "distance": 0.05,
+      "from": "node_83",
+      "to": "node_99",
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -1,
       "geometry": [
         [
           46.502415,
@@ -7096,11 +6984,11 @@
       "id": "piste_1471916711_2",
       "name": "Campo Scuola Evoland",
       "type": "slope",
-      "from": "node_29",
-      "to": "node_19",
+      "from": "node_106",
+      "to": "node_62",
       "distance": 0.05,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -5,
       "geometry": [
         [
           46.504145,
@@ -7115,13 +7003,13 @@
     },
     {
       "id": "piste_1487550892_0",
-      "name": "Piste 1487550892",
+      "name": "",
       "type": "slope",
-      "from": "node_9",
-      "to": "node_70",
+      "from": "node_20",
+      "to": "node_49",
       "distance": 0.05,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -5,
       "geometry": [
         [
           46.48914,
@@ -7136,13 +7024,13 @@
     },
     {
       "id": "piste_1487550893_0",
-      "name": "Piste 1487550893",
+      "name": "",
       "type": "slope",
-      "from": "node_69",
-      "to": "node_106",
-      "distance": 0.05,
+      "from": "node_48",
+      "to": "node_107",
+      "distance": 0.04,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -10,
       "geometry": [
         [
           46.488888,
@@ -7156,35 +7044,14 @@
       "difficulty": "red"
     },
     {
-      "id": "piste_1492239149_0",
-      "name": "Piste 1492239149",
-      "type": "slope",
-      "from": "node_40",
-      "to": "node_10",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": -8,
-      "geometry": [
-        [
-          46.502793,
-          13.568145
-        ],
-        [
-          46.502955,
-          13.56787
-        ]
-      ],
-      "difficulty": "blue"
-    },
-    {
       "id": "piste_1492539747_0",
-      "name": "Piste 1492539747",
+      "name": "",
       "type": "slope",
-      "from": "node_50",
-      "to": "node_10",
+      "from": "node_25",
+      "to": "node_13",
       "distance": 0.07,
       "duration": 1,
-      "elevation": -11,
+      "elevation": -13,
       "geometry": [
         [
           46.502949,
@@ -7202,1316 +7069,35 @@
       "difficulty": "red"
     },
     {
-      "id": "walk_node_0_node_23",
-      "name": "Walk: Seggiovia Hütte (Base) ↔ Seggiovia Prasnig (Base)",
-      "type": "walk",
-      "from": "node_0",
-      "to": "node_23",
-      "distance": 0.07,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.477481,
-          13.53723
-        ],
-        [
-          46.477003,
-          13.536653
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_0_node_90",
-      "name": "Walk: Seggiovia Hütte (Base) ↔ Junction #91",
-      "type": "walk",
-      "from": "node_0",
-      "to": "node_90",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.477481,
-          13.53723
-        ],
-        [
-          46.477039,
-          13.537053
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_1_node_7",
-      "name": "Walk: Seggiovia Hütte (Summit / Top) ↔ Seggiovia Florianca (Summit / Top)",
-      "type": "walk",
-      "from": "node_1",
-      "to": "node_7",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.486104,
-          13.546853
-        ],
-        [
-          46.485619,
-          13.546863
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_1_node_68",
-      "name": "Walk: Seggiovia Hütte (Summit / Top) ↔ Junction: Florianca",
-      "type": "walk",
-      "from": "node_1",
-      "to": "node_68",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.486104,
-          13.546853
-        ],
-        [
-          46.485751,
-          13.547529
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_1_node_71",
-      "name": "Walk: Seggiovia Hütte (Summit / Top) ↔ Junction: Foresta",
-      "type": "walk",
-      "from": "node_1",
-      "to": "node_71",
-      "distance": 0.07,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.486104,
-          13.546853
-        ],
-        [
-          46.485649,
-          13.546316
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_2_node_15",
-      "name": "Walk: Skilift Campo Scuola (Base) ↔ Tappeto Campo Scuola (Base)",
-      "type": "walk",
-      "from": "node_2",
-      "to": "node_15",
-      "distance": 0.08,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.504864,
-          13.567771
-        ],
-        [
-          46.504261,
-          13.568328
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_2_node_25",
-      "name": "Walk: Skilift Campo Scuola (Base) ↔ Tappeto Campo Scuola (Summit / Top)",
-      "type": "walk",
-      "from": "node_2",
-      "to": "node_25",
-      "distance": 0.1,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.504864,
-          13.567771
-        ],
-        [
-          46.504024,
-          13.568083
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_2_node_53",
-      "name": "Walk: Skilift Campo Scuola (Base) ↔ Junction: Campo Scuola",
-      "type": "walk",
-      "from": "node_2",
-      "to": "node_53",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.504864,
-          13.567771
-        ],
-        [
-          46.504331,
-          13.568004
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_3_node_12",
-      "name": "Walk: Skilift Campo Scuola (Summit / Top) ↔ Seggiovia Tschopfen (Summit / Top)",
-      "type": "walk",
-      "from": "node_3",
-      "to": "node_12",
-      "distance": 0.09,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.502007,
-          13.563357
-        ],
-        [
-          46.501385,
-          13.562697
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_3_node_75",
-      "name": "Walk: Skilift Campo Scuola (Summit / Top) ↔ Junction: Skiweg \"B\"",
-      "type": "walk",
-      "from": "node_3",
-      "to": "node_75",
-      "distance": 0.03,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.502007,
-          13.563357
-        ],
-        [
-          46.502065,
-          13.562999
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_3_node_84",
-      "name": "Walk: Skilift Campo Scuola (Summit / Top) ↔ Junction: Campo Scuola Duca d'Aosta",
-      "type": "walk",
-      "from": "node_3",
-      "to": "node_84",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.502007,
-          13.563357
-        ],
-        [
-          46.501619,
-          13.56327
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_3_node_89",
-      "name": "Walk: Skilift Campo Scuola (Summit / Top) ↔ Junction: Campo Scuola Duca d'Aosta",
-      "type": "walk",
-      "from": "node_3",
-      "to": "node_89",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.502007,
-          13.563357
-        ],
-        [
-          46.502249,
-          13.563787
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_3_node_100",
-      "name": "Walk: Skilift Campo Scuola (Summit / Top) ↔ Junction: Skiweg Campo Scuola",
-      "type": "walk",
-      "from": "node_3",
-      "to": "node_100",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.502007,
-          13.563357
-        ],
-        [
-          46.502582,
-          13.563491
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_3_node_105",
-      "name": "Walk: Skilift Campo Scuola (Summit / Top) ↔ Junction #106",
-      "type": "walk",
-      "from": "node_3",
-      "to": "node_105",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.502007,
-          13.563357
-        ],
-        [
-          46.50176,
-          13.562621
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_5_node_36",
-      "name": "Walk: Seggiovia Duca d'Aosta (Summit / Top) ↔ Junction: \"A\"",
-      "type": "walk",
-      "from": "node_5",
-      "to": "node_36",
-      "distance": 0.02,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.500535,
-          13.568123
-        ],
-        [
-          46.500549,
-          13.567883
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_5_node_38",
-      "name": "Walk: Seggiovia Duca d'Aosta (Summit / Top) ↔ Junction: Duca d'Aosta",
-      "type": "walk",
-      "from": "node_5",
-      "to": "node_38",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.500535,
-          13.568123
-        ],
-        [
-          46.500982,
-          13.567841
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_5_node_103",
-      "name": "Walk: Seggiovia Duca d'Aosta (Summit / Top) ↔ Junction: \"A\"",
-      "type": "walk",
-      "from": "node_5",
-      "to": "node_103",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.500535,
-          13.568123
-        ],
-        [
-          46.500582,
-          13.567372
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_6_node_33",
-      "name": "Walk: Seggiovia Florianca (Base) ↔ Junction: \"A\"",
-      "type": "walk",
-      "from": "node_6",
-      "to": "node_33",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.491214,
-          13.564604
-        ],
-        [
-          46.491308,
-          13.565399
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_6_node_67",
-      "name": "Walk: Seggiovia Florianca (Base) ↔ Junction: Florianca",
-      "type": "walk",
-      "from": "node_6",
-      "to": "node_67",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.491214,
-          13.564604
-        ],
-        [
-          46.491139,
-          13.565096
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_7_node_68",
-      "name": "Walk: Seggiovia Florianca (Summit / Top) ↔ Junction: Florianca",
-      "type": "walk",
-      "from": "node_7",
-      "to": "node_68",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.485619,
-          13.546863
-        ],
-        [
-          46.485751,
-          13.547529
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_7_node_71",
-      "name": "Walk: Seggiovia Florianca (Summit / Top) ↔ Junction: Foresta",
-      "type": "walk",
-      "from": "node_7",
-      "to": "node_71",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.485619,
-          13.546863
-        ],
-        [
-          46.485649,
-          13.546316
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_8_node_17",
-      "name": "Walk: Seggiovia Priesnig (Base) ↔ Tappeto Valle 2 (Base)",
-      "type": "walk",
-      "from": "node_8",
-      "to": "node_17",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.504348,
-          13.561518
-        ],
-        [
-          46.504047,
-          13.561193
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_8_node_18",
-      "name": "Walk: Seggiovia Priesnig (Base) ↔ Tappeto Valle 2 (Summit / Top)",
-      "type": "walk",
-      "from": "node_8",
-      "to": "node_18",
-      "distance": 0.13,
-      "duration": 2,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.504348,
-          13.561518
-        ],
-        [
-          46.503202,
-          13.561893
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_8_node_19",
-      "name": "Walk: Seggiovia Priesnig (Base) ↔ Tappeto Valle 1 (Base)",
-      "type": "walk",
-      "from": "node_8",
-      "to": "node_19",
-      "distance": 0.09,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.504348,
-          13.561518
-        ],
-        [
-          46.504212,
-          13.560424
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_8_node_29",
-      "name": "Walk: Seggiovia Priesnig (Base) ↔ Tappeto Campo Scuola Evoland (Summit / Top)",
-      "type": "walk",
-      "from": "node_8",
-      "to": "node_29",
-      "distance": 0.13,
-      "duration": 2,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.504348,
-          13.561518
-        ],
-        [
-          46.50409,
-          13.559863
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_9_node_47",
-      "name": "Walk: Seggiovia Priesnig (Summit / Top) ↔ Junction #48",
-      "type": "walk",
-      "from": "node_9",
-      "to": "node_47",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.489131,
-          13.558009
-        ],
-        [
-          46.489527,
-          13.558526
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_9_node_70",
-      "name": "Walk: Seggiovia Priesnig (Summit / Top) ↔ Junction: Florianca",
-      "type": "walk",
-      "from": "node_9",
-      "to": "node_70",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.489131,
-          13.558009
-        ],
-        [
-          46.489151,
-          13.558742
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_9_node_106",
-      "name": "Walk: Seggiovia Priesnig (Summit / Top) ↔ Junction #107",
-      "type": "walk",
-      "from": "node_9",
-      "to": "node_106",
-      "distance": 0.03,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.489131,
-          13.558009
-        ],
-        [
-          46.489114,
-          13.557566
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_10_node_16",
-      "name": "Walk: Seggiovia Nuova Tarvisio (Base) ↔ Tappeto Campo Scuola (Summit / Top)",
-      "type": "walk",
-      "from": "node_10",
-      "to": "node_16",
-      "distance": 0.08,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.503022,
-          13.56766
-        ],
-        [
-          46.503581,
-          13.567073
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_10_node_25",
-      "name": "Walk: Seggiovia Nuova Tarvisio (Base) ↔ Tappeto Campo Scuola (Summit / Top)",
-      "type": "walk",
-      "from": "node_10",
-      "to": "node_25",
-      "distance": 0.12,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.503022,
-          13.56766
-        ],
-        [
-          46.504024,
-          13.568083
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_10_node_40",
-      "name": "Walk: Seggiovia Nuova Tarvisio (Base) ↔ Junction #41",
-      "type": "walk",
-      "from": "node_10",
-      "to": "node_40",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.503022,
-          13.56766
-        ],
-        [
-          46.502708,
-          13.568166
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_10_node_102",
-      "name": "Walk: Seggiovia Nuova Tarvisio (Base) ↔ Junction #103",
-      "type": "walk",
-      "from": "node_10",
-      "to": "node_102",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.503022,
-          13.56766
-        ],
-        [
-          46.503454,
-          13.568088
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_12_node_48",
-      "name": "Walk: Seggiovia Tschopfen (Summit / Top) ↔ Junction: \"D\"",
-      "type": "walk",
-      "from": "node_12",
-      "to": "node_48",
-      "distance": 0.07,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.501385,
-          13.562697
-        ],
-        [
-          46.500798,
-          13.562831
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_12_node_84",
-      "name": "Walk: Seggiovia Tschopfen (Summit / Top) ↔ Junction: Campo Scuola Duca d'Aosta",
-      "type": "walk",
-      "from": "node_12",
-      "to": "node_84",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.501385,
-          13.562697
-        ],
-        [
-          46.501619,
-          13.56327
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_12_node_105",
-      "name": "Walk: Seggiovia Tschopfen (Summit / Top) ↔ Junction #106",
-      "type": "walk",
-      "from": "node_12",
-      "to": "node_105",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.501385,
-          13.562697
-        ],
-        [
-          46.50176,
-          13.562621
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_13_node_78",
-      "name": "Walk: Seggiovia dell'Angelo (Base) ↔ Junction: Rio Argento",
-      "type": "walk",
+      "id": "piste_1492539748_0",
+      "name": "",
+      "type": "slope",
       "from": "node_13",
-      "to": "node_78",
+      "to": "node_12",
+      "distance": 0.01,
+      "duration": 1,
+      "elevation": 4,
+      "geometry": [
+        [
+          46.503031,
+          13.567423
+        ],
+        [
+          46.503023,
+          13.56752
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
+      "id": "walk_node_0_node_92",
+      "name": "Walk: Junction #1 ↔ Junction #93",
+      "type": "walk",
+      "from": "node_0",
+      "to": "node_92",
       "distance": 0.03,
       "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.505851,
-          13.552578
-        ],
-        [
-          46.505926,
-          13.55222
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_15_node_16",
-      "name": "Walk: Tappeto Campo Scuola (Base) ↔ Tappeto Campo Scuola (Summit / Top)",
-      "type": "walk",
-      "from": "node_15",
-      "to": "node_16",
-      "distance": 0.12,
-      "duration": 2,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.504261,
-          13.568328
-        ],
-        [
-          46.503581,
-          13.567073
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_15_node_25",
-      "name": "Walk: Tappeto Campo Scuola (Base) ↔ Tappeto Campo Scuola (Summit / Top)",
-      "type": "walk",
-      "from": "node_15",
-      "to": "node_25",
-      "distance": 0.03,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.504261,
-          13.568328
-        ],
-        [
-          46.504024,
-          13.568083
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_15_node_53",
-      "name": "Walk: Tappeto Campo Scuola (Base) ↔ Junction: Campo Scuola",
-      "type": "walk",
-      "from": "node_15",
-      "to": "node_53",
-      "distance": 0.03,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.504261,
-          13.568328
-        ],
-        [
-          46.504331,
-          13.568004
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_16_node_25",
-      "name": "Walk: Tappeto Campo Scuola (Summit / Top) ↔ Tappeto Campo Scuola (Summit / Top)",
-      "type": "walk",
-      "from": "node_16",
-      "to": "node_25",
-      "distance": 0.09,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.503581,
-          13.567073
-        ],
-        [
-          46.504024,
-          13.568083
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_16_node_41",
-      "name": "Walk: Tappeto Campo Scuola (Summit / Top) ↔ Junction: Campo Scuola",
-      "type": "walk",
-      "from": "node_16",
-      "to": "node_41",
-      "distance": 0.02,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.503581,
-          13.567073
-        ],
-        [
-          46.503668,
-          13.56735
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_16_node_85",
-      "name": "Walk: Tappeto Campo Scuola (Summit / Top) ↔ Junction: Campo Scuola Duca d'Aosta",
-      "type": "walk",
-      "from": "node_16",
-      "to": "node_85",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.503581,
-          13.567073
-        ],
-        [
-          46.503715,
-          13.566444
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_17_node_18",
-      "name": "Walk: Tappeto Valle 2 (Base) ↔ Tappeto Valle 2 (Summit / Top)",
-      "type": "walk",
-      "from": "node_17",
-      "to": "node_18",
-      "distance": 0.11,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.504047,
-          13.561193
-        ],
-        [
-          46.503202,
-          13.561893
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_17_node_19",
-      "name": "Walk: Tappeto Valle 2 (Base) ↔ Tappeto Valle 1 (Base)",
-      "type": "walk",
-      "from": "node_17",
-      "to": "node_19",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.504047,
-          13.561193
-        ],
-        [
-          46.504212,
-          13.560424
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_17_node_29",
-      "name": "Walk: Tappeto Valle 2 (Base) ↔ Tappeto Campo Scuola Evoland (Summit / Top)",
-      "type": "walk",
-      "from": "node_17",
-      "to": "node_29",
-      "distance": 0.1,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.504047,
-          13.561193
-        ],
-        [
-          46.50409,
-          13.559863
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_19_node_29",
-      "name": "Walk: Tappeto Valle 1 (Base) ↔ Tappeto Campo Scuola Evoland (Summit / Top)",
-      "type": "walk",
-      "from": "node_19",
-      "to": "node_29",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.504212,
-          13.560424
-        ],
-        [
-          46.50409,
-          13.559863
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_20_node_28",
-      "name": "Walk: Tappeto Valle 1 (Summit / Top) ↔ Tappeto Parco Giochi 2 (Summit / Top)",
-      "type": "walk",
-      "from": "node_20",
-      "to": "node_28",
-      "distance": 0.13,
-      "duration": 2,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.503551,
-          13.557153
-        ],
-        [
-          46.504647,
-          13.55666
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_20_node_73",
-      "name": "Walk: Tappeto Valle 1 (Summit / Top) ↔ Junction: Skiweg dell'Angelo - \"B\"",
-      "type": "walk",
-      "from": "node_20",
-      "to": "node_73",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.503551,
-          13.557153
-        ],
-        [
-          46.5037,
-          13.557906
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_20_node_80",
-      "name": "Walk: Tappeto Valle 1 (Summit / Top) ↔ Junction: Variante dell'Angelo",
-      "type": "walk",
-      "from": "node_20",
-      "to": "node_80",
-      "distance": 0.03,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.503551,
-          13.557153
-        ],
-        [
-          46.503606,
-          13.556707
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_20_node_82",
-      "name": "Walk: Tappeto Valle 1 (Summit / Top) ↔ Junction: Skiweg \"B\" - dell'Angelo",
-      "type": "walk",
-      "from": "node_20",
-      "to": "node_82",
-      "distance": 0.07,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.503551,
-          13.557153
-        ],
-        [
-          46.502933,
-          13.557201
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_21_node_61",
-      "name": "Walk: Telecabina Monte Lussari (Base) ↔ Junction: Di Prampero bassa",
-      "type": "walk",
-      "from": "node_21",
-      "to": "node_61",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.506558,
-          13.534895
-        ],
-        [
-          46.506367,
-          13.535545
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_22_node_31",
-      "name": "Walk: Telecabina Monte Lussari (Summit / Top) ↔ Junction: Di Prampero alta",
-      "type": "walk",
-      "from": "node_22",
-      "to": "node_31",
-      "distance": 0.07,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.481744,
-          13.520789
-        ],
-        [
-          46.481354,
-          13.521501
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_22_node_62",
-      "name": "Walk: Telecabina Monte Lussari (Summit / Top) ↔ Junction: Di Prampero alta",
-      "type": "walk",
-      "from": "node_22",
-      "to": "node_62",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.481744,
-          13.520789
-        ],
-        [
-          46.481485,
-          13.521118
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_23_node_90",
-      "name": "Walk: Seggiovia Prasnig (Base) ↔ Junction #91",
-      "type": "walk",
-      "from": "node_23",
-      "to": "node_90",
-      "distance": 0.03,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.477003,
-          13.536653
-        ],
-        [
-          46.477039,
-          13.537053
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_25_node_41",
-      "name": "Walk: Tappeto Campo Scuola (Summit / Top) ↔ Junction: Campo Scuola",
-      "type": "walk",
-      "from": "node_25",
-      "to": "node_41",
-      "distance": 0.07,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.504024,
-          13.568083
-        ],
-        [
-          46.503668,
-          13.56735
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_25_node_53",
-      "name": "Walk: Tappeto Campo Scuola (Summit / Top) ↔ Junction: Campo Scuola",
-      "type": "walk",
-      "from": "node_25",
-      "to": "node_53",
-      "distance": 0.03,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.504024,
-          13.568083
-        ],
-        [
-          46.504331,
-          13.568004
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_25_node_86",
-      "name": "Walk: Tappeto Campo Scuola (Summit / Top) ↔ Junction: Campo Scuola Duca d'Aosta",
-      "type": "walk",
-      "from": "node_25",
-      "to": "node_86",
-      "distance": 0.07,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.504024,
-          13.568083
-        ],
-        [
-          46.504202,
-          13.567253
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_25_node_102",
-      "name": "Walk: Tappeto Campo Scuola (Summit / Top) ↔ Junction #103",
-      "type": "walk",
-      "from": "node_25",
-      "to": "node_102",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.504024,
-          13.568083
-        ],
-        [
-          46.503454,
-          13.568088
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_26_node_27",
-      "name": "Walk: Tappeto Parco Giochi 1 (Base) ↔ Tappeto Parco Giochi 2 (Mid-Station / Hub)",
-      "type": "walk",
-      "from": "node_26",
-      "to": "node_27",
-      "distance": 0.1,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.505963,
-          13.555658
-        ],
-        [
-          46.505148,
-          13.556305
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_27_node_28",
-      "name": "Walk: Tappeto Parco Giochi 2 (Mid-Station / Hub) ↔ Tappeto Parco Giochi 2 (Summit / Top)",
-      "type": "walk",
-      "from": "node_27",
-      "to": "node_28",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.505148,
-          13.556305
-        ],
-        [
-          46.504647,
-          13.55666
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_27_node_55",
-      "name": "Walk: Tappeto Parco Giochi 2 (Mid-Station / Hub) ↔ Junction: Dell'Angelo",
-      "type": "walk",
-      "from": "node_27",
-      "to": "node_55",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.505148,
-          13.556305
-        ],
-        [
-          46.504724,
-          13.555747
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_28_node_81",
-      "name": "Walk: Tappeto Parco Giochi 2 (Summit / Top) ↔ Junction: Variante dell'Angelo",
-      "type": "walk",
-      "from": "node_28",
-      "to": "node_81",
-      "distance": 0.07,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.504647,
-          13.55666
-        ],
-        [
-          46.504068,
-          13.556535
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_30_node_97",
-      "name": "Walk: Junction #31 ↔ Junction #98",
-      "type": "walk",
-      "from": "node_30",
-      "to": "node_97",
-      "distance": 0.03,
-      "duration": 1,
-      "elevation": 0,
+      "elevation": 1,
       "bidirectional": true,
       "geometry": [
         [
@@ -8525,14 +7111,14 @@
       ]
     },
     {
-      "id": "walk_node_31_node_62",
-      "name": "Walk: Junction: Di Prampero alta ↔ Junction: Di Prampero alta",
+      "id": "walk_node_1_node_27",
+      "name": "Walk: Junction: Di Prampero alta ↔ Telecabina Monte Lussari (Summit / Top)",
       "type": "walk",
-      "from": "node_31",
-      "to": "node_62",
-      "distance": 0.03,
+      "from": "node_1",
+      "to": "node_27",
+      "distance": 0.07,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 15,
       "bidirectional": true,
       "geometry": [
         [
@@ -8540,20 +7126,83 @@
           13.521501
         ],
         [
-          46.481485,
-          13.521118
+          46.481744,
+          13.520789
         ]
       ]
     },
     {
-      "id": "walk_node_33_node_67",
-      "name": "Walk: Junction: \"A\" ↔ Junction: Florianca",
+      "id": "walk_node_3_node_71",
+      "name": "Walk: Seggiovia dell'Angelo (Base) ↔ Junction: Rio Argento",
       "type": "walk",
-      "from": "node_33",
-      "to": "node_67",
+      "from": "node_3",
+      "to": "node_71",
       "distance": 0.03,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 2,
+      "bidirectional": true,
+      "geometry": [
+        [
+          46.505851,
+          13.552578
+        ],
+        [
+          46.505926,
+          13.55222
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_4_node_5",
+      "name": "Walk: Seggiovia Florianca (Base) ↔ Junction: \"A\"",
+      "type": "walk",
+      "from": "node_4",
+      "to": "node_5",
+      "distance": 0.06,
+      "duration": 1,
+      "elevation": -2,
+      "bidirectional": true,
+      "geometry": [
+        [
+          46.491214,
+          13.564604
+        ],
+        [
+          46.491308,
+          13.565399
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_4_node_45",
+      "name": "Walk: Seggiovia Florianca (Base) ↔ Junction: Florianca",
+      "type": "walk",
+      "from": "node_4",
+      "to": "node_45",
+      "distance": 0.04,
+      "duration": 1,
+      "elevation": 1,
+      "bidirectional": true,
+      "geometry": [
+        [
+          46.491214,
+          13.564604
+        ],
+        [
+          46.491139,
+          13.565096
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_5_node_45",
+      "name": "Walk: Junction: \"A\" ↔ Junction: Florianca",
+      "type": "walk",
+      "from": "node_5",
+      "to": "node_45",
+      "distance": 0.03,
+      "duration": 1,
+      "elevation": 3,
       "bidirectional": true,
       "geometry": [
         [
@@ -8567,103 +7216,19 @@
       ]
     },
     {
-      "id": "walk_node_35_node_37",
-      "name": "Walk: Junction: \"A\" ↔ Junction: \"A\"",
-      "type": "walk",
-      "from": "node_35",
-      "to": "node_37",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.491104,
-          13.579018
-        ],
-        [
-          46.490848,
-          13.578688
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_36_node_38",
-      "name": "Walk: Junction: \"A\" ↔ Junction: Duca d'Aosta",
-      "type": "walk",
-      "from": "node_36",
-      "to": "node_38",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.500549,
-          13.567883
-        ],
-        [
-          46.500982,
-          13.567841
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_36_node_103",
-      "name": "Walk: Junction: \"A\" ↔ Junction: \"A\"",
-      "type": "walk",
-      "from": "node_36",
-      "to": "node_103",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.500549,
-          13.567883
-        ],
-        [
-          46.500582,
-          13.567372
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_38_node_39",
-      "name": "Walk: Junction: Duca d'Aosta ↔ Junction: Duca d'Aosta",
-      "type": "walk",
-      "from": "node_38",
-      "to": "node_39",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.500982,
-          13.567841
-        ],
-        [
-          46.501273,
-          13.568018
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_38_node_103",
+      "id": "walk_node_10_node_103",
       "name": "Walk: Junction: Duca d'Aosta ↔ Junction: \"A\"",
       "type": "walk",
-      "from": "node_38",
+      "from": "node_10",
       "to": "node_103",
       "distance": 0.06,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 15,
       "bidirectional": true,
       "geometry": [
         [
-          46.500982,
-          13.567841
+          46.500992,
+          13.567823
         ],
         [
           46.500582,
@@ -8672,61 +7237,82 @@
       ]
     },
     {
-      "id": "walk_node_41_node_85",
-      "name": "Walk: Junction: Campo Scuola ↔ Junction: Campo Scuola Duca d'Aosta",
+      "id": "walk_node_10_node_41",
+      "name": "Walk: Junction: Duca d'Aosta ↔ Junction: Duca d'Aosta",
       "type": "walk",
-      "from": "node_41",
-      "to": "node_85",
-      "distance": 0.07,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.503668,
-          13.56735
-        ],
-        [
-          46.503715,
-          13.566444
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_41_node_86",
-      "name": "Walk: Junction: Campo Scuola ↔ Junction: Campo Scuola Duca d'Aosta",
-      "type": "walk",
-      "from": "node_41",
-      "to": "node_86",
+      "from": "node_10",
+      "to": "node_41",
       "distance": 0.06,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 14,
       "bidirectional": true,
       "geometry": [
         [
-          46.503668,
-          13.56735
+          46.500992,
+          13.567823
         ],
         [
-          46.504202,
-          13.567253
+          46.500533,
+          13.568121
         ]
       ]
     },
     {
-      "id": "walk_node_41_node_102",
-      "name": "Walk: Junction: Campo Scuola ↔ Junction #103",
+      "id": "walk_node_12_node_60",
+      "name": "Walk: Seggiovia Nuova Tarvisio (Base) ↔ Tappeto Campo Scuola (Summit / Top)",
       "type": "walk",
-      "from": "node_41",
+      "from": "node_12",
+      "to": "node_60",
+      "distance": 0.11,
+      "duration": 1,
+      "elevation": -6,
+      "bidirectional": true,
+      "geometry": [
+        [
+          46.502929,
+          13.567866
+        ],
+        [
+          46.503845,
+          13.567181
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_12_node_95",
+      "name": "Walk: Seggiovia Nuova Tarvisio (Base) ↔ Tappeto Campo Scuola (Summit / Top)",
+      "type": "walk",
+      "from": "node_12",
+      "to": "node_95",
+      "distance": 0.11,
+      "duration": 1,
+      "elevation": -13,
+      "bidirectional": true,
+      "geometry": [
+        [
+          46.502929,
+          13.567866
+        ],
+        [
+          46.503892,
+          13.568107
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_12_node_102",
+      "name": "Walk: Seggiovia Nuova Tarvisio (Base) ↔ Junction #103",
+      "type": "walk",
+      "from": "node_12",
       "to": "node_102",
       "distance": 0.06,
       "duration": 1,
-      "elevation": 0,
+      "elevation": -10,
       "bidirectional": true,
       "geometry": [
         [
-          46.503668,
-          13.56735
+          46.502929,
+          13.567866
         ],
         [
           46.503454,
@@ -8735,14 +7321,35 @@
       ]
     },
     {
-      "id": "walk_node_42_node_45",
+      "id": "walk_node_13_node_60",
+      "name": "Walk: Junction: \"C2\" ↔ Tappeto Campo Scuola (Summit / Top)",
+      "type": "walk",
+      "from": "node_13",
+      "to": "node_60",
+      "distance": 0.06,
+      "duration": 1,
+      "elevation": -2,
+      "bidirectional": true,
+      "geometry": [
+        [
+          46.503311,
+          13.567395
+        ],
+        [
+          46.503845,
+          13.567181
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_14_node_17",
       "name": "Walk: Junction: Variante \"B\" ↔ Junction: \"B\"",
       "type": "walk",
-      "from": "node_42",
-      "to": "node_45",
+      "from": "node_14",
+      "to": "node_17",
       "distance": 0.03,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 4,
       "bidirectional": true,
       "geometry": [
         [
@@ -8756,56 +7363,56 @@
       ]
     },
     {
-      "id": "walk_node_43_node_48",
-      "name": "Walk: Junction: Variante \"B\" ↔ Junction: \"D\"",
+      "id": "walk_node_19_node_62",
+      "name": "Walk: Tappeto Valle 2 (Base) ↔ Tappeto Valle 1 (Base)",
       "type": "walk",
-      "from": "node_43",
-      "to": "node_48",
-      "distance": 0.05,
+      "from": "node_19",
+      "to": "node_62",
+      "distance": 0.06,
       "duration": 1,
       "elevation": 0,
       "bidirectional": true,
       "geometry": [
         [
-          46.500477,
-          13.56233
+          46.504047,
+          13.561193
         ],
         [
-          46.500798,
-          13.562831
+          46.504208,
+          13.560422
         ]
       ]
     },
     {
-      "id": "walk_node_44_node_47",
-      "name": "Walk: Junction: \"B\" ↔ Junction #48",
+      "id": "walk_node_20_node_107",
+      "name": "Walk: Seggiovia Priesnig (Summit / Top) ↔ Junction #108",
       "type": "walk",
-      "from": "node_44",
-      "to": "node_47",
-      "distance": 0.05,
+      "from": "node_20",
+      "to": "node_107",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 2,
       "bidirectional": true,
       "geometry": [
         [
-          46.489781,
-          13.559035
+          46.489131,
+          13.558009
         ],
         [
-          46.489527,
-          13.558526
+          46.489114,
+          13.557566
         ]
       ]
     },
     {
-      "id": "walk_node_47_node_70",
-      "name": "Walk: Junction #48 ↔ Junction: Florianca",
+      "id": "walk_node_21_node_49",
+      "name": "Walk: Junction #22 ↔ Junction: Florianca",
       "type": "walk",
-      "from": "node_47",
-      "to": "node_70",
+      "from": "node_21",
+      "to": "node_49",
       "distance": 0.04,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 10,
       "bidirectional": true,
       "geometry": [
         [
@@ -8819,14 +7426,14 @@
       ]
     },
     {
-      "id": "walk_node_49_node_101",
+      "id": "walk_node_24_node_101",
       "name": "Walk: Junction: \"D\" ↔ Junction #102",
       "type": "walk",
-      "from": "node_49",
+      "from": "node_24",
       "to": "node_101",
       "distance": 0.03,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 3,
       "bidirectional": true,
       "geometry": [
         [
@@ -8840,14 +7447,14 @@
       ]
     },
     {
-      "id": "walk_node_51_node_104",
+      "id": "walk_node_26_node_104",
       "name": "Walk: Junction: \"C\" ↔ Junction #105",
       "type": "walk",
-      "from": "node_51",
+      "from": "node_26",
       "to": "node_104",
       "distance": 0.03,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 14,
       "bidirectional": true,
       "geometry": [
         [
@@ -8861,124 +7468,271 @@
       ]
     },
     {
-      "id": "walk_node_52_node_94",
-      "name": "Walk: Junction: Misconca ↔ Junction: Misconca",
+      "id": "walk_node_30_node_97",
+      "name": "Walk: Junction: Dell'Angelo ↔ Tappeto Parco Giochi 2 (Mid-Station / Hub)",
       "type": "walk",
-      "from": "node_52",
-      "to": "node_94",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.482416,
-          13.520617
-        ],
-        [
-          46.48276,
-          13.520594
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_53_node_86",
-      "name": "Walk: Junction: Campo Scuola ↔ Junction: Campo Scuola Duca d'Aosta",
-      "type": "walk",
-      "from": "node_53",
-      "to": "node_86",
+      "from": "node_30",
+      "to": "node_97",
       "distance": 0.06,
       "duration": 1,
-      "elevation": 0,
+      "elevation": -1,
       "bidirectional": true,
       "geometry": [
         [
-          46.504331,
-          13.568004
+          46.504724,
+          13.555747
         ],
         [
-          46.504202,
-          13.567253
+          46.505148,
+          13.556305
         ]
       ]
     },
     {
-      "id": "walk_node_54_node_56",
-      "name": "Walk: Junction: Dell'Angelo ↔ Junction: Dell'Angelo",
+      "id": "walk_node_41_node_103",
+      "name": "Walk: Junction: Duca d'Aosta ↔ Junction: \"A\"",
+      "type": "walk",
+      "from": "node_41",
+      "to": "node_103",
+      "distance": 0.06,
+      "duration": 1,
+      "elevation": 1,
+      "bidirectional": true,
+      "geometry": [
+        [
+          46.500533,
+          13.568121
+        ],
+        [
+          46.500582,
+          13.567372
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_46_node_56",
+      "name": "Walk: Junction: Florianca ↔ Seggiovia Florianca (Summit / Top)",
+      "type": "walk",
+      "from": "node_46",
+      "to": "node_56",
+      "distance": 0.02,
+      "duration": 1,
+      "elevation": 0,
+      "bidirectional": true,
+      "geometry": [
+        [
+          46.485688,
+          13.546703
+        ],
+        [
+          46.485545,
+          13.5469
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_47_node_50",
+      "name": "Walk: Junction: Florianca ↔ Seggiovia Hütte (Summit / Top)",
+      "type": "walk",
+      "from": "node_47",
+      "to": "node_50",
+      "distance": 0.06,
+      "duration": 1,
+      "elevation": 7,
+      "bidirectional": true,
+      "geometry": [
+        [
+          46.485736,
+          13.547475
+        ],
+        [
+          46.48613,
+          13.546849
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_50_node_56",
+      "name": "Walk: Seggiovia Hütte (Summit / Top) ↔ Seggiovia Florianca (Summit / Top)",
+      "type": "walk",
+      "from": "node_50",
+      "to": "node_56",
+      "distance": 0.07,
+      "duration": 1,
+      "elevation": -3,
+      "bidirectional": true,
+      "geometry": [
+        [
+          46.48613,
+          13.546849
+        ],
+        [
+          46.485545,
+          13.5469
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_52_node_73",
+      "name": "Walk: Seggiovia Hütte (Base) ↔ Seggiovia Prasnig (Base)",
+      "type": "walk",
+      "from": "node_52",
+      "to": "node_73",
+      "distance": 0.07,
+      "duration": 1,
+      "elevation": 1,
+      "bidirectional": true,
+      "geometry": [
+        [
+          46.477481,
+          13.53723
+        ],
+        [
+          46.477003,
+          13.536653
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_54_node_60",
+      "name": "Walk: Skilift Campo Scuola (Base) ↔ Tappeto Campo Scuola (Summit / Top)",
       "type": "walk",
       "from": "node_54",
-      "to": "node_56",
+      "to": "node_60",
+      "distance": 0.12,
+      "duration": 2,
+      "elevation": 11,
+      "bidirectional": true,
+      "geometry": [
+        [
+          46.50488,
+          13.567753
+        ],
+        [
+          46.503845,
+          13.567181
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_54_node_95",
+      "name": "Walk: Skilift Campo Scuola (Base) ↔ Tappeto Campo Scuola (Summit / Top)",
+      "type": "walk",
+      "from": "node_54",
+      "to": "node_95",
+      "distance": 0.11,
+      "duration": 1,
+      "elevation": 4,
+      "bidirectional": true,
+      "geometry": [
+        [
+          46.50488,
+          13.567753
+        ],
+        [
+          46.503892,
+          13.568107
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_54_node_59",
+      "name": "Walk: Skilift Campo Scuola (Base) ↔ Tappeto Campo Scuola (Base)",
+      "type": "walk",
+      "from": "node_54",
+      "to": "node_59",
       "distance": 0.04,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 1,
       "bidirectional": true,
       "geometry": [
         [
-          46.502772,
-          13.552299
+          46.50488,
+          13.567753
         ],
         [
-          46.502831,
-          13.551821
+          46.504536,
+          13.56796
         ]
       ]
     },
     {
-      "id": "walk_node_57_node_64",
-      "name": "Walk: Junction: Di Prampero bassa ↔ Junction: Di Prampero alta",
+      "id": "walk_node_55_node_58",
+      "name": "Walk: Skilift Campo Scuola (Summit / Top) ↔ Seggiovia Tschopfen (Summit / Top)",
       "type": "walk",
-      "from": "node_57",
-      "to": "node_64",
+      "from": "node_55",
+      "to": "node_58",
+      "distance": 0.09,
+      "duration": 1,
+      "elevation": 19,
+      "bidirectional": true,
+      "geometry": [
+        [
+          46.502007,
+          13.563357
+        ],
+        [
+          46.501385,
+          13.562697
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_55_node_68",
+      "name": "Walk: Skilift Campo Scuola (Summit / Top) ↔ Junction: Skiweg \"B\"",
+      "type": "walk",
+      "from": "node_55",
+      "to": "node_68",
       "distance": 0.03,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 2,
       "bidirectional": true,
       "geometry": [
         [
-          46.493542,
-          13.528479
+          46.502007,
+          13.563357
         ],
-        [
-          46.493422,
-          13.52808
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_69_node_106",
-      "name": "Walk: Junction: Florianca ↔ Junction #107",
-      "type": "walk",
-      "from": "node_69",
-      "to": "node_106",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.488888,
-          13.556997
-        ],
-        [
-          46.489114,
-          13.557566
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_75_node_84",
-      "name": "Walk: Junction: Skiweg \"B\" ↔ Junction: Campo Scuola Duca d'Aosta",
-      "type": "walk",
-      "from": "node_75",
-      "to": "node_84",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
         [
           46.502065,
           13.562999
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_55_node_105",
+      "name": "Walk: Skilift Campo Scuola (Summit / Top) ↔ Junction #106",
+      "type": "walk",
+      "from": "node_55",
+      "to": "node_105",
+      "distance": 0.06,
+      "duration": 1,
+      "elevation": 10,
+      "bidirectional": true,
+      "geometry": [
+        [
+          46.502007,
+          13.563357
+        ],
+        [
+          46.50176,
+          13.562621
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_55_node_78",
+      "name": "Walk: Skilift Campo Scuola (Summit / Top) ↔ Junction: Campo Scuola Duca d'Aosta",
+      "type": "walk",
+      "from": "node_55",
+      "to": "node_78",
+      "distance": 0.04,
+      "duration": 1,
+      "elevation": 10,
+      "bidirectional": true,
+      "geometry": [
+        [
+          46.502007,
+          13.563357
         ],
         [
           46.501619,
@@ -8987,14 +7741,224 @@
       ]
     },
     {
-      "id": "walk_node_75_node_89",
-      "name": "Walk: Junction: Skiweg \"B\" ↔ Junction: Campo Scuola Duca d'Aosta",
+      "id": "walk_node_55_node_83",
+      "name": "Walk: Skilift Campo Scuola (Summit / Top) ↔ Junction: Campo Scuola Duca d'Aosta",
       "type": "walk",
-      "from": "node_75",
-      "to": "node_89",
+      "from": "node_55",
+      "to": "node_83",
+      "distance": 0.04,
+      "duration": 1,
+      "elevation": -9,
+      "bidirectional": true,
+      "geometry": [
+        [
+          46.502007,
+          13.563357
+        ],
+        [
+          46.502249,
+          13.563787
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_55_node_99",
+      "name": "Walk: Skilift Campo Scuola (Summit / Top) ↔ Junction: Skiweg Campo Scuola",
+      "type": "walk",
+      "from": "node_55",
+      "to": "node_99",
       "distance": 0.06,
       "duration": 1,
-      "elevation": 0,
+      "elevation": -10,
+      "bidirectional": true,
+      "geometry": [
+        [
+          46.502007,
+          13.563357
+        ],
+        [
+          46.502582,
+          13.563491
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_57_node_62",
+      "name": "Walk: Seggiovia Priesnig (Base) ↔ Tappeto Valle 1 (Base)",
+      "type": "walk",
+      "from": "node_57",
+      "to": "node_62",
+      "distance": 0.09,
+      "duration": 1,
+      "elevation": 1,
+      "bidirectional": true,
+      "geometry": [
+        [
+          46.504348,
+          13.561518
+        ],
+        [
+          46.504208,
+          13.560422
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_57_node_61",
+      "name": "Walk: Seggiovia Priesnig (Base) ↔ Tappeto Valle 2 (Summit / Top)",
+      "type": "walk",
+      "from": "node_57",
+      "to": "node_61",
+      "distance": 0.13,
+      "duration": 2,
+      "elevation": 18,
+      "bidirectional": true,
+      "geometry": [
+        [
+          46.504348,
+          13.561518
+        ],
+        [
+          46.503202,
+          13.561893
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_60_node_79",
+      "name": "Walk: Tappeto Campo Scuola (Summit / Top) ↔ Junction: Campo Scuola Duca d'Aosta",
+      "type": "walk",
+      "from": "node_60",
+      "to": "node_79",
+      "distance": 0.06,
+      "duration": 1,
+      "elevation": 7,
+      "bidirectional": true,
+      "geometry": [
+        [
+          46.503845,
+          13.567181
+        ],
+        [
+          46.503715,
+          13.566444
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_60_node_100",
+      "name": "Walk: Tappeto Campo Scuola (Summit / Top) ↔ Junction #101",
+      "type": "walk",
+      "from": "node_60",
+      "to": "node_100",
+      "distance": 0.03,
+      "duration": 1,
+      "elevation": 2,
+      "bidirectional": true,
+      "geometry": [
+        [
+          46.503845,
+          13.567181
+        ],
+        [
+          46.503615,
+          13.567114
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_60_node_95",
+      "name": "Walk: Tappeto Campo Scuola (Summit / Top) ↔ Tappeto Campo Scuola (Summit / Top)",
+      "type": "walk",
+      "from": "node_60",
+      "to": "node_95",
+      "distance": 0.07,
+      "duration": 1,
+      "elevation": -7,
+      "bidirectional": true,
+      "geometry": [
+        [
+          46.503845,
+          13.567181
+        ],
+        [
+          46.503892,
+          13.568107
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_62_node_67",
+      "name": "Walk: Tappeto Valle 1 (Base) ↔ Junction: Skiweg dell'Angelo - \"B\"",
+      "type": "walk",
+      "from": "node_62",
+      "to": "node_67",
+      "distance": 0.03,
+      "duration": 1,
+      "elevation": 2,
+      "bidirectional": true,
+      "geometry": [
+        [
+          46.504208,
+          13.560422
+        ],
+        [
+          46.503958,
+          13.560169
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_63_node_98",
+      "name": "Walk: Tappeto Valle 1 (Summit / Top) ↔ Tappeto Parco Giochi 2 (Summit / Top)",
+      "type": "walk",
+      "from": "node_63",
+      "to": "node_98",
+      "distance": 0.13,
+      "duration": 2,
+      "elevation": -14,
+      "bidirectional": true,
+      "geometry": [
+        [
+          46.503551,
+          13.557153
+        ],
+        [
+          46.504647,
+          13.55666
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_67_node_106",
+      "name": "Walk: Junction: Skiweg dell'Angelo - \"B\" ↔ Junction: Campo Scuola Evoland",
+      "type": "walk",
+      "from": "node_67",
+      "to": "node_106",
+      "distance": 0.04,
+      "duration": 1,
+      "elevation": 3,
+      "bidirectional": true,
+      "geometry": [
+        [
+          46.503958,
+          13.560169
+        ],
+        [
+          46.504163,
+          13.559699
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_68_node_83",
+      "name": "Walk: Junction: Skiweg \"B\" ↔ Junction: Campo Scuola Duca d'Aosta",
+      "type": "walk",
+      "from": "node_68",
+      "to": "node_83",
+      "distance": 0.06,
+      "duration": 1,
+      "elevation": -11,
       "bidirectional": true,
       "geometry": [
         [
@@ -9008,56 +7972,14 @@
       ]
     },
     {
-      "id": "walk_node_75_node_100",
-      "name": "Walk: Junction: Skiweg \"B\" ↔ Junction: Skiweg Campo Scuola",
-      "type": "walk",
-      "from": "node_75",
-      "to": "node_100",
-      "distance": 0.07,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.502065,
-          13.562999
-        ],
-        [
-          46.502582,
-          13.563491
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_75_node_105",
-      "name": "Walk: Junction: Skiweg \"B\" ↔ Junction #106",
-      "type": "walk",
-      "from": "node_75",
-      "to": "node_105",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.502065,
-          13.562999
-        ],
-        [
-          46.50176,
-          13.562621
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_76_node_83",
+      "id": "walk_node_69_node_77",
       "name": "Walk: Junction: Skiweg Tarvisio - Di Prampero ↔ Junction: Skiweg Di Prampero - Tarvisio 1",
       "type": "walk",
-      "from": "node_76",
-      "to": "node_83",
+      "from": "node_69",
+      "to": "node_77",
       "distance": 0.01,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 3,
       "bidirectional": true,
       "geometry": [
         [
@@ -9071,94 +7993,31 @@
       ]
     },
     {
-      "id": "walk_node_76_node_87",
-      "name": "Walk: Junction: Skiweg Tarvisio - Di Prampero ↔ Junction: Skiweg Di Prampero - Tarvisio 2",
+      "id": "walk_node_75_node_98",
+      "name": "Walk: Junction: Variante dell'Angelo ↔ Tappeto Parco Giochi 2 (Summit / Top)",
       "type": "walk",
-      "from": "node_76",
-      "to": "node_87",
-      "distance": 0.05,
+      "from": "node_75",
+      "to": "node_98",
+      "distance": 0.07,
       "duration": 1,
-      "elevation": 0,
+      "elevation": -10,
       "bidirectional": true,
       "geometry": [
-        [
-          46.50486,
-          13.540004
-        ],
-        [
-          46.504649,
-          13.540611
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_80_node_81",
-      "name": "Walk: Junction: Variante dell'Angelo ↔ Junction: Variante dell'Angelo",
-      "type": "walk",
-      "from": "node_80",
-      "to": "node_81",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.503606,
-          13.556707
-        ],
         [
           46.504068,
           13.556535
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_83_node_87",
-      "name": "Walk: Junction: Skiweg Di Prampero - Tarvisio 1 ↔ Junction: Skiweg Di Prampero - Tarvisio 2",
-      "type": "walk",
-      "from": "node_83",
-      "to": "node_87",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.504735,
-          13.539955
         ],
         [
-          46.504649,
-          13.540611
+          46.504647,
+          13.55666
         ]
       ]
     },
     {
-      "id": "walk_node_84_node_101",
-      "name": "Walk: Junction: Campo Scuola Duca d'Aosta ↔ Junction #102",
-      "type": "walk",
-      "from": "node_84",
-      "to": "node_101",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.501619,
-          13.56327
-        ],
-        [
-          46.501559,
-          13.564095
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_84_node_105",
+      "id": "walk_node_78_node_105",
       "name": "Walk: Junction: Campo Scuola Duca d'Aosta ↔ Junction #106",
       "type": "walk",
-      "from": "node_84",
+      "from": "node_78",
       "to": "node_105",
       "distance": 0.05,
       "duration": 1,
@@ -9176,65 +8035,23 @@
       ]
     },
     {
-      "id": "walk_node_89_node_100",
-      "name": "Walk: Junction: Campo Scuola Duca d'Aosta ↔ Junction: Skiweg Campo Scuola",
+      "id": "walk_node_95_node_102",
+      "name": "Walk: Tappeto Campo Scuola (Summit / Top) ↔ Junction #103",
       "type": "walk",
-      "from": "node_89",
-      "to": "node_100",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.502249,
-          13.563787
-        ],
-        [
-          46.502582,
-          13.563491
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_91_node_92",
-      "name": "Walk: Junction: Malga ↔ Junction: Malga",
-      "type": "walk",
-      "from": "node_91",
-      "to": "node_92",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.476584,
-          13.526197
-        ],
-        [
-          46.476483,
-          13.526713
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_93_node_99",
-      "name": "Walk: Junction: Malga ↔ Junction #100",
-      "type": "walk",
-      "from": "node_93",
-      "to": "node_99",
+      "from": "node_95",
+      "to": "node_102",
       "distance": 0.05,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 3,
       "bidirectional": true,
       "geometry": [
         [
-          46.478764,
-          13.524641
+          46.503892,
+          13.568107
         ],
         [
-          46.47918,
-          13.524658
+          46.503454,
+          13.568088
         ]
       ]
     }

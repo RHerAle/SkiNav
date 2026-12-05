@@ -2,11 +2,18 @@
   "id": "leitariegos",
   "name": "Valle Laciana - Leitariegos",
   "country": "Spain",
+  "countryCode": "ES",
   "flag": "🇪🇸",
+  "timezone": "Europe/Madrid",
+  "season": {
+    "start": "12-01",
+    "end": "04-15",
+    "source": "Ventana genérica del 1 de diciembre al 15 de abril, sin fechas propias de la estación"
+  },
   "bounds": [
     [
       42.9802,
-      -6.426
+      -6.4257
     ],
     [
       42.9987,
@@ -14,477 +21,249 @@
     ]
   ],
   "center": [
-    42.9895,
-    -6.4163
+    42.9894,
+    -6.4162
   ],
   "stats": {
-    "slopes": "6.1 km",
+    "slopes": "6.0 km",
     "lifts": 6,
-    "elevation": "1513m - 1800m",
-    "drop": "287m"
+    "elevation": "1513m - 1790m",
+    "drop": "277m"
+  },
+  "sources": {
+    "osm": "2026-12-03T02:28:35Z",
+    "elevation": "Copernicus GLO-30",
+    "elevationNotice": "produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.",
+    "generated": "2026-12-03"
   },
   "nodes": [
     {
       "id": "node_0",
-      "name": "La Laguna (Base)",
-      "lat": 42.993722,
-      "lng": -6.413426,
-      "type": "station"
+      "name": "Junction: Autovía de Arbas",
+      "lat": 42.991438,
+      "lng": -6.418702,
+      "type": "intersection",
+      "ele": 1686
     },
     {
       "id": "node_1",
       "name": "La Laguna (Summit / Top)",
       "lat": 42.991109,
       "lng": -6.418044,
-      "type": "station"
+      "type": "station",
+      "ele": 1685
     },
     {
       "id": "node_2",
-      "name": "La Mora (Base)",
-      "lat": 42.98815,
-      "lng": -6.416484,
-      "type": "station"
+      "name": "Junction: Autovía de Arbas",
+      "lat": 42.99067,
+      "lng": -6.417467,
+      "type": "intersection",
+      "ele": 1679
     },
     {
       "id": "node_3",
-      "name": "La Mora (Summit / Top)",
-      "lat": 42.99067,
-      "lng": -6.42002,
-      "type": "station"
+      "name": "Junction: Autovía de Arbas",
+      "lat": 42.987833,
+      "lng": -6.412687,
+      "type": "intersection",
+      "ele": 1609
     },
     {
       "id": "node_4",
-      "name": "Gobia (Base)",
-      "lat": 42.987544,
-      "lng": -6.415489,
-      "type": "station"
+      "name": "Junction: Autovía de Arbas",
+      "lat": 42.991934,
+      "lng": -6.412621,
+      "type": "intersection",
+      "ele": 1534
     },
     {
       "id": "node_5",
-      "name": "Gobia (Summit / Top)",
-      "lat": 42.987528,
-      "lng": -6.420736,
-      "type": "station"
+      "name": "Junction: Autovía de Arbas",
+      "lat": 42.993135,
+      "lng": -6.4129,
+      "type": "intersection",
+      "ele": 1520
     },
     {
       "id": "node_6",
-      "name": "El Güechu (Base)",
-      "lat": 42.988566,
-      "lng": -6.416152,
-      "type": "station"
+      "name": "La Laguna (Base)",
+      "lat": 42.993722,
+      "lng": -6.413426,
+      "type": "station",
+      "ele": 1521
     },
     {
       "id": "node_7",
       "name": "El Güechu (Summit / Top)",
       "lat": 42.990919,
       "lng": -6.418572,
-      "type": "station"
+      "type": "station",
+      "ele": 1683
     },
     {
       "id": "node_8",
-      "name": "La Ferradura (Base)",
-      "lat": 42.985694,
-      "lng": -6.416913,
-      "type": "station"
+      "name": "Junction: La Escuela",
+      "lat": 42.988305,
+      "lng": -6.415933,
+      "type": "intersection",
+      "ele": 1652
     },
     {
       "id": "node_9",
-      "name": "La Ferradura (Summit / Top)",
-      "lat": 42.985155,
-      "lng": -6.419579,
-      "type": "station"
+      "name": "Junction: La Escuela",
+      "lat": 42.988014,
+      "lng": -6.41591,
+      "type": "intersection",
+      "ele": 1651
     },
     {
       "id": "node_10",
-      "name": "La Braña (Base)",
-      "lat": 42.992386,
-      "lng": -6.411778,
-      "type": "station"
+      "name": "La Mora (Base)",
+      "lat": 42.98815,
+      "lng": -6.416484,
+      "type": "station",
+      "ele": 1654
     },
     {
       "id": "node_11",
-      "name": "La Braña (Summit / Top)",
-      "lat": 42.988076,
-      "lng": -6.415083,
-      "type": "station"
+      "name": "La Mora (Summit / Top)",
+      "lat": 42.99067,
+      "lng": -6.42002,
+      "type": "station",
+      "ele": 1714
     },
     {
       "id": "node_12",
-      "name": "Junction: Autovía de Arbas",
-      "lat": 42.991438,
-      "lng": -6.418702,
-      "type": "intersection"
+      "name": "Gobia (Base)",
+      "lat": 42.987544,
+      "lng": -6.415489,
+      "type": "station",
+      "ele": 1651
     },
     {
       "id": "node_13",
-      "name": "Junction: Autovía de Arbas",
-      "lat": 42.99067,
-      "lng": -6.417467,
-      "type": "intersection"
-    },
-    {
-      "id": "node_14",
-      "name": "Junction: Autovía de Arbas",
-      "lat": 42.987833,
-      "lng": -6.412687,
-      "type": "intersection"
-    },
-    {
-      "id": "node_15",
-      "name": "Junction: Autovía de Arbas",
-      "lat": 42.991934,
-      "lng": -6.412621,
-      "type": "intersection"
-    },
-    {
-      "id": "node_16",
-      "name": "Junction: Autovía de Arbas",
-      "lat": 42.993135,
-      "lng": -6.4129,
-      "type": "intersection"
-    },
-    {
-      "id": "node_17",
-      "name": "Junction: La Escuela",
-      "lat": 42.988099,
-      "lng": -6.415893,
-      "type": "intersection"
-    },
-    {
-      "id": "node_18",
       "name": "Junction: Serbales",
       "lat": 42.990646,
       "lng": -6.416513,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1662
     },
     {
-      "id": "node_19",
+      "id": "node_14",
+      "name": "Gobia (Summit / Top)",
+      "lat": 42.987528,
+      "lng": -6.420736,
+      "type": "station",
+      "ele": 1790
+    },
+    {
+      "id": "node_15",
       "name": "Junction: Changunachos",
       "lat": 42.986352,
       "lng": -6.417005,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1712
     },
     {
-      "id": "node_20",
+      "id": "node_16",
       "name": "Junction: Changunachos",
       "lat": 42.985457,
       "lng": -6.415913,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1696
     },
     {
-      "id": "node_21",
-      "name": "Junction: Abedules",
-      "lat": 42.988512,
-      "lng": -6.420976,
-      "type": "intersection"
+      "id": "node_17",
+      "name": "El Güechu (Base)",
+      "lat": 42.988602,
+      "lng": -6.416364,
+      "type": "station",
+      "ele": 1654
     },
     {
-      "id": "node_22",
+      "id": "node_18",
+      "name": "La Ferradura (Summit / Top)",
+      "lat": 42.985155,
+      "lng": -6.419579,
+      "type": "station",
+      "ele": 1790
+    },
+    {
+      "id": "node_19",
+      "name": "Junction: El Neveiru",
+      "lat": 42.985558,
+      "lng": -6.416809,
+      "type": "intersection",
+      "ele": 1701
+    },
+    {
+      "id": "node_20",
       "name": "Junction: Abedules",
       "lat": 42.991364,
       "lng": -6.419125,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1688
     },
     {
-      "id": "node_23",
+      "id": "node_21",
+      "name": "La Ferradura (Base)",
+      "lat": 42.985773,
+      "lng": -6.416973,
+      "type": "station",
+      "ele": 1703
+    },
+    {
+      "id": "node_22",
       "name": "Junction: La Pechxada",
       "lat": 42.986037,
       "lng": -6.417257,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1708
+    },
+    {
+      "id": "node_23",
+      "name": "La Braña (Base)",
+      "lat": 42.992386,
+      "lng": -6.411778,
+      "type": "station",
+      "ele": 1513
     },
     {
       "id": "node_24",
-      "name": "Junction: Conexión",
-      "lat": 42.992632,
-      "lng": -6.412004,
-      "type": "intersection"
+      "name": "La Braña (Summit / Top)",
+      "lat": 42.988076,
+      "lng": -6.415083,
+      "type": "station",
+      "ele": 1658
     },
     {
       "id": "node_25",
+      "name": "Junction: Conexión",
+      "lat": 42.992632,
+      "lng": -6.412004,
+      "type": "intersection",
+      "ele": 1513
+    },
+    {
+      "id": "node_26",
       "name": "Junction: Autovía de Arbas",
       "lat": 42.993551,
       "lng": -6.41314,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1520
     }
   ],
   "edges": [
     {
-      "id": "lift_51181608",
-      "name": "La Laguna",
-      "type": "lift",
-      "from": "node_0",
-      "to": "node_1",
-      "distance": 0.46,
-      "duration": 2,
-      "elevation": 101,
-      "geometry": [
-        [
-          42.993612,
-          -6.413398
-        ],
-        [
-          42.993302,
-          -6.413978
-        ],
-        [
-          42.992893,
-          -6.414743
-        ],
-        [
-          42.992354,
-          -6.415752
-        ],
-        [
-          42.99198,
-          -6.416454
-        ],
-        [
-          42.991562,
-          -6.417236
-        ],
-        [
-          42.99127,
-          -6.417782
-        ],
-        [
-          42.991166,
-          -6.417976
-        ]
-      ],
-      "subtype": "chair_lift",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_51181610",
-      "name": "La Mora",
-      "type": "lift",
-      "from": "node_2",
-      "to": "node_3",
-      "distance": 0.4,
-      "duration": 2,
-      "elevation": 88,
-      "geometry": [
-        [
-          42.98815,
-          -6.416484
-        ],
-        [
-          42.988537,
-          -6.417084
-        ],
-        [
-          42.988999,
-          -6.4178
-        ],
-        [
-          42.989507,
-          -6.418588
-        ],
-        [
-          42.989858,
-          -6.419132
-        ],
-        [
-          42.990244,
-          -6.419731
-        ],
-        [
-          42.990428,
-          -6.420015
-        ],
-        [
-          42.990505,
-          -6.420134
-        ]
-      ],
-      "subtype": "drag_lift",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_51182448",
-      "name": "Gobia",
-      "type": "lift",
-      "from": "node_4",
-      "to": "node_5",
-      "distance": 0.4,
-      "duration": 2,
-      "elevation": 88,
-      "geometry": [
-        [
-          42.987459,
-          -6.415631
-        ],
-        [
-          42.98746,
-          -6.416084
-        ],
-        [
-          42.987462,
-          -6.417481
-        ],
-        [
-          42.987463,
-          -6.417964
-        ],
-        [
-          42.987465,
-          -6.419593
-        ],
-        [
-          42.987466,
-          -6.420279
-        ],
-        [
-          42.987467,
-          -6.420571
-        ]
-      ],
-      "subtype": "chair_lift",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_53644568",
-      "name": "El Güechu",
-      "type": "lift",
-      "from": "node_6",
-      "to": "node_7",
-      "distance": 0.31,
-      "duration": 2,
-      "elevation": 68,
-      "geometry": [
-        [
-          42.988602,
-          -6.416364
-        ],
-        [
-          42.988941,
-          -6.416698
-        ],
-        [
-          42.989455,
-          -6.417204
-        ],
-        [
-          42.989967,
-          -6.417707
-        ],
-        [
-          42.99046,
-          -6.418192
-        ],
-        [
-          42.990874,
-          -6.418599
-        ]
-      ],
-      "subtype": "drag_lift",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_53772909",
-      "name": "La Ferradura",
-      "type": "lift",
-      "from": "node_8",
-      "to": "node_9",
-      "distance": 0.21,
-      "duration": 2,
-      "elevation": 46,
-      "geometry": [
-        [
-          42.985824,
-          -6.41712
-        ],
-        [
-          42.985707,
-          -6.417581
-        ],
-        [
-          42.98556,
-          -6.418159
-        ],
-        [
-          42.985399,
-          -6.418795
-        ],
-        [
-          42.985242,
-          -6.419411
-        ],
-        [
-          42.985195,
-          -6.419597
-        ]
-      ],
-      "subtype": "drag_lift",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_53772913",
-      "name": "La Braña",
-      "type": "lift",
-      "from": "node_10",
-      "to": "node_11",
-      "distance": 0.55,
-      "duration": 2,
-      "elevation": 121,
-      "geometry": [
-        [
-          42.992512,
-          -6.411911
-        ],
-        [
-          42.992173,
-          -6.412153
-        ],
-        [
-          42.991783,
-          -6.412433
-        ],
-        [
-          42.991277,
-          -6.412796
-        ],
-        [
-          42.990533,
-          -6.41333
-        ],
-        [
-          42.990244,
-          -6.413536
-        ],
-        [
-          42.989412,
-          -6.414133
-        ],
-        [
-          42.98882,
-          -6.414557
-        ],
-        [
-          42.988475,
-          -6.414804
-        ],
-        [
-          42.988253,
-          -6.414963
-        ],
-        [
-          42.9881,
-          -6.415073
-        ]
-      ],
-      "subtype": "chair_lift",
-      "operatingHours": "08:45-16:45"
-    },
-    {
       "id": "piste_51181378_0",
       "name": "Autovía de Arbas",
       "type": "slope",
-      "from": "node_12",
+      "from": "node_0",
       "to": "node_1",
       "distance": 0.06,
       "duration": 1,
-      "elevation": -9,
+      "elevation": -1,
       "geometry": [
         [
           42.991452,
@@ -502,10 +281,10 @@
       "name": "Autovía de Arbas",
       "type": "slope",
       "from": "node_1",
-      "to": "node_13",
+      "to": "node_2",
       "distance": 0.07,
       "duration": 1,
-      "elevation": -11,
+      "elevation": -6,
       "geometry": [
         [
           42.99108,
@@ -522,11 +301,11 @@
       "id": "piste_51181378_2",
       "name": "Autovía de Arbas",
       "type": "slope",
-      "from": "node_13",
-      "to": "node_14",
+      "from": "node_2",
+      "to": "node_3",
       "distance": 0.49,
       "duration": 1,
-      "elevation": -78,
+      "elevation": -70,
       "geometry": [
         [
           42.99067,
@@ -579,8 +358,8 @@
       "id": "piste_51181378_6",
       "name": "Autovía de Arbas",
       "type": "slope",
-      "from": "node_14",
-      "to": "node_15",
+      "from": "node_3",
+      "to": "node_4",
       "distance": 0.47,
       "duration": 1,
       "elevation": -75,
@@ -636,11 +415,11 @@
       "id": "piste_51181378_7",
       "name": "Autovía de Arbas",
       "type": "slope",
-      "from": "node_15",
-      "to": "node_16",
+      "from": "node_4",
+      "to": "node_5",
       "distance": 0.11,
       "duration": 1,
-      "elevation": -17,
+      "elevation": -14,
       "geometry": [
         [
           42.991976,
@@ -654,14 +433,60 @@
       "difficulty": "blue"
     },
     {
+      "id": "lift_51181608",
+      "name": "La Laguna",
+      "type": "lift",
+      "from": "node_6",
+      "to": "node_1",
+      "distance": 0.46,
+      "duration": 6,
+      "elevation": 164,
+      "geometry": [
+        [
+          42.993612,
+          -6.413398
+        ],
+        [
+          42.993302,
+          -6.413978
+        ],
+        [
+          42.992893,
+          -6.414743
+        ],
+        [
+          42.992354,
+          -6.415752
+        ],
+        [
+          42.99198,
+          -6.416454
+        ],
+        [
+          42.991562,
+          -6.417236
+        ],
+        [
+          42.99127,
+          -6.417782
+        ],
+        [
+          42.991166,
+          -6.417976
+        ]
+      ],
+      "subtype": "chair_lift",
+      "operatingHours": "08:45-16:45"
+    },
+    {
       "id": "piste_51181609_0",
       "name": "La Escuela",
       "type": "slope",
-      "from": "node_12",
+      "from": "node_0",
       "to": "node_7",
       "distance": 0.06,
       "duration": 1,
-      "elevation": -9,
+      "elevation": -3,
       "geometry": [
         [
           42.991395,
@@ -679,10 +504,10 @@
       "name": "La Escuela",
       "type": "slope",
       "from": "node_7",
-      "to": "node_6",
+      "to": "node_8",
       "distance": 0.34,
       "duration": 1,
-      "elevation": -54,
+      "elevation": -31,
       "geometry": [
         [
           42.990941,
@@ -708,35 +533,81 @@
       "difficulty": "green"
     },
     {
-      "id": "piste_51181609_2",
+      "id": "piste_51181609_4",
       "name": "La Escuela",
       "type": "slope",
-      "from": "node_6",
-      "to": "node_17",
-      "distance": 0.05,
+      "from": "node_8",
+      "to": "node_9",
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -1,
       "geometry": [
         [
-          42.988548,
-          -6.416046
+          42.98812,
+          -6.415846
         ],
         [
-          42.988248,
-          -6.415906
+          42.987936,
+          -6.415911
         ]
       ],
       "difficulty": "green"
     },
     {
+      "id": "lift_51181610",
+      "name": "La Mora",
+      "type": "lift",
+      "from": "node_10",
+      "to": "node_11",
+      "distance": 0.4,
+      "duration": 2,
+      "elevation": 60,
+      "geometry": [
+        [
+          42.98815,
+          -6.416484
+        ],
+        [
+          42.988537,
+          -6.417084
+        ],
+        [
+          42.988999,
+          -6.4178
+        ],
+        [
+          42.989507,
+          -6.418588
+        ],
+        [
+          42.989858,
+          -6.419132
+        ],
+        [
+          42.990244,
+          -6.419731
+        ],
+        [
+          42.990428,
+          -6.420015
+        ],
+        [
+          42.990505,
+          -6.420134
+        ]
+      ],
+      "subtype": "drag_lift",
+      "operatingHours": "08:45-16:45"
+    },
+    {
       "id": "piste_51182444_0",
       "name": "La Cueva",
       "type": "slope",
-      "from": "node_3",
-      "to": "node_17",
+      "from": "node_11",
+      "to": "node_9",
       "distance": 0.46,
       "duration": 1,
-      "elevation": -73,
+      "elevation": -63,
       "geometry": [
         [
           42.990693,
@@ -761,11 +632,11 @@
       "id": "piste_51182444_1",
       "name": "La Cueva",
       "type": "slope",
-      "from": "node_17",
-      "to": "node_4",
-      "distance": 0.05,
+      "from": "node_9",
+      "to": "node_12",
+      "distance": 0.04,
       "duration": 1,
-      "elevation": -8,
+      "elevation": 0,
       "geometry": [
         [
           42.987936,
@@ -782,11 +653,11 @@
       "id": "piste_51182447_0",
       "name": "Serbales",
       "type": "slope",
-      "from": "node_13",
-      "to": "node_18",
+      "from": "node_2",
+      "to": "node_13",
       "distance": 0.08,
       "duration": 1,
-      "elevation": -12,
+      "elevation": -17,
       "geometry": [
         [
           42.99067,
@@ -807,11 +678,11 @@
       "id": "piste_51182447_1",
       "name": "Serbales",
       "type": "slope",
-      "from": "node_18",
-      "to": "node_15",
+      "from": "node_13",
+      "to": "node_4",
       "distance": 0.4,
       "duration": 1,
-      "elevation": -64,
+      "elevation": -128,
       "geometry": [
         [
           42.990646,
@@ -853,14 +724,56 @@
       "difficulty": "red"
     },
     {
+      "id": "lift_51182448",
+      "name": "Gobia",
+      "type": "lift",
+      "from": "node_12",
+      "to": "node_14",
+      "distance": 0.4,
+      "duration": 5,
+      "elevation": 139,
+      "geometry": [
+        [
+          42.987459,
+          -6.415631
+        ],
+        [
+          42.98746,
+          -6.416084
+        ],
+        [
+          42.987462,
+          -6.417481
+        ],
+        [
+          42.987463,
+          -6.417964
+        ],
+        [
+          42.987465,
+          -6.419593
+        ],
+        [
+          42.987466,
+          -6.420279
+        ],
+        [
+          42.987467,
+          -6.420571
+        ]
+      ],
+      "subtype": "chair_lift",
+      "operatingHours": "08:45-16:45"
+    },
+    {
       "id": "piste_51182450_2",
       "name": "Changunachos",
       "type": "slope",
-      "from": "node_5",
-      "to": "node_19",
+      "from": "node_14",
+      "to": "node_15",
       "distance": 0.36,
       "duration": 1,
-      "elevation": -57,
+      "elevation": -78,
       "geometry": [
         [
           42.987579,
@@ -909,11 +822,11 @@
       "id": "piste_51182450_4",
       "name": "Changunachos",
       "type": "slope",
-      "from": "node_19",
-      "to": "node_20",
+      "from": "node_15",
+      "to": "node_16",
       "distance": 0.09,
       "duration": 1,
-      "elevation": -14,
+      "elevation": -16,
       "geometry": [
         [
           42.986257,
@@ -934,11 +847,11 @@
       "id": "piste_51182450_7",
       "name": "Changunachos",
       "type": "slope",
-      "from": "node_20",
-      "to": "node_4",
+      "from": "node_16",
+      "to": "node_12",
       "distance": 0.29,
       "duration": 1,
-      "elevation": -46,
+      "elevation": -45,
       "geometry": [
         [
           42.98532,
@@ -984,14 +897,52 @@
       "difficulty": "blue"
     },
     {
+      "id": "lift_53644568",
+      "name": "El Güechu",
+      "type": "lift",
+      "from": "node_17",
+      "to": "node_7",
+      "distance": 0.31,
+      "duration": 2,
+      "elevation": 29,
+      "geometry": [
+        [
+          42.988602,
+          -6.416364
+        ],
+        [
+          42.988941,
+          -6.416698
+        ],
+        [
+          42.989455,
+          -6.417204
+        ],
+        [
+          42.989967,
+          -6.417707
+        ],
+        [
+          42.99046,
+          -6.418192
+        ],
+        [
+          42.990874,
+          -6.418599
+        ]
+      ],
+      "subtype": "drag_lift",
+      "operatingHours": "08:45-16:45"
+    },
+    {
       "id": "piste_53772907_1",
       "name": "El Neveiru",
       "type": "slope",
-      "from": "node_9",
-      "to": "node_8",
+      "from": "node_18",
+      "to": "node_19",
       "distance": 0.23,
       "duration": 1,
-      "elevation": -36,
+      "elevation": -89,
       "geometry": [
         [
           42.985091,
@@ -1028,11 +979,11 @@
       "id": "piste_53772907_3",
       "name": "El Neveiru",
       "type": "slope",
-      "from": "node_8",
-      "to": "node_20",
+      "from": "node_19",
+      "to": "node_16",
       "distance": 0.06,
       "duration": 1,
-      "elevation": -9,
+      "elevation": -5,
       "geometry": [
         [
           42.985564,
@@ -1049,11 +1000,11 @@
       "id": "piste_53772908_0",
       "name": "Abedules",
       "type": "slope",
-      "from": "node_5",
-      "to": "node_21",
-      "distance": 0.09,
+      "from": "node_14",
+      "to": "node_11",
+      "distance": 0.45,
       "duration": 1,
-      "elevation": -14,
+      "elevation": -76,
       "geometry": [
         [
           42.987579,
@@ -1066,20 +1017,11 @@
         [
           42.988357,
           -6.421032
-        ]
-      ],
-      "difficulty": "red"
-    },
-    {
-      "id": "piste_53772908_3",
-      "name": "Abedules",
-      "type": "slope",
-      "from": "node_21",
-      "to": "node_3",
-      "distance": 0.33,
-      "duration": 1,
-      "elevation": -52,
-      "geometry": [
+        ],
+        [
+          42.988551,
+          -6.421042
+        ],
         [
           42.988671,
           -6.421046
@@ -1128,14 +1070,14 @@
       "difficulty": "red"
     },
     {
-      "id": "piste_53772908_5",
+      "id": "piste_53772908_2",
       "name": "Abedules",
       "type": "slope",
-      "from": "node_3",
-      "to": "node_22",
+      "from": "node_11",
+      "to": "node_20",
       "distance": 0.08,
       "duration": 1,
-      "elevation": -12,
+      "elevation": -26,
       "geometry": [
         [
           42.990718,
@@ -1157,14 +1099,14 @@
       "difficulty": "red"
     },
     {
-      "id": "piste_53772908_8",
+      "id": "piste_53772908_5",
       "name": "Abedules",
       "type": "slope",
-      "from": "node_22",
-      "to": "node_12",
-      "distance": 0.05,
+      "from": "node_20",
+      "to": "node_0",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -2,
       "geometry": [
         [
           42.991395,
@@ -1178,14 +1120,14 @@
       "difficulty": "red"
     },
     {
-      "id": "piste_53772908_9",
+      "id": "piste_53772908_6",
       "name": "Abedules",
       "type": "slope",
-      "from": "node_12",
-      "to": "node_0",
+      "from": "node_0",
+      "to": "node_6",
       "distance": 0.49,
       "duration": 1,
-      "elevation": -78,
+      "elevation": -165,
       "geometry": [
         [
           42.991452,
@@ -1207,14 +1149,52 @@
       "difficulty": "red"
     },
     {
+      "id": "lift_53772909",
+      "name": "La Ferradura",
+      "type": "lift",
+      "from": "node_21",
+      "to": "node_18",
+      "distance": 0.21,
+      "duration": 2,
+      "elevation": 87,
+      "geometry": [
+        [
+          42.985824,
+          -6.41712
+        ],
+        [
+          42.985707,
+          -6.417581
+        ],
+        [
+          42.98556,
+          -6.418159
+        ],
+        [
+          42.985399,
+          -6.418795
+        ],
+        [
+          42.985242,
+          -6.419411
+        ],
+        [
+          42.985195,
+          -6.419597
+        ]
+      ],
+      "subtype": "drag_lift",
+      "operatingHours": "08:45-16:45"
+    },
+    {
       "id": "piste_53772912_0",
       "name": "La Pechxada",
       "type": "slope",
-      "from": "node_9",
-      "to": "node_23",
+      "from": "node_18",
+      "to": "node_22",
       "distance": 0.24,
       "duration": 1,
-      "elevation": -38,
+      "elevation": -82,
       "geometry": [
         [
           42.985199,
@@ -1259,11 +1239,11 @@
       "id": "piste_53772912_1",
       "name": "La Pechxada",
       "type": "slope",
-      "from": "node_23",
-      "to": "node_8",
-      "distance": 0.05,
+      "from": "node_22",
+      "to": "node_21",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -5,
       "geometry": [
         [
           42.986037,
@@ -1277,14 +1257,72 @@
       "difficulty": "red"
     },
     {
+      "id": "lift_53772913",
+      "name": "La Braña",
+      "type": "lift",
+      "from": "node_23",
+      "to": "node_24",
+      "distance": 0.55,
+      "duration": 5,
+      "elevation": 145,
+      "geometry": [
+        [
+          42.992512,
+          -6.411911
+        ],
+        [
+          42.992173,
+          -6.412153
+        ],
+        [
+          42.991783,
+          -6.412433
+        ],
+        [
+          42.991277,
+          -6.412796
+        ],
+        [
+          42.990533,
+          -6.41333
+        ],
+        [
+          42.990244,
+          -6.413536
+        ],
+        [
+          42.989412,
+          -6.414133
+        ],
+        [
+          42.98882,
+          -6.414557
+        ],
+        [
+          42.988475,
+          -6.414804
+        ],
+        [
+          42.988253,
+          -6.414963
+        ],
+        [
+          42.9881,
+          -6.415073
+        ]
+      ],
+      "subtype": "chair_lift",
+      "operatingHours": "08:45-16:45"
+    },
+    {
       "id": "piste_53772914_0",
-      "name": "Piste 53772914",
+      "name": "",
       "type": "slope",
-      "from": "node_11",
-      "to": "node_17",
+      "from": "node_24",
+      "to": "node_9",
       "distance": 0.07,
       "duration": 1,
-      "elevation": -11,
+      "elevation": -7,
       "geometry": [
         [
           42.988063,
@@ -1299,13 +1337,13 @@
     },
     {
       "id": "piste_53772915_0",
-      "name": "Piste 53772915",
+      "name": "",
       "type": "slope",
-      "from": "node_11",
-      "to": "node_4",
+      "from": "node_24",
+      "to": "node_12",
       "distance": 0.06,
       "duration": 1,
-      "elevation": -9,
+      "elevation": -7,
       "geometry": [
         [
           42.988063,
@@ -1322,11 +1360,11 @@
       "id": "piste_53772917_2",
       "name": "Conexión",
       "type": "slope",
-      "from": "node_15",
-      "to": "node_10",
+      "from": "node_4",
+      "to": "node_23",
       "distance": 0.06,
       "duration": 1,
-      "elevation": -9,
+      "elevation": -21,
       "geometry": [
         [
           42.991919,
@@ -1351,11 +1389,11 @@
       "id": "piste_53772926_1",
       "name": "Conexión",
       "type": "slope",
-      "from": "node_16",
-      "to": "node_24",
+      "from": "node_5",
+      "to": "node_25",
       "distance": 0.07,
       "duration": 1,
-      "elevation": -11,
+      "elevation": -7,
       "geometry": [
         [
           42.992834,
@@ -1380,11 +1418,11 @@
       "id": "piste_54580012_0",
       "name": "Conexión",
       "type": "slope",
-      "from": "node_4",
-      "to": "node_14",
+      "from": "node_12",
+      "to": "node_3",
       "distance": 0.31,
       "duration": 1,
-      "elevation": -49,
+      "elevation": -42,
       "geometry": [
         [
           42.987472,
@@ -1435,10 +1473,10 @@
     },
     {
       "id": "piste_102870995_0",
-      "name": "Piste 102870995",
+      "name": "",
       "type": "slope",
-      "from": "node_19",
-      "to": "node_8",
+      "from": "node_15",
+      "to": "node_21",
       "distance": 0.06,
       "duration": 1,
       "elevation": -9,
@@ -1458,11 +1496,11 @@
       "id": "piste_103119196_0",
       "name": "El Tubo",
       "type": "slope",
-      "from": "node_18",
-      "to": "node_16",
+      "from": "node_13",
+      "to": "node_5",
       "distance": 0.4,
       "duration": 1,
-      "elevation": -64,
+      "elevation": -142,
       "geometry": [
         [
           42.990646,
@@ -1491,11 +1529,11 @@
       "id": "piste_255830474_0",
       "name": "Autovía de Arbas",
       "type": "slope",
-      "from": "node_16",
-      "to": "node_25",
-      "distance": 0.05,
+      "from": "node_5",
+      "to": "node_26",
+      "distance": 0.01,
       "duration": 1,
-      "elevation": -8,
+      "elevation": 0,
       "geometry": [
         [
           42.993307,
@@ -1509,14 +1547,35 @@
       "difficulty": "blue"
     },
     {
-      "id": "walk_node_0_node_25",
+      "id": "walk_node_1_node_7",
+      "name": "Walk: La Laguna (Summit / Top) ↔ El Güechu (Summit / Top)",
+      "type": "walk",
+      "from": "node_1",
+      "to": "node_7",
+      "distance": 0.05,
+      "duration": 1,
+      "elevation": -2,
+      "bidirectional": true,
+      "geometry": [
+        [
+          42.991109,
+          -6.418044
+        ],
+        [
+          42.990919,
+          -6.418572
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_6_node_26",
       "name": "Walk: La Laguna (Base) ↔ Junction: Autovía de Arbas",
       "type": "walk",
-      "from": "node_0",
-      "to": "node_25",
+      "from": "node_6",
+      "to": "node_26",
       "distance": 0.03,
       "duration": 1,
-      "elevation": 0,
+      "elevation": -1,
       "bidirectional": true,
       "geometry": [
         [
@@ -1530,308 +1589,35 @@
       ]
     },
     {
-      "id": "walk_node_1_node_7",
-      "name": "Walk: La Laguna (Summit / Top) ↔ El Güechu (Summit / Top)",
+      "id": "walk_node_7_node_11",
+      "name": "Walk: El Güechu (Summit / Top) ↔ La Mora (Summit / Top)",
       "type": "walk",
-      "from": "node_1",
-      "to": "node_7",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
+      "from": "node_7",
+      "to": "node_11",
+      "distance": 0.12,
+      "duration": 2,
+      "elevation": 31,
       "bidirectional": true,
       "geometry": [
-        [
-          42.991109,
-          -6.418044
-        ],
         [
           42.990919,
           -6.418572
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_1_node_12",
-      "name": "Walk: La Laguna (Summit / Top) ↔ Junction: Autovía de Arbas",
-      "type": "walk",
-      "from": "node_1",
-      "to": "node_12",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.991109,
-          -6.418044
         ],
-        [
-          42.991438,
-          -6.418702
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_1_node_13",
-      "name": "Walk: La Laguna (Summit / Top) ↔ Junction: Autovía de Arbas",
-      "type": "walk",
-      "from": "node_1",
-      "to": "node_13",
-      "distance": 0.07,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.991109,
-          -6.418044
-        ],
-        [
-          42.99067,
-          -6.417467
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_2_node_4",
-      "name": "Walk: La Mora (Base) ↔ Gobia (Base)",
-      "type": "walk",
-      "from": "node_2",
-      "to": "node_4",
-      "distance": 0.11,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.98815,
-          -6.416484
-        ],
-        [
-          42.987544,
-          -6.415489
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_2_node_6",
-      "name": "Walk: La Mora (Base) ↔ El Güechu (Base)",
-      "type": "walk",
-      "from": "node_2",
-      "to": "node_6",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.98815,
-          -6.416484
-        ],
-        [
-          42.988566,
-          -6.416152
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_2_node_11",
-      "name": "Walk: La Mora (Base) ↔ La Braña (Summit / Top)",
-      "type": "walk",
-      "from": "node_2",
-      "to": "node_11",
-      "distance": 0.11,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.98815,
-          -6.416484
-        ],
-        [
-          42.988076,
-          -6.415083
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_2_node_17",
-      "name": "Walk: La Mora (Base) ↔ Junction: La Escuela",
-      "type": "walk",
-      "from": "node_2",
-      "to": "node_17",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.98815,
-          -6.416484
-        ],
-        [
-          42.988099,
-          -6.415893
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_3_node_7",
-      "name": "Walk: La Mora (Summit / Top) ↔ El Güechu (Summit / Top)",
-      "type": "walk",
-      "from": "node_3",
-      "to": "node_7",
-      "distance": 0.12,
-      "duration": 2,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
         [
           42.99067,
           -6.42002
-        ],
-        [
-          42.990919,
-          -6.418572
         ]
       ]
     },
     {
-      "id": "walk_node_4_node_6",
-      "name": "Walk: Gobia (Base) ↔ El Güechu (Base)",
-      "type": "walk",
-      "from": "node_4",
-      "to": "node_6",
-      "distance": 0.13,
-      "duration": 2,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.987544,
-          -6.415489
-        ],
-        [
-          42.988566,
-          -6.416152
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_4_node_11",
-      "name": "Walk: Gobia (Base) ↔ La Braña (Summit / Top)",
-      "type": "walk",
-      "from": "node_4",
-      "to": "node_11",
-      "distance": 0.07,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.987544,
-          -6.415489
-        ],
-        [
-          42.988076,
-          -6.415083
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_4_node_17",
-      "name": "Walk: Gobia (Base) ↔ Junction: La Escuela",
-      "type": "walk",
-      "from": "node_4",
-      "to": "node_17",
-      "distance": 0.07,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.987544,
-          -6.415489
-        ],
-        [
-          42.988099,
-          -6.415893
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_6_node_11",
-      "name": "Walk: El Güechu (Base) ↔ La Braña (Summit / Top)",
-      "type": "walk",
-      "from": "node_6",
-      "to": "node_11",
-      "distance": 0.1,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.988566,
-          -6.416152
-        ],
-        [
-          42.988076,
-          -6.415083
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_6_node_17",
-      "name": "Walk: El Güechu (Base) ↔ Junction: La Escuela",
-      "type": "walk",
-      "from": "node_6",
-      "to": "node_17",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.988566,
-          -6.416152
-        ],
-        [
-          42.988099,
-          -6.415893
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_7_node_12",
-      "name": "Walk: El Güechu (Summit / Top) ↔ Junction: Autovía de Arbas",
-      "type": "walk",
-      "from": "node_7",
-      "to": "node_12",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.990919,
-          -6.418572
-        ],
-        [
-          42.991438,
-          -6.418702
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_7_node_22",
+      "id": "walk_node_7_node_20",
       "name": "Walk: El Güechu (Summit / Top) ↔ Junction: Abedules",
       "type": "walk",
       "from": "node_7",
-      "to": "node_22",
+      "to": "node_20",
       "distance": 0.07,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 5,
       "bidirectional": true,
       "geometry": [
         [
@@ -1845,19 +1631,166 @@
       ]
     },
     {
-      "id": "walk_node_8_node_23",
-      "name": "Walk: La Ferradura (Base) ↔ Junction: La Pechxada",
+      "id": "walk_node_8_node_10",
+      "name": "Walk: Junction: La Escuela ↔ La Mora (Base)",
       "type": "walk",
       "from": "node_8",
-      "to": "node_23",
+      "to": "node_10",
+      "distance": 0.05,
+      "duration": 1,
+      "elevation": 2,
+      "bidirectional": true,
+      "geometry": [
+        [
+          42.988305,
+          -6.415933
+        ],
+        [
+          42.98815,
+          -6.416484
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_8_node_17",
+      "name": "Walk: Junction: La Escuela ↔ El Güechu (Base)",
+      "type": "walk",
+      "from": "node_8",
+      "to": "node_17",
+      "distance": 0.05,
+      "duration": 1,
+      "elevation": 2,
+      "bidirectional": true,
+      "geometry": [
+        [
+          42.988305,
+          -6.415933
+        ],
+        [
+          42.988602,
+          -6.416364
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_9_node_10",
+      "name": "Walk: Junction: La Escuela ↔ La Mora (Base)",
+      "type": "walk",
+      "from": "node_9",
+      "to": "node_10",
+      "distance": 0.05,
+      "duration": 1,
+      "elevation": 3,
+      "bidirectional": true,
+      "geometry": [
+        [
+          42.988014,
+          -6.41591
+        ],
+        [
+          42.98815,
+          -6.416484
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_10_node_12",
+      "name": "Walk: La Mora (Base) ↔ Gobia (Base)",
+      "type": "walk",
+      "from": "node_10",
+      "to": "node_12",
+      "distance": 0.11,
+      "duration": 1,
+      "elevation": -3,
+      "bidirectional": true,
+      "geometry": [
+        [
+          42.98815,
+          -6.416484
+        ],
+        [
+          42.987544,
+          -6.415489
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_10_node_24",
+      "name": "Walk: La Mora (Base) ↔ La Braña (Summit / Top)",
+      "type": "walk",
+      "from": "node_10",
+      "to": "node_24",
+      "distance": 0.11,
+      "duration": 1,
+      "elevation": 4,
+      "bidirectional": true,
+      "geometry": [
+        [
+          42.98815,
+          -6.416484
+        ],
+        [
+          42.988076,
+          -6.415083
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_10_node_17",
+      "name": "Walk: La Mora (Base) ↔ El Güechu (Base)",
+      "type": "walk",
+      "from": "node_10",
+      "to": "node_17",
       "distance": 0.05,
       "duration": 1,
       "elevation": 0,
       "bidirectional": true,
       "geometry": [
         [
-          42.985694,
-          -6.416913
+          42.98815,
+          -6.416484
+        ],
+        [
+          42.988602,
+          -6.416364
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_12_node_17",
+      "name": "Walk: Gobia (Base) ↔ El Güechu (Base)",
+      "type": "walk",
+      "from": "node_12",
+      "to": "node_17",
+      "distance": 0.14,
+      "duration": 2,
+      "elevation": 3,
+      "bidirectional": true,
+      "geometry": [
+        [
+          42.987544,
+          -6.415489
+        ],
+        [
+          42.988602,
+          -6.416364
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_15_node_22",
+      "name": "Walk: Junction: Changunachos ↔ Junction: La Pechxada",
+      "type": "walk",
+      "from": "node_15",
+      "to": "node_22",
+      "distance": 0.04,
+      "duration": 1,
+      "elevation": -4,
+      "bidirectional": true,
+      "geometry": [
+        [
+          42.986352,
+          -6.417005
         ],
         [
           42.986037,
@@ -1866,11 +1799,74 @@
       ]
     },
     {
-      "id": "walk_node_10_node_24",
+      "id": "walk_node_17_node_24",
+      "name": "Walk: El Güechu (Base) ↔ La Braña (Summit / Top)",
+      "type": "walk",
+      "from": "node_17",
+      "to": "node_24",
+      "distance": 0.12,
+      "duration": 1,
+      "elevation": 4,
+      "bidirectional": true,
+      "geometry": [
+        [
+          42.988602,
+          -6.416364
+        ],
+        [
+          42.988076,
+          -6.415083
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_19_node_22",
+      "name": "Walk: Junction: El Neveiru ↔ Junction: La Pechxada",
+      "type": "walk",
+      "from": "node_19",
+      "to": "node_22",
+      "distance": 0.06,
+      "duration": 1,
+      "elevation": 7,
+      "bidirectional": true,
+      "geometry": [
+        [
+          42.985558,
+          -6.416809
+        ],
+        [
+          42.986037,
+          -6.417257
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_19_node_21",
+      "name": "Walk: Junction: El Neveiru ↔ La Ferradura (Base)",
+      "type": "walk",
+      "from": "node_19",
+      "to": "node_21",
+      "distance": 0.03,
+      "duration": 1,
+      "elevation": 2,
+      "bidirectional": true,
+      "geometry": [
+        [
+          42.985558,
+          -6.416809
+        ],
+        [
+          42.985773,
+          -6.416973
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_23_node_25",
       "name": "Walk: La Braña (Base) ↔ Junction: Conexión",
       "type": "walk",
-      "from": "node_10",
-      "to": "node_24",
+      "from": "node_23",
+      "to": "node_25",
       "distance": 0.03,
       "duration": 1,
       "elevation": 0,
@@ -1883,90 +1879,6 @@
         [
           42.992632,
           -6.412004
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_11_node_17",
-      "name": "Walk: La Braña (Summit / Top) ↔ Junction: La Escuela",
-      "type": "walk",
-      "from": "node_11",
-      "to": "node_17",
-      "distance": 0.07,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.988076,
-          -6.415083
-        ],
-        [
-          42.988099,
-          -6.415893
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_12_node_22",
-      "name": "Walk: Junction: Autovía de Arbas ↔ Junction: Abedules",
-      "type": "walk",
-      "from": "node_12",
-      "to": "node_22",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.991438,
-          -6.418702
-        ],
-        [
-          42.991364,
-          -6.419125
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_16_node_25",
-      "name": "Walk: Junction: Autovía de Arbas ↔ Junction: Autovía de Arbas",
-      "type": "walk",
-      "from": "node_16",
-      "to": "node_25",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.993135,
-          -6.4129
-        ],
-        [
-          42.993551,
-          -6.41314
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_19_node_23",
-      "name": "Walk: Junction: Changunachos ↔ Junction: La Pechxada",
-      "type": "walk",
-      "from": "node_19",
-      "to": "node_23",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.986352,
-          -6.417005
-        ],
-        [
-          42.986037,
-          -6.417257
         ]
       ]
     }

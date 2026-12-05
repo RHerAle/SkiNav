@@ -20,13 +20,25 @@ data class ResortSummary(
     val bounds: List<List<Double>>? = null,
     val liftGroups: List<LiftGroup>? = null,
     /** Pistas distintas por nombre, contadas como la hoja de estado. */
-    val slopeCount: Int? = null
+    val slopeCount: Int? = null,
+    /** Código ISO 3166 del país: ES, IT, FR, CN. */
+    val countryCode: String? = null,
+    /** Zona horaria IANA de la estación: Europe/Madrid, Asia/Shanghai. Los horarios de los remontes son de esa hora. */
+    val timezone: String? = null,
+    val season: Season? = null
 )
+
+/**
+ * La temporada de una estación, en días del año (MM-DD), con su fuente. Dentro de ella, la falta de nieve natural no
+ * cierra la estación en la previsión, porque muchas abren con nieve producida.
+ */
+data class Season(val start: String? = null, val end: String? = null, val source: String? = null)
 
 /** Los remontes de una estación con el mismo horario, y cuántos de ellos para el viento. */
 data class LiftGroup(val hours: String? = null, val exposed: Int = 0, val total: Int = 0)
 data class ResortStats(val slopes: String = "", val lifts: Int = 0, val elevation: String = "", val drop: String = "")
-data class ResortNode(val id: String, val name: String, val lat: Double, val lng: Double, val type: String = "station")
+/** Un nodo del grafo; `ele` es su cota en metros, del modelo del terreno, si se conoce. */
+data class ResortNode(val id: String, val name: String, val lat: Double, val lng: Double, val type: String = "station", val ele: Int? = null)
 data class BusSchedule(val lineName: String? = null, val startTime: String = "08:30", val endTime: String = "17:30", val frequencyMinutes: Int = 15, val exactDepartures: List<String>? = null)
 enum class EdgeStatus { OPEN, CLOSED, ON_HOLD }
 
@@ -56,10 +68,14 @@ data class SkiResort(
     val center: List<Double>,
     val stats: ResortStats,
     val nodes: List<ResortNode>,
-    val edges: List<ResortEdge>
+    val edges: List<ResortEdge>,
+    val countryCode: String? = null,
+    val timezone: String? = null,
+    val season: Season? = null
 ) {
     @Transient private var nodeMapCache: Map<String, ResortNode>? = null
     @Transient private var outgoingCache: Map<String, List<RouteNeighbor>>? = null
+    @Transient private var selectableLocationsCache: List<ResortNode>? = null
 
     // ponytail: lazy cache map lookup
     fun getNode(nodeId: String): ResortNode? =
@@ -84,8 +100,10 @@ data class SkiResort(
     }
 
     fun getSelectableLocations(): List<ResortNode> =
-        nodes.filter { it.type == "station" }.sortedBy { it.name } +
-            nodes.filter { it.type == "intersection" && it.name.isNotBlank() && !it.name.startsWith("Junction #") }.sortedBy { it.name }
+        selectableLocationsCache ?: (
+            nodes.filter { it.type == "station" }.sortedBy { it.name } +
+                nodes.filter { it.type == "intersection" && it.name.isNotBlank() && !it.name.startsWith("Junction #") }.sortedBy { it.name }
+        ).also { selectableLocationsCache = it }
 }
 
 val BIDIRECTIONAL_LIFTS = setOf("gondola", "cable_car", "mixed_lift", "funicular")

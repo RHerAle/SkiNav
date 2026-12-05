@@ -2,7 +2,14 @@
   "id": "valdelinares",
   "name": "Aramón Valdelinares",
   "country": "Spain",
+  "countryCode": "ES",
   "flag": "🇪🇸",
+  "timezone": "Europe/Madrid",
+  "season": {
+    "start": "12-01",
+    "end": "04-15",
+    "source": "Ventana genérica del 1 de diciembre al 15 de abril, sin fechas propias de la estación"
+  },
   "bounds": [
     [
       40.3731,
@@ -14,272 +21,524 @@
     ]
   ],
   "center": [
-    40.3826,
-    -0.6318
+    40.3828,
+    -0.6312
   ],
   "stats": {
-    "slopes": "9.2 km",
-    "lifts": 12,
-    "elevation": "1700m - 2024m",
-    "drop": "324m"
+    "slopes": "8.1 km",
+    "lifts": 11,
+    "elevation": "1736m - 1980m",
+    "drop": "244m"
+  },
+  "sources": {
+    "osm": "2026-11-23T02:15:18Z",
+    "elevation": "Copernicus GLO-30",
+    "elevationNotice": "produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.",
+    "generated": "2026-12-03"
   },
   "nodes": [
     {
       "id": "node_0",
-      "name": "Sierra de Gúdar (Base)",
-      "lat": 40.384702,
-      "lng": -0.632876,
-      "type": "station"
-    },
-    {
-      "id": "node_1",
-      "name": "Sierra de Gúdar (Summit / Top)",
-      "lat": 40.380551,
-      "lng": -0.634416,
-      "type": "station"
-    },
-    {
-      "id": "node_2",
-      "name": "Colmenilla (Base)",
-      "lat": 40.379079,
-      "lng": -0.632261,
-      "type": "station"
-    },
-    {
-      "id": "node_3",
       "name": "Colmenilla (Summit / Top)",
       "lat": 40.379648,
       "lng": -0.631121,
-      "type": "station"
+      "type": "station",
+      "ele": 1978
+    },
+    {
+      "id": "node_1",
+      "name": "Junction: Hornillo",
+      "lat": 40.380135,
+      "lng": -0.632165,
+      "type": "intersection",
+      "ele": 1974
+    },
+    {
+      "id": "node_2",
+      "name": "Hornillo (Mid-Station / Hub)",
+      "lat": 40.380365,
+      "lng": -0.632923,
+      "type": "station",
+      "ele": 1972
+    },
+    {
+      "id": "node_3",
+      "name": "Sierra de Gúdar (Summit / Top)",
+      "lat": 40.380551,
+      "lng": -0.634416,
+      "type": "station",
+      "ele": 1970
     },
     {
       "id": "node_4",
-      "name": "Hornillo (Mid-Station / Hub)",
-      "lat": 40.38043,
-      "lng": -0.633084,
-      "type": "station"
-    },
-    {
-      "id": "node_5",
-      "name": "Hornillo (Summit / Top)",
-      "lat": 40.38022,
-      "lng": -0.632483,
-      "type": "station"
-    },
-    {
-      "id": "node_6",
-      "name": "El Bolage (Base)",
-      "lat": 40.387582,
-      "lng": -0.62716,
-      "type": "station"
-    },
-    {
-      "id": "node_7",
-      "name": "El Bolage (Summit / Top)",
-      "lat": 40.380213,
-      "lng": -0.629508,
-      "type": "station"
-    },
-    {
-      "id": "node_8",
-      "name": "El Bosque (Base)",
-      "lat": 40.384037,
-      "lng": -0.632294,
-      "type": "station"
-    },
-    {
-      "id": "node_9",
-      "name": "El Bosque (Summit / Top)",
-      "lat": 40.379981,
-      "lng": -0.629988,
-      "type": "station"
-    },
-    {
-      "id": "node_10",
-      "name": "Bujarones (Base)",
-      "lat": 40.384906,
-      "lng": -0.633183,
-      "type": "station"
-    },
-    {
-      "id": "node_11",
-      "name": "Bujarones (Summit / Top)",
-      "lat": 40.384027,
-      "lng": -0.635113,
-      "type": "station"
-    },
-    {
-      "id": "node_12",
-      "name": "Debutantes I (Base)",
-      "lat": 40.378159,
-      "lng": -0.631524,
-      "type": "station"
-    },
-    {
-      "id": "node_13",
-      "name": "Villarejo (Summit / Top)",
-      "lat": 40.381936,
-      "lng": -0.634801,
-      "type": "station"
-    },
-    {
-      "id": "node_14",
-      "name": "Valdelinares (Base)",
-      "lat": 40.387713,
-      "lng": -0.626481,
-      "type": "station"
-    },
-    {
-      "id": "node_15",
-      "name": "Valdelinares (Summit / Top)",
-      "lat": 40.384218,
-      "lng": -0.636252,
-      "type": "station"
-    },
-    {
-      "id": "node_16",
-      "name": "Debutantes (Base)",
-      "lat": 40.378139,
-      "lng": -0.631108,
-      "type": "station"
-    },
-    {
-      "id": "node_17",
-      "name": "Debutantes (Summit / Top)",
-      "lat": 40.378902,
-      "lng": -0.630005,
-      "type": "station"
-    },
-    {
-      "id": "node_18",
-      "name": "Junction: Hornillo",
-      "lat": 40.38009,
-      "lng": -0.632062,
-      "type": "intersection"
-    },
-    {
-      "id": "node_19",
       "name": "Junction: Central",
       "lat": 40.380622,
       "lng": -0.633877,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1967
     },
     {
-      "id": "node_20",
+      "id": "node_5",
       "name": "Junction: Central",
       "lat": 40.38116,
       "lng": -0.633277,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1958
     },
     {
-      "id": "node_21",
-      "name": "Junction: Central",
-      "lat": 40.383711,
-      "lng": -0.632751,
-      "type": "intersection"
+      "id": "node_6",
+      "name": "Central (Base)",
+      "lat": 40.383722,
+      "lng": -0.632705,
+      "type": "station",
+      "ele": 1906
     },
     {
-      "id": "node_22",
+      "id": "node_7",
+      "name": "Sierra de Gúdar (Base)",
+      "lat": 40.38471,
+      "lng": -0.632886,
+      "type": "station",
+      "ele": 1900
+    },
+    {
+      "id": "node_8",
+      "name": "Colmenilla (Base)",
+      "lat": 40.379079,
+      "lng": -0.632261,
+      "type": "station",
+      "ele": 1967
+    },
+    {
+      "id": "node_9",
+      "name": "Villarejo (Summit / Top)",
+      "lat": 40.381936,
+      "lng": -0.634801,
+      "type": "station",
+      "ele": 1960
+    },
+    {
+      "id": "node_10",
       "name": "Junction: El Bolage",
       "lat": 40.386214,
       "lng": -0.627172,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1783
     },
     {
-      "id": "node_23",
+      "id": "node_11",
       "name": "Junction: El Bolage",
-      "lat": 40.381621,
-      "lng": -0.628855,
-      "type": "intersection"
+      "lat": 40.381642,
+      "lng": -0.628725,
+      "type": "intersection",
+      "ele": 1943
     },
     {
-      "id": "node_24",
+      "id": "node_12",
+      "name": "Junction: El Bolage",
+      "lat": 40.383843,
+      "lng": -0.627811,
+      "type": "intersection",
+      "ele": 1876
+    },
+    {
+      "id": "node_13",
       "name": "Junction: El Bolage",
       "lat": 40.386316,
       "lng": -0.627513,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1780
     },
     {
-      "id": "node_25",
+      "id": "node_14",
+      "name": "El Bolage (Base)",
+      "lat": 40.387582,
+      "lng": -0.62716,
+      "type": "station",
+      "ele": 1736
+    },
+    {
+      "id": "node_15",
+      "name": "El Bolage (Summit / Top)",
+      "lat": 40.380272,
+      "lng": -0.629472,
+      "type": "station",
+      "ele": 1977
+    },
+    {
+      "id": "node_16",
+      "name": "El Bosque (Summit / Top)",
+      "lat": 40.380004,
+      "lng": -0.629944,
+      "type": "station",
+      "ele": 1978
+    },
+    {
+      "id": "node_17",
+      "name": "El Bosque (Base)",
+      "lat": 40.384083,
+      "lng": -0.632256,
+      "type": "station",
+      "ele": 1898
+    },
+    {
+      "id": "node_18",
+      "name": "Bujarones (Summit / Top)",
+      "lat": 40.384027,
+      "lng": -0.635113,
+      "type": "station",
+      "ele": 1932
+    },
+    {
+      "id": "node_19",
+      "name": "Junction: Tajera",
+      "lat": 40.380858,
+      "lng": -0.629186,
+      "type": "intersection",
+      "ele": 1967
+    },
+    {
+      "id": "node_20",
+      "name": "Junction: Tajera",
+      "lat": 40.381823,
+      "lng": -0.62809,
+      "type": "intersection",
+      "ele": 1937
+    },
+    {
+      "id": "node_21",
+      "name": "Junction: Tajera",
+      "lat": 40.382142,
+      "lng": -0.627608,
+      "type": "intersection",
+      "ele": 1927
+    },
+    {
+      "id": "node_22",
+      "name": "Junction: Tajera",
+      "lat": 40.382569,
+      "lng": -0.627173,
+      "type": "intersection",
+      "ele": 1917
+    },
+    {
+      "id": "node_23",
+      "name": "Junction: Tajera",
+      "lat": 40.383046,
+      "lng": -0.626918,
+      "type": "intersection",
+      "ele": 1902
+    },
+    {
+      "id": "node_24",
       "name": "Junction: Tajera",
       "lat": 40.386017,
       "lng": -0.62682,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1794
+    },
+    {
+      "id": "node_25",
+      "name": "Debutantes I (Summit / Top)",
+      "lat": 40.379678,
+      "lng": -0.630325,
+      "type": "station",
+      "ele": 1980
     },
     {
       "id": "node_26",
-      "name": "Junction: Debutantes II",
-      "lat": 40.37967,
-      "lng": -0.630367,
-      "type": "intersection"
+      "name": "Debutantes I (Base)",
+      "lat": 40.378134,
+      "lng": -0.631246,
+      "type": "station",
+      "ele": 1964
     },
     {
       "id": "node_27",
       "name": "Junction #28",
       "lat": 40.379191,
       "lng": -0.631295,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1973
     },
     {
       "id": "node_28",
       "name": "Junction #29",
       "lat": 40.378995,
       "lng": -0.631556,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1970
     },
     {
       "id": "node_29",
-      "name": "Junction #30",
-      "lat": 40.378444,
-      "lng": -0.631847,
-      "type": "intersection"
+      "name": "Debutantes II (Base)",
+      "lat": 40.378376,
+      "lng": -0.631809,
+      "type": "station",
+      "ele": 1963
     },
     {
       "id": "node_30",
       "name": "Junction: Bambolia",
       "lat": 40.384469,
       "lng": -0.636541,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1940
     },
     {
       "id": "node_31",
       "name": "Junction: Bambolia",
       "lat": 40.3848,
       "lng": -0.636975,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1939
     },
     {
       "id": "node_32",
       "name": "Junction: Bambolia",
       "lat": 40.389198,
       "lng": -0.636479,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1829
     },
     {
       "id": "node_33",
       "name": "Junction: Bambolia",
       "lat": 40.388938,
       "lng": -0.633283,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1800
     },
     {
       "id": "node_34",
       "name": "Junction: Bambolia",
-      "lat": 40.387529,
-      "lng": -0.627942,
-      "type": "intersection"
+      "lat": 40.387549,
+      "lng": -0.628014,
+      "type": "intersection",
+      "ele": 1739
+    },
+    {
+      "id": "node_35",
+      "name": "Valdelinares (Base)",
+      "lat": 40.387713,
+      "lng": -0.626481,
+      "type": "station",
+      "ele": 1737
+    },
+    {
+      "id": "node_36",
+      "name": "Valdelinares (Summit / Top)",
+      "lat": 40.384218,
+      "lng": -0.636252,
+      "type": "station",
+      "ele": 1945
+    },
+    {
+      "id": "node_37",
+      "name": "Junction: Bujarones",
+      "lat": 40.384916,
+      "lng": -0.633204,
+      "type": "intersection",
+      "ele": 1903
+    },
+    {
+      "id": "node_38",
+      "name": "Debutantes (Summit / Top)",
+      "lat": 40.378902,
+      "lng": -0.630005,
+      "type": "station",
+      "ele": 1977
     }
   ],
   "edges": [
     {
+      "id": "piste_93756739_5",
+      "name": "Hornillo",
+      "type": "slope",
+      "from": "node_0",
+      "to": "node_1",
+      "distance": 0.06,
+      "duration": 1,
+      "elevation": -4,
+      "geometry": [
+        [
+          40.379835,
+          -0.63138
+        ],
+        [
+          40.379892,
+          -0.631493
+        ],
+        [
+          40.379968,
+          -0.63163
+        ],
+        [
+          40.380017,
+          -0.631745
+        ],
+        [
+          40.380095,
+          -0.631969
+        ]
+      ],
+      "difficulty": "green"
+    },
+    {
+      "id": "piste_93756739_9",
+      "name": "Hornillo",
+      "type": "slope",
+      "from": "node_1",
+      "to": "node_2",
+      "distance": 0.01,
+      "duration": 1,
+      "elevation": -2,
+      "geometry": [
+        [
+          40.380216,
+          -0.632415
+        ],
+        [
+          40.380221,
+          -0.632536
+        ]
+      ],
+      "difficulty": "green"
+    },
+    {
+      "id": "piste_93756740_5",
+      "name": "Central",
+      "type": "slope",
+      "from": "node_3",
+      "to": "node_4",
+      "distance": 0.02,
+      "duration": 1,
+      "elevation": -3,
+      "geometry": [
+        [
+          40.380607,
+          -0.634104
+        ],
+        [
+          40.380704,
+          -0.633978
+        ]
+      ],
+      "difficulty": "green"
+    },
+    {
+      "id": "piste_93756744_0",
+      "name": "Central",
+      "type": "slope",
+      "from": "node_2",
+      "to": "node_5",
+      "distance": 0.07,
+      "duration": 1,
+      "elevation": -14,
+      "geometry": [
+        [
+          40.380461,
+          -0.633239
+        ],
+        [
+          40.381087,
+          -0.633225
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_93756744_2",
+      "name": "Central",
+      "type": "slope",
+      "from": "node_5",
+      "to": "node_6",
+      "distance": 0.26,
+      "duration": 1,
+      "elevation": -52,
+      "geometry": [
+        [
+          40.381267,
+          -0.63319
+        ],
+        [
+          40.38212,
+          -0.633021
+        ],
+        [
+          40.383042,
+          -0.632857
+        ],
+        [
+          40.383571,
+          -0.632793
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_93756744_4",
+      "name": "Central",
+      "type": "slope",
+      "from": "node_6",
+      "to": "node_7",
+      "distance": 0.06,
+      "duration": 1,
+      "elevation": -6,
+      "geometry": [
+        [
+          40.383851,
+          -0.632708
+        ],
+        [
+          40.384415,
+          -0.632542
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_93756751_1",
+      "name": "Colmenilla",
+      "type": "slope",
+      "from": "node_1",
+      "to": "node_8",
+      "distance": 0.08,
+      "duration": 1,
+      "elevation": -7,
+      "geometry": [
+        [
+          40.380035,
+          -0.632105
+        ],
+        [
+          40.379715,
+          -0.632125
+        ],
+        [
+          40.379512,
+          -0.632172
+        ],
+        [
+          40.379427,
+          -0.632206
+        ],
+        [
+          40.379296,
+          -0.6323
+        ]
+      ],
+      "difficulty": "green"
+    },
+    {
       "id": "lift_93756753",
       "name": "Sierra de Gúdar",
       "type": "lift",
-      "from": "node_0",
-      "to": "node_1",
+      "from": "node_7",
+      "to": "node_3",
       "distance": 0.45,
-      "duration": 2,
-      "elevation": 99,
+      "duration": 3,
+      "elevation": 70,
       "geometry": [
         [
           40.384425,
@@ -330,14 +589,55 @@
       "operatingHours": "08:45-16:45"
     },
     {
+      "id": "piste_93756768_1",
+      "name": "Villarejo",
+      "type": "slope",
+      "from": "node_9",
+      "to": "node_7",
+      "distance": 0.31,
+      "duration": 1,
+      "elevation": -60,
+      "geometry": [
+        [
+          40.382111,
+          -0.634639
+        ],
+        [
+          40.382356,
+          -0.634444
+        ],
+        [
+          40.382565,
+          -0.634252
+        ],
+        [
+          40.382897,
+          -0.633978
+        ],
+        [
+          40.383664,
+          -0.633376
+        ],
+        [
+          40.384096,
+          -0.633118
+        ],
+        [
+          40.384563,
+          -0.632869
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
       "id": "lift_93756773",
       "name": "Colmenilla",
       "type": "lift",
-      "from": "node_2",
-      "to": "node_3",
+      "from": "node_8",
+      "to": "node_0",
       "distance": 0.1,
-      "duration": 2,
-      "elevation": 22,
+      "duration": 3,
+      "elevation": 11,
       "geometry": [
         [
           40.379131,
@@ -352,36 +652,178 @@
       "operatingHours": "08:45-16:45"
     },
     {
-      "id": "lift_94998733",
-      "name": "Hornillo",
-      "type": "lift",
-      "from": "node_4",
-      "to": "node_5",
-      "distance": 0.05,
-      "duration": 2,
-      "elevation": 11,
+      "id": "piste_94998735_0",
+      "name": "El Bolage",
+      "type": "slope",
+      "from": "node_11",
+      "to": "node_12",
+      "distance": 0.27,
+      "duration": 1,
+      "elevation": -67,
       "geometry": [
         [
-          40.380487,
-          -0.633029
+          40.381605,
+          -0.628978
         ],
         [
-          40.380304,
-          -0.632564
+          40.381909,
+          -0.628884
+        ],
+        [
+          40.382507,
+          -0.628654
+        ],
+        [
+          40.38323,
+          -0.628086
+        ],
+        [
+          40.383639,
+          -0.627861
+        ],
+        [
+          40.383843,
+          -0.627811
         ]
       ],
-      "subtype": "magic_carpet",
-      "operatingHours": "08:45-16:45"
+      "difficulty": "red"
+    },
+    {
+      "id": "piste_94998735_1",
+      "name": "El Bolage",
+      "type": "slope",
+      "from": "node_12",
+      "to": "node_10",
+      "distance": 0.25,
+      "duration": 1,
+      "elevation": -93,
+      "geometry": [
+        [
+          40.383843,
+          -0.627811
+        ],
+        [
+          40.384016,
+          -0.627769
+        ],
+        [
+          40.384594,
+          -0.627691
+        ],
+        [
+          40.385367,
+          -0.627457
+        ],
+        [
+          40.385704,
+          -0.627339
+        ],
+        [
+          40.385932,
+          -0.6273
+        ],
+        [
+          40.386048,
+          -0.627293
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
+      "id": "piste_94998735_4",
+      "name": "El Bolage",
+      "type": "slope",
+      "from": "node_10",
+      "to": "node_13",
+      "distance": 0.01,
+      "duration": 1,
+      "elevation": -3,
+      "geometry": [
+        [
+          40.386264,
+          -0.627393
+        ],
+        [
+          40.386316,
+          -0.627513
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
+      "id": "piste_94998735_5",
+      "name": "El Bolage",
+      "type": "slope",
+      "from": "node_13",
+      "to": "node_14",
+      "distance": 0.17,
+      "duration": 1,
+      "elevation": -44,
+      "geometry": [
+        [
+          40.386316,
+          -0.627513
+        ],
+        [
+          40.386429,
+          -0.627729
+        ],
+        [
+          40.3865,
+          -0.627829
+        ],
+        [
+          40.386547,
+          -0.627873
+        ],
+        [
+          40.386604,
+          -0.6279
+        ],
+        [
+          40.386651,
+          -0.627906
+        ],
+        [
+          40.386705,
+          -0.627906
+        ],
+        [
+          40.386823,
+          -0.627878
+        ],
+        [
+          40.386921,
+          -0.627841
+        ],
+        [
+          40.38702,
+          -0.627786
+        ],
+        [
+          40.387169,
+          -0.62765
+        ],
+        [
+          40.387305,
+          -0.627518
+        ],
+        [
+          40.387578,
+          -0.627215
+        ]
+      ],
+      "difficulty": "red"
     },
     {
       "id": "lift_94998737",
       "name": "El Bolage",
       "type": "lift",
-      "from": "node_6",
-      "to": "node_7",
+      "from": "node_14",
+      "to": "node_15",
       "distance": 0.84,
-      "duration": 3,
-      "elevation": 184,
+      "duration": 6,
+      "elevation": 241,
       "geometry": [
         [
           40.387499,
@@ -440,679 +882,14 @@
       "operatingHours": "08:45-16:45"
     },
     {
-      "id": "lift_94998744",
-      "name": "El Bosque",
-      "type": "lift",
-      "from": "node_8",
-      "to": "node_9",
-      "distance": 0.49,
-      "duration": 2,
-      "elevation": 107,
-      "geometry": [
-        [
-          40.384078,
-          -0.632415
-        ],
-        [
-          40.383673,
-          -0.632207
-        ],
-        [
-          40.383154,
-          -0.631939
-        ],
-        [
-          40.382483,
-          -0.631593
-        ],
-        [
-          40.381644,
-          -0.63116
-        ],
-        [
-          40.381185,
-          -0.630924
-        ],
-        [
-          40.380608,
-          -0.630626
-        ],
-        [
-          40.380125,
-          -0.630377
-        ],
-        [
-          40.379939,
-          -0.630281
-        ]
-      ],
-      "subtype": "chair_lift",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_94998745",
-      "name": "Bujarones",
-      "type": "lift",
-      "from": "node_10",
-      "to": "node_11",
-      "distance": 0.2,
-      "duration": 2,
-      "elevation": 44,
-      "geometry": [
-        [
-          40.384865,
-          -0.633098
-        ],
-        [
-          40.383846,
-          -0.635082
-        ]
-      ],
-      "subtype": "platter",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_94998750",
-      "name": "Central",
-      "type": "lift",
-      "from": "node_8",
-      "to": "node_4",
-      "distance": 0.36,
-      "duration": 2,
-      "elevation": 79,
-      "geometry": [
-        [
-          40.383765,
-          -0.632522
-        ],
-        [
-          40.380556,
-          -0.633078
-        ]
-      ],
-      "subtype": "drag_lift",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_94998751",
-      "name": "Debutantes I",
-      "type": "lift",
-      "from": "node_12",
-      "to": "node_9",
-      "distance": 0.2,
-      "duration": 2,
-      "elevation": 44,
-      "geometry": [
-        [
-          40.378263,
-          -0.631723
-        ],
-        [
-          40.379723,
-          -0.630266
-        ]
-      ],
-      "subtype": "platter",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_94998752",
-      "name": "Villarejo",
-      "type": "lift",
-      "from": "node_0",
-      "to": "node_13",
-      "distance": 0.32,
-      "duration": 2,
-      "elevation": 70,
-      "geometry": [
-        [
-          40.384593,
-          -0.63299
-        ],
-        [
-          40.382069,
-          -0.634876
-        ]
-      ],
-      "subtype": "platter",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_388041085",
-      "name": "Debutantes II",
-      "type": "lift",
-      "from": "node_12",
-      "to": "node_9",
-      "distance": 0.2,
-      "duration": 2,
-      "elevation": 44,
-      "geometry": [
-        [
-          40.378197,
-          -0.631656
-        ],
-        [
-          40.379663,
-          -0.630217
-        ]
-      ],
-      "subtype": "platter",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_566742974",
-      "name": "Valdelinares",
-      "type": "lift",
-      "from": "node_14",
-      "to": "node_15",
-      "distance": 0.92,
-      "duration": 3,
-      "elevation": 202,
-      "geometry": [
-        [
-          40.387679,
-          -0.626378
-        ],
-        [
-          40.387578,
-          -0.626653
-        ],
-        [
-          40.387415,
-          -0.627099
-        ],
-        [
-          40.387161,
-          -0.627857
-        ],
-        [
-          40.387139,
-          -0.627922
-        ],
-        [
-          40.386884,
-          -0.628661
-        ],
-        [
-          40.386514,
-          -0.629736
-        ],
-        [
-          40.386384,
-          -0.630114
-        ],
-        [
-          40.386141,
-          -0.630847
-        ],
-        [
-          40.385808,
-          -0.631703
-        ],
-        [
-          40.385504,
-          -0.63252
-        ],
-        [
-          40.385327,
-          -0.633112
-        ],
-        [
-          40.384767,
-          -0.634708
-        ],
-        [
-          40.384341,
-          -0.635904
-        ],
-        [
-          40.384218,
-          -0.636252
-        ]
-      ],
-      "subtype": "chair_lift",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_817485381",
-      "name": "Debutantes",
-      "type": "lift",
-      "from": "node_16",
-      "to": "node_17",
-      "distance": 0.15,
-      "duration": 2,
-      "elevation": 33,
-      "geometry": [
-        [
-          40.37806,
-          -0.631277
-        ],
-        [
-          40.379023,
-          -0.630014
-        ]
-      ],
-      "subtype": "magic_carpet",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "piste_93756739_5",
-      "name": "Hornillo",
-      "type": "slope",
-      "from": "node_3",
-      "to": "node_18",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": -9,
-      "geometry": [
-        [
-          40.379835,
-          -0.63138
-        ],
-        [
-          40.379892,
-          -0.631493
-        ],
-        [
-          40.379968,
-          -0.63163
-        ],
-        [
-          40.380017,
-          -0.631745
-        ],
-        [
-          40.380095,
-          -0.631969
-        ]
-      ],
-      "difficulty": "green"
-    },
-    {
-      "id": "piste_93756739_7",
-      "name": "Hornillo",
-      "type": "slope",
-      "from": "node_18",
-      "to": "node_5",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": -8,
-      "geometry": [
-        [
-          40.38014,
-          -0.632112
-        ],
-        [
-          40.380187,
-          -0.632249
-        ]
-      ],
-      "difficulty": "green"
-    },
-    {
-      "id": "piste_93756739_12",
-      "name": "Hornillo",
-      "type": "slope",
-      "from": "node_5",
-      "to": "node_4",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": -8,
-      "geometry": [
-        [
-          40.380254,
-          -0.632725
-        ],
-        [
-          40.380313,
-          -0.632843
-        ]
-      ],
-      "difficulty": "green"
-    },
-    {
-      "id": "piste_93756740_5",
-      "name": "Central",
-      "type": "slope",
-      "from": "node_1",
-      "to": "node_19",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": -8,
-      "geometry": [
-        [
-          40.380607,
-          -0.634104
-        ],
-        [
-          40.380704,
-          -0.633978
-        ]
-      ],
-      "difficulty": "green"
-    },
-    {
-      "id": "piste_93756744_0",
-      "name": "Central",
-      "type": "slope",
-      "from": "node_4",
-      "to": "node_20",
-      "distance": 0.07,
-      "duration": 1,
-      "elevation": -11,
-      "geometry": [
-        [
-          40.380461,
-          -0.633239
-        ],
-        [
-          40.381087,
-          -0.633225
-        ]
-      ],
-      "difficulty": "blue"
-    },
-    {
-      "id": "piste_93756744_2",
-      "name": "Central",
-      "type": "slope",
-      "from": "node_20",
-      "to": "node_21",
-      "distance": 0.26,
-      "duration": 1,
-      "elevation": -41,
-      "geometry": [
-        [
-          40.381267,
-          -0.63319
-        ],
-        [
-          40.38212,
-          -0.633021
-        ],
-        [
-          40.383042,
-          -0.632857
-        ],
-        [
-          40.383571,
-          -0.632793
-        ]
-      ],
-      "difficulty": "blue"
-    },
-    {
-      "id": "piste_93756744_4",
-      "name": "Central",
-      "type": "slope",
-      "from": "node_21",
-      "to": "node_0",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": -9,
-      "geometry": [
-        [
-          40.383851,
-          -0.632708
-        ],
-        [
-          40.384415,
-          -0.632542
-        ]
-      ],
-      "difficulty": "blue"
-    },
-    {
-      "id": "piste_93756751_0",
-      "name": "Colmenilla",
-      "type": "slope",
-      "from": "node_5",
-      "to": "node_18",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": -8,
-      "geometry": [
-        [
-          40.38014,
-          -0.632112
-        ],
-        [
-          40.380035,
-          -0.632105
-        ]
-      ],
-      "difficulty": "green"
-    },
-    {
-      "id": "piste_93756751_1",
-      "name": "Colmenilla",
-      "type": "slope",
-      "from": "node_18",
-      "to": "node_2",
-      "distance": 0.08,
-      "duration": 1,
-      "elevation": -12,
-      "geometry": [
-        [
-          40.380035,
-          -0.632105
-        ],
-        [
-          40.379715,
-          -0.632125
-        ],
-        [
-          40.379512,
-          -0.632172
-        ],
-        [
-          40.379427,
-          -0.632206
-        ],
-        [
-          40.379296,
-          -0.6323
-        ]
-      ],
-      "difficulty": "green"
-    },
-    {
-      "id": "piste_93756768_1",
-      "name": "Villarejo",
-      "type": "slope",
-      "from": "node_13",
-      "to": "node_0",
-      "distance": 0.31,
-      "duration": 1,
-      "elevation": -49,
-      "geometry": [
-        [
-          40.382111,
-          -0.634639
-        ],
-        [
-          40.382356,
-          -0.634444
-        ],
-        [
-          40.382565,
-          -0.634252
-        ],
-        [
-          40.382897,
-          -0.633978
-        ],
-        [
-          40.383664,
-          -0.633376
-        ],
-        [
-          40.384096,
-          -0.633118
-        ],
-        [
-          40.384563,
-          -0.632869
-        ]
-      ],
-      "difficulty": "blue"
-    },
-    {
-      "id": "piste_94998735_0",
-      "name": "El Bolage",
-      "type": "slope",
-      "from": "node_23",
-      "to": "node_22",
-      "distance": 0.52,
-      "duration": 1,
-      "elevation": -83,
-      "geometry": [
-        [
-          40.381605,
-          -0.628978
-        ],
-        [
-          40.381909,
-          -0.628884
-        ],
-        [
-          40.382507,
-          -0.628654
-        ],
-        [
-          40.38323,
-          -0.628086
-        ],
-        [
-          40.383639,
-          -0.627861
-        ],
-        [
-          40.383843,
-          -0.627811
-        ],
-        [
-          40.384016,
-          -0.627769
-        ],
-        [
-          40.384594,
-          -0.627691
-        ],
-        [
-          40.385367,
-          -0.627457
-        ],
-        [
-          40.385704,
-          -0.627339
-        ],
-        [
-          40.385932,
-          -0.6273
-        ],
-        [
-          40.386048,
-          -0.627293
-        ]
-      ],
-      "difficulty": "red"
-    },
-    {
-      "id": "piste_94998735_3",
-      "name": "El Bolage",
-      "type": "slope",
-      "from": "node_22",
-      "to": "node_24",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": -8,
-      "geometry": [
-        [
-          40.386264,
-          -0.627393
-        ],
-        [
-          40.386316,
-          -0.627513
-        ]
-      ],
-      "difficulty": "red"
-    },
-    {
-      "id": "piste_94998735_4",
-      "name": "El Bolage",
-      "type": "slope",
-      "from": "node_24",
-      "to": "node_6",
-      "distance": 0.17,
-      "duration": 1,
-      "elevation": -27,
-      "geometry": [
-        [
-          40.386316,
-          -0.627513
-        ],
-        [
-          40.386429,
-          -0.627729
-        ],
-        [
-          40.3865,
-          -0.627829
-        ],
-        [
-          40.386547,
-          -0.627873
-        ],
-        [
-          40.386604,
-          -0.6279
-        ],
-        [
-          40.386651,
-          -0.627906
-        ],
-        [
-          40.386705,
-          -0.627906
-        ],
-        [
-          40.386823,
-          -0.627878
-        ],
-        [
-          40.386921,
-          -0.627841
-        ],
-        [
-          40.38702,
-          -0.627786
-        ],
-        [
-          40.387169,
-          -0.62765
-        ],
-        [
-          40.387305,
-          -0.627518
-        ],
-        [
-          40.387578,
-          -0.627215
-        ]
-      ],
-      "difficulty": "red"
-    },
-    {
       "id": "piste_94998738_6",
       "name": "El Bosque",
       "type": "slope",
-      "from": "node_9",
-      "to": "node_8",
+      "from": "node_16",
+      "to": "node_17",
       "distance": 0.48,
       "duration": 1,
-      "elevation": -76,
+      "elevation": -80,
       "geometry": [
         [
           40.380239,
@@ -1234,40 +1011,108 @@
       "difficulty": "red"
     },
     {
-      "id": "piste_94998747_6",
-      "name": "Tajera",
-      "type": "slope",
-      "from": "node_9",
-      "to": "node_7",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": -8,
+      "id": "lift_94998744",
+      "name": "El Bosque",
+      "type": "lift",
+      "from": "node_17",
+      "to": "node_16",
+      "distance": 0.49,
+      "duration": 4,
+      "elevation": 80,
       "geometry": [
         [
-          40.380095,
-          -0.629601
+          40.384078,
+          -0.632415
         ],
+        [
+          40.383673,
+          -0.632207
+        ],
+        [
+          40.383154,
+          -0.631939
+        ],
+        [
+          40.382483,
+          -0.631593
+        ],
+        [
+          40.381644,
+          -0.63116
+        ],
+        [
+          40.381185,
+          -0.630924
+        ],
+        [
+          40.380608,
+          -0.630626
+        ],
+        [
+          40.380125,
+          -0.630377
+        ],
+        [
+          40.379939,
+          -0.630281
+        ]
+      ],
+      "subtype": "chair_lift",
+      "operatingHours": "08:45-16:45"
+    },
+    {
+      "id": "lift_94998745",
+      "name": "Bujarones",
+      "type": "lift",
+      "from": "node_7",
+      "to": "node_18",
+      "distance": 0.2,
+      "duration": 2,
+      "elevation": 32,
+      "geometry": [
+        [
+          40.384865,
+          -0.633098
+        ],
+        [
+          40.383846,
+          -0.635082
+        ]
+      ],
+      "subtype": "platter",
+      "operatingHours": "08:45-16:45"
+    },
+    {
+      "id": "piste_94998747_7",
+      "name": "Tajera",
+      "type": "slope",
+      "from": "node_16",
+      "to": "node_15",
+      "distance": 0.01,
+      "duration": 1,
+      "elevation": -1,
+      "geometry": [
         [
           40.380135,
           -0.629559
+        ],
+        [
+          40.380184,
+          -0.62951
         ]
       ],
       "difficulty": "red"
     },
     {
-      "id": "piste_94998747_10",
+      "id": "piste_94998747_11",
       "name": "Tajera",
       "type": "slope",
-      "from": "node_7",
-      "to": "node_23",
-      "distance": 0.15,
+      "from": "node_15",
+      "to": "node_19",
+      "distance": 0.04,
       "duration": 1,
-      "elevation": -24,
+      "elevation": -10,
       "geometry": [
-        [
-          40.380309,
-          -0.629449
-        ],
         [
           40.380387,
           -0.629405
@@ -1275,11 +1120,20 @@
         [
           40.380705,
           -0.629229
-        ],
-        [
-          40.38083,
-          -0.629194
-        ],
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
+      "id": "piste_94998747_14",
+      "name": "Tajera",
+      "type": "slope",
+      "from": "node_19",
+      "to": "node_11",
+      "distance": 0.06,
+      "duration": 1,
+      "elevation": -24,
+      "geometry": [
         [
           40.381039,
           -0.629135
@@ -1292,19 +1146,15 @@
       "difficulty": "red"
     },
     {
-      "id": "piste_94998747_12",
+      "id": "piste_94998747_17",
       "name": "Tajera",
       "type": "slope",
-      "from": "node_23",
-      "to": "node_25",
-      "distance": 0.59,
+      "from": "node_11",
+      "to": "node_20",
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -94,
+      "elevation": -6,
       "geometry": [
-        [
-          40.38164,
-          -0.6287
-        ],
         [
           40.381692,
           -0.628434
@@ -1312,11 +1162,20 @@
         [
           40.381734,
           -0.628251
-        ],
-        [
-          40.381806,
-          -0.62809
-        ],
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
+      "id": "piste_94998747_20",
+      "name": "Tajera",
+      "type": "slope",
+      "from": "node_20",
+      "to": "node_21",
+      "distance": 0.02,
+      "duration": 1,
+      "elevation": -10,
+      "geometry": [
         [
           40.38193,
           -0.627928
@@ -1324,7 +1183,20 @@
         [
           40.382038,
           -0.627735
-        ],
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
+      "id": "piste_94998747_22",
+      "name": "Tajera",
+      "type": "slope",
+      "from": "node_21",
+      "to": "node_22",
+      "distance": 0.02,
+      "duration": 1,
+      "elevation": -10,
+      "geometry": [
         [
           40.382247,
           -0.62748
@@ -1332,11 +1204,20 @@
         [
           40.38239,
           -0.627292
-        ],
-        [
-          40.38256,
-          -0.627179
-        ],
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
+      "id": "piste_94998747_25",
+      "name": "Tajera",
+      "type": "slope",
+      "from": "node_22",
+      "to": "node_23",
+      "distance": 0.02,
+      "duration": 1,
+      "elevation": -15,
+      "geometry": [
         [
           40.382757,
           -0.627048
@@ -1344,7 +1225,20 @@
         [
           40.382944,
           -0.626951
-        ],
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
+      "id": "piste_94998747_27",
+      "name": "Tajera",
+      "type": "slope",
+      "from": "node_23",
+      "to": "node_24",
+      "distance": 0.35,
+      "duration": 1,
+      "elevation": -108,
+      "geometry": [
         [
           40.383148,
           -0.626884
@@ -1421,14 +1315,14 @@
       "difficulty": "red"
     },
     {
-      "id": "piste_94998747_13",
+      "id": "piste_94998747_28",
       "name": "Tajera",
       "type": "slope",
-      "from": "node_25",
-      "to": "node_22",
-      "distance": 0.05,
+      "from": "node_24",
+      "to": "node_10",
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -11,
       "geometry": [
         [
           40.386017,
@@ -1442,14 +1336,14 @@
       "difficulty": "red"
     },
     {
-      "id": "piste_94998747_16",
+      "id": "piste_94998747_31",
       "name": "Tajera",
       "type": "slope",
-      "from": "node_22",
-      "to": "node_6",
+      "from": "node_10",
+      "to": "node_14",
       "distance": 0.13,
       "duration": 1,
-      "elevation": -20,
+      "elevation": -47,
       "geometry": [
         [
           40.386421,
@@ -1474,11 +1368,11 @@
       "id": "piste_94998748_1",
       "name": "Debutantes II",
       "type": "slope",
-      "from": "node_9",
-      "to": "node_26",
-      "distance": 0.05,
+      "from": "node_16",
+      "to": "node_25",
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": 2,
       "geometry": [
         [
           40.379776,
@@ -1495,11 +1389,11 @@
       "id": "piste_94998748_2",
       "name": "Debutantes II",
       "type": "slope",
-      "from": "node_26",
-      "to": "node_16",
+      "from": "node_25",
+      "to": "node_26",
       "distance": 0.18,
       "duration": 1,
-      "elevation": -28,
+      "elevation": -16,
       "geometry": [
         [
           40.37964,
@@ -1529,35 +1423,80 @@
       "difficulty": "green"
     },
     {
-      "id": "piste_94998748_3",
-      "name": "Debutantes II",
-      "type": "slope",
-      "from": "node_16",
-      "to": "node_12",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": -8,
+      "id": "lift_94998750",
+      "name": "Central",
+      "type": "lift",
+      "from": "node_6",
+      "to": "node_2",
+      "distance": 0.36,
+      "duration": 2,
+      "elevation": 66,
       "geometry": [
         [
-          40.378225,
-          -0.631151
+          40.383765,
+          -0.632522
         ],
         [
-          40.378133,
-          -0.631343
+          40.380556,
+          -0.633078
         ]
       ],
-      "difficulty": "green"
+      "subtype": "drag_lift",
+      "operatingHours": "08:45-16:45"
+    },
+    {
+      "id": "lift_94998751",
+      "name": "Debutantes I",
+      "type": "lift",
+      "from": "node_26",
+      "to": "node_25",
+      "distance": 0.2,
+      "duration": 2,
+      "elevation": 16,
+      "geometry": [
+        [
+          40.378263,
+          -0.631723
+        ],
+        [
+          40.379723,
+          -0.630266
+        ]
+      ],
+      "subtype": "platter",
+      "operatingHours": "08:45-16:45"
+    },
+    {
+      "id": "lift_94998752",
+      "name": "Villarejo",
+      "type": "lift",
+      "from": "node_7",
+      "to": "node_9",
+      "distance": 0.32,
+      "duration": 4,
+      "elevation": 60,
+      "geometry": [
+        [
+          40.384593,
+          -0.63299
+        ],
+        [
+          40.382069,
+          -0.634876
+        ]
+      ],
+      "subtype": "platter",
+      "operatingHours": "08:45-16:45"
     },
     {
       "id": "piste_388041080_1",
-      "name": "Piste 388041080",
+      "name": "",
       "type": "slope",
-      "from": "node_9",
-      "to": "node_26",
-      "distance": 0.05,
+      "from": "node_16",
+      "to": "node_25",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": 2,
       "geometry": [
         [
           40.379782,
@@ -1572,13 +1511,13 @@
     },
     {
       "id": "piste_388041080_2",
-      "name": "Piste 388041080",
+      "name": "",
       "type": "slope",
-      "from": "node_26",
-      "to": "node_3",
-      "distance": 0.05,
+      "from": "node_25",
+      "to": "node_0",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -2,
       "geometry": [
         [
           40.379701,
@@ -1593,13 +1532,13 @@
     },
     {
       "id": "piste_388041080_5",
-      "name": "Piste 388041080",
+      "name": "",
       "type": "slope",
-      "from": "node_3",
+      "from": "node_0",
       "to": "node_27",
-      "distance": 0.05,
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -5,
       "geometry": [
         [
           40.379481,
@@ -1614,13 +1553,13 @@
     },
     {
       "id": "piste_388041080_7",
-      "name": "Piste 388041080",
+      "name": "",
       "type": "slope",
       "from": "node_27",
       "to": "node_28",
-      "distance": 0.05,
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -3,
       "geometry": [
         [
           40.379106,
@@ -1635,13 +1574,13 @@
     },
     {
       "id": "piste_388041080_8",
-      "name": "Piste 388041080",
+      "name": "",
       "type": "slope",
       "from": "node_28",
       "to": "node_29",
       "distance": 0.05,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -7,
       "geometry": [
         [
           40.378889,
@@ -1663,35 +1602,14 @@
       "difficulty": "green"
     },
     {
-      "id": "piste_388041080_10",
-      "name": "Piste 388041080",
-      "type": "slope",
-      "from": "node_29",
-      "to": "node_12",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": -8,
-      "geometry": [
-        [
-          40.378399,
-          -0.631851
-        ],
-        [
-          40.378284,
-          -0.631809
-        ]
-      ],
-      "difficulty": "green"
-    },
-    {
       "id": "piste_388041081_1",
-      "name": "Piste 388041081",
+      "name": "",
       "type": "slope",
       "from": "node_28",
-      "to": "node_2",
-      "distance": 0.05,
+      "to": "node_8",
+      "distance": 0.04,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -3,
       "geometry": [
         [
           40.379046,
@@ -1716,11 +1634,11 @@
       "id": "piste_388041083_0",
       "name": "Bambolia",
       "type": "slope",
-      "from": "node_4",
-      "to": "node_19",
-      "distance": 0.05,
+      "from": "node_2",
+      "to": "node_4",
+      "distance": 0.04,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -5,
       "geometry": [
         [
           40.380461,
@@ -1741,11 +1659,11 @@
       "id": "piste_388041083_5",
       "name": "Bambolia",
       "type": "slope",
-      "from": "node_19",
-      "to": "node_13",
+      "from": "node_4",
+      "to": "node_9",
       "distance": 0.14,
       "duration": 1,
-      "elevation": -22,
+      "elevation": -7,
       "geometry": [
         [
           40.380704,
@@ -1762,11 +1680,11 @@
       "id": "piste_388041083_7",
       "name": "Bambolia",
       "type": "slope",
-      "from": "node_13",
+      "from": "node_9",
       "to": "node_30",
       "distance": 0.29,
       "duration": 1,
-      "elevation": -46,
+      "elevation": -20,
       "geometry": [
         [
           40.382111,
@@ -1797,9 +1715,9 @@
       "type": "slope",
       "from": "node_30",
       "to": "node_31",
-      "distance": 0.05,
+      "distance": 0.04,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -1,
       "geometry": [
         [
           40.384429,
@@ -1819,8 +1737,8 @@
       "from": "node_31",
       "to": "node_32",
       "distance": 1.05,
-      "duration": 2,
-      "elevation": -168,
+      "duration": 3,
+      "elevation": -110,
       "geometry": [
         [
           40.384711,
@@ -1905,7 +1823,7 @@
       "to": "node_33",
       "distance": 0.26,
       "duration": 1,
-      "elevation": -41,
+      "elevation": -29,
       "geometry": [
         [
           40.389195,
@@ -1936,9 +1854,9 @@
       "type": "slope",
       "from": "node_33",
       "to": "node_34",
-      "distance": 0.49,
+      "distance": 0.48,
       "duration": 1,
-      "elevation": -78,
+      "elevation": -61,
       "geometry": [
         [
           40.388955,
@@ -1991,10 +1909,6 @@
         [
           40.387603,
           -0.628213
-        ],
-        [
-          40.387573,
-          -0.628137
         ]
       ],
       "difficulty": "green"
@@ -2003,8 +1917,8 @@
       "id": "piste_388041084_0",
       "name": "Central",
       "type": "slope",
-      "from": "node_19",
-      "to": "node_20",
+      "from": "node_4",
+      "to": "node_5",
       "distance": 0.06,
       "duration": 1,
       "elevation": -9,
@@ -2025,40 +1939,58 @@
       "difficulty": "blue"
     },
     {
-      "id": "piste_388041086_6",
-      "name": "La Mina",
-      "type": "slope",
-      "from": "node_9",
-      "to": "node_7",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": -8,
+      "id": "lift_388041085",
+      "name": "Debutantes II",
+      "type": "lift",
+      "from": "node_29",
+      "to": "node_25",
+      "distance": 0.2,
+      "duration": 2,
+      "elevation": 17,
       "geometry": [
         [
-          40.380095,
-          -0.629601
+          40.378197,
+          -0.631656
         ],
+        [
+          40.379663,
+          -0.630217
+        ]
+      ],
+      "subtype": "platter",
+      "operatingHours": "08:45-16:45"
+    },
+    {
+      "id": "piste_388041086_7",
+      "name": "La Mina",
+      "type": "slope",
+      "from": "node_16",
+      "to": "node_15",
+      "distance": 0.01,
+      "duration": 1,
+      "elevation": -1,
+      "geometry": [
         [
           40.380135,
           -0.629559
+        ],
+        [
+          40.380184,
+          -0.62951
         ]
       ],
       "difficulty": "blue"
     },
     {
-      "id": "piste_388041086_10",
+      "id": "piste_388041086_11",
       "name": "La Mina",
       "type": "slope",
-      "from": "node_7",
-      "to": "node_23",
-      "distance": 0.15,
+      "from": "node_15",
+      "to": "node_19",
+      "distance": 0.04,
       "duration": 1,
-      "elevation": -24,
+      "elevation": -10,
       "geometry": [
-        [
-          40.380309,
-          -0.629449
-        ],
         [
           40.380387,
           -0.629405
@@ -2066,11 +1998,20 @@
         [
           40.380705,
           -0.629229
-        ],
-        [
-          40.38083,
-          -0.629194
-        ],
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_388041086_14",
+      "name": "La Mina",
+      "type": "slope",
+      "from": "node_19",
+      "to": "node_11",
+      "distance": 0.06,
+      "duration": 1,
+      "elevation": -24,
+      "geometry": [
         [
           40.381039,
           -0.629135
@@ -2083,19 +2024,15 @@
       "difficulty": "blue"
     },
     {
-      "id": "piste_388041086_12",
+      "id": "piste_388041086_17",
       "name": "La Mina",
       "type": "slope",
-      "from": "node_23",
-      "to": "node_34",
-      "distance": 0.91,
+      "from": "node_11",
+      "to": "node_20",
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -145,
+      "elevation": -6,
       "geometry": [
-        [
-          40.38164,
-          -0.6287
-        ],
         [
           40.381692,
           -0.628434
@@ -2103,11 +2040,20 @@
         [
           40.381734,
           -0.628251
-        ],
-        [
-          40.381806,
-          -0.62809
-        ],
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_388041086_20",
+      "name": "La Mina",
+      "type": "slope",
+      "from": "node_20",
+      "to": "node_21",
+      "distance": 0.02,
+      "duration": 1,
+      "elevation": -10,
+      "geometry": [
         [
           40.38193,
           -0.627928
@@ -2115,7 +2061,20 @@
         [
           40.382038,
           -0.627735
-        ],
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_388041086_22",
+      "name": "La Mina",
+      "type": "slope",
+      "from": "node_21",
+      "to": "node_22",
+      "distance": 0.02,
+      "duration": 1,
+      "elevation": -10,
+      "geometry": [
         [
           40.382247,
           -0.62748
@@ -2123,11 +2082,20 @@
         [
           40.38239,
           -0.627292
-        ],
-        [
-          40.38256,
-          -0.627179
-        ],
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_388041086_25",
+      "name": "La Mina",
+      "type": "slope",
+      "from": "node_22",
+      "to": "node_23",
+      "distance": 0.02,
+      "duration": 1,
+      "elevation": -15,
+      "geometry": [
         [
           40.382757,
           -0.627048
@@ -2135,7 +2103,20 @@
         [
           40.382944,
           -0.626951
-        ],
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_388041086_27",
+      "name": "La Mina",
+      "type": "slope",
+      "from": "node_23",
+      "to": "node_12",
+      "distance": 0.11,
+      "duration": 1,
+      "elevation": -26,
+      "geometry": [
         [
           40.383148,
           -0.626884
@@ -2148,6 +2129,23 @@
           40.383696,
           -0.627641
         ],
+        [
+          40.383843,
+          -0.627811
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_388041086_28",
+      "name": "La Mina",
+      "type": "slope",
+      "from": "node_12",
+      "to": "node_34",
+      "distance": 0.54,
+      "duration": 1,
+      "elevation": -137,
+      "geometry": [
         [
           40.383843,
           -0.627811
@@ -2203,23 +2201,19 @@
         [
           40.387603,
           -0.628213
-        ],
-        [
-          40.387545,
-          -0.62806
         ]
       ],
       "difficulty": "blue"
     },
     {
-      "id": "piste_388041086_15",
+      "id": "piste_388041086_32",
       "name": "La Mina",
       "type": "slope",
       "from": "node_34",
-      "to": "node_6",
-      "distance": 0.05,
+      "to": "node_14",
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -3,
       "geometry": [
         [
           40.387496,
@@ -2233,14 +2227,14 @@
       "difficulty": "blue"
     },
     {
-      "id": "piste_388041086_19",
+      "id": "piste_388041086_36",
       "name": "La Mina",
       "type": "slope",
-      "from": "node_6",
-      "to": "node_14",
-      "distance": 0.05,
+      "from": "node_14",
+      "to": "node_35",
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": 1,
       "geometry": [
         [
           40.387638,
@@ -2257,11 +2251,11 @@
       "id": "piste_388041087_1",
       "name": "Villarejo",
       "type": "slope",
-      "from": "node_1",
-      "to": "node_13",
+      "from": "node_3",
+      "to": "node_9",
       "distance": 0.12,
       "duration": 1,
-      "elevation": -19,
+      "elevation": -10,
       "geometry": [
         [
           40.380729,
@@ -2294,7 +2288,7 @@
       "to": "node_33",
       "distance": 0.59,
       "duration": 1,
-      "elevation": -94,
+      "elevation": -140,
       "geometry": [
         [
           40.384429,
@@ -2332,14 +2326,88 @@
       "difficulty": "red"
     },
     {
+      "id": "lift_566742974",
+      "name": "Valdelinares",
+      "type": "lift",
+      "from": "node_35",
+      "to": "node_36",
+      "distance": 0.92,
+      "duration": 7,
+      "elevation": 208,
+      "geometry": [
+        [
+          40.387679,
+          -0.626378
+        ],
+        [
+          40.387578,
+          -0.626653
+        ],
+        [
+          40.387415,
+          -0.627099
+        ],
+        [
+          40.387161,
+          -0.627857
+        ],
+        [
+          40.387139,
+          -0.627922
+        ],
+        [
+          40.386884,
+          -0.628661
+        ],
+        [
+          40.386514,
+          -0.629736
+        ],
+        [
+          40.386384,
+          -0.630114
+        ],
+        [
+          40.386141,
+          -0.630847
+        ],
+        [
+          40.385808,
+          -0.631703
+        ],
+        [
+          40.385504,
+          -0.63252
+        ],
+        [
+          40.385327,
+          -0.633112
+        ],
+        [
+          40.384767,
+          -0.634708
+        ],
+        [
+          40.384341,
+          -0.635904
+        ],
+        [
+          40.384218,
+          -0.636252
+        ]
+      ],
+      "subtype": "chair_lift",
+      "operatingHours": "08:45-16:45"
+    },
+    {
       "id": "piste_817485379_1",
       "name": "Bujarones",
       "type": "slope",
       "from": "node_30",
-      "to": "node_11",
+      "to": "node_18",
       "distance": 0.12,
       "duration": 1,
-      "elevation": -19,
+      "elevation": -8,
       "geometry": [
         [
           40.384548,
@@ -2372,11 +2440,11 @@
       "id": "piste_817485379_5",
       "name": "Bujarones",
       "type": "slope",
-      "from": "node_11",
-      "to": "node_10",
+      "from": "node_18",
+      "to": "node_37",
       "distance": 0.17,
       "duration": 1,
-      "elevation": -27,
+      "elevation": -29,
       "geometry": [
         [
           40.384071,
@@ -2405,11 +2473,11 @@
       "id": "piste_817485379_7",
       "name": "Bujarones",
       "type": "slope",
-      "from": "node_10",
-      "to": "node_0",
-      "distance": 0.05,
+      "from": "node_37",
+      "to": "node_7",
+      "distance": 0.01,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -3,
       "geometry": [
         [
           40.384928,
@@ -2430,7 +2498,7 @@
       "to": "node_32",
       "distance": 0.56,
       "duration": 1,
-      "elevation": -89,
+      "elevation": -110,
       "geometry": [
         [
           40.384915,
@@ -2496,14 +2564,36 @@
       "difficulty": "blue"
     },
     {
+      "id": "lift_817485381",
+      "name": "Debutantes",
+      "type": "lift",
+      "from": "node_26",
+      "to": "node_38",
+      "distance": 0.15,
+      "duration": 5,
+      "elevation": 13,
+      "geometry": [
+        [
+          40.37806,
+          -0.631277
+        ],
+        [
+          40.379023,
+          -0.630014
+        ]
+      ],
+      "subtype": "magic_carpet",
+      "operatingHours": "08:45-16:45"
+    },
+    {
       "id": "piste_817485382_3",
       "name": "Debutantes",
       "type": "slope",
-      "from": "node_17",
-      "to": "node_16",
+      "from": "node_38",
+      "to": "node_26",
       "distance": 0.1,
       "duration": 1,
-      "elevation": -16,
+      "elevation": -13,
       "geometry": [
         [
           40.378763,
@@ -2533,460 +2623,208 @@
       "difficulty": "green"
     },
     {
-      "id": "piste_817485382_5",
-      "name": "Debutantes",
-      "type": "slope",
-      "from": "node_16",
-      "to": "node_12",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": -8,
-      "geometry": [
-        [
-          40.378078,
-          -0.631136
-        ],
-        [
-          40.378001,
-          -0.631271
-        ]
-      ],
-      "difficulty": "green"
-    },
-    {
-      "id": "walk_node_0_node_8",
-      "name": "Walk: Sierra de Gúdar (Base) ↔ El Bosque (Base)",
+      "id": "walk_node_0_node_38",
+      "name": "Walk: Colmenilla (Summit / Top) ↔ Debutantes (Summit / Top)",
       "type": "walk",
       "from": "node_0",
-      "to": "node_8",
-      "distance": 0.09,
-      "duration": 1,
-      "elevation": 0,
+      "to": "node_38",
+      "distance": 0.13,
+      "duration": 2,
+      "elevation": -1,
       "bidirectional": true,
       "geometry": [
         [
-          40.384702,
-          -0.632876
+          40.379648,
+          -0.631121
         ],
         [
-          40.384037,
-          -0.632294
+          40.378902,
+          -0.630005
         ]
       ]
     },
     {
-      "id": "walk_node_0_node_10",
-      "name": "Walk: Sierra de Gúdar (Base) ↔ Bujarones (Base)",
+      "id": "walk_node_0_node_16",
+      "name": "Walk: Colmenilla (Summit / Top) ↔ El Bosque (Summit / Top)",
       "type": "walk",
       "from": "node_0",
-      "to": "node_10",
-      "distance": 0.03,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          40.384702,
-          -0.632876
-        ],
-        [
-          40.384906,
-          -0.633183
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_1_node_4",
-      "name": "Walk: Sierra de Gúdar (Summit / Top) ↔ Hornillo (Mid-Station / Hub)",
-      "type": "walk",
-      "from": "node_1",
-      "to": "node_4",
+      "to": "node_16",
       "distance": 0.11,
       "duration": 1,
       "elevation": 0,
       "bidirectional": true,
       "geometry": [
         [
-          40.380551,
-          -0.634416
+          40.379648,
+          -0.631121
         ],
         [
-          40.38043,
-          -0.633084
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_1_node_19",
-      "name": "Walk: Sierra de Gúdar (Summit / Top) ↔ Junction: Central",
-      "type": "walk",
-      "from": "node_1",
-      "to": "node_19",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          40.380551,
-          -0.634416
-        ],
-        [
-          40.380622,
-          -0.633877
+          40.380004,
+          -0.629944
         ]
       ]
     },
     {
       "id": "walk_node_2_node_3",
-      "name": "Walk: Colmenilla (Base) ↔ Colmenilla (Summit / Top)",
+      "name": "Walk: Hornillo (Mid-Station / Hub) ↔ Sierra de Gúdar (Summit / Top)",
       "type": "walk",
       "from": "node_2",
       "to": "node_3",
-      "distance": 0.12,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          40.379079,
-          -0.632261
-        ],
-        [
-          40.379648,
-          -0.631121
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_2_node_5",
-      "name": "Walk: Colmenilla (Base) ↔ Hornillo (Summit / Top)",
-      "type": "walk",
-      "from": "node_2",
-      "to": "node_5",
       "distance": 0.13,
       "duration": 2,
-      "elevation": 0,
+      "elevation": -2,
       "bidirectional": true,
       "geometry": [
         [
-          40.379079,
-          -0.632261
+          40.380365,
+          -0.632923
         ],
         [
-          40.38022,
-          -0.632483
+          40.380551,
+          -0.634416
         ]
       ]
     },
     {
-      "id": "walk_node_2_node_12",
-      "name": "Walk: Colmenilla (Base) ↔ Debutantes I (Base)",
+      "id": "walk_node_6_node_17",
+      "name": "Walk: Central (Base) ↔ El Bosque (Base)",
       "type": "walk",
-      "from": "node_2",
-      "to": "node_12",
-      "distance": 0.12,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          40.379079,
-          -0.632261
-        ],
-        [
-          40.378159,
-          -0.631524
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_2_node_28",
-      "name": "Walk: Colmenilla (Base) ↔ Junction #29",
-      "type": "walk",
-      "from": "node_2",
-      "to": "node_28",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          40.379079,
-          -0.632261
-        ],
-        [
-          40.378995,
-          -0.631556
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_3_node_5",
-      "name": "Walk: Colmenilla (Summit / Top) ↔ Hornillo (Summit / Top)",
-      "type": "walk",
-      "from": "node_3",
-      "to": "node_5",
-      "distance": 0.13,
-      "duration": 2,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          40.379648,
-          -0.631121
-        ],
-        [
-          40.38022,
-          -0.632483
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_3_node_9",
-      "name": "Walk: Colmenilla (Summit / Top) ↔ El Bosque (Summit / Top)",
-      "type": "walk",
-      "from": "node_3",
-      "to": "node_9",
-      "distance": 0.1,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          40.379648,
-          -0.631121
-        ],
-        [
-          40.379981,
-          -0.629988
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_3_node_17",
-      "name": "Walk: Colmenilla (Summit / Top) ↔ Debutantes (Summit / Top)",
-      "type": "walk",
-      "from": "node_3",
+      "from": "node_6",
       "to": "node_17",
-      "distance": 0.13,
-      "duration": 2,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          40.379648,
-          -0.631121
-        ],
-        [
-          40.378902,
-          -0.630005
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_3_node_26",
-      "name": "Walk: Colmenilla (Summit / Top) ↔ Junction: Debutantes II",
-      "type": "walk",
-      "from": "node_3",
-      "to": "node_26",
       "distance": 0.06,
       "duration": 1,
-      "elevation": 0,
+      "elevation": -8,
       "bidirectional": true,
       "geometry": [
         [
-          40.379648,
-          -0.631121
+          40.383722,
+          -0.632705
         ],
         [
-          40.37967,
-          -0.630367
+          40.384083,
+          -0.632256
         ]
       ]
     },
     {
-      "id": "walk_node_3_node_27",
-      "name": "Walk: Colmenilla (Summit / Top) ↔ Junction #28",
-      "type": "walk",
-      "from": "node_3",
-      "to": "node_27",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          40.379648,
-          -0.631121
-        ],
-        [
-          40.379191,
-          -0.631295
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_4_node_5",
-      "name": "Walk: Hornillo (Mid-Station / Hub) ↔ Hornillo (Summit / Top)",
-      "type": "walk",
-      "from": "node_4",
-      "to": "node_5",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          40.38043,
-          -0.633084
-        ],
-        [
-          40.38022,
-          -0.632483
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_5_node_18",
-      "name": "Walk: Hornillo (Summit / Top) ↔ Junction: Hornillo",
-      "type": "walk",
-      "from": "node_5",
-      "to": "node_18",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          40.38022,
-          -0.632483
-        ],
-        [
-          40.38009,
-          -0.632062
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_6_node_14",
-      "name": "Walk: El Bolage (Base) ↔ Valdelinares (Base)",
-      "type": "walk",
-      "from": "node_6",
-      "to": "node_14",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          40.387582,
-          -0.62716
-        ],
-        [
-          40.387713,
-          -0.626481
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_6_node_34",
-      "name": "Walk: El Bolage (Base) ↔ Junction: Bambolia",
-      "type": "walk",
-      "from": "node_6",
-      "to": "node_34",
-      "distance": 0.07,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          40.387582,
-          -0.62716
-        ],
-        [
-          40.387529,
-          -0.627942
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_7_node_9",
-      "name": "Walk: El Bolage (Summit / Top) ↔ El Bosque (Summit / Top)",
+      "id": "walk_node_7_node_17",
+      "name": "Walk: Sierra de Gúdar (Base) ↔ El Bosque (Base)",
       "type": "walk",
       "from": "node_7",
-      "to": "node_9",
-      "distance": 0.05,
+      "to": "node_17",
+      "distance": 0.09,
       "duration": 1,
-      "elevation": 0,
+      "elevation": -2,
       "bidirectional": true,
       "geometry": [
         [
-          40.380213,
-          -0.629508
+          40.38471,
+          -0.632886
         ],
         [
-          40.379981,
-          -0.629988
+          40.384083,
+          -0.632256
         ]
       ]
     },
     {
-      "id": "walk_node_8_node_10",
-      "name": "Walk: El Bosque (Base) ↔ Bujarones (Base)",
+      "id": "walk_node_8_node_29",
+      "name": "Walk: Colmenilla (Base) ↔ Debutantes II (Base)",
       "type": "walk",
       "from": "node_8",
-      "to": "node_10",
-      "distance": 0.12,
+      "to": "node_29",
+      "distance": 0.09,
+      "duration": 1,
+      "elevation": -4,
+      "bidirectional": true,
+      "geometry": [
+        [
+          40.379079,
+          -0.632261
+        ],
+        [
+          40.378376,
+          -0.631809
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_8_node_26",
+      "name": "Walk: Colmenilla (Base) ↔ Debutantes I (Base)",
+      "type": "walk",
+      "from": "node_8",
+      "to": "node_26",
+      "distance": 0.14,
       "duration": 2,
-      "elevation": 0,
+      "elevation": -3,
       "bidirectional": true,
       "geometry": [
         [
-          40.384037,
-          -0.632294
+          40.379079,
+          -0.632261
         ],
         [
-          40.384906,
-          -0.633183
+          40.378134,
+          -0.631246
         ]
       ]
     },
     {
-      "id": "walk_node_8_node_21",
-      "name": "Walk: El Bosque (Base) ↔ Junction: Central",
+      "id": "walk_node_13_node_24",
+      "name": "Walk: Junction: El Bolage ↔ Junction: Tajera",
       "type": "walk",
-      "from": "node_8",
-      "to": "node_21",
-      "distance": 0.05,
+      "from": "node_13",
+      "to": "node_24",
+      "distance": 0.07,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 14,
       "bidirectional": true,
       "geometry": [
         [
-          40.384037,
-          -0.632294
+          40.386316,
+          -0.627513
         ],
         [
-          40.383711,
-          -0.632751
+          40.386017,
+          -0.62682
         ]
       ]
     },
     {
-      "id": "walk_node_9_node_17",
+      "id": "walk_node_15_node_25",
+      "name": "Walk: El Bolage (Summit / Top) ↔ Debutantes I (Summit / Top)",
+      "type": "walk",
+      "from": "node_15",
+      "to": "node_25",
+      "distance": 0.1,
+      "duration": 1,
+      "elevation": 3,
+      "bidirectional": true,
+      "geometry": [
+        [
+          40.380272,
+          -0.629472
+        ],
+        [
+          40.379678,
+          -0.630325
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_16_node_38",
       "name": "Walk: El Bosque (Summit / Top) ↔ Debutantes (Summit / Top)",
       "type": "walk",
-      "from": "node_9",
-      "to": "node_17",
+      "from": "node_16",
+      "to": "node_38",
       "distance": 0.12,
-      "duration": 1,
-      "elevation": 0,
+      "duration": 2,
+      "elevation": -1,
       "bidirectional": true,
       "geometry": [
         [
-          40.379981,
-          -0.629988
+          40.380004,
+          -0.629944
         ],
         [
           40.378902,
@@ -2995,35 +2833,14 @@
       ]
     },
     {
-      "id": "walk_node_9_node_26",
-      "name": "Walk: El Bosque (Summit / Top) ↔ Junction: Debutantes II",
-      "type": "walk",
-      "from": "node_9",
-      "to": "node_26",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          40.379981,
-          -0.629988
-        ],
-        [
-          40.37967,
-          -0.630367
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_11_node_15",
+      "id": "walk_node_18_node_36",
       "name": "Walk: Bujarones (Summit / Top) ↔ Valdelinares (Summit / Top)",
       "type": "walk",
-      "from": "node_11",
-      "to": "node_15",
+      "from": "node_18",
+      "to": "node_36",
       "distance": 0.1,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 13,
       "bidirectional": true,
       "geometry": [
         [
@@ -3037,82 +2854,19 @@
       ]
     },
     {
-      "id": "walk_node_12_node_16",
-      "name": "Walk: Debutantes I (Base) ↔ Debutantes (Base)",
+      "id": "walk_node_25_node_38",
+      "name": "Walk: Debutantes I (Summit / Top) ↔ Debutantes (Summit / Top)",
       "type": "walk",
-      "from": "node_12",
-      "to": "node_16",
-      "distance": 0.04,
+      "from": "node_25",
+      "to": "node_38",
+      "distance": 0.09,
       "duration": 1,
-      "elevation": 0,
+      "elevation": -3,
       "bidirectional": true,
       "geometry": [
         [
-          40.378159,
-          -0.631524
-        ],
-        [
-          40.378139,
-          -0.631108
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_12_node_29",
-      "name": "Walk: Debutantes I (Base) ↔ Junction #30",
-      "type": "walk",
-      "from": "node_12",
-      "to": "node_29",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          40.378159,
-          -0.631524
-        ],
-        [
-          40.378444,
-          -0.631847
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_15_node_30",
-      "name": "Walk: Valdelinares (Summit / Top) ↔ Junction: Bambolia",
-      "type": "walk",
-      "from": "node_15",
-      "to": "node_30",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          40.384218,
-          -0.636252
-        ],
-        [
-          40.384469,
-          -0.636541
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_16_node_17",
-      "name": "Walk: Debutantes (Base) ↔ Debutantes (Summit / Top)",
-      "type": "walk",
-      "from": "node_16",
-      "to": "node_17",
-      "distance": 0.13,
-      "duration": 2,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          40.378139,
-          -0.631108
+          40.379678,
+          -0.630325
         ],
         [
           40.378902,
@@ -3121,119 +2875,35 @@
       ]
     },
     {
-      "id": "walk_node_22_node_24",
-      "name": "Walk: Junction: El Bolage ↔ Junction: El Bolage",
+      "id": "walk_node_26_node_29",
+      "name": "Walk: Debutantes I (Base) ↔ Debutantes II (Base)",
       "type": "walk",
-      "from": "node_22",
-      "to": "node_24",
-      "distance": 0.03,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          40.386214,
-          -0.627172
-        ],
-        [
-          40.386316,
-          -0.627513
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_22_node_25",
-      "name": "Walk: Junction: El Bolage ↔ Junction: Tajera",
-      "type": "walk",
-      "from": "node_22",
-      "to": "node_25",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          40.386214,
-          -0.627172
-        ],
-        [
-          40.386017,
-          -0.62682
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_24_node_25",
-      "name": "Walk: Junction: El Bolage ↔ Junction: Tajera",
-      "type": "walk",
-      "from": "node_24",
-      "to": "node_25",
-      "distance": 0.07,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          40.386316,
-          -0.627513
-        ],
-        [
-          40.386017,
-          -0.62682
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_27_node_28",
-      "name": "Walk: Junction #28 ↔ Junction #29",
-      "type": "walk",
-      "from": "node_27",
-      "to": "node_28",
-      "distance": 0.03,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          40.379191,
-          -0.631295
-        ],
-        [
-          40.378995,
-          -0.631556
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_28_node_29",
-      "name": "Walk: Junction #29 ↔ Junction #30",
-      "type": "walk",
-      "from": "node_28",
+      "from": "node_26",
       "to": "node_29",
-      "distance": 0.07,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          40.378995,
-          -0.631556
-        ],
-        [
-          40.378444,
-          -0.631847
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_30_node_31",
-      "name": "Walk: Junction: Bambolia ↔ Junction: Bambolia",
-      "type": "walk",
-      "from": "node_30",
-      "to": "node_31",
       "distance": 0.05,
       "duration": 1,
-      "elevation": 0,
+      "elevation": -1,
+      "bidirectional": true,
+      "geometry": [
+        [
+          40.378134,
+          -0.631246
+        ],
+        [
+          40.378376,
+          -0.631809
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_30_node_36",
+      "name": "Walk: Junction: Bambolia ↔ Valdelinares (Summit / Top)",
+      "type": "walk",
+      "from": "node_30",
+      "to": "node_36",
+      "distance": 0.04,
+      "duration": 1,
+      "elevation": 5,
       "bidirectional": true,
       "geometry": [
         [
@@ -3241,8 +2911,8 @@
           -0.636541
         ],
         [
-          40.3848,
-          -0.636975
+          40.384218,
+          -0.636252
         ]
       ]
     }

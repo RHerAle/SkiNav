@@ -2,26 +2,39 @@
   "id": "valsenales",
   "name": "Val Senales (Schnalstal)",
   "country": "Italy",
+  "countryCode": "IT",
   "flag": "🇮🇹",
+  "timezone": "Europe/Rome",
+  "season": {
+    "start": "12-01",
+    "end": "04-15",
+    "source": "Ventana genérica del 1 de diciembre al 15 de abril, sin fechas propias de la estación"
+  },
   "bounds": [
     [
       46.7476,
       10.7588
     ],
     [
-      46.797,
+      46.7971,
       10.8142
     ]
   ],
   "center": [
-    46.7739,
-    10.7884
+    46.7743,
+    10.7888
   ],
   "stats": {
-    "slopes": "32.3 km",
-    "lifts": 12,
-    "elevation": "2011m - 3212m",
-    "drop": "1201m"
+    "slopes": "31.0 km",
+    "lifts": 11,
+    "elevation": "2004m - 3198m",
+    "drop": "1194m"
+  },
+  "sources": {
+    "osm": "2026-12-03T01:52:08Z",
+    "elevation": "Copernicus GLO-30",
+    "elevationNotice": "produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.",
+    "generated": "2026-12-03"
   },
   "nodes": [
     {
@@ -29,462 +42,560 @@
       "name": "Lazaun (Base)",
       "lat": 46.755507,
       "lng": 10.781263,
-      "type": "station"
+      "type": "station",
+      "ele": 2004
     },
     {
       "id": "node_1",
       "name": "Lazaun (Summit / Top)",
       "lat": 46.752602,
       "lng": 10.765716,
-      "type": "station"
+      "type": "station",
+      "ele": 2432
     },
     {
       "id": "node_2",
-      "name": "Gletscherbahn - Funivia Ghiacciai (Base)",
-      "lat": 46.757428,
-      "lng": 10.782721,
-      "type": "station"
-    },
-    {
-      "id": "node_3",
-      "name": "Gletscherbahn - Funivia Ghiacciai (Summit / Top)",
-      "lat": 46.769837,
-      "lng": 10.797758,
-      "type": "station"
-    },
-    {
-      "id": "node_4",
-      "name": "Teufelsegg (Base)",
-      "lat": 46.77391,
-      "lng": 10.782623,
-      "type": "station"
-    },
-    {
-      "id": "node_5",
-      "name": "Teufelsegg (Summit / Top)",
-      "lat": 46.783616,
-      "lng": 10.763844,
-      "type": "station"
-    },
-    {
-      "id": "node_6",
-      "name": "Finail 1 (Base)",
-      "lat": 46.778727,
-      "lng": 10.807418,
-      "type": "station"
-    },
-    {
-      "id": "node_7",
-      "name": "Finail 1 (Summit / Top)",
-      "lat": 46.770017,
-      "lng": 10.809198,
-      "type": "station"
-    },
-    {
-      "id": "node_8",
-      "name": "Gletschersee 1 (Base)",
-      "lat": 46.779534,
-      "lng": 10.797089,
-      "type": "station"
-    },
-    {
-      "id": "node_9",
-      "name": "Gletschersee 1 (Summit / Top)",
-      "lat": 46.776361,
-      "lng": 10.80106,
-      "type": "station"
-    },
-    {
-      "id": "node_10",
-      "name": "Glocken 1 (Base)",
-      "lat": 46.756801,
-      "lng": 10.783171,
-      "type": "station"
-    },
-    {
-      "id": "node_11",
-      "name": "Glocken 1 (Summit / Top)",
-      "lat": 46.757756,
-      "lng": 10.787231,
-      "type": "station"
-    },
-    {
-      "id": "node_12",
-      "name": "Grawand (Base)",
-      "lat": 46.775966,
-      "lng": 10.800764,
-      "type": "station"
-    },
-    {
-      "id": "node_13",
-      "name": "Hintereis (Base)",
-      "lat": 46.78172,
-      "lng": 10.797737,
-      "type": "station"
-    },
-    {
-      "id": "node_14",
-      "name": "Hintereis (Summit / Top)",
-      "lat": 46.792006,
-      "lng": 10.789871,
-      "type": "station"
-    },
-    {
-      "id": "node_15",
-      "name": "Roter Kofel (Base)",
-      "lat": 46.758086,
-      "lng": 10.782409,
-      "type": "station"
-    },
-    {
-      "id": "node_16",
-      "name": "Roter Kofel (Summit / Top)",
-      "lat": 46.773706,
-      "lng": 10.781941,
-      "type": "station"
-    },
-    {
-      "id": "node_17",
       "name": "Junction: Hintereis 1",
       "lat": 46.790612,
       "lng": 10.793263,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 3034
     },
     {
-      "id": "node_18",
+      "id": "node_3",
       "name": "Junction: Hintereis 1",
       "lat": 46.787421,
       "lng": 10.795174,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2887
     },
     {
-      "id": "node_19",
+      "id": "node_4",
       "name": "Junction: Hintereis 1",
       "lat": 46.785454,
       "lng": 10.796059,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2834
     },
     {
-      "id": "node_20",
+      "id": "node_5",
       "name": "Junction: Hintereis 2",
       "lat": 46.786244,
       "lng": 10.793374,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2894
     },
     {
-      "id": "node_21",
-      "name": "Junction #22",
+      "id": "node_6",
+      "name": "Junction #7",
       "lat": 46.783775,
       "lng": 10.793916,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2823
     },
     {
-      "id": "node_22",
+      "id": "node_7",
       "name": "Junction: Hintereis 2",
       "lat": 46.783938,
       "lng": 10.797633,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2796
     },
     {
-      "id": "node_23",
+      "id": "node_8",
       "name": "Junction: S3 Leo Gurschler",
       "lat": 46.781363,
       "lng": 10.799486,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2790
     },
     {
-      "id": "node_24",
+      "id": "node_9",
+      "name": "Hintereis (Base)",
+      "lat": 46.78172,
+      "lng": 10.797737,
+      "type": "station",
+      "ele": 2774
+    },
+    {
+      "id": "node_10",
       "name": "Junction: S1 Gletschersee 1",
       "lat": 46.780288,
       "lng": 10.797547,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2773
+    },
+    {
+      "id": "node_11",
+      "name": "Gletscherbahn - Funivia Ghiacciai (Base)",
+      "lat": 46.757428,
+      "lng": 10.782721,
+      "type": "station",
+      "ele": 2018
+    },
+    {
+      "id": "node_12",
+      "name": "Gletscherbahn - Funivia Ghiacciai (Summit / Top)",
+      "lat": 46.769837,
+      "lng": 10.797758,
+      "type": "station",
+      "ele": 3198
+    },
+    {
+      "id": "node_13",
+      "name": "Teufelsegg (Base)",
+      "lat": 46.77391,
+      "lng": 10.782623,
+      "type": "station",
+      "ele": 2435
+    },
+    {
+      "id": "node_14",
+      "name": "Teufelsegg (Summit / Top)",
+      "lat": 46.783616,
+      "lng": 10.763844,
+      "type": "station",
+      "ele": 3030
+    },
+    {
+      "id": "node_15",
+      "name": "Finail 1 (Base)",
+      "lat": 46.778727,
+      "lng": 10.807418,
+      "type": "station",
+      "ele": 2926
+    },
+    {
+      "id": "node_16",
+      "name": "Finail 1 (Summit / Top)",
+      "lat": 46.770017,
+      "lng": 10.809198,
+      "type": "station",
+      "ele": 3132
+    },
+    {
+      "id": "node_17",
+      "name": "Gletschersee 2 (Base)",
+      "lat": 46.779483,
+      "lng": 10.797111,
+      "type": "station",
+      "ele": 2770
+    },
+    {
+      "id": "node_18",
+      "name": "Gletschersee 2 (Summit / Top)",
+      "lat": 46.776524,
+      "lng": 10.80103,
+      "type": "station",
+      "ele": 3007
+    },
+    {
+      "id": "node_19",
+      "name": "Glocken 1 (Base)",
+      "lat": 46.756801,
+      "lng": 10.783171,
+      "type": "station",
+      "ele": 2016
+    },
+    {
+      "id": "node_20",
+      "name": "Glocken 1 (Summit / Top)",
+      "lat": 46.757756,
+      "lng": 10.787231,
+      "type": "station",
+      "ele": 2090
+    },
+    {
+      "id": "node_21",
+      "name": "Grawand (Base)",
+      "lat": 46.776032,
+      "lng": 10.800396,
+      "type": "station",
+      "ele": 3007
+    },
+    {
+      "id": "node_22",
+      "name": "Hintereis (Summit / Top)",
+      "lat": 46.792109,
+      "lng": 10.78985,
+      "type": "station",
+      "ele": 3120
+    },
+    {
+      "id": "node_23",
+      "name": "Roter Kofel (Base)",
+      "lat": 46.758086,
+      "lng": 10.782409,
+      "type": "station",
+      "ele": 2021
+    },
+    {
+      "id": "node_24",
+      "name": "Roter Kofel (Summit / Top)",
+      "lat": 46.773706,
+      "lng": 10.781941,
+      "type": "station",
+      "ele": 2442
     },
     {
       "id": "node_25",
       "name": "Junction: Schmugglerabfahrt - Pista dei Contrabbandieri",
       "lat": 46.77935,
       "lng": 10.795089,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2752
     },
     {
       "id": "node_26",
       "name": "Junction: Schmugglerabfahrt - Pista dei Contrabbandieri",
       "lat": 46.779026,
       "lng": 10.792625,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2743
     },
     {
       "id": "node_27",
       "name": "Junction: Schmugglerabfahrt - Pista dei Contrabbandieri",
       "lat": 46.776336,
       "lng": 10.784526,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2472
     },
     {
       "id": "node_28",
       "name": "Junction: Rennpiste Lazaun",
       "lat": 46.755911,
       "lng": 10.767859,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2286
     },
     {
       "id": "node_29",
       "name": "Junction: Rennpiste Lazaun",
       "lat": 46.756828,
       "lng": 10.777757,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2057
     },
     {
       "id": "node_30",
       "name": "Junction: Rennpiste Lazaun",
       "lat": 46.756507,
       "lng": 10.780356,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2014
     },
     {
       "id": "node_31",
       "name": "Junction: Familienpiste Lazaun",
       "lat": 46.754326,
       "lng": 10.770006,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2343
     },
     {
       "id": "node_32",
       "name": "Junction: Familienpiste Lazaun",
       "lat": 46.755402,
       "lng": 10.777942,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2095
     },
     {
       "id": "node_33",
       "name": "Junction: Glocken 1",
       "lat": 46.757769,
       "lng": 10.785553,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2056
     },
     {
       "id": "node_34",
       "name": "Junction: Teufelsegg R1",
       "lat": 46.78284,
       "lng": 10.766018,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2989
     },
     {
       "id": "node_35",
       "name": "Junction: Teufelsegg R1",
       "lat": 46.781266,
       "lng": 10.771164,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2854
     },
     {
       "id": "node_36",
       "name": "Junction: Teufelsegg R2",
       "lat": 46.782614,
       "lng": 10.770648,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2897
     },
     {
       "id": "node_37",
       "name": "Junction: Teufelsegg R2",
-      "lat": 46.775274,
-      "lng": 10.780399,
-      "type": "intersection"
+      "lat": 46.776314,
+      "lng": 10.778256,
+      "type": "intersection",
+      "ele": 2574
     },
     {
       "id": "node_38",
-      "name": "Junction: Teufelsegg R1",
-      "lat": 46.780935,
-      "lng": 10.771664,
-      "type": "intersection"
+      "name": "Junction: Teufelsegg R2",
+      "lat": 46.775274,
+      "lng": 10.780399,
+      "type": "intersection",
+      "ele": 2490
     },
     {
       "id": "node_39",
       "name": "Junction: Teufelsegg R1",
-      "lat": 46.776329,
-      "lng": 10.774459,
-      "type": "intersection"
+      "lat": 46.780935,
+      "lng": 10.771664,
+      "type": "intersection",
+      "ele": 2837
     },
     {
       "id": "node_40",
-      "name": "Junction: T2 Schmugglerabfahrt - Pista dei Contrabbandieri",
-      "lat": 46.76185,
-      "lng": 10.785085,
-      "type": "intersection"
+      "name": "Junction: Teufelsegg R1",
+      "lat": 46.776329,
+      "lng": 10.774459,
+      "type": "intersection",
+      "ele": 2632
     },
     {
       "id": "node_41",
-      "name": "Junction: S3 Leo Gurschler",
-      "lat": 46.777544,
-      "lng": 10.801834,
-      "type": "intersection"
+      "name": "Junction: T2 Schmugglerabfahrt - Pista dei Contrabbandieri",
+      "lat": 46.76185,
+      "lng": 10.785085,
+      "type": "intersection",
+      "ele": 2188
     },
     {
       "id": "node_42",
       "name": "Junction: S3 Leo Gurschler",
-      "lat": 46.780099,
-      "lng": 10.801362,
-      "type": "intersection"
+      "lat": 46.777544,
+      "lng": 10.801834,
+      "type": "intersection",
+      "ele": 2984
     },
     {
       "id": "node_43",
-      "name": "Junction: F1",
-      "lat": 46.771048,
-      "lng": 10.808726,
-      "type": "intersection"
+      "name": "Junction: S3 Leo Gurschler",
+      "lat": 46.780099,
+      "lng": 10.801362,
+      "type": "intersection",
+      "ele": 2843
     },
     {
       "id": "node_44",
-      "name": "Junction: G3",
-      "lat": 46.770115,
-      "lng": 10.801998,
-      "type": "intersection"
+      "name": "Junction: F1",
+      "lat": 46.771048,
+      "lng": 10.808726,
+      "type": "intersection",
+      "ele": 3091
     },
     {
       "id": "node_45",
-      "name": "Junction: G3",
-      "lat": 46.773846,
-      "lng": 10.802719,
-      "type": "intersection"
+      "name": "Junction: F1",
+      "lat": 46.778335,
+      "lng": 10.807018,
+      "type": "intersection",
+      "ele": 2929
     },
     {
       "id": "node_46",
       "name": "Junction: G3",
-      "lat": 46.775291,
-      "lng": 10.800841,
-      "type": "intersection"
+      "lat": 46.770115,
+      "lng": 10.801998,
+      "type": "intersection",
+      "ele": 3124
     },
     {
       "id": "node_47",
-      "name": "Junction: Hintereis 2",
-      "lat": 46.788292,
-      "lng": 10.791935,
-      "type": "intersection"
+      "name": "Junction: G3",
+      "lat": 46.773846,
+      "lng": 10.802719,
+      "type": "intersection",
+      "ele": 3018
     },
     {
       "id": "node_48",
-      "name": "Junction #49",
-      "lat": 46.769752,
-      "lng": 10.798129,
-      "type": "intersection"
+      "name": "Junction: G3",
+      "lat": 46.775221,
+      "lng": 10.800971,
+      "type": "intersection",
+      "ele": 3004
     },
     {
       "id": "node_49",
-      "name": "Junction: G1",
-      "lat": 46.770034,
-      "lng": 10.799711,
-      "type": "intersection"
+      "name": "Junction: Hintereis 2",
+      "lat": 46.79159,
+      "lng": 10.792963,
+      "type": "intersection",
+      "ele": 3054
     },
     {
       "id": "node_50",
-      "name": "Junction: G2",
-      "lat": 46.770068,
-      "lng": 10.801298,
-      "type": "intersection"
+      "name": "Junction: Hintereis 2",
+      "lat": 46.788292,
+      "lng": 10.791935,
+      "type": "intersection",
+      "ele": 2962
     },
     {
       "id": "node_51",
-      "name": "Junction: S2 Gletschersee 2",
-      "lat": 46.780518,
-      "lng": 10.804175,
-      "type": "intersection"
+      "name": "Junction #52",
+      "lat": 46.769752,
+      "lng": 10.798129,
+      "type": "intersection",
+      "ele": 3196
     },
     {
       "id": "node_52",
       "name": "Junction: G1",
-      "lat": 46.775568,
-      "lng": 10.800643,
-      "type": "intersection"
+      "lat": 46.770029,
+      "lng": 10.799678,
+      "type": "intersection",
+      "ele": 3160
     },
     {
       "id": "node_53",
-      "name": "Junction: S1 Gletschersee 1",
-      "lat": 46.775997,
-      "lng": 10.800945,
-      "type": "intersection"
+      "name": "Junction: G2",
+      "lat": 46.770068,
+      "lng": 10.801298,
+      "type": "intersection",
+      "ele": 3134
     },
     {
       "id": "node_54",
-      "name": "Junction: S1 Gletschersee 1",
-      "lat": 46.776485,
-      "lng": 10.803991,
-      "type": "intersection"
+      "name": "Junction: S2 Gletschersee 2",
+      "lat": 46.780518,
+      "lng": 10.804175,
+      "type": "intersection",
+      "ele": 2856
     },
     {
       "id": "node_55",
       "name": "Junction: S1 Gletschersee 1",
-      "lat": 46.781576,
-      "lng": 10.803082,
-      "type": "intersection"
+      "lat": 46.776367,
+      "lng": 10.801096,
+      "type": "intersection",
+      "ele": 3006
     },
     {
       "id": "node_56",
-      "name": "Junction: Schmugglerabfahrt - Pista dei Contrabbandieri",
-      "lat": 46.773312,
-      "lng": 10.783488,
-      "type": "intersection"
+      "name": "Junction: S1 Gletschersee 1",
+      "lat": 46.776485,
+      "lng": 10.803991,
+      "type": "intersection",
+      "ele": 2976
     },
     {
       "id": "node_57",
-      "name": "Junction: Schmugglerabfahrt - Pista dei Contrabbandieri",
-      "lat": 46.766702,
-      "lng": 10.785231,
-      "type": "intersection"
+      "name": "Junction: S1 Gletschersee 1",
+      "lat": 46.781576,
+      "lng": 10.803082,
+      "type": "intersection",
+      "ele": 2815
     },
     {
       "id": "node_58",
-      "name": "Junction: Transhumanz",
-      "lat": 46.762445,
-      "lng": 10.780615,
-      "type": "intersection"
+      "name": "Junction #59",
+      "lat": 46.775941,
+      "lng": 10.800903,
+      "type": "intersection",
+      "ele": 3005
     },
     {
       "id": "node_59",
-      "name": "Junction: Teufelsegg 2",
-      "lat": 46.783418,
-      "lng": 10.76739,
-      "type": "intersection"
+      "name": "Junction: G1",
+      "lat": 46.775471,
+      "lng": 10.800629,
+      "type": "intersection",
+      "ele": 3006
     },
     {
       "id": "node_60",
-      "name": "Junction: Teufelsegg 2",
-      "lat": 46.777095,
-      "lng": 10.770859,
-      "type": "intersection"
+      "name": "Junction: Schmugglerabfahrt - Pista dei Contrabbandieri",
+      "lat": 46.773312,
+      "lng": 10.783488,
+      "type": "intersection",
+      "ele": 2419
     },
     {
       "id": "node_61",
-      "name": "Junction: Teufelsegg 2",
-      "lat": 46.77423,
-      "lng": 10.782137,
-      "type": "intersection"
+      "name": "Junction: Schmugglerabfahrt - Pista dei Contrabbandieri",
+      "lat": 46.766702,
+      "lng": 10.785231,
+      "type": "intersection",
+      "ele": 2337
     },
     {
       "id": "node_62",
-      "name": "Junction: Teufelsegg 2",
-      "lat": 46.773884,
-      "lng": 10.783174,
-      "type": "intersection"
+      "name": "Junction: Transhumanz",
+      "lat": 46.762445,
+      "lng": 10.780615,
+      "type": "intersection",
+      "ele": 2070
     },
     {
       "id": "node_63",
-      "name": "Junction: Teufelsegg 2 Variante",
-      "lat": 46.779255,
-      "lng": 10.771107,
-      "type": "intersection"
+      "name": "Junction: Teufelsegg 2",
+      "lat": 46.783418,
+      "lng": 10.76739,
+      "type": "intersection",
+      "ele": 2964
     },
     {
       "id": "node_64",
-      "name": "Junction: Teufelsegg R2",
-      "lat": 46.783631,
-      "lng": 10.764408,
-      "type": "intersection"
+      "name": "Junction: Teufelsegg 2",
+      "lat": 46.779512,
+      "lng": 10.771051,
+      "type": "intersection",
+      "ele": 2804
     },
     {
       "id": "node_65",
-      "name": "Junction #66",
-      "lat": 46.779912,
-      "lng": 10.796991,
-      "type": "intersection"
+      "name": "Junction: Teufelsegg 2",
+      "lat": 46.777095,
+      "lng": 10.770859,
+      "type": "intersection",
+      "ele": 2693
+    },
+    {
+      "id": "node_66",
+      "name": "Junction: Teufelsegg 2",
+      "lat": 46.77423,
+      "lng": 10.782137,
+      "type": "intersection",
+      "ele": 2440
+    },
+    {
+      "id": "node_67",
+      "name": "Junction: Teufelsegg 2",
+      "lat": 46.773884,
+      "lng": 10.783174,
+      "type": "intersection",
+      "ele": 2433
+    },
+    {
+      "id": "node_68",
+      "name": "Junction: Teufelsegg R2",
+      "lat": 46.783631,
+      "lng": 10.764408,
+      "type": "intersection",
+      "ele": 3025
+    },
+    {
+      "id": "node_69",
+      "name": "Junction #70",
+      "lat": 46.779857,
+      "lng": 10.797,
+      "type": "intersection",
+      "ele": 2771
     }
   ],
   "edges": [
@@ -496,7 +607,7 @@
       "to": "node_1",
       "distance": 1.2,
       "duration": 3,
-      "elevation": 264,
+      "elevation": 428,
       "geometry": [
         [
           46.755511,
@@ -548,14 +659,216 @@
       "operatingHours": "08:30-17:00"
     },
     {
+      "id": "piste_32962920_0",
+      "name": "Hintereis 1",
+      "type": "slope",
+      "from": "node_2",
+      "to": "node_3",
+      "distance": 0.38,
+      "duration": 1,
+      "elevation": -147,
+      "geometry": [
+        [
+          46.790608,
+          10.793303
+        ],
+        [
+          46.790096,
+          10.793644
+        ],
+        [
+          46.787421,
+          10.795174
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
+      "id": "piste_32962920_1",
+      "name": "Hintereis 1",
+      "type": "slope",
+      "from": "node_3",
+      "to": "node_4",
+      "distance": 0.23,
+      "duration": 1,
+      "elevation": -53,
+      "geometry": [
+        [
+          46.787421,
+          10.795174
+        ],
+        [
+          46.785454,
+          10.796059
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
+      "id": "piste_41762666_0",
+      "name": "",
+      "type": "slope",
+      "from": "node_5",
+      "to": "node_6",
+      "distance": 0.48,
+      "duration": 1,
+      "elevation": -71,
+      "geometry": [
+        [
+          46.786209,
+          10.793502
+        ],
+        [
+          46.785802,
+          10.793805
+        ],
+        [
+          46.785328,
+          10.793939
+        ],
+        [
+          46.785093,
+          10.793821
+        ],
+        [
+          46.784608,
+          10.793327
+        ],
+        [
+          46.783936,
+          10.79234
+        ],
+        [
+          46.783738,
+          10.792191
+        ],
+        [
+          46.783687,
+          10.792157
+        ],
+        [
+          46.783633,
+          10.792249
+        ],
+        [
+          46.783637,
+          10.792359
+        ],
+        [
+          46.783888,
+          10.79394
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
+      "id": "piste_52985694_0",
+      "name": "",
+      "type": "slope",
+      "from": "node_6",
+      "to": "node_7",
+      "distance": 0.29,
+      "duration": 1,
+      "elevation": -27,
+      "geometry": [
+        [
+          46.783888,
+          10.79394
+        ],
+        [
+          46.784027,
+          10.794544
+        ],
+        [
+          46.784034,
+          10.795063
+        ],
+        [
+          46.783978,
+          10.795901
+        ],
+        [
+          46.783923,
+          10.796489
+        ],
+        [
+          46.783986,
+          10.797192
+        ],
+        [
+          46.783938,
+          10.797633
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
+      "id": "piste_52985695_0",
+      "name": "",
+      "type": "slope",
+      "from": "node_8",
+      "to": "node_9",
+      "distance": 0.13,
+      "duration": 1,
+      "elevation": -16,
+      "geometry": [
+        [
+          46.781377,
+          10.799526
+        ],
+        [
+          46.781669,
+          10.798446
+        ],
+        [
+          46.781767,
+          10.797891
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_52985696_0",
+      "name": "",
+      "type": "slope",
+      "from": "node_9",
+      "to": "node_10",
+      "distance": 0.17,
+      "duration": 1,
+      "elevation": -1,
+      "geometry": [
+        [
+          46.781767,
+          10.797891
+        ],
+        [
+          46.781451,
+          10.798116
+        ],
+        [
+          46.781212,
+          10.798084
+        ],
+        [
+          46.780922,
+          10.797902
+        ],
+        [
+          46.780353,
+          10.797578
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
       "id": "lift_180421588",
       "name": "Gletscherbahn - Funivia Ghiacciai",
       "type": "lift",
-      "from": "node_2",
-      "to": "node_3",
+      "from": "node_11",
+      "to": "node_12",
       "distance": 1.79,
-      "duration": 4,
-      "elevation": 393,
+      "duration": 5,
+      "elevation": 1180,
       "geometry": [
         [
           46.757428,
@@ -578,11 +891,11 @@
       "id": "lift_187201895",
       "name": "Teufelsegg",
       "type": "lift",
-      "from": "node_4",
-      "to": "node_5",
+      "from": "node_13",
+      "to": "node_14",
       "distance": 1.79,
       "duration": 7,
-      "elevation": 393,
+      "elevation": 595,
       "geometry": [
         [
           46.773829,
@@ -672,11 +985,11 @@
       "id": "lift_189033621",
       "name": "Finail 1",
       "type": "lift",
-      "from": "node_6",
-      "to": "node_7",
+      "from": "node_15",
+      "to": "node_16",
       "distance": 0.99,
-      "duration": 3,
-      "elevation": 217,
+      "duration": 9,
+      "elevation": 206,
       "geometry": [
         [
           46.77873,
@@ -722,11 +1035,11 @@
       "id": "lift_189033622",
       "name": "Finail 2",
       "type": "lift",
-      "from": "node_6",
-      "to": "node_7",
+      "from": "node_15",
+      "to": "node_16",
       "distance": 0.99,
-      "duration": 3,
-      "elevation": 217,
+      "duration": 9,
+      "elevation": 206,
       "geometry": [
         [
           46.778744,
@@ -769,48 +1082,14 @@
       "operatingHours": "08:45-16:45"
     },
     {
-      "id": "lift_189033627",
-      "name": "Gletschersee 1",
-      "type": "lift",
-      "from": "node_8",
-      "to": "node_9",
-      "distance": 0.47,
-      "duration": 2,
-      "elevation": 103,
-      "geometry": [
-        [
-          46.77977,
-          10.796936
-        ],
-        [
-          46.778667,
-          10.798263
-        ],
-        [
-          46.777944,
-          10.799133
-        ],
-        [
-          46.777093,
-          10.800157
-        ],
-        [
-          46.776476,
-          10.800899
-        ]
-      ],
-      "subtype": "chair_lift",
-      "operatingHours": "08:45-16:45"
-    },
-    {
       "id": "lift_189033628",
       "name": "Gletschersee 2",
       "type": "lift",
-      "from": "node_8",
-      "to": "node_9",
+      "from": "node_17",
+      "to": "node_18",
       "distance": 0.47,
-      "duration": 2,
-      "elevation": 103,
+      "duration": 4,
+      "elevation": 237,
       "geometry": [
         [
           46.779779,
@@ -829,6 +1108,10 @@
           10.80026
         ],
         [
+          46.776766,
+          10.80074
+        ],
+        [
           46.776557,
           10.800993
         ]
@@ -840,11 +1123,11 @@
       "id": "lift_189033629",
       "name": "Glocken 1",
       "type": "lift",
-      "from": "node_10",
-      "to": "node_11",
+      "from": "node_19",
+      "to": "node_20",
       "distance": 0.33,
       "duration": 2,
-      "elevation": 72,
+      "elevation": 74,
       "geometry": [
         [
           46.756751,
@@ -866,11 +1149,11 @@
       "id": "lift_189033630",
       "name": "Glocken 2",
       "type": "lift",
-      "from": "node_10",
-      "to": "node_11",
+      "from": "node_19",
+      "to": "node_20",
       "distance": 0.33,
       "duration": 2,
-      "elevation": 72,
+      "elevation": 74,
       "geometry": [
         [
           46.75671,
@@ -888,11 +1171,11 @@
       "id": "lift_189033631",
       "name": "Grawand",
       "type": "lift",
-      "from": "node_12",
-      "to": "node_3",
+      "from": "node_21",
+      "to": "node_12",
       "distance": 0.7,
-      "duration": 2,
-      "elevation": 154,
+      "duration": 4,
+      "elevation": 191,
       "geometry": [
         [
           46.776032,
@@ -934,11 +1217,11 @@
       "id": "lift_189033632",
       "name": "Hintereis",
       "type": "lift",
-      "from": "node_13",
-      "to": "node_14",
+      "from": "node_9",
+      "to": "node_22",
       "distance": 1.26,
-      "duration": 5,
-      "elevation": 277,
+      "duration": 10,
+      "elevation": 346,
       "geometry": [
         [
           46.781803,
@@ -1012,11 +1295,11 @@
       "id": "lift_189033633",
       "name": "Roter Kofel",
       "type": "lift",
-      "from": "node_15",
-      "to": "node_16",
+      "from": "node_23",
+      "to": "node_24",
       "distance": 1.74,
       "duration": 6,
-      "elevation": 382,
+      "elevation": 421,
       "geometry": [
         [
           46.758086,
@@ -1107,216 +1390,14 @@
       "operatingHours": "08:45-16:45"
     },
     {
-      "id": "piste_32962920_0",
-      "name": "Hintereis 1",
-      "type": "slope",
-      "from": "node_17",
-      "to": "node_18",
-      "distance": 0.38,
-      "duration": 1,
-      "elevation": -60,
-      "geometry": [
-        [
-          46.790608,
-          10.793303
-        ],
-        [
-          46.790096,
-          10.793644
-        ],
-        [
-          46.787421,
-          10.795174
-        ]
-      ],
-      "difficulty": "red"
-    },
-    {
-      "id": "piste_32962920_1",
-      "name": "Hintereis 1",
-      "type": "slope",
-      "from": "node_18",
-      "to": "node_19",
-      "distance": 0.23,
-      "duration": 1,
-      "elevation": -36,
-      "geometry": [
-        [
-          46.787421,
-          10.795174
-        ],
-        [
-          46.785454,
-          10.796059
-        ]
-      ],
-      "difficulty": "red"
-    },
-    {
-      "id": "piste_41762666_0",
-      "name": "Piste 41762666",
-      "type": "slope",
-      "from": "node_20",
-      "to": "node_21",
-      "distance": 0.48,
-      "duration": 1,
-      "elevation": -76,
-      "geometry": [
-        [
-          46.786209,
-          10.793502
-        ],
-        [
-          46.785802,
-          10.793805
-        ],
-        [
-          46.785328,
-          10.793939
-        ],
-        [
-          46.785093,
-          10.793821
-        ],
-        [
-          46.784608,
-          10.793327
-        ],
-        [
-          46.783936,
-          10.79234
-        ],
-        [
-          46.783738,
-          10.792191
-        ],
-        [
-          46.783687,
-          10.792157
-        ],
-        [
-          46.783633,
-          10.792249
-        ],
-        [
-          46.783637,
-          10.792359
-        ],
-        [
-          46.783888,
-          10.79394
-        ]
-      ],
-      "difficulty": "red"
-    },
-    {
-      "id": "piste_52985694_0",
-      "name": "Piste 52985694",
-      "type": "slope",
-      "from": "node_21",
-      "to": "node_22",
-      "distance": 0.29,
-      "duration": 1,
-      "elevation": -46,
-      "geometry": [
-        [
-          46.783888,
-          10.79394
-        ],
-        [
-          46.784027,
-          10.794544
-        ],
-        [
-          46.784034,
-          10.795063
-        ],
-        [
-          46.783978,
-          10.795901
-        ],
-        [
-          46.783923,
-          10.796489
-        ],
-        [
-          46.783986,
-          10.797192
-        ],
-        [
-          46.783938,
-          10.797633
-        ]
-      ],
-      "difficulty": "red"
-    },
-    {
-      "id": "piste_52985695_0",
-      "name": "Piste 52985695",
-      "type": "slope",
-      "from": "node_23",
-      "to": "node_13",
-      "distance": 0.13,
-      "duration": 1,
-      "elevation": -20,
-      "geometry": [
-        [
-          46.781377,
-          10.799526
-        ],
-        [
-          46.781669,
-          10.798446
-        ],
-        [
-          46.781767,
-          10.797891
-        ]
-      ],
-      "difficulty": "blue"
-    },
-    {
-      "id": "piste_52985696_0",
-      "name": "Piste 52985696",
-      "type": "slope",
-      "from": "node_13",
-      "to": "node_24",
-      "distance": 0.17,
-      "duration": 1,
-      "elevation": -27,
-      "geometry": [
-        [
-          46.781767,
-          10.797891
-        ],
-        [
-          46.781451,
-          10.798116
-        ],
-        [
-          46.781212,
-          10.798084
-        ],
-        [
-          46.780922,
-          10.797902
-        ],
-        [
-          46.780353,
-          10.797578
-        ]
-      ],
-      "difficulty": "blue"
-    },
-    {
       "id": "piste_244525307_2",
       "name": "Schmugglerabfahrt - Pista dei Contrabbandieri",
       "type": "slope",
-      "from": "node_8",
+      "from": "node_17",
       "to": "node_25",
       "distance": 0.11,
       "duration": 1,
-      "elevation": -17,
+      "elevation": -18,
       "geometry": [
         [
           46.779336,
@@ -1349,7 +1430,7 @@
       "to": "node_26",
       "distance": 0.17,
       "duration": 1,
-      "elevation": -27,
+      "elevation": -9,
       "geometry": [
         [
           46.779378,
@@ -1386,7 +1467,7 @@
       "to": "node_27",
       "distance": 1.22,
       "duration": 2,
-      "elevation": -195,
+      "elevation": -271,
       "geometry": [
         [
           46.779001,
@@ -1571,7 +1652,7 @@
       "to": "node_28",
       "distance": 0.44,
       "duration": 1,
-      "elevation": -70,
+      "elevation": -146,
       "geometry": [
         [
           46.75263,
@@ -1607,8 +1688,8 @@
       "from": "node_28",
       "to": "node_29",
       "distance": 1.14,
-      "duration": 1,
-      "elevation": -182,
+      "duration": 2,
+      "elevation": -229,
       "geometry": [
         [
           46.756067,
@@ -1685,7 +1766,7 @@
       "to": "node_30",
       "distance": 0.19,
       "duration": 1,
-      "elevation": -30,
+      "elevation": -43,
       "geometry": [
         [
           46.756855,
@@ -1710,7 +1791,7 @@
       "to": "node_31",
       "distance": 0.5,
       "duration": 1,
-      "elevation": -80,
+      "elevation": -89,
       "geometry": [
         [
           46.7525,
@@ -1767,7 +1848,7 @@
       "to": "node_32",
       "distance": 0.7,
       "duration": 1,
-      "elevation": -112,
+      "elevation": -248,
       "geometry": [
         [
           46.754423,
@@ -1828,7 +1909,7 @@
       "to": "node_28",
       "distance": 0.25,
       "duration": 1,
-      "elevation": -40,
+      "elevation": -57,
       "geometry": [
         [
           46.754261,
@@ -1849,11 +1930,11 @@
       "id": "piste_245190152_2",
       "name": "Glocken 1",
       "type": "slope",
-      "from": "node_11",
+      "from": "node_20",
       "to": "node_33",
       "distance": 0.12,
       "duration": 1,
-      "elevation": -19,
+      "elevation": -34,
       "geometry": [
         [
           46.75782,
@@ -1875,10 +1956,10 @@
       "name": "Glocken 1",
       "type": "slope",
       "from": "node_33",
-      "to": "node_10",
+      "to": "node_19",
       "distance": 0.18,
       "duration": 1,
-      "elevation": -28,
+      "elevation": -40,
       "geometry": [
         [
           46.757665,
@@ -1903,11 +1984,11 @@
       "id": "piste_245190153_1",
       "name": "Glocken 2",
       "type": "slope",
-      "from": "node_11",
-      "to": "node_10",
+      "from": "node_20",
+      "to": "node_19",
       "distance": 0.32,
       "duration": 1,
-      "elevation": -51,
+      "elevation": -74,
       "geometry": [
         [
           46.757701,
@@ -1932,11 +2013,11 @@
       "id": "piste_245191314_1",
       "name": "Teufelsegg R1",
       "type": "slope",
-      "from": "node_5",
+      "from": "node_14",
       "to": "node_34",
       "distance": 0.15,
       "duration": 1,
-      "elevation": -24,
+      "elevation": -41,
       "geometry": [
         [
           46.783661,
@@ -1957,7 +2038,7 @@
       "to": "node_35",
       "distance": 0.42,
       "duration": 1,
-      "elevation": -67,
+      "elevation": -135,
       "geometry": [
         [
           46.782841,
@@ -1984,9 +2065,9 @@
       "type": "slope",
       "from": "node_36",
       "to": "node_37",
-      "distance": 1.15,
-      "duration": 1,
-      "elevation": -184,
+      "distance": 0.95,
+      "duration": 2,
+      "elevation": -323,
       "geometry": [
         [
           46.782614,
@@ -2027,6 +2108,23 @@
         [
           46.776314,
           10.778256
+        ]
+      ],
+      "difficulty": "black"
+    },
+    {
+      "id": "piste_245191315_1",
+      "name": "Teufelsegg R2",
+      "type": "slope",
+      "from": "node_37",
+      "to": "node_38",
+      "distance": 0.2,
+      "duration": 1,
+      "elevation": -84,
+      "geometry": [
+        [
+          46.776314,
+          10.778256
         ],
         [
           46.77559,
@@ -2043,11 +2141,11 @@
       "id": "piste_245191944_0",
       "name": "Teufelsegg R1",
       "type": "slope",
-      "from": "node_38",
-      "to": "node_39",
+      "from": "node_39",
+      "to": "node_40",
       "distance": 0.57,
       "duration": 1,
-      "elevation": -91,
+      "elevation": -205,
       "geometry": [
         [
           46.780935,
@@ -2078,13 +2176,13 @@
     },
     {
       "id": "piste_245193630_1",
-      "name": "Piste 245193630",
+      "name": "",
       "type": "slope",
-      "from": "node_40",
-      "to": "node_15",
+      "from": "node_41",
+      "to": "node_23",
       "distance": 0.53,
       "duration": 1,
-      "elevation": -84,
+      "elevation": -167,
       "geometry": [
         [
           46.761912,
@@ -2125,11 +2223,11 @@
       "id": "piste_245193631_1",
       "name": "S3 Leo Gurschler",
       "type": "slope",
-      "from": "node_41",
-      "to": "node_42",
+      "from": "node_42",
+      "to": "node_43",
       "distance": 0.26,
       "duration": 1,
-      "elevation": -41,
+      "elevation": -141,
       "geometry": [
         [
           46.777726,
@@ -2166,11 +2264,11 @@
       "id": "piste_245193631_3",
       "name": "S3 Leo Gurschler",
       "type": "slope",
-      "from": "node_42",
-      "to": "node_23",
+      "from": "node_43",
+      "to": "node_8",
       "distance": 0.21,
       "duration": 1,
-      "elevation": -33,
+      "elevation": -53,
       "geometry": [
         [
           46.780305,
@@ -2195,11 +2293,11 @@
       "id": "piste_245195677_0",
       "name": "F1",
       "type": "slope",
-      "from": "node_7",
-      "to": "node_43",
+      "from": "node_16",
+      "to": "node_44",
       "distance": 0.12,
       "duration": 1,
-      "elevation": -19,
+      "elevation": -41,
       "geometry": [
         [
           46.769998,
@@ -2216,11 +2314,11 @@
       "id": "piste_245195677_1",
       "name": "F1",
       "type": "slope",
-      "from": "node_43",
-      "to": "node_6",
-      "distance": 0.87,
-      "duration": 1,
-      "elevation": -139,
+      "from": "node_44",
+      "to": "node_45",
+      "distance": 0.82,
+      "duration": 2,
+      "elevation": -162,
       "geometry": [
         [
           46.771048,
@@ -2245,6 +2343,23 @@
         [
           46.778335,
           10.807018
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_245195677_2",
+      "name": "F1",
+      "type": "slope",
+      "from": "node_45",
+      "to": "node_15",
+      "distance": 0.04,
+      "duration": 1,
+      "elevation": -3,
+      "geometry": [
+        [
+          46.778335,
+          10.807018
         ],
         [
           46.778702,
@@ -2257,11 +2372,11 @@
       "id": "piste_245195679_0",
       "name": "F2",
       "type": "slope",
-      "from": "node_7",
-      "to": "node_6",
+      "from": "node_16",
+      "to": "node_15",
       "distance": 0.96,
       "duration": 2,
-      "elevation": -153,
+      "elevation": -206,
       "geometry": [
         [
           46.770204,
@@ -2314,11 +2429,11 @@
       "id": "piste_245195682_0",
       "name": "G3",
       "type": "slope",
-      "from": "node_44",
-      "to": "node_45",
+      "from": "node_46",
+      "to": "node_47",
       "distance": 0.42,
       "duration": 1,
-      "elevation": -67,
+      "elevation": -106,
       "geometry": [
         [
           46.770115,
@@ -2343,11 +2458,11 @@
       "id": "piste_245195682_1",
       "name": "G3",
       "type": "slope",
-      "from": "node_45",
-      "to": "node_46",
+      "from": "node_47",
+      "to": "node_48",
       "distance": 0.21,
       "duration": 1,
-      "elevation": -33,
+      "elevation": -14,
       "geometry": [
         [
           46.773846,
@@ -2368,11 +2483,11 @@
       "id": "piste_245195685_1",
       "name": "Hintereis 2",
       "type": "slope",
-      "from": "node_14",
-      "to": "node_17",
-      "distance": 0.35,
+      "from": "node_22",
+      "to": "node_49",
+      "distance": 0.25,
       "duration": 1,
-      "elevation": -56,
+      "elevation": -66,
       "geometry": [
         [
           46.792112,
@@ -2393,6 +2508,23 @@
         [
           46.791493,
           10.793009
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_245195685_2",
+      "name": "Hintereis 2",
+      "type": "slope",
+      "from": "node_49",
+      "to": "node_2",
+      "distance": 0.1,
+      "duration": 1,
+      "elevation": -20,
+      "geometry": [
+        [
+          46.791493,
+          10.793009
         ],
         [
           46.790619,
@@ -2402,14 +2534,14 @@
       "difficulty": "blue"
     },
     {
-      "id": "piste_245195685_3",
+      "id": "piste_245195685_4",
       "name": "Hintereis 2",
       "type": "slope",
-      "from": "node_17",
-      "to": "node_47",
+      "from": "node_2",
+      "to": "node_50",
       "distance": 0.31,
       "duration": 1,
-      "elevation": -49,
+      "elevation": -72,
       "geometry": [
         [
           46.790608,
@@ -2439,14 +2571,14 @@
       "difficulty": "blue"
     },
     {
-      "id": "piste_245195685_4",
+      "id": "piste_245195685_5",
       "name": "Hintereis 2",
       "type": "slope",
-      "from": "node_47",
-      "to": "node_20",
+      "from": "node_50",
+      "to": "node_5",
       "distance": 0.27,
       "duration": 1,
-      "elevation": -43,
+      "elevation": -68,
       "geometry": [
         [
           46.788292,
@@ -2472,14 +2604,14 @@
       "difficulty": "blue"
     },
     {
-      "id": "piste_245195685_6",
+      "id": "piste_245195685_7",
       "name": "Hintereis 2",
       "type": "slope",
-      "from": "node_20",
-      "to": "node_19",
+      "from": "node_5",
+      "to": "node_4",
       "distance": 0.21,
       "duration": 1,
-      "elevation": -33,
+      "elevation": -60,
       "geometry": [
         [
           46.786209,
@@ -2494,13 +2626,13 @@
     },
     {
       "id": "piste_387739789_1",
-      "name": "Piste 387739789",
+      "name": "",
       "type": "slope",
-      "from": "node_48",
-      "to": "node_49",
+      "from": "node_51",
+      "to": "node_52",
       "distance": 0.09,
       "duration": 1,
-      "elevation": -14,
+      "elevation": -36,
       "geometry": [
         [
           46.769766,
@@ -2527,13 +2659,13 @@
     },
     {
       "id": "piste_387739789_5",
-      "name": "Piste 387739789",
+      "name": "",
       "type": "slope",
-      "from": "node_49",
-      "to": "node_50",
+      "from": "node_52",
+      "to": "node_53",
       "distance": 0.1,
       "duration": 1,
-      "elevation": -16,
+      "elevation": -26,
       "geometry": [
         [
           46.770065,
@@ -2548,13 +2680,13 @@
     },
     {
       "id": "piste_387739790_0",
-      "name": "Piste 387739790",
+      "name": "",
       "type": "slope",
-      "from": "node_43",
-      "to": "node_45",
+      "from": "node_44",
+      "to": "node_47",
       "distance": 0.55,
       "duration": 1,
-      "elevation": -88,
+      "elevation": -73,
       "geometry": [
         [
           46.771048,
@@ -2585,13 +2717,13 @@
     },
     {
       "id": "piste_387739791_0",
-      "name": "Piste 387739791",
+      "name": "",
       "type": "slope",
-      "from": "node_50",
-      "to": "node_44",
+      "from": "node_53",
+      "to": "node_46",
       "distance": 0.05,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -10,
       "geometry": [
         [
           46.770068,
@@ -2606,13 +2738,13 @@
     },
     {
       "id": "piste_387739792_0",
-      "name": "Piste 387739792",
+      "name": "",
       "type": "slope",
-      "from": "node_24",
-      "to": "node_8",
+      "from": "node_10",
+      "to": "node_17",
       "distance": 0.07,
       "duration": 1,
-      "elevation": -11,
+      "elevation": -3,
       "geometry": [
         [
           46.780222,
@@ -2627,13 +2759,13 @@
     },
     {
       "id": "piste_387739793_4",
-      "name": "Piste 387739793",
+      "name": "",
       "type": "slope",
-      "from": "node_3",
-      "to": "node_48",
-      "distance": 0.05,
+      "from": "node_12",
+      "to": "node_51",
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -2,
       "geometry": [
         [
           46.769722,
@@ -2647,35 +2779,14 @@
       "difficulty": "green"
     },
     {
-      "id": "piste_387739794_3",
-      "name": "Piste 387739794",
-      "type": "slope",
-      "from": "node_3",
-      "to": "node_48",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": -8,
-      "geometry": [
-        [
-          46.769791,
-          10.797884
-        ],
-        [
-          46.769742,
-          10.798054
-        ]
-      ],
-      "difficulty": "green"
-    },
-    {
       "id": "piste_387739795_0",
-      "name": "Piste 387739795",
+      "name": "",
       "type": "slope",
-      "from": "node_51",
-      "to": "node_42",
+      "from": "node_54",
+      "to": "node_43",
       "distance": 0.21,
       "duration": 1,
-      "elevation": -33,
+      "elevation": -13,
       "geometry": [
         [
           46.780518,
@@ -2704,11 +2815,11 @@
       "id": "piste_387739797_0",
       "name": "G2",
       "type": "slope",
-      "from": "node_50",
-      "to": "node_46",
+      "from": "node_53",
+      "to": "node_48",
       "distance": 0.57,
       "duration": 1,
-      "elevation": -91,
+      "elevation": -130,
       "geometry": [
         [
           46.770068,
@@ -2734,89 +2845,14 @@
       "difficulty": "red"
     },
     {
-      "id": "piste_387739798_2",
-      "name": "G1",
-      "type": "slope",
-      "from": "node_49",
-      "to": "node_52",
-      "distance": 0.62,
-      "duration": 1,
-      "elevation": -99,
-      "geometry": [
-        [
-          46.770016,
-          10.799579
-        ],
-        [
-          46.772623,
-          10.799827
-        ],
-        [
-          46.775012,
-          10.800347
-        ],
-        [
-          46.775568,
-          10.800473
-        ]
-      ],
-      "difficulty": "red"
-    },
-    {
-      "id": "piste_387739798_4",
-      "name": "G1",
-      "type": "slope",
-      "from": "node_52",
-      "to": "node_46",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": -8,
-      "geometry": [
-        [
-          46.775471,
-          10.800629
-        ],
-        [
-          46.775364,
-          10.800802
-        ]
-      ],
-      "difficulty": "red"
-    },
-    {
-      "id": "piste_387739798_6",
-      "name": "G1",
-      "type": "slope",
-      "from": "node_46",
-      "to": "node_49",
-      "distance": 0.58,
-      "duration": 1,
-      "elevation": -92,
-      "geometry": [
-        [
-          46.775212,
-          10.800768
-        ],
-        [
-          46.773157,
-          10.800337
-        ],
-        [
-          46.770065,
-          10.799985
-        ]
-      ],
-      "difficulty": "red"
-    },
-    {
       "id": "piste_387739799_0",
       "name": "S1 Gletschersee 1",
       "type": "slope",
-      "from": "node_53",
-      "to": "node_54",
+      "from": "node_55",
+      "to": "node_56",
       "distance": 0.24,
       "duration": 1,
-      "elevation": -38,
+      "elevation": -30,
       "geometry": [
         [
           46.776116,
@@ -2849,11 +2885,11 @@
       "id": "piste_387739799_1",
       "name": "S1 Gletschersee 1",
       "type": "slope",
-      "from": "node_54",
-      "to": "node_55",
-      "distance": 0.81,
+      "from": "node_56",
+      "to": "node_45",
+      "distance": 0.31,
       "duration": 1,
-      "elevation": -129,
+      "elevation": -47,
       "geometry": [
         [
           46.776485,
@@ -2871,6 +2907,23 @@
           46.777864,
           10.806229
         ],
+        [
+          46.778335,
+          10.807018
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_387739799_2",
+      "name": "S1 Gletschersee 1",
+      "type": "slope",
+      "from": "node_45",
+      "to": "node_57",
+      "distance": 0.5,
+      "duration": 1,
+      "elevation": -114,
+      "geometry": [
         [
           46.778335,
           10.807018
@@ -2902,11 +2955,11 @@
       "id": "piste_387739800_0",
       "name": "S1 Gletschersee 1",
       "type": "slope",
-      "from": "node_55",
-      "to": "node_23",
+      "from": "node_57",
+      "to": "node_8",
       "distance": 0.28,
       "duration": 1,
-      "elevation": -44,
+      "elevation": -25,
       "geometry": [
         [
           46.78166,
@@ -2943,11 +2996,11 @@
       "id": "piste_387739800_2",
       "name": "S1 Gletschersee 1",
       "type": "slope",
-      "from": "node_23",
-      "to": "node_24",
+      "from": "node_8",
+      "to": "node_10",
       "distance": 0.18,
       "duration": 1,
-      "elevation": -28,
+      "elevation": -17,
       "geometry": [
         [
           46.781337,
@@ -2973,14 +3026,35 @@
       "difficulty": "blue"
     },
     {
+      "id": "piste_390539962_0",
+      "name": "S2 Gletschersee 2",
+      "type": "slope",
+      "from": "node_18",
+      "to": "node_55",
+      "distance": 0.01,
+      "duration": 1,
+      "elevation": -1,
+      "geometry": [
+        [
+          46.776491,
+          10.801068
+        ],
+        [
+          46.77641,
+          10.801114
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
       "id": "piste_390539962_2",
       "name": "S2 Gletschersee 2",
       "type": "slope",
-      "from": "node_9",
-      "to": "node_51",
+      "from": "node_55",
+      "to": "node_54",
       "distance": 0.64,
       "duration": 1,
-      "elevation": -102,
+      "elevation": -150,
       "geometry": [
         [
           46.776375,
@@ -3021,11 +3095,11 @@
       "id": "piste_390539962_3",
       "name": "S2 Gletschersee 2",
       "type": "slope",
-      "from": "node_51",
-      "to": "node_55",
+      "from": "node_54",
+      "to": "node_57",
       "distance": 0.13,
       "duration": 1,
-      "elevation": -20,
+      "elevation": -41,
       "geometry": [
         [
           46.780518,
@@ -3040,13 +3114,13 @@
     },
     {
       "id": "piste_390539963_0",
-      "name": "Piste 390539963",
+      "name": "",
       "type": "slope",
-      "from": "node_46",
-      "to": "node_52",
-      "distance": 0.05,
+      "from": "node_48",
+      "to": "node_58",
+      "distance": 0.04,
       "duration": 1,
-      "elevation": -8,
+      "elevation": 1,
       "geometry": [
         [
           46.77532,
@@ -3060,39 +3134,18 @@
       "difficulty": "blue"
     },
     {
-      "id": "piste_390539963_1",
-      "name": "Piste 390539963",
+      "id": "piste_390539964_1",
+      "name": "",
       "type": "slope",
-      "from": "node_52",
-      "to": "node_53",
-      "distance": 0.05,
+      "from": "node_55",
+      "to": "node_58",
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -1,
       "geometry": [
         [
-          46.775664,
-          10.800828
-        ],
-        [
-          46.775937,
-          10.800913
-        ]
-      ],
-      "difficulty": "blue"
-    },
-    {
-      "id": "piste_390539963_2",
-      "name": "Piste 390539963",
-      "type": "slope",
-      "from": "node_53",
-      "to": "node_9",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": -8,
-      "geometry": [
-        [
-          46.775937,
-          10.800913
+          46.776318,
+          10.801015
         ],
         [
           46.776116,
@@ -3103,13 +3156,13 @@
     },
     {
       "id": "piste_390539965_0",
-      "name": "Piste 390539965",
+      "name": "",
       "type": "slope",
-      "from": "node_46",
-      "to": "node_12",
+      "from": "node_59",
+      "to": "node_58",
       "distance": 0.05,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -1,
       "geometry": [
         [
           46.775471,
@@ -3123,35 +3176,14 @@
       "difficulty": "red"
     },
     {
-      "id": "piste_390539965_2",
-      "name": "Piste 390539965",
-      "type": "slope",
-      "from": "node_9",
-      "to": "node_12",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": -8,
-      "geometry": [
-        [
-          46.776116,
-          10.80101
-        ],
-        [
-          46.775977,
-          10.800886
-        ]
-      ],
-      "difficulty": "red"
-    },
-    {
       "id": "piste_390539966_0",
-      "name": "Piste 390539966",
+      "name": "",
       "type": "slope",
-      "from": "node_45",
-      "to": "node_54",
+      "from": "node_47",
+      "to": "node_56",
       "distance": 0.31,
       "duration": 1,
-      "elevation": -49,
+      "elevation": -42,
       "geometry": [
         [
           46.773846,
@@ -3170,13 +3202,13 @@
     },
     {
       "id": "piste_390539967_0",
-      "name": "Piste 390539967",
+      "name": "",
       "type": "slope",
-      "from": "node_9",
-      "to": "node_41",
+      "from": "node_55",
+      "to": "node_42",
       "distance": 0.12,
       "duration": 1,
-      "elevation": -19,
+      "elevation": -22,
       "geometry": [
         [
           46.776491,
@@ -3201,11 +3233,11 @@
       "id": "piste_392129051_0",
       "name": "Schmugglerabfahrt - Pista dei Contrabbandieri",
       "type": "slope",
-      "from": "node_56",
-      "to": "node_57",
+      "from": "node_60",
+      "to": "node_61",
       "distance": 0.74,
       "duration": 1,
-      "elevation": -118,
+      "elevation": -82,
       "geometry": [
         [
           46.773258,
@@ -3234,11 +3266,11 @@
       "id": "piste_849308401_1",
       "name": "T2 Schmugglerabfahrt - Pista dei Contrabbandieri",
       "type": "slope",
-      "from": "node_57",
-      "to": "node_40",
+      "from": "node_61",
+      "to": "node_41",
       "distance": 0.54,
       "duration": 1,
-      "elevation": -86,
+      "elevation": -149,
       "geometry": [
         [
           46.766724,
@@ -3287,11 +3319,11 @@
       "id": "piste_849308401_3",
       "name": "T2 Schmugglerabfahrt - Pista dei Contrabbandieri",
       "type": "slope",
-      "from": "node_40",
+      "from": "node_41",
       "to": "node_33",
       "distance": 0.43,
       "duration": 1,
-      "elevation": -68,
+      "elevation": -132,
       "geometry": [
         [
           46.761679,
@@ -3352,11 +3384,11 @@
       "id": "piste_849308402_1",
       "name": "Transhumanz",
       "type": "slope",
-      "from": "node_57",
-      "to": "node_58",
+      "from": "node_61",
+      "to": "node_62",
       "distance": 1.16,
-      "duration": 1,
-      "elevation": -185,
+      "duration": 2,
+      "elevation": -267,
       "geometry": [
         [
           46.766603,
@@ -3429,11 +3461,11 @@
       "id": "piste_849308402_3",
       "name": "Transhumanz",
       "type": "slope",
-      "from": "node_58",
-      "to": "node_15",
+      "from": "node_62",
+      "to": "node_23",
       "distance": 0.5,
       "duration": 1,
-      "elevation": -80,
+      "elevation": -49,
       "geometry": [
         [
           46.762407,
@@ -3466,11 +3498,11 @@
       "id": "piste_849308403_0",
       "name": "Hasen-Abfahrt",
       "type": "slope",
-      "from": "node_58",
+      "from": "node_62",
       "to": "node_30",
       "distance": 0.72,
-      "duration": 1,
-      "elevation": -115,
+      "duration": 2,
+      "elevation": -56,
       "geometry": [
         [
           46.762407,
@@ -3523,7 +3555,7 @@
       "to": "node_0",
       "distance": 0.12,
       "duration": 1,
-      "elevation": -19,
+      "elevation": -10,
       "geometry": [
         [
           46.756548,
@@ -3538,13 +3570,13 @@
     },
     {
       "id": "piste_849308404_0",
-      "name": "Piste 849308404",
+      "name": "",
       "type": "slope",
-      "from": "node_15",
-      "to": "node_10",
+      "from": "node_23",
+      "to": "node_19",
       "distance": 0.18,
       "duration": 1,
-      "elevation": -28,
+      "elevation": -5,
       "geometry": [
         [
           46.758086,
@@ -3573,11 +3605,11 @@
       "id": "piste_849308405_1",
       "name": "Teufelsegg 2",
       "type": "slope",
-      "from": "node_5",
+      "from": "node_14",
       "to": "node_34",
       "distance": 0.2,
       "duration": 1,
-      "elevation": -32,
+      "elevation": -41,
       "geometry": [
         [
           46.783548,
@@ -3603,10 +3635,10 @@
       "name": "Teufelsegg 2",
       "type": "slope",
       "from": "node_34",
-      "to": "node_59",
+      "to": "node_63",
       "distance": 0.11,
       "duration": 1,
-      "elevation": -17,
+      "elevation": -25,
       "geometry": [
         [
           46.782841,
@@ -3623,11 +3655,11 @@
       "id": "piste_849308405_4",
       "name": "Teufelsegg 2",
       "type": "slope",
-      "from": "node_59",
+      "from": "node_63",
       "to": "node_36",
       "distance": 0.27,
       "duration": 1,
-      "elevation": -43,
+      "elevation": -67,
       "geometry": [
         [
           46.783418,
@@ -3656,7 +3688,7 @@
       "to": "node_35",
       "distance": 0.15,
       "duration": 1,
-      "elevation": -24,
+      "elevation": -43,
       "geometry": [
         [
           46.782614,
@@ -3674,10 +3706,10 @@
       "name": "Teufelsegg 2",
       "type": "slope",
       "from": "node_35",
-      "to": "node_38",
+      "to": "node_39",
       "distance": 0.05,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -17,
       "geometry": [
         [
           46.781266,
@@ -3694,16 +3726,33 @@
       "id": "piste_849308405_7",
       "name": "Teufelsegg 2",
       "type": "slope",
-      "from": "node_38",
-      "to": "node_60",
-      "distance": 0.55,
+      "from": "node_39",
+      "to": "node_64",
+      "distance": 0.16,
       "duration": 1,
-      "elevation": -88,
+      "elevation": -33,
       "geometry": [
         [
           46.780935,
           10.771664
         ],
+        [
+          46.779576,
+          10.771037
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
+      "id": "piste_849308405_8",
+      "name": "Teufelsegg 2",
+      "type": "slope",
+      "from": "node_64",
+      "to": "node_65",
+      "distance": 0.39,
+      "duration": 1,
+      "elevation": -111,
+      "geometry": [
         [
           46.779576,
           10.771037
@@ -3728,14 +3777,14 @@
       "difficulty": "red"
     },
     {
-      "id": "piste_849308405_8",
+      "id": "piste_849308405_9",
       "name": "Teufelsegg 2",
       "type": "slope",
-      "from": "node_60",
-      "to": "node_39",
+      "from": "node_65",
+      "to": "node_40",
       "distance": 0.29,
       "duration": 1,
-      "elevation": -46,
+      "elevation": -61,
       "geometry": [
         [
           46.777163,
@@ -3757,14 +3806,14 @@
       "difficulty": "red"
     },
     {
-      "id": "piste_849308405_9",
+      "id": "piste_849308405_10",
       "name": "Teufelsegg 2",
       "type": "slope",
-      "from": "node_39",
+      "from": "node_40",
       "to": "node_37",
-      "distance": 0.75,
+      "distance": 0.29,
       "duration": 1,
-      "elevation": -120,
+      "elevation": -58,
       "geometry": [
         [
           46.776329,
@@ -3774,6 +3823,23 @@
           46.776507,
           10.77742
         ],
+        [
+          46.776314,
+          10.778256
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
+      "id": "piste_849308405_11",
+      "name": "Teufelsegg 2",
+      "type": "slope",
+      "from": "node_37",
+      "to": "node_38",
+      "distance": 0.45,
+      "duration": 1,
+      "elevation": -84,
+      "geometry": [
         [
           46.776314,
           10.778256
@@ -3818,14 +3884,14 @@
       "difficulty": "red"
     },
     {
-      "id": "piste_849308405_10",
+      "id": "piste_849308405_12",
       "name": "Teufelsegg 2",
       "type": "slope",
-      "from": "node_37",
-      "to": "node_61",
+      "from": "node_38",
+      "to": "node_66",
       "distance": 0.18,
       "duration": 1,
-      "elevation": -28,
+      "elevation": -50,
       "geometry": [
         [
           46.775274,
@@ -3843,14 +3909,14 @@
       "difficulty": "red"
     },
     {
-      "id": "piste_849308405_11",
+      "id": "piste_849308405_13",
       "name": "Teufelsegg 2",
       "type": "slope",
-      "from": "node_61",
-      "to": "node_4",
+      "from": "node_66",
+      "to": "node_13",
       "distance": 0.05,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -5,
       "geometry": [
         [
           46.77423,
@@ -3864,14 +3930,14 @@
       "difficulty": "red"
     },
     {
-      "id": "piste_849308405_12",
+      "id": "piste_849308405_14",
       "name": "Teufelsegg 2",
       "type": "slope",
-      "from": "node_4",
-      "to": "node_62",
-      "distance": 0.05,
+      "from": "node_13",
+      "to": "node_67",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -2,
       "geometry": [
         [
           46.77404,
@@ -3889,10 +3955,10 @@
       "name": "Teufelsegg 2 Variante",
       "type": "slope",
       "from": "node_34",
-      "to": "node_63",
-      "distance": 0.56,
+      "to": "node_64",
+      "distance": 0.53,
       "duration": 1,
-      "elevation": -89,
+      "elevation": -185,
       "geometry": [
         [
           46.782749,
@@ -3905,23 +3971,19 @@
         [
           46.779576,
           10.771037
-        ],
-        [
-          46.779255,
-          10.771107
         ]
       ],
       "difficulty": "black"
     },
     {
       "id": "piste_849308408_1",
-      "name": "Piste 849308408",
+      "name": "",
       "type": "slope",
-      "from": "node_21",
+      "from": "node_6",
       "to": "node_26",
       "distance": 0.62,
       "duration": 1,
-      "elevation": -99,
+      "elevation": -80,
       "geometry": [
         [
           46.783606,
@@ -4014,11 +4076,11 @@
       "id": "piste_849308409_0",
       "name": "Hintereis 2",
       "type": "slope",
-      "from": "node_19",
-      "to": "node_22",
+      "from": "node_4",
+      "to": "node_7",
       "distance": 0.23,
       "duration": 1,
-      "elevation": -36,
+      "elevation": -38,
       "geometry": [
         [
           46.785454,
@@ -4047,11 +4109,11 @@
       "id": "piste_849308409_1",
       "name": "Hintereis 2",
       "type": "slope",
-      "from": "node_22",
-      "to": "node_13",
+      "from": "node_7",
+      "to": "node_9",
       "distance": 0.25,
       "duration": 1,
-      "elevation": -40,
+      "elevation": -22,
       "geometry": [
         [
           46.783938,
@@ -4072,11 +4134,11 @@
       "id": "piste_849308409_3",
       "name": "Hintereis 2",
       "type": "slope",
-      "from": "node_13",
+      "from": "node_9",
       "to": "node_25",
       "distance": 0.34,
       "duration": 1,
-      "elevation": -54,
+      "elevation": -22,
       "geometry": [
         [
           46.781596,
@@ -4107,13 +4169,13 @@
     },
     {
       "id": "piste_849308410_0",
-      "name": "Piste 849308410",
+      "name": "",
       "type": "slope",
-      "from": "node_47",
-      "to": "node_18",
+      "from": "node_50",
+      "to": "node_3",
       "distance": 0.27,
       "duration": 1,
-      "elevation": -43,
+      "elevation": -75,
       "geometry": [
         [
           46.788292,
@@ -4134,11 +4196,11 @@
       "id": "piste_849308412_0",
       "name": "G1",
       "type": "slope",
-      "from": "node_49",
-      "to": "node_46",
+      "from": "node_52",
+      "to": "node_59",
       "distance": 0.61,
       "duration": 1,
-      "elevation": -97,
+      "elevation": -154,
       "geometry": [
         [
           46.770041,
@@ -4159,11 +4221,11 @@
       "id": "piste_1132190799_3",
       "name": "Schmugglerabfahrt - Pista dei Contrabbandieri",
       "type": "slope",
-      "from": "node_42",
-      "to": "node_8",
+      "from": "node_43",
+      "to": "node_17",
       "distance": 0.29,
       "duration": 1,
-      "elevation": -46,
+      "elevation": -73,
       "geometry": [
         [
           46.780034,
@@ -4228,7 +4290,7 @@
       "to": "node_0",
       "distance": 0.28,
       "duration": 1,
-      "elevation": -44,
+      "elevation": -91,
       "geometry": [
         [
           46.755306,
@@ -4257,11 +4319,11 @@
       "id": "piste_1321681979_1",
       "name": "Teufelsegg R1",
       "type": "slope",
-      "from": "node_60",
-      "to": "node_61",
+      "from": "node_65",
+      "to": "node_66",
       "distance": 0.98,
-      "duration": 1,
-      "elevation": -156,
+      "duration": 2,
+      "elevation": -253,
       "geometry": [
         [
           46.776993,
@@ -4306,11 +4368,11 @@
       "id": "piste_1321681981_0",
       "name": "Teufelsegg R2",
       "type": "slope",
-      "from": "node_64",
-      "to": "node_59",
+      "from": "node_68",
+      "to": "node_63",
       "distance": 0.23,
       "duration": 1,
-      "elevation": -36,
+      "elevation": -61,
       "geometry": [
         [
           46.783631,
@@ -4332,10 +4394,10 @@
       "name": "Schmugglerabfahrt - Pista dei Contrabbandieri",
       "type": "slope",
       "from": "node_27",
-      "to": "node_62",
+      "to": "node_67",
       "distance": 0.26,
       "duration": 1,
-      "elevation": -41,
+      "elevation": -39,
       "geometry": [
         [
           46.776116,
@@ -4404,11 +4466,11 @@
       "id": "piste_1321681982_6",
       "name": "Schmugglerabfahrt - Pista dei Contrabbandieri",
       "type": "slope",
-      "from": "node_62",
-      "to": "node_56",
-      "distance": 0.05,
+      "from": "node_67",
+      "to": "node_60",
+      "distance": 0.04,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -14,
       "geometry": [
         [
           46.773656,
@@ -4422,35 +4484,55 @@
       "difficulty": "red"
     },
     {
-      "id": "piste_1321681984_0",
-      "name": "Piste 1321681984",
+      "id": "piste_1321681983_1",
+      "name": "",
       "type": "slope",
-      "from": "node_65",
-      "to": "node_8",
-      "distance": 0.05,
+      "from": "node_22",
+      "to": "node_49",
+      "distance": 0.32,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -66,
       "geometry": [
         [
-          46.779912,
-          10.796991
+          46.792314,
+          10.789819
         ],
         [
-          46.77977,
-          10.796936
+          46.792531,
+          10.790012
+        ],
+        [
+          46.792641,
+          10.790275
+        ],
+        [
+          46.792876,
+          10.791557
+        ],
+        [
+          46.792832,
+          10.791809
+        ],
+        [
+          46.792689,
+          10.79205
+        ],
+        [
+          46.791734,
+          10.792893
         ]
       ],
-      "difficulty": "blue"
+      "difficulty": "red"
     },
     {
       "id": "piste_1321681985_0",
-      "name": "Piste 1321681985",
+      "name": "",
       "type": "slope",
-      "from": "node_24",
-      "to": "node_65",
+      "from": "node_10",
+      "to": "node_69",
       "distance": 0.05,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -2,
       "geometry": [
         [
           46.780222,
@@ -4464,27 +4546,6 @@
       "difficulty": "blue"
     },
     {
-      "id": "piste_1321681985_1",
-      "name": "Piste 1321681985",
-      "type": "slope",
-      "from": "node_65",
-      "to": "node_8",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": -8,
-      "geometry": [
-        [
-          46.779912,
-          10.796991
-        ],
-        [
-          46.779779,
-          10.797094
-        ]
-      ],
-      "difficulty": "blue"
-    },
-    {
       "id": "piste_1485328156_1",
       "name": "Familienpiste Lazaun",
       "type": "slope",
@@ -4492,7 +4553,7 @@
       "to": "node_29",
       "distance": 0.15,
       "duration": 1,
-      "elevation": -24,
+      "elevation": -38,
       "geometry": [
         [
           46.755546,
@@ -4522,14 +4583,14 @@
       "difficulty": "red"
     },
     {
-      "id": "walk_node_2_node_10",
+      "id": "walk_node_11_node_19",
       "name": "Walk: Gletscherbahn - Funivia Ghiacciai (Base) ↔ Glocken 1 (Base)",
       "type": "walk",
-      "from": "node_2",
-      "to": "node_10",
+      "from": "node_11",
+      "to": "node_19",
       "distance": 0.08,
       "duration": 1,
-      "elevation": 0,
+      "elevation": -2,
       "bidirectional": true,
       "geometry": [
         [
@@ -4543,14 +4604,14 @@
       ]
     },
     {
-      "id": "walk_node_2_node_15",
+      "id": "walk_node_11_node_23",
       "name": "Walk: Gletscherbahn - Funivia Ghiacciai (Base) ↔ Roter Kofel (Base)",
       "type": "walk",
-      "from": "node_2",
-      "to": "node_15",
+      "from": "node_11",
+      "to": "node_23",
       "distance": 0.08,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 3,
       "bidirectional": true,
       "geometry": [
         [
@@ -4564,35 +4625,14 @@
       ]
     },
     {
-      "id": "walk_node_3_node_48",
-      "name": "Walk: Gletscherbahn - Funivia Ghiacciai (Summit / Top) ↔ Junction #49",
-      "type": "walk",
-      "from": "node_3",
-      "to": "node_48",
-      "distance": 0.03,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.769837,
-          10.797758
-        ],
-        [
-          46.769752,
-          10.798129
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_4_node_16",
+      "id": "walk_node_13_node_24",
       "name": "Walk: Teufelsegg (Base) ↔ Roter Kofel (Summit / Top)",
       "type": "walk",
-      "from": "node_4",
-      "to": "node_16",
+      "from": "node_13",
+      "to": "node_24",
       "distance": 0.06,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 7,
       "bidirectional": true,
       "geometry": [
         [
@@ -4606,56 +4646,14 @@
       ]
     },
     {
-      "id": "walk_node_4_node_61",
-      "name": "Walk: Teufelsegg (Base) ↔ Junction: Teufelsegg 2",
-      "type": "walk",
-      "from": "node_4",
-      "to": "node_61",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.77391,
-          10.782623
-        ],
-        [
-          46.77423,
-          10.782137
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_4_node_62",
-      "name": "Walk: Teufelsegg (Base) ↔ Junction: Teufelsegg 2",
-      "type": "walk",
-      "from": "node_4",
-      "to": "node_62",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.77391,
-          10.782623
-        ],
-        [
-          46.773884,
-          10.783174
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_5_node_64",
+      "id": "walk_node_14_node_68",
       "name": "Walk: Teufelsegg (Summit / Top) ↔ Junction: Teufelsegg R2",
       "type": "walk",
-      "from": "node_5",
-      "to": "node_64",
+      "from": "node_14",
+      "to": "node_68",
       "distance": 0.04,
       "duration": 1,
-      "elevation": 0,
+      "elevation": -5,
       "bidirectional": true,
       "geometry": [
         [
@@ -4669,119 +4667,140 @@
       ]
     },
     {
-      "id": "walk_node_8_node_65",
-      "name": "Walk: Gletschersee 1 (Base) ↔ Junction #66",
+      "id": "walk_node_17_node_69",
+      "name": "Walk: Gletschersee 2 (Base) ↔ Junction #70",
       "type": "walk",
-      "from": "node_8",
-      "to": "node_65",
+      "from": "node_17",
+      "to": "node_69",
       "distance": 0.04,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 1,
       "bidirectional": true,
       "geometry": [
         [
-          46.779534,
-          10.797089
+          46.779483,
+          10.797111
         ],
         [
-          46.779912,
-          10.796991
+          46.779857,
+          10.797
         ]
       ]
     },
     {
-      "id": "walk_node_9_node_12",
-      "name": "Walk: Gletschersee 1 (Summit / Top) ↔ Grawand (Base)",
+      "id": "walk_node_18_node_58",
+      "name": "Walk: Gletschersee 2 (Summit / Top) ↔ Junction #59",
       "type": "walk",
-      "from": "node_9",
-      "to": "node_12",
-      "distance": 0.05,
+      "from": "node_18",
+      "to": "node_58",
+      "distance": 0.07,
+      "duration": 1,
+      "elevation": -2,
+      "bidirectional": true,
+      "geometry": [
+        [
+          46.776524,
+          10.80103
+        ],
+        [
+          46.775941,
+          10.800903
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_18_node_21",
+      "name": "Walk: Gletschersee 2 (Summit / Top) ↔ Grawand (Base)",
+      "type": "walk",
+      "from": "node_18",
+      "to": "node_21",
+      "distance": 0.07,
       "duration": 1,
       "elevation": 0,
       "bidirectional": true,
       "geometry": [
         [
-          46.776361,
-          10.80106
+          46.776524,
+          10.80103
         ],
         [
-          46.775966,
-          10.800764
+          46.776032,
+          10.800396
         ]
       ]
     },
     {
-      "id": "walk_node_9_node_53",
-      "name": "Walk: Gletschersee 1 (Summit / Top) ↔ Junction: S1 Gletschersee 1",
+      "id": "walk_node_21_node_58",
+      "name": "Walk: Grawand (Base) ↔ Junction #59",
       "type": "walk",
-      "from": "node_9",
-      "to": "node_53",
+      "from": "node_21",
+      "to": "node_58",
       "distance": 0.04,
       "duration": 1,
-      "elevation": 0,
+      "elevation": -2,
       "bidirectional": true,
       "geometry": [
         [
-          46.776361,
-          10.80106
+          46.776032,
+          10.800396
         ],
         [
-          46.775997,
-          10.800945
+          46.775941,
+          10.800903
         ]
       ]
     },
     {
-      "id": "walk_node_12_node_52",
+      "id": "walk_node_21_node_59",
       "name": "Walk: Grawand (Base) ↔ Junction: G1",
       "type": "walk",
-      "from": "node_12",
-      "to": "node_52",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.775966,
-          10.800764
-        ],
-        [
-          46.775568,
-          10.800643
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_12_node_53",
-      "name": "Walk: Grawand (Base) ↔ Junction: S1 Gletschersee 1",
-      "type": "walk",
-      "from": "node_12",
-      "to": "node_53",
-      "distance": 0.01,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.775966,
-          10.800764
-        ],
-        [
-          46.775997,
-          10.800945
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_16_node_61",
-      "name": "Walk: Roter Kofel (Summit / Top) ↔ Junction: Teufelsegg 2",
-      "type": "walk",
-      "from": "node_16",
-      "to": "node_61",
+      "from": "node_21",
+      "to": "node_59",
       "distance": 0.06,
       "duration": 1,
-      "elevation": 0,
+      "elevation": -1,
+      "bidirectional": true,
+      "geometry": [
+        [
+          46.776032,
+          10.800396
+        ],
+        [
+          46.775471,
+          10.800629
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_21_node_55",
+      "name": "Walk: Grawand (Base) ↔ Junction: S1 Gletschersee 1",
+      "type": "walk",
+      "from": "node_21",
+      "to": "node_55",
+      "distance": 0.07,
+      "duration": 1,
+      "elevation": -1,
+      "bidirectional": true,
+      "geometry": [
+        [
+          46.776032,
+          10.800396
+        ],
+        [
+          46.776367,
+          10.801096
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_24_node_66",
+      "name": "Walk: Roter Kofel (Summit / Top) ↔ Junction: Teufelsegg 2",
+      "type": "walk",
+      "from": "node_24",
+      "to": "node_66",
+      "distance": 0.06,
+      "duration": 1,
+      "elevation": -2,
       "bidirectional": true,
       "geometry": [
         [
@@ -4795,170 +4814,23 @@
       ]
     },
     {
-      "id": "walk_node_24_node_65",
-      "name": "Walk: Junction: S1 Gletschersee 1 ↔ Junction #66",
-      "type": "walk",
-      "from": "node_24",
-      "to": "node_65",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.780288,
-          10.797547
-        ],
-        [
-          46.779912,
-          10.796991
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_35_node_38",
-      "name": "Walk: Junction: Teufelsegg R1 ↔ Junction: Teufelsegg R1",
-      "type": "walk",
-      "from": "node_35",
-      "to": "node_38",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.781266,
-          10.771164
-        ],
-        [
-          46.780935,
-          10.771664
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_44_node_50",
-      "name": "Walk: Junction: G3 ↔ Junction: G2",
-      "type": "walk",
-      "from": "node_44",
-      "to": "node_50",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.770115,
-          10.801998
-        ],
-        [
-          46.770068,
-          10.801298
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_46_node_52",
+      "id": "walk_node_48_node_59",
       "name": "Walk: Junction: G3 ↔ Junction: G1",
       "type": "walk",
-      "from": "node_46",
-      "to": "node_52",
-      "distance": 0.03,
+      "from": "node_48",
+      "to": "node_59",
+      "distance": 0.04,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 2,
       "bidirectional": true,
       "geometry": [
         [
-          46.775291,
-          10.800841
+          46.775221,
+          10.800971
         ],
         [
-          46.775568,
-          10.800643
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_52_node_53",
-      "name": "Walk: Junction: G1 ↔ Junction: S1 Gletschersee 1",
-      "type": "walk",
-      "from": "node_52",
-      "to": "node_53",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.775568,
-          10.800643
-        ],
-        [
-          46.775997,
-          10.800945
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_56_node_62",
-      "name": "Walk: Junction: Schmugglerabfahrt - Pista dei Contrabbandieri ↔ Junction: Teufelsegg 2",
-      "type": "walk",
-      "from": "node_56",
-      "to": "node_62",
-      "distance": 0.07,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.773312,
-          10.783488
-        ],
-        [
-          46.773884,
-          10.783174
-        ]
-      ]
-    },
-    {
-      "id": "walk_connect_node_30_node_2",
-      "name": "Walk: Junction: Rennpiste Lazaun ↔ Gletscherbahn - Funivia Ghiacciai (Base)",
-      "type": "walk",
-      "from": "node_30",
-      "to": "node_2",
-      "distance": 0.21,
-      "duration": 3,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.756507,
-          10.780356
-        ],
-        [
-          46.757428,
-          10.782721
-        ]
-      ]
-    },
-    {
-      "id": "walk_connect_node_51_node_6",
-      "name": "Walk: Junction: S2 Gletschersee 2 ↔ Finail 1 (Base)",
-      "type": "walk",
-      "from": "node_51",
-      "to": "node_6",
-      "distance": 0.32,
-      "duration": 4,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.780518,
-          10.804175
-        ],
-        [
-          46.778727,
-          10.807418
+          46.775471,
+          10.800629
         ]
       ]
     }

@@ -2,7 +2,14 @@
   "id": "ovindoli",
   "name": "Ovindoli & Campo Felice",
   "country": "Italy",
+  "countryCode": "IT",
   "flag": "🇮🇹",
+  "timezone": "Europe/Rome",
+  "season": {
+    "start": "12-01",
+    "end": "04-15",
+    "source": "Ventana genérica del 1 de diciembre al 15 de abril, sin fechas propias de la estación"
+  },
   "bounds": [
     [
       42.1323,
@@ -14,407 +21,493 @@
     ]
   ],
   "center": [
-    42.1443,
-    13.4803
+    42.1439,
+    13.4807
   ],
   "stats": {
-    "slopes": "15.4 km",
+    "slopes": "14.9 km",
     "lifts": 12,
-    "elevation": "1400m - 2220m",
-    "drop": "820m"
+    "elevation": "1425m - 2060m",
+    "drop": "635m"
+  },
+  "sources": {
+    "osm": "2026-12-03T01:52:59Z",
+    "elevation": "Copernicus GLO-30",
+    "elevationNotice": "produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.",
+    "generated": "2026-12-03"
   },
   "nodes": [
     {
-      "id": "node_22",
+      "id": "node_0",
       "name": "Anfiteatro (Base)",
-      "lat": 42.144286,
-      "lng": 13.477003,
-      "type": "station"
+      "lat": 42.144544,
+      "lng": 13.477192,
+      "type": "station",
+      "ele": 1812
     },
     {
-      "id": "node_23",
+      "id": "node_1",
       "name": "Anfiteatro (Summit / Top)",
       "lat": 42.142708,
       "lng": 13.462725,
-      "type": "station"
+      "type": "station",
+      "ele": 2060
     },
     {
-      "id": "node_24",
+      "id": "node_2",
       "name": "Campetto Degli Alpini (Base)",
       "lat": 42.142607,
       "lng": 13.482985,
-      "type": "station"
+      "type": "station",
+      "ele": 1732
     },
     {
-      "id": "node_25",
+      "id": "node_3",
       "name": "Campetto Degli Alpini (Summit / Top)",
-      "lat": 42.138076,
-      "lng": 13.478616,
-      "type": "station"
+      "lat": 42.137996,
+      "lng": 13.478759,
+      "type": "station",
+      "ele": 1965
     },
     {
-      "id": "node_26",
+      "id": "node_4",
       "name": "Capanna Brinn (Base)",
       "lat": 42.144356,
       "lng": 13.478256,
-      "type": "station"
+      "type": "station",
+      "ele": 1803
     },
     {
-      "id": "node_27",
+      "id": "node_5",
       "name": "Capanna Brinn (Summit / Top)",
       "lat": 42.148172,
       "lng": 13.470815,
-      "type": "station"
+      "type": "station",
+      "ele": 1942
     },
     {
-      "id": "node_28",
+      "id": "node_6",
       "name": "Belvedere (Base)",
       "lat": 42.144557,
       "lng": 13.478793,
-      "type": "station"
+      "type": "station",
+      "ele": 1807
     },
     {
-      "id": "node_29",
+      "id": "node_7",
       "name": "Belvedere (Summit / Top)",
       "lat": 42.144659,
       "lng": 13.479833,
-      "type": "station"
+      "type": "station",
+      "ele": 1812
     },
     {
-      "id": "node_30",
+      "id": "node_8",
       "name": "Fonte Fredda (Base)",
       "lat": 42.144767,
       "lng": 13.496259,
-      "type": "station"
+      "type": "station",
+      "ele": 1462
     },
     {
-      "id": "node_31",
+      "id": "node_9",
       "name": "Fonte Fredda (Summit / Top)",
-      "lat": 42.137287,
-      "lng": 13.479569,
-      "type": "station"
+      "lat": 42.137297,
+      "lng": 13.479248,
+      "type": "station",
+      "ele": 1966
     },
     {
-      "id": "node_32",
+      "id": "node_10",
       "name": "Le Fosse (Base)",
       "lat": 42.144761,
       "lng": 13.495562,
-      "type": "station"
+      "type": "station",
+      "ele": 1465
     },
     {
-      "id": "node_33",
+      "id": "node_11",
       "name": "Dolce Vita (Base)",
       "lat": 42.149897,
       "lng": 13.494854,
-      "type": "station"
+      "type": "station",
+      "ele": 1425
     },
     {
-      "id": "node_34",
+      "id": "node_12",
       "name": "Dolce Vita (Summit / Top)",
       "lat": 42.14536,
       "lng": 13.492001,
-      "type": "station"
+      "type": "station",
+      "ele": 1509
     },
     {
-      "id": "node_35",
-      "name": "Snow Park (Base)",
-      "lat": 42.145482,
-      "lng": 13.46786,
-      "type": "station"
-    },
-    {
-      "id": "node_36",
-      "name": "Snow Park (Summit / Top)",
-      "lat": 42.143883,
-      "lng": 13.466524,
-      "type": "station"
-    },
-    {
-      "id": "node_40",
-      "name": "Minnie (Base)",
-      "lat": 42.146682,
-      "lng": 13.496088,
-      "type": "station"
-    },
-    {
-      "id": "node_41",
+      "id": "node_13",
       "name": "Minnie (Summit / Top)",
       "lat": 42.146477,
       "lng": 13.493624,
-      "type": "station"
+      "type": "station",
+      "ele": 1489
     },
     {
-      "id": "node_46",
-      "name": "Topolino (Base)",
-      "lat": 42.146118,
-      "lng": 13.495508,
-      "type": "station"
+      "id": "node_14",
+      "name": "Minnie (Base)",
+      "lat": 42.146682,
+      "lng": 13.496088,
+      "type": "station",
+      "ele": 1460
     },
     {
-      "id": "node_47",
-      "name": "Topolino (Summit / Top)",
-      "lat": 42.145138,
-      "lng": 13.49262,
-      "type": "station"
-    },
-    {
-      "id": "node_48",
-      "name": "Kids (Summit / Top)",
-      "lat": 42.143795,
-      "lng": 13.476982,
-      "type": "station"
-    },
-    {
-      "id": "node_49",
-      "name": "Max Bortolotti (Base)",
-      "lat": 42.149099,
-      "lng": 13.467904,
-      "type": "station"
-    },
-    {
-      "id": "node_50",
-      "name": "Max Bortolotti (Summit / Top)",
-      "lat": 42.146708,
-      "lng": 13.462872,
-      "type": "station"
-    },
-    {
-      "id": "node_86",
+      "id": "node_15",
       "name": "Junction: Dolce Vita",
       "lat": 42.145866,
       "lng": 13.492459,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1502
     },
     {
-      "id": "node_87",
+      "id": "node_16",
       "name": "Junction: Dolce Vita",
       "lat": 42.14636,
       "lng": 13.492681,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1495
     },
     {
-      "id": "node_88",
+      "id": "node_17",
+      "name": "Topolino (Summit / Top)",
+      "lat": 42.145138,
+      "lng": 13.49262,
+      "type": "station",
+      "ele": 1506
+    },
+    {
+      "id": "node_18",
       "name": "Junction: Topolino",
       "lat": 42.146085,
       "lng": 13.492783,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1496
     },
     {
-      "id": "node_89",
+      "id": "node_19",
+      "name": "Topolino (Base)",
+      "lat": 42.146118,
+      "lng": 13.495508,
+      "type": "station",
+      "ele": 1465
+    },
+    {
+      "id": "node_20",
+      "name": "Junction: Vetrina",
+      "lat": 42.144259,
+      "lng": 13.485755,
+      "type": "intersection",
+      "ele": 1655
+    },
+    {
+      "id": "node_21",
       "name": "Junction: Vetrina",
       "lat": 42.145534,
       "lng": 13.488358,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1600
     },
     {
-      "id": "node_90",
+      "id": "node_22",
       "name": "Junction: Vetrina",
       "lat": 42.144708,
       "lng": 13.492813,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1505
     },
     {
-      "id": "node_91",
+      "id": "node_23",
       "name": "Junction: Canalone",
       "lat": 42.144273,
       "lng": 13.489633,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1564
     },
     {
-      "id": "node_92",
+      "id": "node_24",
       "name": "Junction: Capanna Brinn",
       "lat": 42.147239,
       "lng": 13.471034,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1920
     },
     {
-      "id": "node_93",
+      "id": "node_25",
       "name": "Junction: Capanna Brinn",
       "lat": 42.146284,
       "lng": 13.47296,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1883
     },
     {
-      "id": "node_94",
+      "id": "node_26",
       "name": "Junction: Capanna Brinn",
       "lat": 42.145354,
       "lng": 13.475418,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1842
     },
     {
-      "id": "node_95",
+      "id": "node_27",
       "name": "Junction: Capanna Brinn",
       "lat": 42.144703,
       "lng": 13.476571,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1821
     },
     {
-      "id": "node_96",
-      "name": "Junction: Capanna Brinn",
-      "lat": 42.144585,
-      "lng": 13.477232,
-      "type": "intersection"
-    },
-    {
-      "id": "node_97",
+      "id": "node_28",
       "name": "Junction: Canalone",
       "lat": 42.142893,
       "lng": 13.482149,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1730
     },
     {
-      "id": "node_98",
+      "id": "node_29",
       "name": "Junction: Canalone",
       "lat": 42.144015,
       "lng": 13.478771,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1800
     },
     {
-      "id": "node_99",
+      "id": "node_30",
       "name": "Junction: Canalone",
       "lat": 42.143131,
       "lng": 13.481659,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1737
     },
     {
-      "id": "node_100",
+      "id": "node_31",
       "name": "Junction: Canalone",
       "lat": 42.14415,
       "lng": 13.490413,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1551
     },
     {
-      "id": "node_101",
+      "id": "node_32",
       "name": "Junction: Canalone",
       "lat": 42.144599,
       "lng": 13.493392,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1499
     },
     {
-      "id": "node_102",
+      "id": "node_33",
+      "name": "Snow Park (Base)",
+      "lat": 42.145482,
+      "lng": 13.46786,
+      "type": "station",
+      "ele": 1947
+    },
+    {
+      "id": "node_34",
+      "name": "Snow Park (Summit / Top)",
+      "lat": 42.143883,
+      "lng": 13.466524,
+      "type": "station",
+      "ele": 1983
+    },
+    {
+      "id": "node_35",
       "name": "Junction: Anfiteatro",
       "lat": 42.143386,
       "lng": 13.465852,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1999
     },
     {
-      "id": "node_103",
-      "name": "Junction: Anfiteatro",
-      "lat": 42.143731,
-      "lng": 13.466877,
-      "type": "intersection"
-    },
-    {
-      "id": "node_104",
+      "id": "node_36",
       "name": "Junction: Anfiteatro",
       "lat": 42.143693,
       "lng": 13.468937,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1971
     },
     {
-      "id": "node_105",
+      "id": "node_37",
       "name": "Junction: Anfiteatro",
       "lat": 42.143795,
       "lng": 13.469357,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1967
     },
     {
-      "id": "node_106",
-      "name": "Junction: Anfiteatro",
-      "lat": 42.143562,
-      "lng": 13.477245,
-      "type": "intersection"
+      "id": "node_38",
+      "name": "Kids (Summit / Top)",
+      "lat": 42.143579,
+      "lng": 13.477226,
+      "type": "station",
+      "ele": 1819
     },
     {
-      "id": "node_107",
+      "id": "node_39",
       "name": "Junction: Anfiteatro",
       "lat": 42.144382,
       "lng": 13.477698,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1806
     },
     {
-      "id": "node_108",
-      "name": "Junction #109",
+      "id": "node_40",
+      "name": "Junction #41",
       "lat": 42.144268,
       "lng": 13.471358,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1923
     },
     {
-      "id": "node_109",
+      "id": "node_41",
       "name": "Junction: Genziane",
       "lat": 42.144274,
       "lng": 13.471138,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1926
     },
     {
-      "id": "node_110",
+      "id": "node_42",
       "name": "Junction: Belvedere",
       "lat": 42.145697,
       "lng": 13.470024,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1932
     },
     {
-      "id": "node_111",
+      "id": "node_43",
       "name": "Junction: Daino",
       "lat": 42.143559,
       "lng": 13.466272,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1993
     },
     {
-      "id": "node_112",
+      "id": "node_44",
       "name": "Junction: Daino",
       "lat": 42.145581,
       "lng": 13.469115,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1941
     },
     {
-      "id": "node_113",
+      "id": "node_45",
       "name": "Junction: Panoramica",
-      "lat": 42.142503,
-      "lng": 13.477788,
-      "type": "intersection"
+      "lat": 42.142501,
+      "lng": 13.477756,
+      "type": "intersection",
+      "ele": 1842
     },
     {
-      "id": "node_114",
+      "id": "node_46",
+      "name": "Junction: Pistone",
+      "lat": 42.137982,
+      "lng": 13.479356,
+      "type": "intersection",
+      "ele": 1959
+    },
+    {
+      "id": "node_47",
       "name": "Junction: Pistone",
       "lat": 42.13794,
       "lng": 13.480196,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1950
     },
     {
-      "id": "node_115",
+      "id": "node_48",
+      "name": "Junction: Pistone",
+      "lat": 42.13905,
+      "lng": 13.487252,
+      "type": "intersection",
+      "ele": 1764
+    },
+    {
+      "id": "node_49",
       "name": "Junction: Pistone",
       "lat": 42.141076,
       "lng": 13.491862,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1600
     },
     {
-      "id": "node_116",
+      "id": "node_50",
       "name": "Junction: Pistone",
       "lat": 42.144139,
       "lng": 13.494795,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1491
     },
     {
-      "id": "node_117",
+      "id": "node_51",
       "name": "Junction: Settebello",
       "lat": 42.140975,
       "lng": 13.478417,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1855
     },
     {
-      "id": "node_118",
+      "id": "node_52",
       "name": "Junction: Settebello",
-      "lat": 42.14198,
-      "lng": 13.479976,
-      "type": "intersection"
+      "lat": 42.141965,
+      "lng": 13.480016,
+      "type": "intersection",
+      "ele": 1806
     },
     {
-      "id": "node_119",
+      "id": "node_53",
+      "name": "Junction: Panoramica",
+      "lat": 42.138335,
+      "lng": 13.477923,
+      "type": "intersection",
+      "ele": 1958
+    },
+    {
+      "id": "node_54",
+      "name": "Junction #55",
+      "lat": 42.137667,
+      "lng": 13.478988,
+      "type": "intersection",
+      "ele": 1964
+    },
+    {
+      "id": "node_55",
+      "name": "Kids (Base)",
+      "lat": 42.144142,
+      "lng": 13.476985,
+      "type": "station",
+      "ele": 1811
+    },
+    {
+      "id": "node_56",
       "name": "Junction: Aquila",
       "lat": 42.139496,
       "lng": 13.482545,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1862
+    },
+    {
+      "id": "node_57",
+      "name": "Max Bortolotti (Base)",
+      "lat": 42.149099,
+      "lng": 13.467904,
+      "type": "station",
+      "ele": 1919
+    },
+    {
+      "id": "node_58",
+      "name": "Max Bortolotti (Summit / Top)",
+      "lat": 42.146708,
+      "lng": 13.462872,
+      "type": "station",
+      "ele": 2034
     }
   ],
   "edges": [
@@ -422,11 +515,11 @@
       "id": "lift_203805172",
       "name": "Anfiteatro",
       "type": "lift",
-      "from": "node_22",
-      "to": "node_23",
+      "from": "node_0",
+      "to": "node_1",
       "distance": 1.19,
-      "duration": 4,
-      "elevation": 261,
+      "duration": 5,
+      "elevation": 248,
       "geometry": [
         [
           42.144358,
@@ -496,11 +589,11 @@
       "id": "lift_203805173",
       "name": "Campetto Degli Alpini",
       "type": "lift",
-      "from": "node_24",
-      "to": "node_25",
+      "from": "node_2",
+      "to": "node_3",
       "distance": 0.59,
       "duration": 2,
-      "elevation": 129,
+      "elevation": 233,
       "geometry": [
         [
           42.142495,
@@ -554,11 +647,11 @@
       "id": "lift_203805178",
       "name": "Capanna Brinn",
       "type": "lift",
-      "from": "node_26",
-      "to": "node_27",
+      "from": "node_4",
+      "to": "node_5",
       "distance": 0.72,
-      "duration": 2,
-      "elevation": 158,
+      "duration": 3,
+      "elevation": 139,
       "geometry": [
         [
           42.144519,
@@ -616,11 +709,11 @@
       "id": "lift_203805182",
       "name": "Belvedere",
       "type": "lift",
-      "from": "node_28",
-      "to": "node_29",
+      "from": "node_6",
+      "to": "node_7",
       "distance": 0.07,
       "duration": 2,
-      "elevation": 15,
+      "elevation": 5,
       "geometry": [
         [
           42.144593,
@@ -638,11 +731,11 @@
       "id": "lift_203805187",
       "name": "Fonte Fredda",
       "type": "lift",
-      "from": "node_30",
-      "to": "node_31",
+      "from": "node_8",
+      "to": "node_9",
       "distance": 1.6,
       "duration": 6,
-      "elevation": 352,
+      "elevation": 504,
       "geometry": [
         [
           42.144625,
@@ -728,11 +821,11 @@
       "id": "lift_203805189",
       "name": "Le Fosse",
       "type": "lift",
-      "from": "node_32",
-      "to": "node_29",
+      "from": "node_10",
+      "to": "node_7",
       "distance": 1.26,
       "duration": 3,
-      "elevation": 277,
+      "elevation": 347,
       "geometry": [
         [
           42.144972,
@@ -791,11 +884,11 @@
       "id": "lift_203808143",
       "name": "Dolce Vita",
       "type": "lift",
-      "from": "node_33",
-      "to": "node_34",
+      "from": "node_11",
+      "to": "node_12",
       "distance": 0.54,
       "duration": 2,
-      "elevation": 118,
+      "elevation": 84,
       "geometry": [
         [
           42.149907,
@@ -826,138 +919,16 @@
           13.492635
         ],
         [
+          42.146107,
+          13.492282
+        ],
+        [
+          42.145707,
+          13.492022
+        ],
+        [
           42.145564,
           13.49193
-        ]
-      ],
-      "subtype": "chair_lift",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_203815016",
-      "name": "Snow Park",
-      "type": "lift",
-      "from": "node_35",
-      "to": "node_36",
-      "distance": 0.21,
-      "duration": 2,
-      "elevation": 46,
-      "geometry": [
-        [
-          42.145482,
-          13.46786
-        ],
-        [
-          42.143965,
-          13.466326
-        ]
-      ],
-      "subtype": "magic_carpet",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_1241872603",
-      "name": "Minnie",
-      "type": "lift",
-      "from": "node_40",
-      "to": "node_41",
-      "distance": 0.22,
-      "duration": 2,
-      "elevation": 48,
-      "geometry": [
-        [
-          42.146787,
-          13.496105
-        ],
-        [
-          42.146568,
-          13.493492
-        ]
-      ],
-      "subtype": "magic_carpet",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_1354460816",
-      "name": "Topolino",
-      "type": "lift",
-      "from": "node_46",
-      "to": "node_47",
-      "distance": 0.26,
-      "duration": 2,
-      "elevation": 57,
-      "geometry": [
-        [
-          42.146094,
-          13.495558
-        ],
-        [
-          42.146036,
-          13.495382
-        ],
-        [
-          42.145912,
-          13.495008
-        ],
-        [
-          42.145786,
-          13.49463
-        ],
-        [
-          42.145614,
-          13.494111
-        ],
-        [
-          42.1452,
-          13.492867
-        ],
-        [
-          42.145152,
-          13.492721
-        ]
-      ],
-      "subtype": "chair_lift",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_1354460819",
-      "name": "Kids",
-      "type": "lift",
-      "from": "node_22",
-      "to": "node_48",
-      "distance": 0.05,
-      "duration": 2,
-      "elevation": 11,
-      "geometry": [
-        [
-          42.144142,
-          13.476985
-        ],
-        [
-          42.143795,
-          13.476982
-        ]
-      ],
-      "subtype": "magic_carpet",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_1354467862",
-      "name": "Max Bortolotti",
-      "type": "lift",
-      "from": "node_49",
-      "to": "node_50",
-      "distance": 0.49,
-      "duration": 2,
-      "elevation": 107,
-      "geometry": [
-        [
-          42.149099,
-          13.467904
-        ],
-        [
-          42.146708,
-          13.462872
         ]
       ],
       "subtype": "chair_lift",
@@ -967,11 +938,11 @@
       "id": "piste_203808145_2",
       "name": "Minnie",
       "type": "slope",
-      "from": "node_41",
-      "to": "node_40",
+      "from": "node_13",
+      "to": "node_14",
       "distance": 0.19,
       "duration": 1,
-      "elevation": -30,
+      "elevation": -29,
       "geometry": [
         [
           42.146415,
@@ -1000,11 +971,11 @@
       "id": "piste_203808146_3",
       "name": "Dolce Vita",
       "type": "slope",
-      "from": "node_34",
-      "to": "node_86",
-      "distance": 0.05,
+      "from": "node_12",
+      "to": "node_15",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -7,
       "geometry": [
         [
           42.145531,
@@ -1021,11 +992,11 @@
       "id": "piste_203808146_5",
       "name": "Dolce Vita",
       "type": "slope",
-      "from": "node_86",
-      "to": "node_87",
+      "from": "node_15",
+      "to": "node_16",
       "distance": 0.05,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -7,
       "geometry": [
         [
           42.146033,
@@ -1042,11 +1013,11 @@
       "id": "piste_203808146_6",
       "name": "Dolce Vita",
       "type": "slope",
-      "from": "node_87",
-      "to": "node_33",
+      "from": "node_16",
+      "to": "node_11",
       "distance": 0.41,
       "duration": 1,
-      "elevation": -65,
+      "elevation": -70,
       "geometry": [
         [
           42.146435,
@@ -1095,11 +1066,11 @@
       "id": "piste_203808148_2",
       "name": "Topolino",
       "type": "slope",
-      "from": "node_47",
-      "to": "node_86",
-      "distance": 0.05,
+      "from": "node_17",
+      "to": "node_15",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -4,
       "geometry": [
         [
           42.145408,
@@ -1116,11 +1087,11 @@
       "id": "piste_203808148_4",
       "name": "Topolino",
       "type": "slope",
-      "from": "node_86",
-      "to": "node_88",
-      "distance": 0.05,
+      "from": "node_15",
+      "to": "node_18",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -6,
       "geometry": [
         [
           42.145864,
@@ -1137,11 +1108,11 @@
       "id": "piste_203808148_5",
       "name": "Topolino",
       "type": "slope",
-      "from": "node_88",
-      "to": "node_46",
+      "from": "node_18",
+      "to": "node_19",
       "distance": 0.21,
       "duration": 1,
-      "elevation": -33,
+      "elevation": -31,
       "geometry": [
         [
           42.146085,
@@ -1174,11 +1145,11 @@
       "id": "piste_203810202_2",
       "name": "Vetrina",
       "type": "slope",
-      "from": "node_29",
-      "to": "node_89",
-      "distance": 0.71,
+      "from": "node_7",
+      "to": "node_20",
+      "distance": 0.47,
       "duration": 1,
-      "elevation": -113,
+      "elevation": -157,
       "geometry": [
         [
           42.144631,
@@ -1259,6 +1230,23 @@
         [
           42.144259,
           13.485755
+        ]
+      ],
+      "difficulty": "black"
+    },
+    {
+      "id": "piste_203810202_3",
+      "name": "Vetrina",
+      "type": "slope",
+      "from": "node_20",
+      "to": "node_21",
+      "distance": 0.24,
+      "duration": 1,
+      "elevation": -55,
+      "geometry": [
+        [
+          42.144259,
+          13.485755
         ],
         [
           42.144404,
@@ -1304,14 +1292,14 @@
       "difficulty": "black"
     },
     {
-      "id": "piste_203810202_5",
+      "id": "piste_203810202_6",
       "name": "Vetrina",
       "type": "slope",
-      "from": "node_89",
-      "to": "node_34",
+      "from": "node_21",
+      "to": "node_12",
       "distance": 0.28,
       "duration": 1,
-      "elevation": -44,
+      "elevation": -91,
       "geometry": [
         [
           42.145589,
@@ -1373,14 +1361,14 @@
       "difficulty": "black"
     },
     {
-      "id": "piste_203810202_7",
+      "id": "piste_203810202_8",
       "name": "Vetrina",
       "type": "slope",
-      "from": "node_34",
-      "to": "node_47",
-      "distance": 0.05,
+      "from": "node_12",
+      "to": "node_17",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -3,
       "geometry": [
         [
           42.145293,
@@ -1394,14 +1382,14 @@
       "difficulty": "black"
     },
     {
-      "id": "piste_203810202_10",
+      "id": "piste_203810202_11",
       "name": "Vetrina",
       "type": "slope",
-      "from": "node_47",
-      "to": "node_90",
-      "distance": 0.05,
+      "from": "node_17",
+      "to": "node_22",
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -1,
       "geometry": [
         [
           42.144967,
@@ -1416,13 +1404,13 @@
     },
     {
       "id": "piste_203813900_1",
-      "name": "Piste 203813900",
+      "name": "",
       "type": "slope",
-      "from": "node_89",
-      "to": "node_91",
+      "from": "node_21",
+      "to": "node_23",
       "distance": 0.16,
       "duration": 1,
-      "elevation": -25,
+      "elevation": -36,
       "geometry": [
         [
           42.145486,
@@ -1471,11 +1459,11 @@
       "id": "piste_203813902_2",
       "name": "Capanna Brinn",
       "type": "slope",
-      "from": "node_27",
-      "to": "node_92",
+      "from": "node_5",
+      "to": "node_24",
       "distance": 0.08,
       "duration": 1,
-      "elevation": -12,
+      "elevation": -22,
       "geometry": [
         [
           42.148071,
@@ -1512,11 +1500,11 @@
       "id": "piste_203813902_5",
       "name": "Capanna Brinn",
       "type": "slope",
-      "from": "node_92",
-      "to": "node_93",
+      "from": "node_24",
+      "to": "node_25",
       "distance": 0.16,
       "duration": 1,
-      "elevation": -25,
+      "elevation": -37,
       "geometry": [
         [
           42.147053,
@@ -1565,11 +1553,11 @@
       "id": "piste_203813902_8",
       "name": "Capanna Brinn",
       "type": "slope",
-      "from": "node_93",
-      "to": "node_94",
+      "from": "node_25",
+      "to": "node_26",
       "distance": 0.19,
       "duration": 1,
-      "elevation": -30,
+      "elevation": -41,
       "geometry": [
         [
           42.146248,
@@ -1606,11 +1594,11 @@
       "id": "piste_203813902_10",
       "name": "Capanna Brinn",
       "type": "slope",
-      "from": "node_94",
-      "to": "node_95",
+      "from": "node_26",
+      "to": "node_27",
       "distance": 0.1,
       "duration": 1,
-      "elevation": -16,
+      "elevation": -21,
       "geometry": [
         [
           42.145285,
@@ -1635,11 +1623,11 @@
       "id": "piste_203813902_12",
       "name": "Capanna Brinn",
       "type": "slope",
-      "from": "node_95",
-      "to": "node_96",
-      "distance": 0.05,
+      "from": "node_27",
+      "to": "node_0",
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -9,
       "geometry": [
         [
           42.144649,
@@ -1656,11 +1644,11 @@
       "id": "piste_203813902_15",
       "name": "Capanna Brinn",
       "type": "slope",
-      "from": "node_96",
-      "to": "node_26",
-      "distance": 0.05,
+      "from": "node_0",
+      "to": "node_4",
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -9,
       "geometry": [
         [
           42.144468,
@@ -1675,13 +1663,13 @@
     },
     {
       "id": "piste_203813903_3",
-      "name": "Piste 203813903",
+      "name": "",
       "type": "slope",
-      "from": "node_97",
-      "to": "node_24",
-      "distance": 0.05,
+      "from": "node_28",
+      "to": "node_2",
+      "distance": 0.04,
       "duration": 1,
-      "elevation": -8,
+      "elevation": 2,
       "geometry": [
         [
           42.142731,
@@ -1702,11 +1690,11 @@
       "id": "piste_203813904_2",
       "name": "Canalone",
       "type": "slope",
-      "from": "node_29",
-      "to": "node_28",
+      "from": "node_7",
+      "to": "node_6",
       "distance": 0.05,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -5,
       "geometry": [
         [
           42.144589,
@@ -1723,11 +1711,11 @@
       "id": "piste_203813904_4",
       "name": "Canalone",
       "type": "slope",
-      "from": "node_28",
-      "to": "node_26",
-      "distance": 0.05,
+      "from": "node_6",
+      "to": "node_4",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -4,
       "geometry": [
         [
           42.144529,
@@ -1744,11 +1732,11 @@
       "id": "piste_203813904_7",
       "name": "Canalone",
       "type": "slope",
-      "from": "node_26",
-      "to": "node_98",
-      "distance": 0.05,
+      "from": "node_4",
+      "to": "node_29",
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -3,
       "geometry": [
         [
           42.144207,
@@ -1765,11 +1753,11 @@
       "id": "piste_203813904_10",
       "name": "Canalone",
       "type": "slope",
-      "from": "node_98",
-      "to": "node_99",
+      "from": "node_29",
+      "to": "node_30",
       "distance": 0.24,
       "duration": 1,
-      "elevation": -38,
+      "elevation": -63,
       "geometry": [
         [
           42.143994,
@@ -1830,11 +1818,11 @@
       "id": "piste_203813904_12",
       "name": "Canalone",
       "type": "slope",
-      "from": "node_99",
-      "to": "node_97",
-      "distance": 0.05,
+      "from": "node_30",
+      "to": "node_28",
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -7,
       "geometry": [
         [
           42.143125,
@@ -1851,11 +1839,11 @@
       "id": "piste_203813904_16",
       "name": "Canalone",
       "type": "slope",
-      "from": "node_97",
-      "to": "node_91",
-      "distance": 0.62,
+      "from": "node_28",
+      "to": "node_20",
+      "distance": 0.31,
       "duration": 1,
-      "elevation": -99,
+      "elevation": -75,
       "geometry": [
         [
           42.142976,
@@ -1932,6 +1920,23 @@
         [
           42.144259,
           13.485755
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
+      "id": "piste_203813904_17",
+      "name": "Canalone",
+      "type": "slope",
+      "from": "node_20",
+      "to": "node_23",
+      "distance": 0.3,
+      "duration": 1,
+      "elevation": -91,
+      "geometry": [
+        [
+          42.144259,
+          13.485755
         ],
         [
           42.144307,
@@ -1989,14 +1994,14 @@
       "difficulty": "red"
     },
     {
-      "id": "piste_203813904_20",
+      "id": "piste_203813904_21",
       "name": "Canalone",
       "type": "slope",
-      "from": "node_91",
-      "to": "node_100",
-      "distance": 0.05,
+      "from": "node_23",
+      "to": "node_31",
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -13,
       "geometry": [
         [
           42.144181,
@@ -2010,14 +2015,14 @@
       "difficulty": "red"
     },
     {
-      "id": "piste_203813904_23",
+      "id": "piste_203813904_24",
       "name": "Canalone",
       "type": "slope",
-      "from": "node_100",
-      "to": "node_90",
+      "from": "node_31",
+      "to": "node_22",
       "distance": 0.17,
       "duration": 1,
-      "elevation": -27,
+      "elevation": -46,
       "geometry": [
         [
           42.144155,
@@ -2059,14 +2064,14 @@
       "difficulty": "red"
     },
     {
-      "id": "piste_203813904_25",
+      "id": "piste_203813904_26",
       "name": "Canalone",
       "type": "slope",
-      "from": "node_90",
-      "to": "node_101",
-      "distance": 0.05,
+      "from": "node_22",
+      "to": "node_32",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -6,
       "geometry": [
         [
           42.144676,
@@ -2080,14 +2085,14 @@
       "difficulty": "red"
     },
     {
-      "id": "piste_203813904_26",
+      "id": "piste_203813904_27",
       "name": "Canalone",
       "type": "slope",
-      "from": "node_101",
-      "to": "node_32",
+      "from": "node_32",
+      "to": "node_10",
       "distance": 0.15,
       "duration": 1,
-      "elevation": -24,
+      "elevation": -34,
       "geometry": [
         [
           42.144639,
@@ -2120,11 +2125,11 @@
       "id": "piste_203813905_3",
       "name": "Tomba",
       "type": "slope",
-      "from": "node_27",
-      "to": "node_94",
+      "from": "node_5",
+      "to": "node_26",
       "distance": 0.48,
       "duration": 1,
-      "elevation": -76,
+      "elevation": -100,
       "geometry": [
         [
           42.148057,
@@ -2213,11 +2218,11 @@
       "id": "piste_203813905_4",
       "name": "Tomba",
       "type": "slope",
-      "from": "node_94",
-      "to": "node_95",
+      "from": "node_26",
+      "to": "node_27",
       "distance": 0.11,
       "duration": 1,
-      "elevation": -17,
+      "elevation": -21,
       "geometry": [
         [
           42.14547,
@@ -2242,11 +2247,11 @@
       "id": "piste_203813905_5",
       "name": "Tomba",
       "type": "slope",
-      "from": "node_95",
-      "to": "node_96",
-      "distance": 0.05,
+      "from": "node_27",
+      "to": "node_0",
+      "distance": 0.04,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -9,
       "geometry": [
         [
           42.144863,
@@ -2260,14 +2265,36 @@
       "difficulty": "red"
     },
     {
+      "id": "lift_203815016",
+      "name": "Snow Park",
+      "type": "lift",
+      "from": "node_33",
+      "to": "node_34",
+      "distance": 0.21,
+      "duration": 2,
+      "elevation": 36,
+      "geometry": [
+        [
+          42.145482,
+          13.46786
+        ],
+        [
+          42.143965,
+          13.466326
+        ]
+      ],
+      "subtype": "magic_carpet",
+      "operatingHours": "08:45-16:45"
+    },
+    {
       "id": "piste_203815017_6",
       "name": "Anfiteatro",
       "type": "slope",
-      "from": "node_23",
-      "to": "node_102",
+      "from": "node_1",
+      "to": "node_35",
       "distance": 0.24,
       "duration": 1,
-      "elevation": -38,
+      "elevation": -61,
       "geometry": [
         [
           42.142606,
@@ -2332,11 +2359,11 @@
       "id": "piste_203815017_8",
       "name": "Anfiteatro",
       "type": "slope",
-      "from": "node_102",
-      "to": "node_103",
-      "distance": 0.07,
+      "from": "node_35",
+      "to": "node_36",
+      "distance": 0.23,
       "duration": 1,
-      "elevation": -11,
+      "elevation": -28,
       "geometry": [
         [
           42.143414,
@@ -2350,23 +2377,6 @@
           42.143431,
           13.466572
         ],
-        [
-          42.143422,
-          13.466816
-        ]
-      ],
-      "difficulty": "red"
-    },
-    {
-      "id": "piste_203815017_9",
-      "name": "Anfiteatro",
-      "type": "slope",
-      "from": "node_103",
-      "to": "node_104",
-      "distance": 0.16,
-      "duration": 1,
-      "elevation": -25,
-      "geometry": [
         [
           42.143422,
           13.466816
@@ -2403,14 +2413,14 @@
       "difficulty": "red"
     },
     {
-      "id": "piste_203815017_11",
+      "id": "piste_203815017_10",
       "name": "Anfiteatro",
       "type": "slope",
-      "from": "node_104",
-      "to": "node_105",
-      "distance": 0.05,
+      "from": "node_36",
+      "to": "node_37",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -4,
       "geometry": [
         [
           42.143724,
@@ -2424,14 +2434,14 @@
       "difficulty": "red"
     },
     {
-      "id": "piste_203815017_12",
+      "id": "piste_203815017_11",
       "name": "Anfiteatro",
       "type": "slope",
-      "from": "node_105",
-      "to": "node_106",
+      "from": "node_37",
+      "to": "node_38",
       "distance": 0.65,
       "duration": 1,
-      "elevation": -104,
+      "elevation": -148,
       "geometry": [
         [
           42.143766,
@@ -2537,14 +2547,14 @@
       "difficulty": "red"
     },
     {
-      "id": "piste_203815017_16",
+      "id": "piste_203815017_15",
       "name": "Anfiteatro",
       "type": "slope",
-      "from": "node_106",
-      "to": "node_107",
+      "from": "node_38",
+      "to": "node_39",
       "distance": 0.07,
       "duration": 1,
-      "elevation": -11,
+      "elevation": -13,
       "geometry": [
         [
           42.14378,
@@ -2574,14 +2584,14 @@
       "difficulty": "red"
     },
     {
-      "id": "piste_203815017_17",
+      "id": "piste_203815017_16",
       "name": "Anfiteatro",
       "type": "slope",
-      "from": "node_107",
-      "to": "node_22",
+      "from": "node_39",
+      "to": "node_0",
       "distance": 0.06,
       "duration": 1,
-      "elevation": -9,
+      "elevation": 6,
       "geometry": [
         [
           42.144382,
@@ -2596,13 +2606,13 @@
     },
     {
       "id": "piste_203815018_1",
-      "name": "Piste 203815018",
+      "name": "",
       "type": "slope",
-      "from": "node_108",
-      "to": "node_95",
+      "from": "node_40",
+      "to": "node_27",
       "distance": 0.42,
       "duration": 1,
-      "elevation": -67,
+      "elevation": -102,
       "geometry": [
         [
           42.144277,
@@ -2679,11 +2689,11 @@
       "id": "piste_203815019_0",
       "name": "Genziane",
       "type": "slope",
-      "from": "node_104",
-      "to": "node_105",
-      "distance": 0.05,
+      "from": "node_36",
+      "to": "node_37",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -4,
       "geometry": [
         [
           42.143724,
@@ -2700,11 +2710,11 @@
       "id": "piste_203815019_1",
       "name": "Genziane",
       "type": "slope",
-      "from": "node_105",
-      "to": "node_109",
+      "from": "node_37",
+      "to": "node_41",
       "distance": 0.13,
       "duration": 1,
-      "elevation": -20,
+      "elevation": -41,
       "geometry": [
         [
           42.143825,
@@ -2741,11 +2751,11 @@
       "id": "piste_203815019_4",
       "name": "Genziane",
       "type": "slope",
-      "from": "node_109",
-      "to": "node_94",
+      "from": "node_41",
+      "to": "node_26",
       "distance": 0.36,
       "duration": 1,
-      "elevation": -57,
+      "elevation": -84,
       "geometry": [
         [
           42.144358,
@@ -2826,11 +2836,11 @@
       "id": "piste_203817290_0",
       "name": "Belvedere",
       "type": "slope",
-      "from": "node_104",
-      "to": "node_110",
+      "from": "node_36",
+      "to": "node_42",
       "distance": 0.23,
       "duration": 1,
-      "elevation": -36,
+      "elevation": -39,
       "geometry": [
         [
           42.143724,
@@ -2879,11 +2889,11 @@
       "id": "piste_203817290_3",
       "name": "Belvedere",
       "type": "slope",
-      "from": "node_110",
-      "to": "node_93",
+      "from": "node_42",
+      "to": "node_25",
       "distance": 0.21,
       "duration": 1,
-      "elevation": -33,
+      "elevation": -49,
       "geometry": [
         [
           42.145854,
@@ -2936,11 +2946,11 @@
       "id": "piste_203817295_0",
       "name": "Daino",
       "type": "slope",
-      "from": "node_102",
-      "to": "node_111",
-      "distance": 0.05,
+      "from": "node_35",
+      "to": "node_43",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -6,
       "geometry": [
         [
           42.143414,
@@ -2957,11 +2967,11 @@
       "id": "piste_203817295_1",
       "name": "Daino",
       "type": "slope",
-      "from": "node_111",
-      "to": "node_36",
-      "distance": 0.05,
+      "from": "node_43",
+      "to": "node_34",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -10,
       "geometry": [
         [
           42.143559,
@@ -2978,11 +2988,11 @@
       "id": "piste_203817295_3",
       "name": "Daino",
       "type": "slope",
-      "from": "node_36",
-      "to": "node_112",
+      "from": "node_34",
+      "to": "node_44",
       "distance": 0.26,
       "duration": 1,
-      "elevation": -41,
+      "elevation": -42,
       "geometry": [
         [
           42.143972,
@@ -3035,11 +3045,11 @@
       "id": "piste_203817295_6",
       "name": "Daino",
       "type": "slope",
-      "from": "node_112",
-      "to": "node_110",
-      "distance": 0.05,
+      "from": "node_44",
+      "to": "node_42",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -9,
       "geometry": [
         [
           42.145609,
@@ -3058,13 +3068,13 @@
     },
     {
       "id": "piste_203819465_2",
-      "name": "Piste 203819465",
+      "name": "",
       "type": "slope",
-      "from": "node_113",
-      "to": "node_98",
+      "from": "node_45",
+      "to": "node_29",
       "distance": 0.15,
       "duration": 1,
-      "elevation": -24,
+      "elevation": -42,
       "geometry": [
         [
           42.142672,
@@ -3110,43 +3120,36 @@
       "difficulty": "red"
     },
     {
-      "id": "piste_203819467_4",
+      "id": "piste_203819467_10",
       "name": "Pistone",
       "type": "slope",
-      "from": "node_25",
-      "to": "node_114",
-      "distance": 0.1,
+      "from": "node_3",
+      "to": "node_46",
+      "distance": 0.01,
       "duration": 1,
-      "elevation": -16,
+      "elevation": -6,
       "geometry": [
-        [
-          42.137922,
-          13.478688
-        ],
-        [
-          42.137871,
-          13.478758
-        ],
-        [
-          42.137837,
-          13.478874
-        ],
-        [
-          42.137841,
-          13.478959
-        ],
-        [
-          42.137873,
-          13.479064
-        ],
-        [
-          42.13792,
-          13.479184
-        ],
         [
           42.13796,
           13.479273
         ],
+        [
+          42.137982,
+          13.479356
+        ]
+      ],
+      "difficulty": "black"
+    },
+    {
+      "id": "piste_203819467_11",
+      "name": "Pistone",
+      "type": "slope",
+      "from": "node_46",
+      "to": "node_47",
+      "distance": 0.04,
+      "duration": 1,
+      "elevation": -9,
+      "geometry": [
         [
           42.137982,
           13.479356
@@ -3167,14 +3170,14 @@
       "difficulty": "black"
     },
     {
-      "id": "piste_203819467_9",
+      "id": "piste_203819467_16",
       "name": "Pistone",
       "type": "slope",
-      "from": "node_114",
-      "to": "node_115",
-      "distance": 1.39,
+      "from": "node_47",
+      "to": "node_48",
+      "distance": 0.94,
       "duration": 2,
-      "elevation": -222,
+      "elevation": -186,
       "geometry": [
         [
           42.137858,
@@ -3427,27 +3430,20 @@
         [
           42.138851,
           13.487172
-        ],
-        [
-          42.138919,
-          13.48717
-        ],
-        [
-          42.138994,
-          13.487201
-        ],
-        [
-          42.139042,
-          13.487231
-        ],
-        [
-          42.139106,
-          13.487304
-        ],
-        [
-          42.139169,
-          13.48741
-        ],
+        ]
+      ],
+      "difficulty": "black"
+    },
+    {
+      "id": "piste_203819467_23",
+      "name": "Pistone",
+      "type": "slope",
+      "from": "node_48",
+      "to": "node_49",
+      "distance": 0.39,
+      "duration": 1,
+      "elevation": -164,
+      "geometry": [
         [
           42.139229,
           13.487536
@@ -3556,14 +3552,14 @@
       "difficulty": "black"
     },
     {
-      "id": "piste_203819467_14",
+      "id": "piste_203819467_28",
       "name": "Pistone",
       "type": "slope",
-      "from": "node_115",
-      "to": "node_116",
+      "from": "node_49",
+      "to": "node_50",
       "distance": 0.38,
       "duration": 1,
-      "elevation": -60,
+      "elevation": -109,
       "geometry": [
         [
           42.1412,
@@ -3665,14 +3661,14 @@
       "difficulty": "black"
     },
     {
-      "id": "piste_203819467_18",
+      "id": "piste_203819467_32",
       "name": "Pistone",
       "type": "slope",
-      "from": "node_116",
-      "to": "node_32",
+      "from": "node_50",
+      "to": "node_10",
       "distance": 0.05,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -26,
       "geometry": [
         [
           42.144291,
@@ -3694,14 +3690,14 @@
       "difficulty": "black"
     },
     {
-      "id": "piste_203819467_23",
+      "id": "piste_203819467_37",
       "name": "Pistone",
       "type": "slope",
-      "from": "node_32",
-      "to": "node_30",
-      "distance": 0.05,
+      "from": "node_10",
+      "to": "node_8",
+      "distance": 0.01,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -3,
       "geometry": [
         [
           42.144796,
@@ -3716,13 +3712,13 @@
     },
     {
       "id": "piste_203819469_2",
-      "name": "Piste 203819469",
+      "name": "",
       "type": "slope",
-      "from": "node_101",
-      "to": "node_116",
+      "from": "node_32",
+      "to": "node_50",
       "distance": 0.1,
       "duration": 1,
-      "elevation": -16,
+      "elevation": -8,
       "geometry": [
         [
           42.144537,
@@ -3763,11 +3759,11 @@
       "id": "piste_203819470_2",
       "name": "Fontefredda",
       "type": "slope",
-      "from": "node_115",
-      "to": "node_32",
+      "from": "node_49",
+      "to": "node_10",
       "distance": 0.6,
       "duration": 1,
-      "elevation": -96,
+      "elevation": -135,
       "geometry": [
         [
           42.141069,
@@ -3948,11 +3944,11 @@
       "id": "piste_203819471_2",
       "name": "Settebello",
       "type": "slope",
-      "from": "node_117",
-      "to": "node_118",
+      "from": "node_51",
+      "to": "node_52",
       "distance": 0.14,
       "duration": 1,
-      "elevation": -22,
+      "elevation": -49,
       "geometry": [
         [
           42.141095,
@@ -3997,11 +3993,11 @@
       "id": "piste_203819471_5",
       "name": "Settebello",
       "type": "slope",
-      "from": "node_118",
-      "to": "node_97",
+      "from": "node_52",
+      "to": "node_28",
       "distance": 0.17,
       "duration": 1,
-      "elevation": -27,
+      "elevation": -76,
       "geometry": [
         [
           42.142109,
@@ -4050,11 +4046,11 @@
       "id": "piste_203819473_3",
       "name": "Panoramica",
       "type": "slope",
-      "from": "node_25",
-      "to": "node_117",
-      "distance": 0.34,
+      "from": "node_3",
+      "to": "node_53",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -54,
+      "elevation": -7,
       "geometry": [
         [
           42.138097,
@@ -4067,19 +4063,20 @@
         [
           42.138207,
           13.478127
-        ],
-        [
-          42.138268,
-          13.478023
-        ],
-        [
-          42.13834,
-          13.477892
-        ],
-        [
-          42.138447,
-          13.477765
-        ],
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
+      "id": "piste_203819473_8",
+      "name": "Panoramica",
+      "type": "slope",
+      "from": "node_53",
+      "to": "node_51",
+      "distance": 0.26,
+      "duration": 1,
+      "elevation": -103,
+      "geometry": [
         [
           42.138527,
           13.477685
@@ -4144,14 +4141,14 @@
       "difficulty": "red"
     },
     {
-      "id": "piste_203819473_7",
+      "id": "piste_203819473_12",
       "name": "Panoramica",
       "type": "slope",
-      "from": "node_117",
-      "to": "node_113",
+      "from": "node_51",
+      "to": "node_45",
       "distance": 0.15,
       "duration": 1,
-      "elevation": -24,
+      "elevation": -13,
       "geometry": [
         [
           42.141109,
@@ -4197,14 +4194,14 @@
       "difficulty": "red"
     },
     {
-      "id": "piste_203819473_11",
+      "id": "piste_203819473_16",
       "name": "Panoramica",
       "type": "slope",
-      "from": "node_113",
-      "to": "node_106",
+      "from": "node_45",
+      "to": "node_38",
       "distance": 0.1,
       "duration": 1,
-      "elevation": -16,
+      "elevation": -23,
       "geometry": [
         [
           42.142616,
@@ -4242,14 +4239,122 @@
       "difficulty": "red"
     },
     {
-      "id": "piste_237841344_0",
-      "name": "Piste 237841344",
+      "id": "piste_203820330_7",
+      "name": "",
       "type": "slope",
-      "from": "node_100",
-      "to": "node_34",
+      "from": "node_9",
+      "to": "node_54",
+      "distance": 0.01,
+      "duration": 1,
+      "elevation": -2,
+      "geometry": [
+        [
+          42.137453,
+          13.47901
+        ],
+        [
+          42.137555,
+          13.478962
+        ]
+      ],
+      "difficulty": "black"
+    },
+    {
+      "id": "piste_204052235_0",
+      "name": "",
+      "type": "slope",
+      "from": "node_9",
+      "to": "node_54",
+      "distance": 0.01,
+      "duration": 1,
+      "elevation": -2,
+      "geometry": [
+        [
+          42.137358,
+          13.47908
+        ],
+        [
+          42.137449,
+          13.478975
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
+      "id": "piste_204052235_1",
+      "name": "",
+      "type": "slope",
+      "from": "node_54",
+      "to": "node_3",
+      "distance": 0.08,
+      "duration": 1,
+      "elevation": 1,
+      "geometry": [
+        [
+          42.137449,
+          13.478975
+        ],
+        [
+          42.137588,
+          13.478835
+        ],
+        [
+          42.137704,
+          13.478723
+        ],
+        [
+          42.137791,
+          13.478626
+        ],
+        [
+          42.137891,
+          13.478524
+        ],
+        [
+          42.137982,
+          13.478417
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
+      "id": "piste_204052235_2",
+      "name": "",
+      "type": "slope",
+      "from": "node_3",
+      "to": "node_53",
+      "distance": 0.04,
+      "duration": 1,
+      "elevation": -7,
+      "geometry": [
+        [
+          42.137982,
+          13.478417
+        ],
+        [
+          42.138058,
+          13.47831
+        ],
+        [
+          42.138136,
+          13.478192
+        ],
+        [
+          42.138217,
+          13.478063
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
+      "id": "piste_237841344_0",
+      "name": "",
+      "type": "slope",
+      "from": "node_31",
+      "to": "node_12",
       "distance": 0.16,
       "duration": 1,
-      "elevation": -25,
+      "elevation": -42,
       "geometry": [
         [
           42.144143,
@@ -4267,79 +4372,14 @@
       "difficulty": "red"
     },
     {
-      "id": "piste_237842987_1",
-      "name": "Boschetto Settebello",
-      "type": "slope",
-      "from": "node_113",
-      "to": "node_118",
-      "distance": 0.26,
-      "duration": 1,
-      "elevation": -41,
-      "geometry": [
-        [
-          42.142551,
-          13.478019
-        ],
-        [
-          42.1425,
-          13.478395
-        ],
-        [
-          42.142491,
-          13.478672
-        ],
-        [
-          42.142573,
-          13.479053
-        ],
-        [
-          42.14266,
-          13.47931
-        ],
-        [
-          42.142765,
-          13.479359
-        ],
-        [
-          42.142888,
-          13.479307
-        ],
-        [
-          42.142961,
-          13.479458
-        ],
-        [
-          42.142699,
-          13.479608
-        ],
-        [
-          42.142469,
-          13.479531
-        ],
-        [
-          42.142386,
-          13.479521
-        ],
-        [
-          42.142182,
-          13.479635
-        ],
-        [
-          42.142034,
-          13.479782
-        ]
-      ],
-      "difficulty": "black"
-    },
-    {
       "id": "piste_239499833_1",
-      "name": "Piste 239499833",
+      "name": "",
       "type": "slope",
-      "from": "node_86",
-      "to": "node_87",
-      "distance": 0.05,
+      "from": "node_15",
+      "to": "node_16",
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -7,
       "geometry": [
         [
           42.146094,
@@ -4354,13 +4394,13 @@
     },
     {
       "id": "piste_239640651_0",
-      "name": "Piste 239640651",
+      "name": "",
       "type": "slope",
-      "from": "node_32",
-      "to": "node_30",
+      "from": "node_10",
+      "to": "node_8",
       "distance": 0.07,
       "duration": 1,
-      "elevation": -11,
+      "elevation": -3,
       "geometry": [
         [
           42.144788,
@@ -4375,13 +4415,13 @@
     },
     {
       "id": "piste_242407822_2",
-      "name": "Piste 242407822",
+      "name": "",
       "type": "slope",
-      "from": "node_26",
-      "to": "node_28",
-      "distance": 0.05,
+      "from": "node_4",
+      "to": "node_6",
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": 4,
       "geometry": [
         [
           42.144586,
@@ -4395,14 +4435,78 @@
       "difficulty": "blue"
     },
     {
+      "id": "lift_1241872603",
+      "name": "Minnie",
+      "type": "lift",
+      "from": "node_14",
+      "to": "node_13",
+      "distance": 0.22,
+      "duration": 2,
+      "elevation": 29,
+      "geometry": [
+        [
+          42.146787,
+          13.496105
+        ],
+        [
+          42.146568,
+          13.493492
+        ]
+      ],
+      "subtype": "magic_carpet",
+      "operatingHours": "08:45-16:45"
+    },
+    {
+      "id": "lift_1354460816",
+      "name": "Topolino",
+      "type": "lift",
+      "from": "node_19",
+      "to": "node_17",
+      "distance": 0.26,
+      "duration": 2,
+      "elevation": 41,
+      "geometry": [
+        [
+          42.146094,
+          13.495558
+        ],
+        [
+          42.146036,
+          13.495382
+        ],
+        [
+          42.145912,
+          13.495008
+        ],
+        [
+          42.145786,
+          13.49463
+        ],
+        [
+          42.145614,
+          13.494111
+        ],
+        [
+          42.1452,
+          13.492867
+        ],
+        [
+          42.145152,
+          13.492721
+        ]
+      ],
+      "subtype": "chair_lift",
+      "operatingHours": "08:45-16:45"
+    },
+    {
       "id": "piste_1354460817_2",
       "name": "Amarena",
       "type": "slope",
-      "from": "node_47",
-      "to": "node_46",
+      "from": "node_17",
+      "to": "node_19",
       "distance": 0.24,
       "duration": 1,
-      "elevation": -38,
+      "elevation": -41,
       "geometry": [
         [
           42.145044,
@@ -4449,13 +4553,13 @@
     },
     {
       "id": "piste_1354460818_1",
-      "name": "Piste 1354460818",
+      "name": "",
       "type": "slope",
-      "from": "node_34",
-      "to": "node_86",
-      "distance": 0.05,
+      "from": "node_12",
+      "to": "node_15",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -7,
       "geometry": [
         [
           42.14543,
@@ -4469,14 +4573,36 @@
       "difficulty": "blue"
     },
     {
+      "id": "lift_1354460819",
+      "name": "Kids",
+      "type": "lift",
+      "from": "node_55",
+      "to": "node_38",
+      "distance": 0.04,
+      "duration": 2,
+      "elevation": 8,
+      "geometry": [
+        [
+          42.144142,
+          13.476985
+        ],
+        [
+          42.143795,
+          13.476982
+        ]
+      ],
+      "subtype": "magic_carpet",
+      "operatingHours": "08:45-16:45"
+    },
+    {
       "id": "piste_1354460820_0",
       "name": "Aquila",
       "type": "slope",
-      "from": "node_114",
-      "to": "node_119",
+      "from": "node_47",
+      "to": "node_56",
       "distance": 0.26,
       "duration": 1,
-      "elevation": -41,
+      "elevation": -88,
       "geometry": [
         [
           42.137948,
@@ -4505,11 +4631,11 @@
       "id": "piste_1354460820_1",
       "name": "Aquila",
       "type": "slope",
-      "from": "node_119",
-      "to": "node_24",
+      "from": "node_56",
+      "to": "node_2",
       "distance": 0.4,
       "duration": 1,
-      "elevation": -64,
+      "elevation": -130,
       "geometry": [
         [
           42.139496,
@@ -4562,11 +4688,11 @@
       "id": "piste_1354460821_0",
       "name": "Grifone",
       "type": "slope",
-      "from": "node_119",
-      "to": "node_118",
+      "from": "node_56",
+      "to": "node_52",
       "distance": 0.33,
       "duration": 1,
-      "elevation": -52,
+      "elevation": -56,
       "geometry": [
         [
           42.139496,
@@ -4600,14 +4726,85 @@
       "difficulty": "black"
     },
     {
+      "id": "piste_1354460822_0",
+      "name": "Scoiattolo",
+      "type": "slope",
+      "from": "node_56",
+      "to": "node_48",
+      "distance": 0.38,
+      "duration": 1,
+      "elevation": -98,
+      "geometry": [
+        [
+          42.139496,
+          13.482545
+        ],
+        [
+          42.139629,
+          13.483124
+        ],
+        [
+          42.139681,
+          13.483714
+        ],
+        [
+          42.139685,
+          13.48417
+        ],
+        [
+          42.139665,
+          13.484626
+        ],
+        [
+          42.139518,
+          13.485189
+        ],
+        [
+          42.139268,
+          13.485892
+        ],
+        [
+          42.139128,
+          13.486429
+        ],
+        [
+          42.139065,
+          13.486965
+        ]
+      ],
+      "difficulty": "black"
+    },
+    {
+      "id": "lift_1354467862",
+      "name": "Max Bortolotti",
+      "type": "lift",
+      "from": "node_57",
+      "to": "node_58",
+      "distance": 0.49,
+      "duration": 2,
+      "elevation": 115,
+      "geometry": [
+        [
+          42.149099,
+          13.467904
+        ],
+        [
+          42.146708,
+          13.462872
+        ]
+      ],
+      "subtype": "chair_lift",
+      "operatingHours": "08:45-16:45"
+    },
+    {
       "id": "piste_1354467863_0",
       "name": "Skiweg",
       "type": "slope",
-      "from": "node_27",
-      "to": "node_49",
+      "from": "node_5",
+      "to": "node_57",
       "distance": 0.34,
       "duration": 1,
-      "elevation": -54,
+      "elevation": -23,
       "geometry": [
         [
           42.148294,
@@ -4644,11 +4841,11 @@
       "id": "piste_1354467864_0",
       "name": "Max 1",
       "type": "slope",
-      "from": "node_50",
-      "to": "node_112",
+      "from": "node_58",
+      "to": "node_44",
       "distance": 0.54,
       "duration": 1,
-      "elevation": -86,
+      "elevation": -93,
       "geometry": [
         [
           42.146708,
@@ -4705,11 +4902,11 @@
       "id": "piste_1354467865_0",
       "name": "Max 2",
       "type": "slope",
-      "from": "node_50",
-      "to": "node_92",
+      "from": "node_58",
+      "to": "node_24",
       "distance": 0.7,
       "duration": 1,
-      "elevation": -112,
+      "elevation": -114,
       "geometry": [
         [
           42.146708,
@@ -4779,182 +4976,98 @@
       "difficulty": "red"
     },
     {
-      "id": "walk_node_22_node_26",
-      "name": "Walk: Anfiteatro (Base) ↔ Capanna Brinn (Base)",
-      "type": "walk",
-      "from": "node_22",
-      "to": "node_26",
-      "distance": 0.1,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.144286,
-          13.477003
-        ],
-        [
-          42.144356,
-          13.478256
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_22_node_48",
+      "id": "walk_node_0_node_38",
       "name": "Walk: Anfiteatro (Base) ↔ Kids (Summit / Top)",
       "type": "walk",
-      "from": "node_22",
-      "to": "node_48",
+      "from": "node_0",
+      "to": "node_38",
+      "distance": 0.11,
+      "duration": 1,
+      "elevation": 7,
+      "bidirectional": true,
+      "geometry": [
+        [
+          42.144544,
+          13.477192
+        ],
+        [
+          42.143579,
+          13.477226
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_0_node_55",
+      "name": "Walk: Anfiteatro (Base) ↔ Kids (Base)",
+      "type": "walk",
+      "from": "node_0",
+      "to": "node_55",
       "distance": 0.05,
       "duration": 1,
-      "elevation": 0,
+      "elevation": -1,
       "bidirectional": true,
       "geometry": [
         [
-          42.144286,
-          13.477003
+          42.144544,
+          13.477192
         ],
         [
-          42.143795,
-          13.476982
+          42.144142,
+          13.476985
         ]
       ]
     },
     {
-      "id": "walk_node_22_node_95",
-      "name": "Walk: Anfiteatro (Base) ↔ Junction: Capanna Brinn",
+      "id": "walk_node_0_node_6",
+      "name": "Walk: Anfiteatro (Base) ↔ Belvedere (Base)",
       "type": "walk",
-      "from": "node_22",
-      "to": "node_95",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.144286,
-          13.477003
-        ],
-        [
-          42.144703,
-          13.476571
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_22_node_96",
-      "name": "Walk: Anfiteatro (Base) ↔ Junction: Capanna Brinn",
-      "type": "walk",
-      "from": "node_22",
-      "to": "node_96",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.144286,
-          13.477003
-        ],
-        [
-          42.144585,
-          13.477232
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_22_node_107",
-      "name": "Walk: Anfiteatro (Base) ↔ Junction: Anfiteatro",
-      "type": "walk",
-      "from": "node_22",
-      "to": "node_107",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.144286,
-          13.477003
-        ],
-        [
-          42.144382,
-          13.477698
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_25_node_31",
-      "name": "Walk: Campetto Degli Alpini (Summit / Top) ↔ Fonte Fredda (Summit / Top)",
-      "type": "walk",
-      "from": "node_25",
-      "to": "node_31",
-      "distance": 0.12,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.138076,
-          13.478616
-        ],
-        [
-          42.137287,
-          13.479569
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_26_node_28",
-      "name": "Walk: Capanna Brinn (Base) ↔ Belvedere (Base)",
-      "type": "walk",
-      "from": "node_26",
-      "to": "node_28",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.144356,
-          13.478256
-        ],
-        [
-          42.144557,
-          13.478793
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_26_node_29",
-      "name": "Walk: Capanna Brinn (Base) ↔ Belvedere (Summit / Top)",
-      "type": "walk",
-      "from": "node_26",
-      "to": "node_29",
+      "from": "node_0",
+      "to": "node_6",
       "distance": 0.13,
       "duration": 2,
-      "elevation": 0,
+      "elevation": -5,
       "bidirectional": true,
       "geometry": [
         [
-          42.144356,
-          13.478256
+          42.144544,
+          13.477192
         ],
         [
-          42.144659,
-          13.479833
+          42.144557,
+          13.478793
         ]
       ]
     },
     {
-      "id": "walk_node_26_node_48",
+      "id": "walk_node_3_node_9",
+      "name": "Walk: Campetto Degli Alpini (Summit / Top) ↔ Fonte Fredda (Summit / Top)",
+      "type": "walk",
+      "from": "node_3",
+      "to": "node_9",
+      "distance": 0.09,
+      "duration": 1,
+      "elevation": 1,
+      "bidirectional": true,
+      "geometry": [
+        [
+          42.137996,
+          13.478759
+        ],
+        [
+          42.137297,
+          13.479248
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_4_node_38",
       "name": "Walk: Capanna Brinn (Base) ↔ Kids (Summit / Top)",
       "type": "walk",
-      "from": "node_26",
-      "to": "node_48",
+      "from": "node_4",
+      "to": "node_38",
       "distance": 0.12,
       "duration": 2,
-      "elevation": 0,
+      "elevation": 16,
       "bidirectional": true,
       "geometry": [
         [
@@ -4962,20 +5075,20 @@
           13.478256
         ],
         [
-          42.143795,
-          13.476982
+          42.143579,
+          13.477226
         ]
       ]
     },
     {
-      "id": "walk_node_26_node_98",
-      "name": "Walk: Capanna Brinn (Base) ↔ Junction: Canalone",
+      "id": "walk_node_4_node_55",
+      "name": "Walk: Capanna Brinn (Base) ↔ Kids (Base)",
       "type": "walk",
-      "from": "node_26",
-      "to": "node_98",
-      "distance": 0.06,
+      "from": "node_4",
+      "to": "node_55",
+      "distance": 0.11,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 8,
       "bidirectional": true,
       "geometry": [
         [
@@ -4983,20 +5096,20 @@
           13.478256
         ],
         [
-          42.144015,
-          13.478771
+          42.144142,
+          13.476985
         ]
       ]
     },
     {
-      "id": "walk_node_26_node_107",
+      "id": "walk_node_4_node_39",
       "name": "Walk: Capanna Brinn (Base) ↔ Junction: Anfiteatro",
       "type": "walk",
-      "from": "node_26",
-      "to": "node_107",
+      "from": "node_4",
+      "to": "node_39",
       "distance": 0.05,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 3,
       "bidirectional": true,
       "geometry": [
         [
@@ -5010,19 +5123,19 @@
       ]
     },
     {
-      "id": "walk_node_28_node_29",
-      "name": "Walk: Belvedere (Base) ↔ Belvedere (Summit / Top)",
+      "id": "walk_node_4_node_7",
+      "name": "Walk: Capanna Brinn (Base) ↔ Belvedere (Summit / Top)",
       "type": "walk",
-      "from": "node_28",
-      "to": "node_29",
-      "distance": 0.09,
-      "duration": 1,
-      "elevation": 0,
+      "from": "node_4",
+      "to": "node_7",
+      "distance": 0.13,
+      "duration": 2,
+      "elevation": 9,
       "bidirectional": true,
       "geometry": [
         [
-          42.144557,
-          13.478793
+          42.144356,
+          13.478256
         ],
         [
           42.144659,
@@ -5031,14 +5144,14 @@
       ]
     },
     {
-      "id": "walk_node_28_node_98",
+      "id": "walk_node_6_node_29",
       "name": "Walk: Belvedere (Base) ↔ Junction: Canalone",
       "type": "walk",
-      "from": "node_28",
-      "to": "node_98",
+      "from": "node_6",
+      "to": "node_29",
       "distance": 0.06,
       "duration": 1,
-      "elevation": 0,
+      "elevation": -7,
       "bidirectional": true,
       "geometry": [
         [
@@ -5052,119 +5165,14 @@
       ]
     },
     {
-      "id": "walk_node_30_node_32",
-      "name": "Walk: Fonte Fredda (Base) ↔ Le Fosse (Base)",
-      "type": "walk",
-      "from": "node_30",
-      "to": "node_32",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.144767,
-          13.496259
-        ],
-        [
-          42.144761,
-          13.495562
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_34_node_47",
-      "name": "Walk: Dolce Vita (Summit / Top) ↔ Topolino (Summit / Top)",
-      "type": "walk",
-      "from": "node_34",
-      "to": "node_47",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.14536,
-          13.492001
-        ],
-        [
-          42.145138,
-          13.49262
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_34_node_86",
-      "name": "Walk: Dolce Vita (Summit / Top) ↔ Junction: Dolce Vita",
-      "type": "walk",
-      "from": "node_34",
-      "to": "node_86",
-      "distance": 0.07,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.14536,
-          13.492001
-        ],
-        [
-          42.145866,
-          13.492459
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_36_node_103",
-      "name": "Walk: Snow Park (Summit / Top) ↔ Junction: Anfiteatro",
-      "type": "walk",
-      "from": "node_36",
-      "to": "node_103",
-      "distance": 0.03,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.143883,
-          13.466524
-        ],
-        [
-          42.143731,
-          13.466877
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_36_node_111",
-      "name": "Walk: Snow Park (Summit / Top) ↔ Junction: Daino",
-      "type": "walk",
-      "from": "node_36",
-      "to": "node_111",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.143883,
-          13.466524
-        ],
-        [
-          42.143559,
-          13.466272
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_40_node_46",
+      "id": "walk_node_14_node_19",
       "name": "Walk: Minnie (Base) ↔ Topolino (Base)",
       "type": "walk",
-      "from": "node_40",
-      "to": "node_46",
+      "from": "node_14",
+      "to": "node_19",
       "distance": 0.08,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 5,
       "bidirectional": true,
       "geometry": [
         [
@@ -5178,98 +5186,14 @@
       ]
     },
     {
-      "id": "walk_node_47_node_90",
-      "name": "Walk: Topolino (Summit / Top) ↔ Junction: Vetrina",
-      "type": "walk",
-      "from": "node_47",
-      "to": "node_90",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.145138,
-          13.49262
-        ],
-        [
-          42.144708,
-          13.492813
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_48_node_106",
-      "name": "Walk: Kids (Summit / Top) ↔ Junction: Anfiteatro",
-      "type": "walk",
-      "from": "node_48",
-      "to": "node_106",
-      "distance": 0.03,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.143795,
-          13.476982
-        ],
-        [
-          42.143562,
-          13.477245
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_86_node_87",
-      "name": "Walk: Junction: Dolce Vita ↔ Junction: Dolce Vita",
-      "type": "walk",
-      "from": "node_86",
-      "to": "node_87",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.145866,
-          13.492459
-        ],
-        [
-          42.14636,
-          13.492681
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_86_node_88",
+      "id": "walk_node_16_node_18",
       "name": "Walk: Junction: Dolce Vita ↔ Junction: Topolino",
       "type": "walk",
-      "from": "node_86",
-      "to": "node_88",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.145866,
-          13.492459
-        ],
-        [
-          42.146085,
-          13.492783
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_87_node_88",
-      "name": "Walk: Junction: Dolce Vita ↔ Junction: Topolino",
-      "type": "walk",
-      "from": "node_87",
-      "to": "node_88",
+      "from": "node_16",
+      "to": "node_18",
       "distance": 0.03,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 1,
       "bidirectional": true,
       "geometry": [
         [
@@ -5283,182 +5207,35 @@
       ]
     },
     {
-      "id": "walk_node_90_node_101",
-      "name": "Walk: Junction: Vetrina ↔ Junction: Canalone",
+      "id": "walk_node_39_node_55",
+      "name": "Walk: Junction: Anfiteatro ↔ Kids (Base)",
       "type": "walk",
-      "from": "node_90",
-      "to": "node_101",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.144708,
-          13.492813
-        ],
-        [
-          42.144599,
-          13.493392
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_91_node_100",
-      "name": "Walk: Junction: Canalone ↔ Junction: Canalone",
-      "type": "walk",
-      "from": "node_91",
-      "to": "node_100",
-      "distance": 0.07,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.144273,
-          13.489633
-        ],
-        [
-          42.14415,
-          13.490413
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_95_node_96",
-      "name": "Walk: Junction: Capanna Brinn ↔ Junction: Capanna Brinn",
-      "type": "walk",
-      "from": "node_95",
-      "to": "node_96",
+      "from": "node_39",
+      "to": "node_55",
       "distance": 0.06,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 5,
       "bidirectional": true,
       "geometry": [
-        [
-          42.144703,
-          13.476571
-        ],
-        [
-          42.144585,
-          13.477232
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_96_node_107",
-      "name": "Walk: Junction: Capanna Brinn ↔ Junction: Anfiteatro",
-      "type": "walk",
-      "from": "node_96",
-      "to": "node_107",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.144585,
-          13.477232
-        ],
         [
           42.144382,
           13.477698
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_97_node_99",
-      "name": "Walk: Junction: Canalone ↔ Junction: Canalone",
-      "type": "walk",
-      "from": "node_97",
-      "to": "node_99",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.142893,
-          13.482149
         ],
         [
-          42.143131,
-          13.481659
+          42.144142,
+          13.476985
         ]
       ]
     },
     {
-      "id": "walk_node_102_node_111",
-      "name": "Walk: Junction: Anfiteatro ↔ Junction: Daino",
+      "id": "walk_node_40_node_41",
+      "name": "Walk: Junction #41 ↔ Junction: Genziane",
       "type": "walk",
-      "from": "node_102",
-      "to": "node_111",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.143386,
-          13.465852
-        ],
-        [
-          42.143559,
-          13.466272
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_103_node_111",
-      "name": "Walk: Junction: Anfiteatro ↔ Junction: Daino",
-      "type": "walk",
-      "from": "node_103",
-      "to": "node_111",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.143731,
-          13.466877
-        ],
-        [
-          42.143559,
-          13.466272
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_104_node_105",
-      "name": "Walk: Junction: Anfiteatro ↔ Junction: Anfiteatro",
-      "type": "walk",
-      "from": "node_104",
-      "to": "node_105",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.143693,
-          13.468937
-        ],
-        [
-          42.143795,
-          13.469357
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_108_node_109",
-      "name": "Walk: Junction #109 ↔ Junction: Genziane",
-      "type": "walk",
-      "from": "node_108",
-      "to": "node_109",
+      "from": "node_40",
+      "to": "node_41",
       "distance": 0.02,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 3,
       "bidirectional": true,
       "geometry": [
         [
@@ -5472,23 +5249,23 @@
       ]
     },
     {
-      "id": "base_access_node_112_node_35",
-      "name": "Piste Access to Snow Park (Base)",
-      "type": "slope",
-      "difficulty": "blue",
-      "from": "node_112",
-      "to": "node_35",
-      "distance": 0.1,
+      "id": "walk_node_46_node_54",
+      "name": "Walk: Junction: Pistone ↔ Junction #55",
+      "type": "walk",
+      "from": "node_46",
+      "to": "node_54",
+      "distance": 0.05,
       "duration": 1,
-      "elevation": -15,
+      "elevation": 5,
+      "bidirectional": true,
       "geometry": [
         [
-          42.145581,
-          13.469115
+          42.137982,
+          13.479356
         ],
         [
-          42.145482,
-          13.46786
+          42.137667,
+          13.478988
         ]
       ]
     }

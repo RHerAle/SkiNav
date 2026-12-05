@@ -2,10 +2,17 @@
   "id": "pila",
   "name": "Pila",
   "country": "Italy",
+  "countryCode": "IT",
   "flag": "🇮🇹",
+  "timezone": "Europe/Rome",
+  "season": {
+    "start": "12-01",
+    "end": "04-15",
+    "source": "Ventana genérica del 1 de diciembre al 15 de abril, sin fechas propias de la estación"
+  },
   "bounds": [
     [
-      45.6486,
+      45.6487,
       7.2824
     ],
     [
@@ -14,14 +21,20 @@
     ]
   ],
   "center": [
-    45.671,
+    45.6709,
     7.3083
   ],
   "stats": {
-    "slopes": "55.0 km",
+    "slopes": "50.6 km",
     "lifts": 16,
-    "elevation": "1540m - 2750m",
-    "drop": "1210m"
+    "elevation": "571m - 2720m",
+    "drop": "2149m"
+  },
+  "sources": {
+    "osm": "2026-12-03T01:54:11Z",
+    "elevation": "Copernicus GLO-30",
+    "elevationNotice": "produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.",
+    "generated": "2026-12-03"
   },
   "nodes": [
     {
@@ -29,1148 +42,1360 @@
       "name": "Aosta / Aoste - Les Fleurs (Base)",
       "lat": 45.731923,
       "lng": 7.319258,
-      "type": "station"
+      "type": "station",
+      "ele": 571
     },
     {
       "id": "node_1",
       "name": "Les Fleurs - Plan Praz (Mid-Station / Hub)",
       "lat": 45.702788,
       "lng": 7.311542,
-      "type": "station"
+      "type": "station",
+      "ele": 1366
     },
     {
       "id": "node_2",
       "name": "Chamolé (Base)",
       "lat": 45.689989,
       "lng": 7.311459,
-      "type": "station"
+      "type": "station",
+      "ele": 1767
     },
     {
       "id": "node_3",
       "name": "Chamolé (Summit / Top)",
       "lat": 45.675622,
       "lng": 7.326113,
-      "type": "station"
+      "type": "station",
+      "ele": 2309
     },
     {
       "id": "node_4",
       "name": "Gorraz - Grand Grimod (Base)",
       "lat": 45.682139,
       "lng": 7.311008,
-      "type": "station"
+      "type": "station",
+      "ele": 1862
     },
     {
       "id": "node_5",
       "name": "Gorraz - Grand Grimod (Summit / Top)",
       "lat": 45.66744,
       "lng": 7.300092,
-      "type": "station"
+      "type": "station",
+      "ele": 2234
     },
     {
       "id": "node_6",
       "name": "Pila-Gorraz (Base)",
       "lat": 45.687665,
       "lng": 7.31115,
-      "type": "station"
+      "type": "station",
+      "ele": 1796
     },
     {
       "id": "node_7",
       "name": "Gorraz - Couis (Mid-Station / Hub)",
-      "lat": 45.681119,
-      "lng": 7.311488,
-      "type": "station"
+      "lat": 45.68109,
+      "lng": 7.311424,
+      "type": "station",
+      "ele": 1870
     },
     {
       "id": "node_8",
       "name": "Grimod (Base)",
       "lat": 45.671865,
       "lng": 7.296315,
-      "type": "station"
+      "type": "station",
+      "ele": 2118
     },
     {
       "id": "node_9",
       "name": "Grimod (Summit / Top)",
       "lat": 45.666154,
       "lng": 7.300386,
-      "type": "station"
+      "type": "station",
+      "ele": 2254
     },
     {
       "id": "node_10",
       "name": "Couis 2 (Base)",
       "lat": 45.67079,
       "lng": 7.294288,
-      "type": "station"
+      "type": "station",
+      "ele": 2151
     },
     {
       "id": "node_11",
       "name": "Couis 2 (Summit / Top)",
       "lat": 45.657497,
       "lng": 7.301678,
-      "type": "station"
+      "type": "station",
+      "ele": 2600
     },
     {
       "id": "node_12",
       "name": "Grimondet (Base)",
       "lat": 45.676905,
       "lng": 7.297849,
-      "type": "station"
+      "type": "station",
+      "ele": 1977
     },
     {
       "id": "node_13",
       "name": "Grimondet (Summit / Top)",
       "lat": 45.668349,
       "lng": 7.287424,
-      "type": "station"
+      "type": "station",
+      "ele": 2340
     },
     {
       "id": "node_14",
       "name": "La Nouva (Base)",
       "lat": 45.677616,
       "lng": 7.31161,
-      "type": "station"
+      "type": "station",
+      "ele": 1953
     },
     {
       "id": "node_15",
       "name": "La Nouva (Summit / Top)",
       "lat": 45.668906,
       "lng": 7.321343,
-      "type": "station"
+      "type": "station",
+      "ele": 2255
     },
     {
       "id": "node_16",
-      "name": "Leissé (Base)",
-      "lat": 45.680304,
-      "lng": 7.310784,
-      "type": "station"
-    },
-    {
-      "id": "node_17",
-      "name": "Leissé (Summit / Top)",
-      "lat": 45.662259,
-      "lng": 7.307193,
-      "type": "station"
-    },
-    {
-      "id": "node_18",
-      "name": "Baby Gorraz (Base)",
-      "lat": 45.684144,
-      "lng": 7.310621,
-      "type": "station"
-    },
-    {
-      "id": "node_19",
-      "name": "Baby Gorraz (Summit / Top)",
-      "lat": 45.682674,
-      "lng": 7.311615,
-      "type": "station"
-    },
-    {
-      "id": "node_20",
-      "name": "Baby Pila 1 (Base)",
-      "lat": 45.689867,
-      "lng": 7.309148,
-      "type": "station"
-    },
-    {
-      "id": "node_21",
-      "name": "Baby Pila 2 (Mid-Station / Hub)",
-      "lat": 45.688981,
-      "lng": 7.309809,
-      "type": "station"
-    },
-    {
-      "id": "node_22",
-      "name": "Baby Pila 2 (Summit / Top)",
-      "lat": 45.688756,
-      "lng": 7.310463,
-      "type": "station"
-    },
-    {
-      "id": "node_23",
-      "name": "Plan Praz - Pila (Mid-Station / Hub)",
-      "lat": 45.697905,
-      "lng": 7.311484,
-      "type": "station"
-    },
-    {
-      "id": "node_24",
-      "name": "Plan Praz - Pila (Summit / Top)",
-      "lat": 45.688592,
-      "lng": 7.311133,
-      "type": "station"
-    },
-    {
-      "id": "node_25",
-      "name": "Couis - Platta de Grévon (Mid-Station / Hub)",
-      "lat": 45.666635,
-      "lng": 7.311933,
-      "type": "station"
-    },
-    {
-      "id": "node_26",
-      "name": "Couis - Platta de Grévon (Summit / Top)",
-      "lat": 45.653874,
-      "lng": 7.311973,
-      "type": "station"
-    },
-    {
-      "id": "node_27",
       "name": "Junction: Grimondet",
       "lat": 45.669395,
       "lng": 7.294922,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2163
     },
     {
-      "id": "node_28",
+      "id": "node_17",
       "name": "Junction: Raccordo Couis-Grimondet",
       "lat": 45.670669,
       "lng": 7.294725,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2150
     },
     {
-      "id": "node_29",
+      "id": "node_18",
       "name": "Junction: Raccordo Couis-Grimondet",
       "lat": 45.674324,
       "lng": 7.294136,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2110
     },
     {
-      "id": "node_30",
+      "id": "node_19",
       "name": "Junction: Variante Grimondet",
       "lat": 45.669566,
       "lng": 7.288104,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2307
     },
     {
-      "id": "node_31",
+      "id": "node_20",
       "name": "Junction: Variante Grimondet",
       "lat": 45.674705,
       "lng": 7.293539,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2112
     },
     {
-      "id": "node_32",
+      "id": "node_21",
       "name": "Junction: Variante Grimondet",
       "lat": 45.675013,
       "lng": 7.293862,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2101
     },
     {
-      "id": "node_33",
+      "id": "node_22",
       "name": "Junction: Grimod",
       "lat": 45.667525,
       "lng": 7.299572,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2227
     },
     {
-      "id": "node_34",
+      "id": "node_23",
       "name": "Junction: Grimod",
       "lat": 45.668231,
       "lng": 7.29809,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2198
     },
     {
-      "id": "node_35",
+      "id": "node_24",
       "name": "Junction: Grimod",
       "lat": 45.661727,
       "lng": 7.306556,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2351
+    },
+    {
+      "id": "node_25",
+      "name": "Junction: Grimod",
+      "lat": 45.661871,
+      "lng": 7.306028,
+      "type": "intersection",
+      "ele": 2341
+    },
+    {
+      "id": "node_26",
+      "name": "Junction: Grimod",
+      "lat": 45.662073,
+      "lng": 7.305386,
+      "type": "intersection",
+      "ele": 2334
+    },
+    {
+      "id": "node_27",
+      "name": "Junction: Grimod",
+      "lat": 45.662763,
+      "lng": 7.304422,
+      "type": "intersection",
+      "ele": 2312
+    },
+    {
+      "id": "node_28",
+      "name": "Junction: Grimod",
+      "lat": 45.664113,
+      "lng": 7.303035,
+      "type": "intersection",
+      "ele": 2286
+    },
+    {
+      "id": "node_29",
+      "name": "Junction: Grimod",
+      "lat": 45.665821,
+      "lng": 7.301448,
+      "type": "intersection",
+      "ele": 2248
+    },
+    {
+      "id": "node_30",
+      "name": "Junction: Grimod",
+      "lat": 45.666749,
+      "lng": 7.299579,
+      "type": "intersection",
+      "ele": 2237
+    },
+    {
+      "id": "node_31",
+      "name": "Junction: Grimod",
+      "lat": 45.667646,
+      "lng": 7.298623,
+      "type": "intersection",
+      "ele": 2214
+    },
+    {
+      "id": "node_32",
+      "name": "Junction: Resselin",
+      "lat": 45.657994,
+      "lng": 7.301738,
+      "type": "intersection",
+      "ele": 2577
+    },
+    {
+      "id": "node_33",
+      "name": "Junction: Resselin",
+      "lat": 45.658409,
+      "lng": 7.302056,
+      "type": "intersection",
+      "ele": 2552
+    },
+    {
+      "id": "node_34",
+      "name": "Junction: Resselin",
+      "lat": 45.661069,
+      "lng": 7.303794,
+      "type": "intersection",
+      "ele": 2362
+    },
+    {
+      "id": "node_35",
+      "name": "Junction: Resselin",
+      "lat": 45.66246,
+      "lng": 7.304452,
+      "type": "intersection",
+      "ele": 2316
     },
     {
       "id": "node_36",
       "name": "Junction: Grimod",
-      "lat": 45.661871,
-      "lng": 7.306028,
-      "type": "intersection"
+      "lat": 45.669837,
+      "lng": 7.295934,
+      "type": "intersection",
+      "ele": 2154
     },
     {
       "id": "node_37",
       "name": "Junction: Grimod",
-      "lat": 45.662073,
-      "lng": 7.305386,
-      "type": "intersection"
+      "lat": 45.671627,
+      "lng": 7.296856,
+      "type": "intersection",
+      "ele": 2123
     },
     {
       "id": "node_38",
       "name": "Junction: Grimod",
-      "lat": 45.662763,
-      "lng": 7.304422,
-      "type": "intersection"
+      "lat": 45.672072,
+      "lng": 7.297013,
+      "type": "intersection",
+      "ele": 2118
     },
     {
       "id": "node_39",
       "name": "Junction: Grimod",
-      "lat": 45.664113,
-      "lng": 7.303035,
-      "type": "intersection"
+      "lat": 45.672296,
+      "lng": 7.297501,
+      "type": "intersection",
+      "ele": 2117
     },
     {
       "id": "node_40",
       "name": "Junction: Grimod",
-      "lat": 45.665821,
-      "lng": 7.301448,
-      "type": "intersection"
+      "lat": 45.67257,
+      "lng": 7.297921,
+      "type": "intersection",
+      "ele": 2114
     },
     {
       "id": "node_41",
       "name": "Junction: Grimod",
-      "lat": 45.666749,
-      "lng": 7.299579,
-      "type": "intersection"
+      "lat": 45.673938,
+      "lng": 7.304774,
+      "type": "intersection",
+      "ele": 2050
     },
     {
       "id": "node_42",
       "name": "Junction: Grimod",
-      "lat": 45.667646,
-      "lng": 7.298623,
-      "type": "intersection"
+      "lat": 45.673975,
+      "lng": 7.309219,
+      "type": "intersection",
+      "ele": 2001
     },
     {
       "id": "node_43",
-      "name": "Junction: Resselin",
-      "lat": 45.657994,
-      "lng": 7.301738,
-      "type": "intersection"
+      "name": "Junction: Grimod",
+      "lat": 45.675315,
+      "lng": 7.311151,
+      "type": "intersection",
+      "ele": 1970
     },
     {
       "id": "node_44",
-      "name": "Junction: Resselin",
-      "lat": 45.658409,
-      "lng": 7.302056,
-      "type": "intersection"
+      "name": "Junction: Grimod",
+      "lat": 45.675742,
+      "lng": 7.311295,
+      "type": "intersection",
+      "ele": 1964
     },
     {
       "id": "node_45",
-      "name": "Junction: Resselin",
-      "lat": 45.661069,
-      "lng": 7.303794,
-      "type": "intersection"
+      "name": "Junction: Grimod",
+      "lat": 45.677263,
+      "lng": 7.311353,
+      "type": "intersection",
+      "ele": 1953
     },
     {
       "id": "node_46",
-      "name": "Junction: Resselin",
-      "lat": 45.66246,
-      "lng": 7.304452,
-      "type": "intersection"
+      "name": "Junction: Grimod",
+      "lat": 45.677638,
+      "lng": 7.311382,
+      "type": "intersection",
+      "ele": 1949
     },
     {
       "id": "node_47",
       "name": "Junction: Grimod",
-      "lat": 45.669837,
-      "lng": 7.295934,
-      "type": "intersection"
+      "lat": 45.680705,
+      "lng": 7.31098,
+      "type": "intersection",
+      "ele": 1869
     },
     {
       "id": "node_48",
       "name": "Junction: Grimod",
-      "lat": 45.671627,
-      "lng": 7.296856,
-      "type": "intersection"
+      "lat": 45.68222,
+      "lng": 7.311476,
+      "type": "intersection",
+      "ele": 1863
     },
     {
       "id": "node_49",
-      "name": "Junction: Grimod",
-      "lat": 45.672072,
-      "lng": 7.297013,
-      "type": "intersection"
+      "name": "Baby Gorraz (Summit / Top)",
+      "lat": 45.682674,
+      "lng": 7.311615,
+      "type": "station",
+      "ele": 1860
     },
     {
       "id": "node_50",
       "name": "Junction: Grimod",
-      "lat": 45.672296,
-      "lng": 7.297501,
-      "type": "intersection"
+      "lat": 45.683523,
+      "lng": 7.311466,
+      "type": "intersection",
+      "ele": 1844
     },
     {
       "id": "node_51",
       "name": "Junction: Grimod",
-      "lat": 45.67257,
-      "lng": 7.297921,
-      "type": "intersection"
+      "lat": 45.684383,
+      "lng": 7.31107,
+      "type": "intersection",
+      "ele": 1832
     },
     {
       "id": "node_52",
-      "name": "Junction: Grimod",
-      "lat": 45.673975,
-      "lng": 7.309219,
-      "type": "intersection"
+      "name": "Plan Praz - Pila (Summit / Top)",
+      "lat": 45.688592,
+      "lng": 7.311133,
+      "type": "station",
+      "ele": 1792
     },
     {
       "id": "node_53",
       "name": "Junction: Grimod",
-      "lat": 45.675315,
+      "lat": 45.688946,
       "lng": 7.311151,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1789
     },
     {
       "id": "node_54",
       "name": "Junction: Grimod",
-      "lat": 45.675742,
-      "lng": 7.311295,
-      "type": "intersection"
+      "lat": 45.689762,
+      "lng": 7.311066,
+      "type": "intersection",
+      "ele": 1771
     },
     {
       "id": "node_55",
-      "name": "Junction: Grimod",
-      "lat": 45.677263,
-      "lng": 7.311353,
-      "type": "intersection"
+      "name": "Junction: Plan Praz",
+      "lat": 45.689141,
+      "lng": 7.311978,
+      "type": "intersection",
+      "ele": 1785
     },
     {
       "id": "node_56",
-      "name": "Junction: Grimod",
-      "lat": 45.677638,
-      "lng": 7.311382,
-      "type": "intersection"
-    },
-    {
-      "id": "node_57",
-      "name": "Junction: Grimod",
-      "lat": 45.680705,
-      "lng": 7.31098,
-      "type": "intersection"
-    },
-    {
-      "id": "node_58",
-      "name": "Junction: Grimod",
-      "lat": 45.68222,
-      "lng": 7.311476,
-      "type": "intersection"
-    },
-    {
-      "id": "node_59",
-      "name": "Junction: Grimod",
-      "lat": 45.683523,
-      "lng": 7.311466,
-      "type": "intersection"
-    },
-    {
-      "id": "node_60",
-      "name": "Junction: Grimod",
-      "lat": 45.684383,
-      "lng": 7.31107,
-      "type": "intersection"
-    },
-    {
-      "id": "node_61",
-      "name": "Junction: Grimod",
-      "lat": 45.688946,
-      "lng": 7.311151,
-      "type": "intersection"
-    },
-    {
-      "id": "node_62",
-      "name": "Junction: Grimod",
-      "lat": 45.689762,
-      "lng": 7.311066,
-      "type": "intersection"
-    },
-    {
-      "id": "node_63",
       "name": "Junction: Plan Praz",
       "lat": 45.689953,
       "lng": 7.312635,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1748
     },
     {
-      "id": "node_64",
+      "id": "node_57",
+      "name": "Plan Praz - Pila (Mid-Station / Hub)",
+      "lat": 45.697905,
+      "lng": 7.311484,
+      "type": "station",
+      "ele": 1536
+    },
+    {
+      "id": "node_58",
       "name": "Junction: Grimondet",
       "lat": 45.675688,
       "lng": 7.295598,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2049
     },
     {
-      "id": "node_65",
+      "id": "node_59",
       "name": "Junction: Grimondet",
       "lat": 45.677377,
       "lng": 7.296856,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1988
     },
     {
-      "id": "node_66",
+      "id": "node_60",
       "name": "Junction: R",
       "lat": 45.674912,
       "lng": 7.325237,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2299
     },
     {
-      "id": "node_67",
+      "id": "node_61",
       "name": "Junction: La Chatelaine",
       "lat": 45.67049,
       "lng": 7.321448,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2228
     },
     {
-      "id": "node_68",
+      "id": "node_62",
       "name": "Junction: La Chatelaine",
       "lat": 45.671006,
       "lng": 7.319806,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2194
     },
     {
-      "id": "node_69",
+      "id": "node_63",
       "name": "Junction: La Châtelaine",
       "lat": 45.668733,
       "lng": 7.320719,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2247
     },
     {
-      "id": "node_70",
+      "id": "node_64",
       "name": "Junction: La Châtelaine",
       "lat": 45.669175,
       "lng": 7.319641,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2222
     },
     {
-      "id": "node_71",
+      "id": "node_65",
       "name": "Junction: La Châtelaine",
       "lat": 45.673068,
       "lng": 7.316018,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2099
     },
     {
-      "id": "node_72",
+      "id": "node_66",
       "name": "Junction: La Châtelaine",
       "lat": 45.675637,
       "lng": 7.314549,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2027
     },
     {
-      "id": "node_73",
+      "id": "node_67",
       "name": "Junction: La Châtelaine",
       "lat": 45.676165,
       "lng": 7.314084,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2016
+    },
+    {
+      "id": "node_68",
+      "name": "Leissé (Summit / Top)",
+      "lat": 45.662259,
+      "lng": 7.307193,
+      "type": "station",
+      "ele": 2362
+    },
+    {
+      "id": "node_69",
+      "name": "Junction: Couis 1",
+      "lat": 45.661896,
+      "lng": 7.307091,
+      "type": "intersection",
+      "ele": 2361
+    },
+    {
+      "id": "node_70",
+      "name": "Junction: Couis 1",
+      "lat": 45.66189,
+      "lng": 7.307856,
+      "type": "intersection",
+      "ele": 2355
+    },
+    {
+      "id": "node_71",
+      "name": "Junction: Couis 1",
+      "lat": 45.661874,
+      "lng": 7.30914,
+      "type": "intersection",
+      "ele": 2332
+    },
+    {
+      "id": "node_72",
+      "name": "Junction: Couis 1",
+      "lat": 45.661938,
+      "lng": 7.310611,
+      "type": "intersection",
+      "ele": 2307
+    },
+    {
+      "id": "node_73",
+      "name": "Junction: Couis 1",
+      "lat": 45.662311,
+      "lng": 7.311667,
+      "type": "intersection",
+      "ele": 2299
     },
     {
       "id": "node_74",
       "name": "Junction: Couis 1",
-      "lat": 45.661896,
-      "lng": 7.307091,
-      "type": "intersection"
+      "lat": 45.66343,
+      "lng": 7.312092,
+      "type": "intersection",
+      "ele": 2262
     },
     {
       "id": "node_75",
       "name": "Junction: Couis 1",
-      "lat": 45.66189,
-      "lng": 7.307856,
-      "type": "intersection"
+      "lat": 45.664413,
+      "lng": 7.314685,
+      "type": "intersection",
+      "ele": 2228
     },
     {
       "id": "node_76",
-      "name": "Junction: Couis 1",
-      "lat": 45.661874,
-      "lng": 7.30914,
-      "type": "intersection"
+      "name": "Couis - Platta de Grévon (Mid-Station / Hub)",
+      "lat": 45.666609,
+      "lng": 7.311875,
+      "type": "station",
+      "ele": 2160
     },
     {
       "id": "node_77",
       "name": "Junction: Couis 1",
-      "lat": 45.661938,
-      "lng": 7.310611,
-      "type": "intersection"
+      "lat": 45.65377,
+      "lng": 7.309499,
+      "type": "intersection",
+      "ele": 2691
     },
     {
       "id": "node_78",
       "name": "Junction: Couis 1",
-      "lat": 45.662311,
-      "lng": 7.311667,
-      "type": "intersection"
+      "lat": 45.653832,
+      "lng": 7.310318,
+      "type": "intersection",
+      "ele": 2695
     },
     {
       "id": "node_79",
       "name": "Junction: Couis 1",
-      "lat": 45.66343,
-      "lng": 7.312092,
-      "type": "intersection"
+      "lat": 45.654869,
+      "lng": 7.308231,
+      "type": "intersection",
+      "ele": 2659
     },
     {
       "id": "node_80",
       "name": "Junction: Couis 1",
-      "lat": 45.664413,
-      "lng": 7.314685,
-      "type": "intersection"
+      "lat": 45.655481,
+      "lng": 7.307496,
+      "type": "intersection",
+      "ele": 2643
     },
     {
       "id": "node_81",
       "name": "Junction: Couis 1",
-      "lat": 45.65377,
-      "lng": 7.309499,
-      "type": "intersection"
+      "lat": 45.65567,
+      "lng": 7.308805,
+      "type": "intersection",
+      "ele": 2618
     },
     {
       "id": "node_82",
       "name": "Junction: Couis 1",
-      "lat": 45.653832,
-      "lng": 7.310318,
-      "type": "intersection"
+      "lat": 45.656515,
+      "lng": 7.309256,
+      "type": "intersection",
+      "ele": 2578
     },
     {
       "id": "node_83",
       "name": "Junction: Couis 1",
-      "lat": 45.654869,
-      "lng": 7.308231,
-      "type": "intersection"
+      "lat": 45.656629,
+      "lng": 7.310027,
+      "type": "intersection",
+      "ele": 2555
     },
     {
       "id": "node_84",
       "name": "Junction: Couis 1",
-      "lat": 45.655481,
-      "lng": 7.307496,
-      "type": "intersection"
+      "lat": 45.657092,
+      "lng": 7.310833,
+      "type": "intersection",
+      "ele": 2528
     },
     {
       "id": "node_85",
       "name": "Junction: Couis 1",
-      "lat": 45.657092,
-      "lng": 7.310833,
-      "type": "intersection"
+      "lat": 45.658473,
+      "lng": 7.312217,
+      "type": "intersection",
+      "ele": 2448
     },
     {
       "id": "node_86",
       "name": "Junction: Couis 1",
-      "lat": 45.658473,
-      "lng": 7.312217,
-      "type": "intersection"
+      "lat": 45.660319,
+      "lng": 7.307707,
+      "type": "intersection",
+      "ele": 2377
     },
     {
       "id": "node_87",
       "name": "Junction: Couis 1",
       "lat": 45.661559,
       "lng": 7.307086,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2360
     },
     {
       "id": "node_88",
       "name": "Junction: Couis 2",
       "lat": 45.659588,
       "lng": 7.300453,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2511
     },
     {
       "id": "node_89",
       "name": "Junction: Couis 2",
       "lat": 45.659802,
       "lng": 7.299498,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2484
     },
     {
       "id": "node_90",
       "name": "Junction: Couis 2",
       "lat": 45.660008,
       "lng": 7.298825,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2466
     },
     {
       "id": "node_91",
       "name": "Junction: Couis 2",
       "lat": 45.661867,
       "lng": 7.297367,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2386
     },
     {
       "id": "node_92",
       "name": "Junction: Couis 2",
       "lat": 45.663,
       "lng": 7.297089,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2379
     },
     {
       "id": "node_93",
       "name": "Junction: Couis 2",
       "lat": 45.668402,
       "lng": 7.292988,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2215
     },
     {
       "id": "node_94",
       "name": "Junction: Bellevue",
-      "lat": 45.658482,
-      "lng": 7.303982,
-      "type": "intersection"
+      "lat": 45.658524,
+      "lng": 7.303939,
+      "type": "intersection",
+      "ele": 2489
     },
     {
       "id": "node_95",
       "name": "Junction: Bellevue",
       "lat": 45.658614,
       "lng": 7.304473,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2478
     },
     {
       "id": "node_96",
       "name": "Junction: Bellevue",
       "lat": 45.659923,
       "lng": 7.30699,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2380
     },
     {
       "id": "node_97",
       "name": "Junction: Raccordo",
       "lat": 45.666335,
       "lng": 7.315653,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2195
     },
     {
       "id": "node_98",
       "name": "Junction: Raccordo",
       "lat": 45.66692,
       "lng": 7.315355,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2176
     },
     {
       "id": "node_99",
       "name": "Junction: Du Bois (Renato Rosa)",
       "lat": 45.679398,
       "lng": 7.322576,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2155
     },
     {
       "id": "node_100",
       "name": "Junction: Du Bois (Renato Rosa)",
       "lat": 45.685825,
       "lng": 7.313746,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1908
     },
     {
       "id": "node_101",
       "name": "Junction: Du Bois (Renato Rosa)",
       "lat": 45.688262,
       "lng": 7.312936,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1819
     },
     {
       "id": "node_102",
       "name": "Junction: Du Bois (Renato Rosa)",
       "lat": 45.688584,
       "lng": 7.312632,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1804
     },
     {
       "id": "node_103",
       "name": "Junction: Chamolé",
       "lat": 45.688144,
       "lng": 7.314801,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1837
     },
     {
       "id": "node_104",
       "name": "Junction: Gorraz",
       "lat": 45.675824,
       "lng": 7.320008,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2112
     },
     {
       "id": "node_105",
       "name": "Junction: Gorraz",
       "lat": 45.676891,
       "lng": 7.319566,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2081
     },
     {
       "id": "node_106",
       "name": "Junction: Gorraz",
       "lat": 45.677543,
       "lng": 7.318312,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2058
     },
     {
       "id": "node_107",
       "name": "Junction: Gorraz",
       "lat": 45.677645,
       "lng": 7.317913,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2052
     },
     {
       "id": "node_108",
       "name": "Junction: Gorraz",
       "lat": 45.679862,
       "lng": 7.316223,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1995
     },
     {
       "id": "node_109",
       "name": "Junction: Gorraz",
       "lat": 45.680265,
       "lng": 7.315861,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1989
     },
     {
       "id": "node_110",
       "name": "Junction: Gorraz",
       "lat": 45.681731,
       "lng": 7.314021,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1919
     },
     {
       "id": "node_111",
       "name": "Junction: Gorraz",
       "lat": 45.682082,
       "lng": 7.313075,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1893
     },
     {
       "id": "node_112",
       "name": "Junction: La Châtelaine",
       "lat": 45.670568,
       "lng": 7.32253,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2234
     },
     {
       "id": "node_113",
       "name": "Junction: Plan Perdu",
       "lat": 45.673113,
       "lng": 7.319934,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2174
     },
     {
       "id": "node_114",
       "name": "Junction: Plan Perdu",
       "lat": 45.675134,
       "lng": 7.318578,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2090
     },
     {
       "id": "node_115",
       "name": "Junction: Plan Perdu",
       "lat": 45.675462,
       "lng": 7.318409,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2080
     },
     {
       "id": "node_116",
       "name": "Junction: Plan Perdu",
       "lat": 45.675758,
       "lng": 7.317806,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2065
     },
     {
       "id": "node_117",
       "name": "Junction: La Nouva",
       "lat": 45.668135,
       "lng": 7.318671,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2205
     },
     {
       "id": "node_118",
       "name": "Junction: La Nouva",
       "lat": 45.673028,
       "lng": 7.310359,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2017
     },
     {
       "id": "node_119",
       "name": "Junction: Plan de l'Eyvie",
       "lat": 45.667094,
       "lng": 7.311885,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2157
     },
     {
       "id": "node_120",
       "name": "Junction: Plan de l'Eyvie",
       "lat": 45.669188,
       "lng": 7.309451,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2107
     },
     {
       "id": "node_121",
       "name": "Junction: Tsa Creuisa",
       "lat": 45.657806,
       "lng": 7.312409,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2456
     },
     {
       "id": "node_122",
       "name": "Junction: Tsa Creuisa",
       "lat": 45.659063,
       "lng": 7.313313,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2370
     },
     {
       "id": "node_123",
       "name": "Junction: Tsa Creuisa",
       "lat": 45.659451,
       "lng": 7.313468,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2351
     },
     {
       "id": "node_124",
       "name": "Junction: Tsa Creuisa",
       "lat": 45.660578,
       "lng": 7.31387,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2329
     },
     {
       "id": "node_125",
       "name": "Junction: Du Lac (Luciano Poli)",
       "lat": 45.664362,
       "lng": 7.307715,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2256
     },
     {
       "id": "node_126",
       "name": "Junction: Du Lac (Luciano Poli)",
       "lat": 45.665539,
       "lng": 7.306717,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2215
     },
     {
       "id": "node_127",
       "name": "Junction: Du Lac (Luciano Poli)",
       "lat": 45.668232,
       "lng": 7.306144,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2133
     },
     {
       "id": "node_128",
       "name": "Junction: Du Lac (Luciano Poli)",
       "lat": 45.671286,
       "lng": 7.306354,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2097
     },
     {
       "id": "node_129",
       "name": "Junction: Leissé",
       "lat": 45.66955,
       "lng": 7.3046,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2142
     },
     {
       "id": "node_130",
       "name": "Junction: Leissé",
       "lat": 45.673559,
       "lng": 7.307806,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2032
     },
     {
       "id": "node_131",
       "name": "Junction: Prè Noir",
       "lat": 45.66657,
       "lng": 7.300933,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2246
     },
     {
       "id": "node_132",
       "name": "Junction: Prè Noir",
       "lat": 45.667526,
       "lng": 7.301227,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2211
     },
     {
       "id": "node_133",
       "name": "Junction: Prè Noir",
       "lat": 45.669483,
       "lng": 7.303301,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2163
     },
     {
       "id": "node_134",
       "name": "Junction: Prè Noir",
       "lat": 45.670896,
       "lng": 7.30475,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2109
     },
     {
       "id": "node_135",
       "name": "Junction: Prè Noir",
       "lat": 45.676026,
       "lng": 7.307792,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1965
     },
     {
       "id": "node_136",
       "name": "Junction: Prè Noir",
       "lat": 45.676202,
       "lng": 7.308289,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1955
     },
     {
       "id": "node_137",
       "name": "Junction: Prè Noir",
       "lat": 45.677121,
       "lng": 7.308068,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1930
     },
     {
       "id": "node_138",
-      "name": "Junction: Grimondet",
-      "lat": 45.668984,
-      "lng": 7.294351,
-      "type": "intersection"
+      "name": "Leissé (Base)",
+      "lat": 45.680304,
+      "lng": 7.310784,
+      "type": "station",
+      "ele": 1872
     },
     {
       "id": "node_139",
-      "name": "Junction: Lo Goil",
-      "lat": 45.664815,
-      "lng": 7.297925,
-      "type": "intersection"
+      "name": "Junction: Grimondet",
+      "lat": 45.668984,
+      "lng": 7.294351,
+      "type": "intersection",
+      "ele": 2175
     },
     {
       "id": "node_140",
-      "name": "Junction: Variante Lo Goli",
-      "lat": 45.665786,
-      "lng": 7.299327,
-      "type": "intersection"
+      "name": "Junction: Grimondet",
+      "lat": 45.669951,
+      "lng": 7.29519,
+      "type": "intersection",
+      "ele": 2154
     },
     {
       "id": "node_141",
-      "name": "Junction: Platta de Grevon",
-      "lat": 45.659977,
-      "lng": 7.317169,
-      "type": "intersection"
+      "name": "Junction: Lo Goil",
+      "lat": 45.664785,
+      "lng": 7.297891,
+      "type": "intersection",
+      "ele": 2326
     },
     {
       "id": "node_142",
-      "name": "Junction: Platta de Grevon",
-      "lat": 45.665474,
-      "lng": 7.316944,
-      "type": "intersection"
+      "name": "Junction: Lo Goil",
+      "lat": 45.66724,
+      "lng": 7.296822,
+      "type": "intersection",
+      "ele": 2212
     },
     {
       "id": "node_143",
       "name": "Junction: Platta de Grevon",
-      "lat": 45.667146,
-      "lng": 7.317352,
-      "type": "intersection"
+      "lat": 45.653893,
+      "lng": 7.312014,
+      "type": "intersection",
+      "ele": 2720
     },
     {
       "id": "node_144",
-      "name": "Junction: Raccordo Grimod-Prè Noir",
-      "lat": 45.675653,
-      "lng": 7.307792,
-      "type": "intersection"
+      "name": "Junction: Platta de Grevon",
+      "lat": 45.659977,
+      "lng": 7.317169,
+      "type": "intersection",
+      "ele": 2367
     },
     {
       "id": "node_145",
       "name": "Junction: Platta de Grevon",
-      "lat": 45.653618,
-      "lng": 7.311457,
-      "type": "intersection"
+      "lat": 45.665474,
+      "lng": 7.316944,
+      "type": "intersection",
+      "ele": 2207
     },
     {
       "id": "node_146",
       "name": "Junction: Platta de Grevon",
-      "lat": 45.653652,
-      "lng": 7.310685,
-      "type": "intersection"
+      "lat": 45.667146,
+      "lng": 7.317352,
+      "type": "intersection",
+      "ele": 2191
     },
     {
       "id": "node_147",
-      "name": "Junction: Raccordo Couis 1",
-      "lat": 45.667312,
-      "lng": 7.317791,
-      "type": "intersection"
+      "name": "Junction: Raccordo Gorraz-Grimod",
+      "lat": 45.681259,
+      "lng": 7.311807,
+      "type": "intersection",
+      "ele": 1875
     },
     {
       "id": "node_148",
-      "name": "Junction: Raccordo Couis 1",
-      "lat": 45.666325,
-      "lng": 7.312722,
-      "type": "intersection"
+      "name": "Junction: Raccordo Grimod-Prè Noir",
+      "lat": 45.675653,
+      "lng": 7.307792,
+      "type": "intersection",
+      "ele": 1975
     },
     {
       "id": "node_149",
-      "name": "Junction: Platta de Grevon",
-      "lat": 45.660378,
-      "lng": 7.315479,
-      "type": "intersection"
+      "name": "Baby Gorraz (Base)",
+      "lat": 45.684144,
+      "lng": 7.310621,
+      "type": "station",
+      "ele": 1835
     },
     {
       "id": "node_150",
-      "name": "Junction: Raccordo Couis 1",
-      "lat": 45.666566,
-      "lng": 7.311619,
-      "type": "intersection"
+      "name": "Baby Pila 1 (Base)",
+      "lat": 45.689867,
+      "lng": 7.309148,
+      "type": "station",
+      "ele": 1765
     },
     {
       "id": "node_151",
-      "name": "Junction: Du Lac (Luciano Poli)",
-      "lat": 45.66343,
-      "lng": 7.308625,
-      "type": "intersection"
+      "name": "Baby Pila 2 (Mid-Station / Hub)",
+      "lat": 45.688981,
+      "lng": 7.309809,
+      "type": "station",
+      "ele": 1782
     },
     {
       "id": "node_152",
-      "name": "Junction: Raccordo",
-      "lat": 45.663463,
-      "lng": 7.311059,
-      "type": "intersection"
+      "name": "Baby Pila 2 (Summit / Top)",
+      "lat": 45.688756,
+      "lng": 7.310463,
+      "type": "station",
+      "ele": 1788
     },
     {
       "id": "node_153",
-      "name": "Junction: Variante Leissé",
-      "lat": 45.671669,
-      "lng": 7.307699,
-      "type": "intersection"
+      "name": "Couis - Platta de Grévon (Summit / Top)",
+      "lat": 45.653697,
+      "lng": 7.311612,
+      "type": "station",
+      "ele": 2715
     },
     {
       "id": "node_154",
-      "name": "Junction: Variante Leissé",
-      "lat": 45.672737,
-      "lng": 7.308131,
-      "type": "intersection"
+      "name": "Junction: Platta de Grevon",
+      "lat": 45.653652,
+      "lng": 7.310685,
+      "type": "intersection",
+      "ele": 2700
     },
     {
       "id": "node_155",
-      "name": "Junction: Prè Noir",
-      "lat": 45.667212,
-      "lng": 7.30048,
-      "type": "intersection"
+      "name": "Junction: Raccordo Couis 1",
+      "lat": 45.667312,
+      "lng": 7.317791,
+      "type": "intersection",
+      "ele": 2195
     },
     {
       "id": "node_156",
-      "name": "Junction: Raccordo",
-      "lat": 45.658724,
-      "lng": 7.312542,
-      "type": "intersection"
+      "name": "Junction: Raccordo Couis 1",
+      "lat": 45.666325,
+      "lng": 7.312722,
+      "type": "intersection",
+      "ele": 2165
     },
     {
       "id": "node_157",
-      "name": "Junction: 16 Couis 2",
-      "lat": 45.657476,
-      "lng": 7.301095,
-      "type": "intersection"
+      "name": "Junction: Platta de Grevon",
+      "lat": 45.660378,
+      "lng": 7.315479,
+      "type": "intersection",
+      "ele": 2322
     },
     {
       "id": "node_158",
-      "name": "Junction: Grimondet",
-      "lat": 45.670616,
-      "lng": 7.293962,
-      "type": "intersection"
+      "name": "Junction: Raccordo Couis 1",
+      "lat": 45.666671,
+      "lng": 7.311444,
+      "type": "intersection",
+      "ele": 2161
     },
     {
       "id": "node_159",
-      "name": "Junction: Rientro Villaggio",
-      "lat": 45.682556,
-      "lng": 7.311089,
-      "type": "intersection"
+      "name": "Junction: Du Lac (Luciano Poli)",
+      "lat": 45.66343,
+      "lng": 7.308625,
+      "type": "intersection",
+      "ele": 2285
     },
     {
       "id": "node_160",
-      "name": "Junction: Rientro Villaggio",
-      "lat": 45.684456,
-      "lng": 7.310266,
-      "type": "intersection"
+      "name": "Junction: Raccordo",
+      "lat": 45.663463,
+      "lng": 7.311059,
+      "type": "intersection",
+      "ele": 2264
     },
     {
       "id": "node_161",
-      "name": "Junction #162",
-      "lat": 45.659753,
-      "lng": 7.30621,
-      "type": "intersection"
+      "name": "Junction: Variante Leissé",
+      "lat": 45.671669,
+      "lng": 7.307699,
+      "type": "intersection",
+      "ele": 2077
     },
     {
       "id": "node_162",
-      "name": "Junction #163",
-      "lat": 45.665127,
-      "lng": 7.297506,
-      "type": "intersection"
+      "name": "Junction: Variante Leissé",
+      "lat": 45.672737,
+      "lng": 7.308131,
+      "type": "intersection",
+      "ele": 2037
     },
     {
       "id": "node_163",
+      "name": "Junction: Prè Noir",
+      "lat": 45.667212,
+      "lng": 7.30048,
+      "type": "intersection",
+      "ele": 2235
+    },
+    {
+      "id": "node_164",
+      "name": "Junction: Raccordo",
+      "lat": 45.658724,
+      "lng": 7.312542,
+      "type": "intersection",
+      "ele": 2433
+    },
+    {
+      "id": "node_165",
+      "name": "Junction: 16 Couis 2",
+      "lat": 45.657476,
+      "lng": 7.301095,
+      "type": "intersection",
+      "ele": 2604
+    },
+    {
+      "id": "node_166",
+      "name": "Junction: Grimondet",
+      "lat": 45.670616,
+      "lng": 7.293962,
+      "type": "intersection",
+      "ele": 2151
+    },
+    {
+      "id": "node_167",
+      "name": "Junction: Rientro Villaggio",
+      "lat": 45.682556,
+      "lng": 7.311089,
+      "type": "intersection",
+      "ele": 1860
+    },
+    {
+      "id": "node_168",
+      "name": "Junction: Rientro Villaggio",
+      "lat": 45.684456,
+      "lng": 7.310266,
+      "type": "intersection",
+      "ele": 1829
+    },
+    {
+      "id": "node_169",
       "name": "Junction: 8 Tsa Creusia",
       "lat": 45.656275,
       "lng": 7.311088,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2539
     }
   ],
   "edges": [
@@ -1181,8 +1406,8 @@
       "from": "node_0",
       "to": "node_1",
       "distance": 3.29,
-      "duration": 8,
-      "elevation": 723,
+      "duration": 11,
+      "elevation": 795,
       "geometry": [
         [
           45.731923,
@@ -1337,7 +1562,7 @@
       "to": "node_3",
       "distance": 1.94,
       "duration": 7,
-      "elevation": 426,
+      "elevation": 542,
       "geometry": [
         [
           45.689947,
@@ -1442,8 +1667,8 @@
       "from": "node_4",
       "to": "node_5",
       "distance": 1.81,
-      "duration": 4,
-      "elevation": 398,
+      "duration": 6,
+      "elevation": 372,
       "geometry": [
         [
           45.682139,
@@ -1486,7 +1711,7 @@
       "to": "node_7",
       "distance": 0.74,
       "duration": 2,
-      "elevation": 162,
+      "elevation": 74,
       "geometry": [
         [
           45.687768,
@@ -1524,8 +1749,8 @@
       "from": "node_8",
       "to": "node_9",
       "distance": 0.7,
-      "duration": 2,
-      "elevation": 154,
+      "duration": 3,
+      "elevation": 136,
       "geometry": [
         [
           45.671756,
@@ -1582,8 +1807,8 @@
       "from": "node_10",
       "to": "node_11",
       "distance": 1.57,
-      "duration": 6,
-      "elevation": 345,
+      "duration": 9,
+      "elevation": 449,
       "geometry": [
         [
           45.670657,
@@ -1696,8 +1921,8 @@
       "from": "node_12",
       "to": "node_13",
       "distance": 1.25,
-      "duration": 5,
-      "elevation": 275,
+      "duration": 8,
+      "elevation": 363,
       "geometry": [
         [
           45.676811,
@@ -1779,7 +2004,7 @@
       "to": "node_15",
       "distance": 1.22,
       "duration": 4,
-      "elevation": 268,
+      "elevation": 302,
       "geometry": [
         [
           45.677616,
@@ -1842,426 +2067,14 @@
       "operatingHours": "08:45-16:45"
     },
     {
-      "id": "lift_164178760",
-      "name": "Leissé",
-      "type": "lift",
-      "from": "node_16",
-      "to": "node_17",
-      "distance": 2.03,
-      "duration": 8,
-      "elevation": 446,
-      "geometry": [
-        [
-          45.680386,
-          7.31064
-        ],
-        [
-          45.679033,
-          7.310383
-        ],
-        [
-          45.678487,
-          7.310279
-        ],
-        [
-          45.677205,
-          7.310035
-        ],
-        [
-          45.676525,
-          7.309906
-        ],
-        [
-          45.67587,
-          7.309781
-        ],
-        [
-          45.675314,
-          7.309675
-        ],
-        [
-          45.674236,
-          7.30947
-        ],
-        [
-          45.673172,
-          7.309268
-        ],
-        [
-          45.672272,
-          7.309097
-        ],
-        [
-          45.671474,
-          7.308945
-        ],
-        [
-          45.670218,
-          7.308706
-        ],
-        [
-          45.669516,
-          7.308573
-        ],
-        [
-          45.668783,
-          7.308433
-        ],
-        [
-          45.668358,
-          7.308353
-        ],
-        [
-          45.667725,
-          7.308232
-        ],
-        [
-          45.667002,
-          7.308095
-        ],
-        [
-          45.666198,
-          7.307942
-        ],
-        [
-          45.665713,
-          7.30785
-        ],
-        [
-          45.664492,
-          7.307618
-        ],
-        [
-          45.664085,
-          7.30754
-        ],
-        [
-          45.662765,
-          7.307289
-        ],
-        [
-          45.662616,
-          7.307261
-        ],
-        [
-          45.662423,
-          7.307224
-        ],
-        [
-          45.662259,
-          7.307193
-        ]
-      ],
-      "subtype": "chair_lift",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_322779841",
-      "name": "Baby Gorraz",
-      "type": "lift",
-      "from": "node_18",
-      "to": "node_19",
-      "distance": 0.17,
-      "duration": 2,
-      "elevation": 37,
-      "geometry": [
-        [
-          45.684144,
-          7.310621
-        ],
-        [
-          45.682721,
-          7.311407
-        ]
-      ],
-      "subtype": "magic_carpet",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_322779879",
-      "name": "Baby Pila 1",
-      "type": "lift",
-      "from": "node_20",
-      "to": "node_21",
-      "distance": 0.11,
-      "duration": 2,
-      "elevation": 24,
-      "geometry": [
-        [
-          45.689792,
-          7.309083
-        ],
-        [
-          45.689013,
-          7.309883
-        ]
-      ],
-      "subtype": "magic_carpet",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_322779880",
-      "name": "Baby Pila 2",
-      "type": "lift",
-      "from": "node_21",
-      "to": "node_22",
-      "distance": 0.06,
-      "duration": 2,
-      "elevation": 13,
-      "geometry": [
-        [
-          45.688949,
-          7.309735
-        ],
-        [
-          45.688573,
-          7.310301
-        ]
-      ],
-      "subtype": "magic_carpet",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_917788066",
-      "name": "Plan Praz - Pila",
-      "type": "lift",
-      "from": "node_23",
-      "to": "node_24",
-      "distance": 1.06,
-      "duration": 2,
-      "elevation": 233,
-      "geometry": [
-        [
-          45.697946,
-          7.311341
-        ],
-        [
-          45.697655,
-          7.311325
-        ],
-        [
-          45.697555,
-          7.311319
-        ],
-        [
-          45.696936,
-          7.311279
-        ],
-        [
-          45.696124,
-          7.311264
-        ],
-        [
-          45.695746,
-          7.311249
-        ],
-        [
-          45.694417,
-          7.311183
-        ],
-        [
-          45.693686,
-          7.311163
-        ],
-        [
-          45.691567,
-          7.311087
-        ],
-        [
-          45.690521,
-          7.311045
-        ],
-        [
-          45.689433,
-          7.310992
-        ],
-        [
-          45.688771,
-          7.310961
-        ],
-        [
-          45.688443,
-          7.310958
-        ]
-      ],
-      "subtype": "gondola",
-      "bidirectional": true,
-      "operatingHours": "08:30-17:00"
-    },
-    {
-      "id": "lift_917788067",
-      "name": "Les Fleurs - Plan Praz",
-      "type": "lift",
-      "from": "node_1",
-      "to": "node_23",
-      "distance": 0.54,
-      "duration": 2,
-      "elevation": 118,
-      "geometry": [
-        [
-          45.702788,
-          7.311542
-        ],
-        [
-          45.702487,
-          7.311527
-        ],
-        [
-          45.702418,
-          7.311523
-        ],
-        [
-          45.702351,
-          7.31152
-        ],
-        [
-          45.701716,
-          7.311486
-        ],
-        [
-          45.700723,
-          7.311471
-        ],
-        [
-          45.699319,
-          7.311402
-        ],
-        [
-          45.698893,
-          7.311381
-        ],
-        [
-          45.69836,
-          7.311369
-        ],
-        [
-          45.697946,
-          7.311341
-        ]
-      ],
-      "subtype": "gondola",
-      "bidirectional": true,
-      "operatingHours": "08:30-17:00"
-    },
-    {
-      "id": "lift_1353796324",
-      "name": "Couis - Platta de Grévon",
-      "type": "lift",
-      "from": "node_25",
-      "to": "node_26",
-      "distance": 1.43,
-      "duration": 3,
-      "elevation": 314,
-      "geometry": [
-        [
-          45.666613,
-          7.311697
-        ],
-        [
-          45.665528,
-          7.311679
-        ],
-        [
-          45.663894,
-          7.31172
-        ],
-        [
-          45.662159,
-          7.311739
-        ],
-        [
-          45.659662,
-          7.311751
-        ],
-        [
-          45.657267,
-          7.311708
-        ],
-        [
-          45.654235,
-          7.311768
-        ],
-        [
-          45.653776,
-          7.311767
-        ]
-      ],
-      "subtype": "gondola",
-      "bidirectional": true,
-      "operatingHours": "08:30-17:00"
-    },
-    {
-      "id": "lift_1457620430",
-      "name": "Gorraz - Couis",
-      "type": "lift",
-      "from": "node_7",
-      "to": "node_25",
-      "distance": 1.62,
-      "duration": 4,
-      "elevation": 356,
-      "geometry": [
-        [
-          45.681165,
-          7.311607
-        ],
-        [
-          45.680848,
-          7.311598
-        ],
-        [
-          45.679885,
-          7.311559
-        ],
-        [
-          45.677915,
-          7.311583
-        ],
-        [
-          45.676197,
-          7.311615
-        ],
-        [
-          45.674613,
-          7.311629
-        ],
-        [
-          45.672408,
-          7.311623
-        ],
-        [
-          45.671147,
-          7.311619
-        ],
-        [
-          45.669808,
-          7.311616
-        ],
-        [
-          45.668678,
-          7.311612
-        ],
-        [
-          45.666991,
-          7.311686
-        ],
-        [
-          45.666613,
-          7.311697
-        ]
-      ],
-      "subtype": "gondola",
-      "bidirectional": true,
-      "operatingHours": "08:30-17:00"
-    },
-    {
       "id": "piste_44581883_1",
-      "name": "Piste 44581883",
+      "name": "",
       "type": "slope",
-      "from": "node_27",
+      "from": "node_16",
       "to": "node_10",
       "distance": 0.14,
       "duration": 1,
-      "elevation": -22,
+      "elevation": -12,
       "geometry": [
         [
           45.669487,
@@ -2294,11 +2107,11 @@
       "id": "piste_44581887_0",
       "name": "Raccordo Couis-Grimondet",
       "type": "slope",
-      "from": "node_28",
-      "to": "node_29",
+      "from": "node_17",
+      "to": "node_18",
       "distance": 0.41,
       "duration": 1,
-      "elevation": -65,
+      "elevation": -40,
       "geometry": [
         [
           45.670669,
@@ -2327,11 +2140,11 @@
       "id": "piste_44581888_2",
       "name": "Variante Grimondet",
       "type": "slope",
-      "from": "node_30",
-      "to": "node_31",
+      "from": "node_19",
+      "to": "node_20",
       "distance": 0.85,
       "duration": 1,
-      "elevation": -136,
+      "elevation": -195,
       "geometry": [
         [
           45.669713,
@@ -2432,11 +2245,11 @@
       "id": "piste_44581888_4",
       "name": "Variante Grimondet",
       "type": "slope",
-      "from": "node_31",
-      "to": "node_32",
-      "distance": 0.05,
+      "from": "node_20",
+      "to": "node_21",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -11,
       "geometry": [
         [
           45.674822,
@@ -2454,10 +2267,10 @@
       "name": "Grimod",
       "type": "slope",
       "from": "node_5",
-      "to": "node_33",
-      "distance": 0.05,
+      "to": "node_22",
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -7,
       "geometry": [
         [
           45.667427,
@@ -2474,11 +2287,11 @@
       "id": "piste_44581889_7",
       "name": "Grimod",
       "type": "slope",
-      "from": "node_33",
-      "to": "node_34",
+      "from": "node_22",
+      "to": "node_23",
       "distance": 0.12,
       "duration": 1,
-      "elevation": -19,
+      "elevation": -29,
       "geometry": [
         [
           45.667574,
@@ -2503,11 +2316,11 @@
       "id": "piste_44581891_4",
       "name": "Grimod",
       "type": "slope",
-      "from": "node_35",
-      "to": "node_36",
-      "distance": 0.05,
+      "from": "node_24",
+      "to": "node_25",
+      "distance": 0.01,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -10,
       "geometry": [
         [
           45.661825,
@@ -2524,11 +2337,11 @@
       "id": "piste_44581891_6",
       "name": "Grimod",
       "type": "slope",
-      "from": "node_36",
-      "to": "node_37",
-      "distance": 0.05,
+      "from": "node_25",
+      "to": "node_26",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -7,
       "geometry": [
         [
           45.661891,
@@ -2545,11 +2358,11 @@
       "id": "piste_44581891_8",
       "name": "Grimod",
       "type": "slope",
-      "from": "node_37",
-      "to": "node_38",
+      "from": "node_26",
+      "to": "node_27",
       "distance": 0.08,
       "duration": 1,
-      "elevation": -12,
+      "elevation": -22,
       "geometry": [
         [
           45.662158,
@@ -2574,11 +2387,11 @@
       "id": "piste_44581891_10",
       "name": "Grimod",
       "type": "slope",
-      "from": "node_38",
-      "to": "node_39",
+      "from": "node_27",
+      "to": "node_28",
       "distance": 0.17,
       "duration": 1,
-      "elevation": -27,
+      "elevation": -26,
       "geometry": [
         [
           45.662852,
@@ -2599,11 +2412,11 @@
       "id": "piste_44581891_11",
       "name": "Grimod",
       "type": "slope",
-      "from": "node_39",
-      "to": "node_40",
+      "from": "node_28",
+      "to": "node_29",
       "distance": 0.23,
       "duration": 1,
-      "elevation": -36,
+      "elevation": -38,
       "geometry": [
         [
           45.664113,
@@ -2624,11 +2437,11 @@
       "id": "piste_44581891_12",
       "name": "Grimod",
       "type": "slope",
-      "from": "node_40",
+      "from": "node_29",
       "to": "node_9",
       "distance": 0.08,
       "duration": 1,
-      "elevation": -12,
+      "elevation": 6,
       "geometry": [
         [
           45.665821,
@@ -2654,10 +2467,10 @@
       "name": "Grimod",
       "type": "slope",
       "from": "node_9",
-      "to": "node_41",
+      "to": "node_30",
       "distance": 0.08,
       "duration": 1,
-      "elevation": -12,
+      "elevation": -17,
       "geometry": [
         [
           45.666381,
@@ -2682,11 +2495,11 @@
       "id": "piste_44581891_15",
       "name": "Grimod",
       "type": "slope",
-      "from": "node_41",
-      "to": "node_42",
+      "from": "node_30",
+      "to": "node_31",
       "distance": 0.13,
       "duration": 1,
-      "elevation": -20,
+      "elevation": -23,
       "geometry": [
         [
           45.666863,
@@ -2711,11 +2524,11 @@
       "id": "piste_44581892_1",
       "name": "Resselin",
       "type": "slope",
-      "from": "node_43",
-      "to": "node_44",
-      "distance": 0.05,
+      "from": "node_32",
+      "to": "node_33",
+      "distance": 0.04,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -25,
       "geometry": [
         [
           45.658106,
@@ -2732,11 +2545,11 @@
       "id": "piste_44581892_2",
       "name": "Resselin",
       "type": "slope",
-      "from": "node_44",
-      "to": "node_45",
+      "from": "node_33",
+      "to": "node_34",
       "distance": 0.32,
       "duration": 1,
-      "elevation": -51,
+      "elevation": -190,
       "geometry": [
         [
           45.658409,
@@ -2773,11 +2586,11 @@
       "id": "piste_44581892_5",
       "name": "Resselin",
       "type": "slope",
-      "from": "node_45",
-      "to": "node_46",
+      "from": "node_34",
+      "to": "node_35",
       "distance": 0.14,
       "duration": 1,
-      "elevation": -22,
+      "elevation": -46,
       "geometry": [
         [
           45.661203,
@@ -2810,11 +2623,11 @@
       "id": "piste_44581893_6",
       "name": "Grimod",
       "type": "slope",
-      "from": "node_42",
-      "to": "node_34",
+      "from": "node_31",
+      "to": "node_23",
       "distance": 0.06,
       "duration": 1,
-      "elevation": -9,
+      "elevation": -16,
       "geometry": [
         [
           45.667646,
@@ -2831,11 +2644,11 @@
       "id": "piste_44581893_9",
       "name": "Grimod",
       "type": "slope",
-      "from": "node_34",
-      "to": "node_47",
+      "from": "node_23",
+      "to": "node_36",
       "distance": 0.2,
       "duration": 1,
-      "elevation": -32,
+      "elevation": -44,
       "geometry": [
         [
           45.668381,
@@ -2860,11 +2673,11 @@
       "id": "piste_44581893_12",
       "name": "Grimod",
       "type": "slope",
-      "from": "node_47",
-      "to": "node_48",
+      "from": "node_36",
+      "to": "node_37",
       "distance": 0.16,
       "duration": 1,
-      "elevation": -25,
+      "elevation": -31,
       "geometry": [
         [
           45.670026,
@@ -2889,11 +2702,11 @@
       "id": "piste_44581893_14",
       "name": "Grimod",
       "type": "slope",
-      "from": "node_48",
-      "to": "node_49",
-      "distance": 0.05,
+      "from": "node_37",
+      "to": "node_38",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -5,
       "geometry": [
         [
           45.671639,
@@ -2910,11 +2723,11 @@
       "id": "piste_44581893_15",
       "name": "Grimod",
       "type": "slope",
-      "from": "node_49",
-      "to": "node_50",
+      "from": "node_38",
+      "to": "node_39",
       "distance": 0.05,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -1,
       "geometry": [
         [
           45.671901,
@@ -2931,11 +2744,11 @@
       "id": "piste_44581893_16",
       "name": "Grimod",
       "type": "slope",
-      "from": "node_50",
-      "to": "node_51",
+      "from": "node_39",
+      "to": "node_40",
       "distance": 0.05,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -3,
       "geometry": [
         [
           45.672254,
@@ -2952,11 +2765,11 @@
       "id": "piste_44581893_18",
       "name": "Grimod",
       "type": "slope",
-      "from": "node_51",
-      "to": "node_52",
-      "distance": 0.99,
-      "duration": 2,
-      "elevation": -158,
+      "from": "node_40",
+      "to": "node_41",
+      "distance": 0.6,
+      "duration": 1,
+      "elevation": -64,
       "geometry": [
         [
           45.672622,
@@ -3006,6 +2819,23 @@
           45.67366,
           7.304213
         ],
+        [
+          45.673938,
+          7.304774
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_44581893_19",
+      "name": "Grimod",
+      "type": "slope",
+      "from": "node_41",
+      "to": "node_42",
+      "distance": 0.39,
+      "duration": 1,
+      "elevation": -49,
+      "geometry": [
         [
           45.673938,
           7.304774
@@ -3066,14 +2896,14 @@
       "difficulty": "blue"
     },
     {
-      "id": "piste_44581893_22",
+      "id": "piste_44581893_23",
       "name": "Grimod",
       "type": "slope",
-      "from": "node_52",
-      "to": "node_53",
+      "from": "node_42",
+      "to": "node_43",
       "distance": 0.22,
       "duration": 1,
-      "elevation": -35,
+      "elevation": -31,
       "geometry": [
         [
           45.673991,
@@ -3107,14 +2937,14 @@
       "difficulty": "blue"
     },
     {
-      "id": "piste_44581893_24",
+      "id": "piste_44581893_25",
       "name": "Grimod",
       "type": "slope",
-      "from": "node_53",
-      "to": "node_54",
-      "distance": 0.05,
+      "from": "node_43",
+      "to": "node_44",
+      "distance": 0.04,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -6,
       "geometry": [
         [
           45.67537,
@@ -3128,14 +2958,14 @@
       "difficulty": "blue"
     },
     {
-      "id": "piste_44581893_25",
+      "id": "piste_44581893_26",
       "name": "Grimod",
       "type": "slope",
-      "from": "node_54",
-      "to": "node_55",
+      "from": "node_44",
+      "to": "node_45",
       "distance": 0.14,
       "duration": 1,
-      "elevation": -22,
+      "elevation": -11,
       "geometry": [
         [
           45.675742,
@@ -3157,14 +2987,14 @@
       "difficulty": "blue"
     },
     {
-      "id": "piste_44581893_29",
+      "id": "piste_44581893_30",
       "name": "Grimod",
       "type": "slope",
-      "from": "node_55",
-      "to": "node_56",
-      "distance": 0.05,
+      "from": "node_45",
+      "to": "node_46",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -4,
       "geometry": [
         [
           45.677376,
@@ -3178,14 +3008,14 @@
       "difficulty": "blue"
     },
     {
-      "id": "piste_44581893_30",
+      "id": "piste_44581893_31",
       "name": "Grimod",
       "type": "slope",
-      "from": "node_56",
-      "to": "node_57",
+      "from": "node_46",
+      "to": "node_47",
       "distance": 0.33,
       "duration": 1,
-      "elevation": -52,
+      "elevation": -80,
       "geometry": [
         [
           45.677684,
@@ -3243,14 +3073,14 @@
       "difficulty": "blue"
     },
     {
-      "id": "piste_44581893_31",
+      "id": "piste_44581893_32",
       "name": "Grimod",
       "type": "slope",
-      "from": "node_57",
+      "from": "node_47",
       "to": "node_7",
       "distance": 0.05,
       "duration": 1,
-      "elevation": -8,
+      "elevation": 1,
       "geometry": [
         [
           45.68058,
@@ -3264,14 +3094,14 @@
       "difficulty": "blue"
     },
     {
-      "id": "piste_44581893_32",
+      "id": "piste_44581893_33",
       "name": "Grimod",
       "type": "slope",
       "from": "node_7",
-      "to": "node_58",
+      "to": "node_48",
       "distance": 0.1,
       "duration": 1,
-      "elevation": -16,
+      "elevation": -7,
       "geometry": [
         [
           45.681056,
@@ -3293,14 +3123,14 @@
       "difficulty": "blue"
     },
     {
-      "id": "piste_44581893_35",
+      "id": "piste_44581893_36",
       "name": "Grimod",
       "type": "slope",
-      "from": "node_58",
-      "to": "node_19",
-      "distance": 0.05,
+      "from": "node_48",
+      "to": "node_49",
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -3,
       "geometry": [
         [
           45.682281,
@@ -3314,14 +3144,14 @@
       "difficulty": "blue"
     },
     {
-      "id": "piste_44581893_41",
+      "id": "piste_44581893_42",
       "name": "Grimod",
       "type": "slope",
-      "from": "node_19",
-      "to": "node_59",
+      "from": "node_49",
+      "to": "node_50",
       "distance": 0.08,
       "duration": 1,
-      "elevation": -12,
+      "elevation": -16,
       "geometry": [
         [
           45.682864,
@@ -3339,14 +3169,14 @@
       "difficulty": "blue"
     },
     {
-      "id": "piste_44581893_42",
+      "id": "piste_44581893_43",
       "name": "Grimod",
       "type": "slope",
-      "from": "node_59",
-      "to": "node_60",
+      "from": "node_50",
+      "to": "node_51",
       "distance": 0.09,
       "duration": 1,
-      "elevation": -14,
+      "elevation": -12,
       "geometry": [
         [
           45.683523,
@@ -3364,14 +3194,14 @@
       "difficulty": "blue"
     },
     {
-      "id": "piste_44581893_44",
+      "id": "piste_44581893_45",
       "name": "Grimod",
       "type": "slope",
-      "from": "node_60",
+      "from": "node_51",
       "to": "node_6",
       "distance": 0.35,
       "duration": 1,
-      "elevation": -56,
+      "elevation": -36,
       "geometry": [
         [
           45.684431,
@@ -3425,39 +3255,39 @@
       "difficulty": "blue"
     },
     {
-      "id": "piste_44581893_47",
+      "id": "piste_44581893_48",
       "name": "Grimod",
       "type": "slope",
-      "from": "node_24",
-      "to": "node_6",
+      "from": "node_6",
+      "to": "node_52",
       "distance": 0.07,
       "duration": 1,
-      "elevation": -11,
+      "elevation": -4,
       "geometry": [
         [
-          45.688399,
-          7.311272
+          45.687736,
+          7.311147
         ],
         [
           45.688066,
           7.311262
         ],
         [
-          45.687736,
-          7.311147
+          45.688399,
+          7.311272
         ]
       ],
       "difficulty": "blue"
     },
     {
-      "id": "piste_44581893_50",
+      "id": "piste_44581893_51",
       "name": "Grimod",
       "type": "slope",
-      "from": "node_24",
-      "to": "node_61",
-      "distance": 0.05,
+      "from": "node_52",
+      "to": "node_53",
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -3,
       "geometry": [
         [
           45.688762,
@@ -3471,14 +3301,14 @@
       "difficulty": "blue"
     },
     {
-      "id": "piste_44581893_51",
+      "id": "piste_44581893_52",
       "name": "Grimod",
       "type": "slope",
-      "from": "node_61",
-      "to": "node_62",
+      "from": "node_53",
+      "to": "node_54",
       "distance": 0.08,
       "duration": 1,
-      "elevation": -12,
+      "elevation": -18,
       "geometry": [
         [
           45.688928,
@@ -3503,11 +3333,11 @@
       "id": "piste_44581896_0",
       "name": "Plan Praz",
       "type": "slope",
-      "from": "node_24",
-      "to": "node_61",
-      "distance": 0.05,
+      "from": "node_52",
+      "to": "node_53",
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -3,
       "geometry": [
         [
           45.688762,
@@ -3524,11 +3354,11 @@
       "id": "piste_44581896_1",
       "name": "Plan Praz",
       "type": "slope",
-      "from": "node_61",
-      "to": "node_63",
-      "distance": 0.18,
+      "from": "node_53",
+      "to": "node_55",
+      "distance": 0.06,
       "duration": 1,
-      "elevation": -28,
+      "elevation": -4,
       "geometry": [
         [
           45.688965,
@@ -3538,6 +3368,23 @@
           45.689078,
           7.311476
         ],
+        [
+          45.689141,
+          7.311978
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
+      "id": "piste_44581896_2",
+      "name": "Plan Praz",
+      "type": "slope",
+      "from": "node_55",
+      "to": "node_56",
+      "distance": 0.12,
+      "duration": 1,
+      "elevation": -37,
+      "geometry": [
         [
           45.689141,
           7.311978
@@ -3562,14 +3409,14 @@
       "difficulty": "red"
     },
     {
-      "id": "piste_44581896_2",
+      "id": "piste_44581896_3",
       "name": "Plan Praz",
       "type": "slope",
-      "from": "node_63",
-      "to": "node_23",
+      "from": "node_56",
+      "to": "node_57",
       "distance": 0.94,
-      "duration": 1,
-      "elevation": -150,
+      "duration": 2,
+      "elevation": -212,
       "geometry": [
         [
           45.69003,
@@ -3710,11 +3557,11 @@
       "id": "piste_44581899_0",
       "name": "Grimondet",
       "type": "slope",
-      "from": "node_64",
-      "to": "node_65",
+      "from": "node_58",
+      "to": "node_59",
       "distance": 0.21,
       "duration": 1,
-      "elevation": -33,
+      "elevation": -61,
       "geometry": [
         [
           45.675688,
@@ -3745,13 +3592,13 @@
     },
     {
       "id": "piste_44581900_4",
-      "name": "Piste 44581900",
+      "name": "",
       "type": "slope",
-      "from": "node_55",
-      "to": "node_56",
-      "distance": 0.05,
+      "from": "node_45",
+      "to": "node_46",
+      "distance": 0.01,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -4,
       "geometry": [
         [
           45.677551,
@@ -3769,10 +3616,10 @@
       "name": "R",
       "type": "slope",
       "from": "node_3",
-      "to": "node_66",
+      "to": "node_60",
       "distance": 0.08,
       "duration": 1,
-      "elevation": -12,
+      "elevation": -10,
       "geometry": [
         [
           45.675508,
@@ -3794,7 +3641,7 @@
       "name": "La Chatelaine",
       "type": "slope",
       "from": "node_15",
-      "to": "node_67",
+      "to": "node_61",
       "distance": 0.17,
       "duration": 1,
       "elevation": -27,
@@ -3826,11 +3673,11 @@
       "id": "piste_44581905_4",
       "name": "La Chatelaine",
       "type": "slope",
-      "from": "node_67",
-      "to": "node_68",
+      "from": "node_61",
+      "to": "node_62",
       "distance": 0.12,
       "duration": 1,
-      "elevation": -19,
+      "elevation": -34,
       "geometry": [
         [
           45.670516,
@@ -3852,8 +3699,8 @@
       "name": "La Châtelaine",
       "type": "slope",
       "from": "node_15",
-      "to": "node_69",
-      "distance": 0.05,
+      "to": "node_63",
+      "distance": 0.02,
       "duration": 1,
       "elevation": -8,
       "geometry": [
@@ -3872,11 +3719,11 @@
       "id": "piste_44581908_5",
       "name": "La Châtelaine",
       "type": "slope",
-      "from": "node_69",
-      "to": "node_70",
+      "from": "node_63",
+      "to": "node_64",
       "distance": 0.07,
       "duration": 1,
-      "elevation": -11,
+      "elevation": -25,
       "geometry": [
         [
           45.668806,
@@ -3897,8 +3744,8 @@
       "id": "piste_44581908_7",
       "name": "La Châtelaine",
       "type": "slope",
-      "from": "node_70",
-      "to": "node_68",
+      "from": "node_64",
+      "to": "node_62",
       "distance": 0.18,
       "duration": 1,
       "elevation": -28,
@@ -3934,11 +3781,11 @@
       "id": "piste_44581908_10",
       "name": "La Châtelaine",
       "type": "slope",
-      "from": "node_68",
-      "to": "node_71",
+      "from": "node_62",
+      "to": "node_65",
       "distance": 0.54,
       "duration": 1,
-      "elevation": -86,
+      "elevation": -95,
       "geometry": [
         [
           45.671019,
@@ -4011,11 +3858,11 @@
       "id": "piste_44581908_12",
       "name": "La Châtelaine",
       "type": "slope",
-      "from": "node_71",
-      "to": "node_72",
+      "from": "node_65",
+      "to": "node_66",
       "distance": 0.3,
       "duration": 1,
-      "elevation": -48,
+      "elevation": -72,
       "geometry": [
         [
           45.673191,
@@ -4048,11 +3895,11 @@
       "id": "piste_44581908_14",
       "name": "La Châtelaine",
       "type": "slope",
-      "from": "node_72",
-      "to": "node_73",
-      "distance": 0.05,
+      "from": "node_66",
+      "to": "node_67",
+      "distance": 0.04,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -11,
       "geometry": [
         [
           45.675724,
@@ -4069,11 +3916,11 @@
       "id": "piste_44581908_17",
       "name": "La Châtelaine",
       "type": "slope",
-      "from": "node_73",
-      "to": "node_55",
+      "from": "node_67",
+      "to": "node_45",
       "distance": 0.22,
       "duration": 1,
-      "elevation": -35,
+      "elevation": -63,
       "geometry": [
         [
           45.676261,
@@ -4106,11 +3953,11 @@
       "id": "piste_44581909_0",
       "name": "Couis 1",
       "type": "slope",
-      "from": "node_17",
-      "to": "node_74",
-      "distance": 0.05,
+      "from": "node_68",
+      "to": "node_69",
+      "distance": 0.04,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -1,
       "geometry": [
         [
           45.662259,
@@ -4127,11 +3974,11 @@
       "id": "piste_44581909_2",
       "name": "Couis 1",
       "type": "slope",
-      "from": "node_74",
-      "to": "node_75",
-      "distance": 0.05,
+      "from": "node_69",
+      "to": "node_70",
+      "distance": 0.04,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -6,
       "geometry": [
         [
           45.661888,
@@ -4148,11 +3995,11 @@
       "id": "piste_44581909_5",
       "name": "Couis 1",
       "type": "slope",
-      "from": "node_75",
-      "to": "node_76",
+      "from": "node_70",
+      "to": "node_71",
       "distance": 0.07,
       "duration": 1,
-      "elevation": -11,
+      "elevation": -23,
       "geometry": [
         [
           45.661926,
@@ -4173,11 +4020,11 @@
       "id": "piste_44581909_9",
       "name": "Couis 1",
       "type": "slope",
-      "from": "node_76",
-      "to": "node_77",
+      "from": "node_71",
+      "to": "node_72",
       "distance": 0.09,
       "duration": 1,
-      "elevation": -14,
+      "elevation": -25,
       "geometry": [
         [
           45.661817,
@@ -4202,11 +4049,11 @@
       "id": "piste_44581909_11",
       "name": "Couis 1",
       "type": "slope",
-      "from": "node_77",
-      "to": "node_78",
+      "from": "node_72",
+      "to": "node_73",
       "distance": 0.09,
       "duration": 1,
-      "elevation": -14,
+      "elevation": -8,
       "geometry": [
         [
           45.661958,
@@ -4227,11 +4074,11 @@
       "id": "piste_44581909_12",
       "name": "Couis 1",
       "type": "slope",
-      "from": "node_78",
-      "to": "node_79",
+      "from": "node_73",
+      "to": "node_74",
       "distance": 0.11,
       "duration": 1,
-      "elevation": -17,
+      "elevation": -37,
       "geometry": [
         [
           45.662311,
@@ -4256,11 +4103,11 @@
       "id": "piste_44581909_15",
       "name": "Couis 1",
       "type": "slope",
-      "from": "node_79",
-      "to": "node_80",
+      "from": "node_74",
+      "to": "node_75",
       "distance": 0.21,
       "duration": 1,
-      "elevation": -33,
+      "elevation": -34,
       "geometry": [
         [
           45.663623,
@@ -4293,11 +4140,11 @@
       "id": "piste_44581909_18",
       "name": "Couis 1",
       "type": "slope",
-      "from": "node_80",
-      "to": "node_25",
+      "from": "node_75",
+      "to": "node_76",
       "distance": 0.3,
       "duration": 1,
-      "elevation": -48,
+      "elevation": -68,
       "geometry": [
         [
           45.66457,
@@ -4342,11 +4189,11 @@
       "id": "piste_44581911_0",
       "name": "Couis 1",
       "type": "slope",
-      "from": "node_35",
-      "to": "node_74",
-      "distance": 0.05,
+      "from": "node_24",
+      "to": "node_69",
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": 10,
       "geometry": [
         [
           45.661693,
@@ -4363,11 +4210,11 @@
       "id": "piste_44581912_2",
       "name": "Couis 1",
       "type": "slope",
-      "from": "node_81",
-      "to": "node_82",
-      "distance": 0.05,
+      "from": "node_77",
+      "to": "node_78",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": 4,
       "geometry": [
         [
           45.653749,
@@ -4384,11 +4231,11 @@
       "id": "piste_44581912_8",
       "name": "Couis 1",
       "type": "slope",
-      "from": "node_82",
-      "to": "node_83",
+      "from": "node_78",
+      "to": "node_79",
       "distance": 0.18,
       "duration": 1,
-      "elevation": -28,
+      "elevation": -36,
       "geometry": [
         [
           45.654005,
@@ -4417,11 +4264,11 @@
       "id": "piste_44581912_10",
       "name": "Couis 1",
       "type": "slope",
-      "from": "node_83",
-      "to": "node_84",
+      "from": "node_79",
+      "to": "node_80",
       "distance": 0.08,
       "duration": 1,
-      "elevation": -12,
+      "elevation": -16,
       "geometry": [
         [
           45.654911,
@@ -4438,11 +4285,11 @@
       "id": "piste_44581912_13",
       "name": "Couis 1",
       "type": "slope",
-      "from": "node_84",
-      "to": "node_85",
-      "distance": 0.46,
+      "from": "node_80",
+      "to": "node_81",
+      "distance": 0.1,
       "duration": 1,
-      "elevation": -73,
+      "elevation": -25,
       "geometry": [
         [
           45.655534,
@@ -4464,6 +4311,23 @@
           45.655629,
           7.30869
         ],
+        [
+          45.65567,
+          7.308805
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
+      "id": "piste_44581912_14",
+      "name": "Couis 1",
+      "type": "slope",
+      "from": "node_81",
+      "to": "node_82",
+      "distance": 0.16,
+      "duration": 1,
+      "elevation": -40,
+      "geometry": [
         [
           45.65567,
           7.308805
@@ -4495,6 +4359,23 @@
         [
           45.656515,
           7.309256
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
+      "id": "piste_44581912_15",
+      "name": "Couis 1",
+      "type": "slope",
+      "from": "node_82",
+      "to": "node_83",
+      "distance": 0.1,
+      "duration": 1,
+      "elevation": -23,
+      "geometry": [
+        [
+          45.656515,
+          7.309256
         ],
         [
           45.656686,
@@ -4520,6 +4401,23 @@
           45.656647,
           7.310036
         ],
+        [
+          45.656629,
+          7.310027
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
+      "id": "piste_44581912_16",
+      "name": "Couis 1",
+      "type": "slope",
+      "from": "node_83",
+      "to": "node_84",
+      "distance": 0.11,
+      "duration": 1,
+      "elevation": -27,
+      "geometry": [
         [
           45.656629,
           7.310027
@@ -4552,14 +4450,14 @@
       "difficulty": "red"
     },
     {
-      "id": "piste_44581912_16",
+      "id": "piste_44581912_19",
       "name": "Couis 1",
       "type": "slope",
-      "from": "node_85",
-      "to": "node_86",
+      "from": "node_84",
+      "to": "node_85",
       "distance": 0.47,
       "duration": 1,
-      "elevation": -75,
+      "elevation": -80,
       "geometry": [
         [
           45.657199,
@@ -4665,14 +4563,14 @@
       "difficulty": "red"
     },
     {
-      "id": "piste_44581912_26",
+      "id": "piste_44581912_29",
       "name": "Couis 1",
       "type": "slope",
-      "from": "node_86",
-      "to": "node_87",
-      "distance": 0.53,
+      "from": "node_85",
+      "to": "node_86",
+      "distance": 0.39,
       "duration": 1,
-      "elevation": -84,
+      "elevation": -71,
       "geometry": [
         [
           45.658643,
@@ -4717,6 +4615,23 @@
         [
           45.660319,
           7.307707
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
+      "id": "piste_44581912_30",
+      "name": "Couis 1",
+      "type": "slope",
+      "from": "node_86",
+      "to": "node_87",
+      "distance": 0.14,
+      "duration": 1,
+      "elevation": -17,
+      "geometry": [
+        [
+          45.660319,
+          7.307707
         ],
         [
           45.660469,
@@ -4749,11 +4664,11 @@
       "id": "piste_44581914_0",
       "name": "Couis 2",
       "type": "slope",
-      "from": "node_43",
+      "from": "node_32",
       "to": "node_88",
       "distance": 0.21,
       "duration": 1,
-      "elevation": -33,
+      "elevation": -66,
       "geometry": [
         [
           45.657882,
@@ -4786,7 +4701,7 @@
       "to": "node_89",
       "distance": 0.07,
       "duration": 1,
-      "elevation": -11,
+      "elevation": -27,
       "geometry": [
         [
           45.659588,
@@ -4809,9 +4724,9 @@
       "type": "slope",
       "from": "node_89",
       "to": "node_90",
-      "distance": 0.05,
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -18,
       "geometry": [
         [
           45.659916,
@@ -4832,7 +4747,7 @@
       "to": "node_91",
       "distance": 0.24,
       "duration": 1,
-      "elevation": -38,
+      "elevation": -80,
       "geometry": [
         [
           45.660002,
@@ -4865,7 +4780,7 @@
       "to": "node_92",
       "distance": 0.12,
       "duration": 1,
-      "elevation": -19,
+      "elevation": -7,
       "geometry": [
         [
           45.661933,
@@ -4889,8 +4804,8 @@
       "from": "node_92",
       "to": "node_93",
       "distance": 1.01,
-      "duration": 1,
-      "elevation": -161,
+      "duration": 2,
+      "elevation": -164,
       "geometry": [
         [
           45.663031,
@@ -4955,7 +4870,7 @@
       "to": "node_94",
       "distance": 0.39,
       "duration": 1,
-      "elevation": -62,
+      "elevation": -111,
       "geometry": [
         [
           45.657331,
@@ -5018,9 +4933,9 @@
       "type": "slope",
       "from": "node_94",
       "to": "node_95",
-      "distance": 0.05,
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -11,
       "geometry": [
         [
           45.658627,
@@ -5041,7 +4956,7 @@
       "to": "node_96",
       "distance": 0.3,
       "duration": 1,
-      "elevation": -48,
+      "elevation": -98,
       "geometry": [
         [
           45.658614,
@@ -5090,7 +5005,7 @@
       "to": "node_87",
       "distance": 0.19,
       "duration": 1,
-      "elevation": -30,
+      "elevation": -20,
       "geometry": [
         [
           45.659923,
@@ -5111,11 +5026,11 @@
       "id": "piste_107695176_0",
       "name": "Raccordo",
       "type": "slope",
-      "from": "node_80",
+      "from": "node_75",
       "to": "node_97",
       "distance": 0.24,
       "duration": 1,
-      "elevation": -38,
+      "elevation": -33,
       "geometry": [
         [
           45.664418,
@@ -5160,7 +5075,7 @@
       "to": "node_98",
       "distance": 0.07,
       "duration": 1,
-      "elevation": -11,
+      "elevation": -19,
       "geometry": [
         [
           45.666335,
@@ -5177,11 +5092,11 @@
       "id": "piste_107695177_1",
       "name": "Grimod",
       "type": "slope",
-      "from": "node_48",
+      "from": "node_37",
       "to": "node_8",
-      "distance": 0.05,
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -5,
       "geometry": [
         [
           45.671867,
@@ -5202,7 +5117,7 @@
       "to": "node_99",
       "distance": 0.49,
       "duration": 1,
-      "elevation": -78,
+      "elevation": -154,
       "geometry": [
         [
           45.675508,
@@ -5262,8 +5177,8 @@
       "from": "node_99",
       "to": "node_100",
       "distance": 1.0,
-      "duration": 1,
-      "elevation": -160,
+      "duration": 2,
+      "elevation": -247,
       "geometry": [
         [
           45.679566,
@@ -5388,7 +5303,7 @@
       "to": "node_101",
       "distance": 0.26,
       "duration": 1,
-      "elevation": -41,
+      "elevation": -89,
       "geometry": [
         [
           45.685825,
@@ -5431,9 +5346,9 @@
       "type": "slope",
       "from": "node_101",
       "to": "node_102",
-      "distance": 0.05,
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -15,
       "geometry": [
         [
           45.688359,
@@ -5451,10 +5366,10 @@
       "name": "Du Bois (Renato Rosa)",
       "type": "slope",
       "from": "node_102",
-      "to": "node_62",
-      "distance": 0.16,
+      "to": "node_55",
+      "distance": 0.08,
       "duration": 1,
-      "elevation": -25,
+      "elevation": -19,
       "geometry": [
         [
           45.688584,
@@ -5464,6 +5379,23 @@
           45.688872,
           7.312326
         ],
+        [
+          45.689141,
+          7.311978
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
+      "id": "piste_107695178_8",
+      "name": "Du Bois (Renato Rosa)",
+      "type": "slope",
+      "from": "node_55",
+      "to": "node_54",
+      "distance": 0.08,
+      "duration": 1,
+      "elevation": -14,
+      "geometry": [
         [
           45.689141,
           7.311978
@@ -5480,14 +5412,14 @@
       "difficulty": "red"
     },
     {
-      "id": "piste_107695178_10",
+      "id": "piste_107695178_11",
       "name": "Du Bois (Renato Rosa)",
       "type": "slope",
-      "from": "node_62",
+      "from": "node_54",
       "to": "node_2",
-      "distance": 0.05,
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -4,
       "geometry": [
         [
           45.689867,
@@ -5508,7 +5440,7 @@
       "to": "node_103",
       "distance": 2.03,
       "duration": 3,
-      "elevation": -324,
+      "elevation": -472,
       "geometry": [
         [
           45.675742,
@@ -5745,7 +5677,7 @@
       "to": "node_101",
       "distance": 0.13,
       "duration": 1,
-      "elevation": -20,
+      "elevation": -18,
       "geometry": [
         [
           45.68827,
@@ -5775,10 +5707,10 @@
       "name": "Chamolé",
       "type": "slope",
       "from": "node_103",
-      "to": "node_63",
+      "to": "node_56",
       "distance": 0.26,
       "duration": 1,
-      "elevation": -41,
+      "elevation": -89,
       "geometry": [
         [
           45.688149,
@@ -5803,11 +5735,11 @@
       "id": "piste_107695182_0",
       "name": "Gorraz",
       "type": "slope",
-      "from": "node_66",
+      "from": "node_60",
       "to": "node_104",
       "distance": 0.54,
       "duration": 1,
-      "elevation": -86,
+      "elevation": -187,
       "geometry": [
         [
           45.674996,
@@ -5856,7 +5788,7 @@
       "to": "node_105",
       "distance": 0.13,
       "duration": 1,
-      "elevation": -20,
+      "elevation": -31,
       "geometry": [
         [
           45.675824,
@@ -5881,7 +5813,7 @@
       "to": "node_106",
       "distance": 0.12,
       "duration": 1,
-      "elevation": -19,
+      "elevation": -23,
       "geometry": [
         [
           45.676912,
@@ -5908,9 +5840,9 @@
       "type": "slope",
       "from": "node_106",
       "to": "node_107",
-      "distance": 0.05,
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -6,
       "geometry": [
         [
           45.677547,
@@ -5931,7 +5863,7 @@
       "to": "node_108",
       "distance": 0.28,
       "duration": 1,
-      "elevation": -44,
+      "elevation": -57,
       "geometry": [
         [
           45.677694,
@@ -5968,7 +5900,7 @@
       "to": "node_109",
       "distance": 0.05,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -6,
       "geometry": [
         [
           45.679862,
@@ -5989,7 +5921,7 @@
       "to": "node_110",
       "distance": 0.21,
       "duration": 1,
-      "elevation": -33,
+      "elevation": -70,
       "geometry": [
         [
           45.680242,
@@ -6018,7 +5950,7 @@
       "to": "node_111",
       "distance": 0.08,
       "duration": 1,
-      "elevation": -12,
+      "elevation": -26,
       "geometry": [
         [
           45.681731,
@@ -6036,10 +5968,10 @@
       "name": "Gorraz",
       "type": "slope",
       "from": "node_111",
-      "to": "node_59",
+      "to": "node_50",
       "distance": 0.21,
       "duration": 1,
-      "elevation": -33,
+      "elevation": -49,
       "geometry": [
         [
           45.682095,
@@ -6064,11 +5996,11 @@
       "id": "piste_107695184_1",
       "name": "La Châtelaine",
       "type": "slope",
-      "from": "node_66",
+      "from": "node_60",
       "to": "node_112",
       "distance": 0.58,
       "duration": 1,
-      "elevation": -92,
+      "elevation": -65,
       "geometry": [
         [
           45.674786,
@@ -6138,10 +6070,10 @@
       "name": "La Châtelaine",
       "type": "slope",
       "from": "node_112",
-      "to": "node_67",
+      "to": "node_61",
       "distance": 0.07,
       "duration": 1,
-      "elevation": -11,
+      "elevation": -6,
       "geometry": [
         [
           45.670482,
@@ -6162,7 +6094,7 @@
       "to": "node_113",
       "distance": 0.33,
       "duration": 1,
-      "elevation": -52,
+      "elevation": -60,
       "geometry": [
         [
           45.67074,
@@ -6219,7 +6151,7 @@
       "to": "node_114",
       "distance": 0.22,
       "duration": 1,
-      "elevation": -35,
+      "elevation": -84,
       "geometry": [
         [
           45.673244,
@@ -6270,9 +6202,9 @@
       "type": "slope",
       "from": "node_114",
       "to": "node_115",
-      "distance": 0.05,
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -10,
       "geometry": [
         [
           45.675238,
@@ -6291,9 +6223,9 @@
       "type": "slope",
       "from": "node_115",
       "to": "node_116",
-      "distance": 0.05,
+      "distance": 0.04,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -15,
       "geometry": [
         [
           45.675462,
@@ -6315,10 +6247,10 @@
       "name": "Plan Perdu",
       "type": "slope",
       "from": "node_116",
-      "to": "node_73",
+      "to": "node_67",
       "distance": 0.29,
       "duration": 1,
-      "elevation": -46,
+      "elevation": -49,
       "geometry": [
         [
           45.675745,
@@ -6355,7 +6287,7 @@
       "to": "node_118",
       "distance": 0.85,
       "duration": 1,
-      "elevation": -136,
+      "elevation": -188,
       "geometry": [
         [
           45.668164,
@@ -6433,10 +6365,10 @@
       "name": "La Nouva",
       "type": "slope",
       "from": "node_118",
-      "to": "node_52",
+      "to": "node_42",
       "distance": 0.13,
       "duration": 1,
-      "elevation": -20,
+      "elevation": -16,
       "geometry": [
         [
           45.673028,
@@ -6461,11 +6393,11 @@
       "id": "piste_107695188_3",
       "name": "Plan de l'Eyvie",
       "type": "slope",
-      "from": "node_25",
+      "from": "node_76",
       "to": "node_119",
-      "distance": 0.05,
+      "distance": 0.01,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -3,
       "geometry": [
         [
           45.666931,
@@ -6486,7 +6418,7 @@
       "to": "node_120",
       "distance": 0.29,
       "duration": 1,
-      "elevation": -46,
+      "elevation": -50,
       "geometry": [
         [
           45.667183,
@@ -6535,7 +6467,7 @@
       "to": "node_118",
       "distance": 0.44,
       "duration": 1,
-      "elevation": -70,
+      "elevation": -90,
       "geometry": [
         [
           45.669388,
@@ -6596,11 +6528,11 @@
       "id": "piste_107695191_1",
       "name": "Tsa Creuisa",
       "type": "slope",
-      "from": "node_85",
+      "from": "node_84",
       "to": "node_121",
       "distance": 0.12,
       "duration": 1,
-      "elevation": -19,
+      "elevation": -72,
       "geometry": [
         [
           45.657257,
@@ -6629,7 +6561,7 @@
       "to": "node_122",
       "distance": 0.15,
       "duration": 1,
-      "elevation": -24,
+      "elevation": -86,
       "geometry": [
         [
           45.657806,
@@ -6660,9 +6592,9 @@
       "type": "slope",
       "from": "node_122",
       "to": "node_123",
-      "distance": 0.05,
+      "distance": 0.04,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -19,
       "geometry": [
         [
           45.659119,
@@ -6683,7 +6615,7 @@
       "to": "node_124",
       "distance": 0.11,
       "duration": 1,
-      "elevation": -17,
+      "elevation": -22,
       "geometry": [
         [
           45.659451,
@@ -6709,10 +6641,10 @@
       "name": "Tsa Creuisa",
       "type": "slope",
       "from": "node_124",
-      "to": "node_78",
+      "to": "node_73",
       "distance": 0.28,
       "duration": 1,
-      "elevation": -44,
+      "elevation": -30,
       "geometry": [
         [
           45.660784,
@@ -6761,7 +6693,7 @@
       "to": "node_126",
       "distance": 0.15,
       "duration": 1,
-      "elevation": -24,
+      "elevation": -41,
       "geometry": [
         [
           45.664362,
@@ -6786,7 +6718,7 @@
       "to": "node_127",
       "distance": 0.3,
       "duration": 1,
-      "elevation": -48,
+      "elevation": -82,
       "geometry": [
         [
           45.665539,
@@ -6823,7 +6755,7 @@
       "to": "node_128",
       "distance": 0.35,
       "duration": 1,
-      "elevation": -56,
+      "elevation": -36,
       "geometry": [
         [
           45.668232,
@@ -6852,11 +6784,11 @@
       "id": "piste_107695196_0",
       "name": "Leissé",
       "type": "slope",
-      "from": "node_39",
+      "from": "node_28",
       "to": "node_129",
       "distance": 0.63,
       "duration": 1,
-      "elevation": -100,
+      "elevation": -144,
       "geometry": [
         [
           45.664113,
@@ -6921,7 +6853,7 @@
       "to": "node_128",
       "distance": 0.23,
       "duration": 1,
-      "elevation": -36,
+      "elevation": -45,
       "geometry": [
         [
           45.669555,
@@ -6954,7 +6886,7 @@
       "to": "node_130",
       "distance": 0.26,
       "duration": 1,
-      "elevation": -41,
+      "elevation": -65,
       "geometry": [
         [
           45.671335,
@@ -6980,10 +6912,10 @@
       "name": "Leissé",
       "type": "slope",
       "from": "node_130",
-      "to": "node_52",
+      "to": "node_42",
       "distance": 0.08,
       "duration": 1,
-      "elevation": -12,
+      "elevation": -31,
       "geometry": [
         [
           45.673619,
@@ -7000,11 +6932,11 @@
       "id": "piste_107695202_0",
       "name": "Prè Noir",
       "type": "slope",
-      "from": "node_40",
+      "from": "node_29",
       "to": "node_131",
       "distance": 0.09,
       "duration": 1,
-      "elevation": -14,
+      "elevation": -2,
       "geometry": [
         [
           45.665821,
@@ -7025,7 +6957,7 @@
       "to": "node_132",
       "distance": 0.11,
       "duration": 1,
-      "elevation": -17,
+      "elevation": -35,
       "geometry": [
         [
           45.66657,
@@ -7050,7 +6982,7 @@
       "to": "node_133",
       "distance": 0.28,
       "duration": 1,
-      "elevation": -44,
+      "elevation": -48,
       "geometry": [
         [
           45.667526,
@@ -7079,7 +7011,7 @@
       "to": "node_134",
       "distance": 0.19,
       "duration": 1,
-      "elevation": -30,
+      "elevation": -54,
       "geometry": [
         [
           45.669495,
@@ -7101,10 +7033,10 @@
       "name": "Prè Noir",
       "type": "slope",
       "from": "node_134",
-      "to": "node_135",
-      "distance": 0.74,
+      "to": "node_41",
+      "distance": 0.36,
       "duration": 1,
-      "elevation": -118,
+      "elevation": -59,
       "geometry": [
         [
           45.670896,
@@ -7134,6 +7066,23 @@
           45.673585,
           7.304462
         ],
+        [
+          45.673938,
+          7.304774
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
+      "id": "piste_107695202_6",
+      "name": "Prè Noir",
+      "type": "slope",
+      "from": "node_41",
+      "to": "node_135",
+      "distance": 0.38,
+      "duration": 1,
+      "elevation": -85,
+      "geometry": [
         [
           45.673938,
           7.304774
@@ -7210,14 +7159,14 @@
       "difficulty": "red"
     },
     {
-      "id": "piste_107695202_7",
+      "id": "piste_107695202_8",
       "name": "Prè Noir",
       "type": "slope",
       "from": "node_135",
       "to": "node_136",
-      "distance": 0.05,
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -10,
       "geometry": [
         [
           45.67609,
@@ -7231,14 +7180,14 @@
       "difficulty": "red"
     },
     {
-      "id": "piste_107695202_8",
+      "id": "piste_107695202_9",
       "name": "Prè Noir",
       "type": "slope",
       "from": "node_136",
       "to": "node_137",
       "distance": 0.08,
       "duration": 1,
-      "elevation": -12,
+      "elevation": -25,
       "geometry": [
         [
           45.676202,
@@ -7260,14 +7209,14 @@
       "difficulty": "red"
     },
     {
-      "id": "piste_107695202_11",
+      "id": "piste_107695202_12",
       "name": "Prè Noir",
       "type": "slope",
       "from": "node_137",
-      "to": "node_16",
+      "to": "node_138",
       "distance": 0.49,
       "duration": 1,
-      "elevation": -78,
+      "elevation": -58,
       "geometry": [
         [
           45.677312,
@@ -7337,14 +7286,14 @@
       "difficulty": "red"
     },
     {
-      "id": "piste_107695202_12",
+      "id": "piste_107695202_13",
       "name": "Prè Noir",
       "type": "slope",
-      "from": "node_16",
-      "to": "node_57",
+      "from": "node_138",
+      "to": "node_47",
       "distance": 0.06,
       "duration": 1,
-      "elevation": -9,
+      "elevation": -3,
       "geometry": [
         [
           45.680222,
@@ -7358,14 +7307,14 @@
       "difficulty": "red"
     },
     {
-      "id": "piste_107695202_13",
+      "id": "piste_107695202_14",
       "name": "Prè Noir",
       "type": "slope",
-      "from": "node_57",
+      "from": "node_47",
       "to": "node_7",
-      "distance": 0.05,
+      "distance": 0.04,
       "duration": 1,
-      "elevation": -8,
+      "elevation": 1,
       "geometry": [
         [
           45.680756,
@@ -7383,10 +7332,10 @@
       "name": "Grimondet",
       "type": "slope",
       "from": "node_13",
-      "to": "node_30",
+      "to": "node_19",
       "distance": 0.11,
       "duration": 1,
-      "elevation": -17,
+      "elevation": -33,
       "geometry": [
         [
           45.668417,
@@ -7411,11 +7360,11 @@
       "id": "piste_107695204_8",
       "name": "Grimondet",
       "type": "slope",
-      "from": "node_30",
+      "from": "node_19",
       "to": "node_93",
       "distance": 0.4,
       "duration": 1,
-      "elevation": -64,
+      "elevation": -92,
       "geometry": [
         [
           45.66961,
@@ -7449,10 +7398,10 @@
       "name": "Grimondet",
       "type": "slope",
       "from": "node_93",
-      "to": "node_138",
+      "to": "node_139",
       "distance": 0.13,
       "duration": 1,
-      "elevation": -20,
+      "elevation": -40,
       "geometry": [
         [
           45.668402,
@@ -7473,11 +7422,11 @@
       "id": "piste_107695204_11",
       "name": "Grimondet",
       "type": "slope",
-      "from": "node_138",
-      "to": "node_27",
+      "from": "node_139",
+      "to": "node_16",
       "distance": 0.05,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -12,
       "geometry": [
         [
           45.669005,
@@ -7494,11 +7443,11 @@
       "id": "piste_107695204_12",
       "name": "Grimondet",
       "type": "slope",
-      "from": "node_27",
-      "to": "node_64",
-      "distance": 0.73,
+      "from": "node_16",
+      "to": "node_140",
+      "distance": 0.08,
       "duration": 1,
-      "elevation": -116,
+      "elevation": -9,
       "geometry": [
         [
           45.669333,
@@ -7508,6 +7457,23 @@
           45.669618,
           7.295229
         ],
+        [
+          45.669951,
+          7.29519
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
+      "id": "piste_107695204_13",
+      "name": "Grimondet",
+      "type": "slope",
+      "from": "node_140",
+      "to": "node_58",
+      "distance": 0.65,
+      "duration": 1,
+      "elevation": -105,
+      "geometry": [
         [
           45.669951,
           7.29519
@@ -7548,10 +7514,10 @@
       "name": "Lo Goil",
       "type": "slope",
       "from": "node_88",
-      "to": "node_139",
+      "to": "node_141",
       "distance": 0.6,
       "duration": 1,
-      "elevation": -96,
+      "elevation": -185,
       "geometry": [
         [
           45.659588,
@@ -7580,11 +7546,11 @@
       "id": "piste_107695209_4",
       "name": "Lo Goil",
       "type": "slope",
-      "from": "node_139",
-      "to": "node_28",
-      "distance": 1.04,
+      "from": "node_141",
+      "to": "node_142",
+      "distance": 0.58,
       "duration": 1,
-      "elevation": -166,
+      "elevation": -114,
       "geometry": [
         [
           45.664893,
@@ -7649,6 +7615,23 @@
         [
           45.66724,
           7.296822
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
+      "id": "piste_107695209_5",
+      "name": "Lo Goil",
+      "type": "slope",
+      "from": "node_142",
+      "to": "node_140",
+      "distance": 0.38,
+      "duration": 1,
+      "elevation": -58,
+      "geometry": [
+        [
+          45.66724,
+          7.296822
         ],
         [
           45.667281,
@@ -7681,6 +7664,23 @@
         [
           45.669951,
           7.29519
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
+      "id": "piste_107695209_6",
+      "name": "Lo Goil",
+      "type": "slope",
+      "from": "node_140",
+      "to": "node_17",
+      "distance": 0.09,
+      "duration": 1,
+      "elevation": -4,
+      "geometry": [
+        [
+          45.669951,
+          7.29519
         ],
         [
           45.670669,
@@ -7690,14 +7690,14 @@
       "difficulty": "red"
     },
     {
-      "id": "piste_107695209_5",
+      "id": "piste_107695209_7",
       "name": "Lo Goil",
       "type": "slope",
-      "from": "node_28",
+      "from": "node_17",
       "to": "node_10",
-      "distance": 0.05,
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": 1,
       "geometry": [
         [
           45.670669,
@@ -7714,11 +7714,11 @@
       "id": "piste_107695215_0",
       "name": "Variante Lo Goli",
       "type": "slope",
-      "from": "node_139",
-      "to": "node_140",
-      "distance": 0.2,
+      "from": "node_141",
+      "to": "node_9",
+      "distance": 0.27,
       "duration": 1,
-      "elevation": -32,
+      "elevation": -72,
       "geometry": [
         [
           45.664893,
@@ -7751,23 +7751,6 @@
         [
           45.665627,
           7.29952
-        ]
-      ],
-      "difficulty": "red"
-    },
-    {
-      "id": "piste_107695215_1",
-      "name": "Variante Lo Goli",
-      "type": "slope",
-      "from": "node_140",
-      "to": "node_9",
-      "distance": 0.07,
-      "duration": 1,
-      "elevation": -11,
-      "geometry": [
-        [
-          45.665627,
-          7.29952
         ],
         [
           45.665659,
@@ -7792,7 +7775,7 @@
       "to": "node_112",
       "distance": 0.25,
       "duration": 1,
-      "elevation": -40,
+      "elevation": -21,
       "geometry": [
         [
           45.668954,
@@ -7825,11 +7808,11 @@
       "id": "piste_107695227_1",
       "name": "Alpage",
       "type": "slope",
-      "from": "node_68",
-      "to": "node_72",
+      "from": "node_62",
+      "to": "node_66",
       "distance": 0.67,
       "duration": 1,
-      "elevation": -107,
+      "elevation": -167,
       "geometry": [
         [
           45.671177,
@@ -7910,11 +7893,11 @@
       "id": "piste_107695237_0",
       "name": "Pista Gare Basso",
       "type": "slope",
-      "from": "node_71",
-      "to": "node_53",
+      "from": "node_65",
+      "to": "node_43",
       "distance": 0.46,
       "duration": 1,
-      "elevation": -73,
+      "elevation": -129,
       "geometry": [
         [
           45.672986,
@@ -7963,11 +7946,11 @@
       "id": "piste_107695237_1",
       "name": "Pista Gare Basso",
       "type": "slope",
-      "from": "node_53",
-      "to": "node_54",
-      "distance": 0.05,
+      "from": "node_43",
+      "to": "node_44",
+      "distance": 0.04,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -6,
       "geometry": [
         [
           45.675358,
@@ -7984,11 +7967,11 @@
       "id": "piste_107695247_0",
       "name": "Pista Gare Alto",
       "type": "slope",
-      "from": "node_70",
-      "to": "node_53",
+      "from": "node_64",
+      "to": "node_43",
       "distance": 1.04,
-      "duration": 1,
-      "elevation": -166,
+      "duration": 2,
+      "elevation": -252,
       "geometry": [
         [
           45.669108,
@@ -8077,11 +8060,11 @@
       "id": "piste_107695253_0",
       "name": "Snowpark",
       "type": "slope",
-      "from": "node_33",
-      "to": "node_50",
+      "from": "node_22",
+      "to": "node_39",
       "distance": 0.58,
       "duration": 1,
-      "elevation": -92,
+      "elevation": -110,
       "geometry": [
         [
           45.667427,
@@ -8118,11 +8101,11 @@
       "id": "piste_107695253_1",
       "name": "Snowpark",
       "type": "slope",
-      "from": "node_50",
-      "to": "node_51",
-      "distance": 0.05,
+      "from": "node_39",
+      "to": "node_40",
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -3,
       "geometry": [
         [
           45.672338,
@@ -8139,11 +8122,11 @@
       "id": "piste_107695264_2",
       "name": "Platta de Grevon",
       "type": "slope",
-      "from": "node_26",
-      "to": "node_141",
+      "from": "node_143",
+      "to": "node_144",
       "distance": 1.01,
-      "duration": 1,
-      "elevation": -161,
+      "duration": 2,
+      "elevation": -353,
       "geometry": [
         [
           45.653979,
@@ -8244,11 +8227,11 @@
       "id": "piste_107695264_4",
       "name": "Platta de Grevon",
       "type": "slope",
-      "from": "node_141",
-      "to": "node_142",
+      "from": "node_144",
+      "to": "node_145",
       "distance": 0.75,
       "duration": 1,
-      "elevation": -120,
+      "elevation": -160,
       "geometry": [
         [
           45.660119,
@@ -8325,11 +8308,11 @@
       "id": "piste_107695264_5",
       "name": "Platta de Grevon",
       "type": "slope",
-      "from": "node_142",
-      "to": "node_143",
+      "from": "node_145",
+      "to": "node_146",
       "distance": 0.18,
       "duration": 1,
-      "elevation": -28,
+      "elevation": -16,
       "geometry": [
         [
           45.665474,
@@ -8356,13 +8339,13 @@
     },
     {
       "id": "piste_107695266_1",
-      "name": "Piste 107695266",
+      "name": "",
       "type": "slope",
-      "from": "node_68",
+      "from": "node_62",
       "to": "node_113",
       "distance": 0.2,
       "duration": 1,
-      "elevation": -32,
+      "elevation": -20,
       "geometry": [
         [
           45.67113,
@@ -8403,7 +8386,7 @@
       "to": "node_109",
       "distance": 0.06,
       "duration": 1,
-      "elevation": -9,
+      "elevation": -6,
       "geometry": [
         [
           45.679862,
@@ -8424,7 +8407,7 @@
       "to": "node_100",
       "distance": 0.65,
       "duration": 1,
-      "elevation": -104,
+      "elevation": -81,
       "geometry": [
         [
           45.680388,
@@ -8482,10 +8465,10 @@
       "name": "Raccordo Gorraz-Grimod",
       "type": "slope",
       "from": "node_111",
-      "to": "node_7",
+      "to": "node_147",
       "distance": 0.14,
       "duration": 1,
-      "elevation": -22,
+      "elevation": -18,
       "geometry": [
         [
           45.682063,
@@ -8511,14 +8494,35 @@
       "difficulty": "red"
     },
     {
+      "id": "piste_107695269_2",
+      "name": "Raccordo Gorraz-Grimod",
+      "type": "slope",
+      "from": "node_147",
+      "to": "node_7",
+      "distance": 0.02,
+      "duration": 1,
+      "elevation": -5,
+      "geometry": [
+        [
+          45.681259,
+          7.311807
+        ],
+        [
+          45.681165,
+          7.311607
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
       "id": "piste_107695271_0",
       "name": "Raccordo Grimod-Prè Noir",
       "type": "slope",
-      "from": "node_52",
-      "to": "node_144",
+      "from": "node_42",
+      "to": "node_148",
       "distance": 0.22,
       "duration": 1,
-      "elevation": -35,
+      "elevation": -26,
       "geometry": [
         [
           45.673984,
@@ -8563,11 +8567,11 @@
       "id": "piste_107695271_7",
       "name": "Raccordo Grimod-Prè Noir",
       "type": "slope",
-      "from": "node_144",
+      "from": "node_148",
       "to": "node_135",
-      "distance": 0.05,
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -10,
       "geometry": [
         [
           45.67589,
@@ -8581,14 +8585,194 @@
       "difficulty": "red"
     },
     {
+      "id": "lift_164178760",
+      "name": "Leissé",
+      "type": "lift",
+      "from": "node_138",
+      "to": "node_68",
+      "distance": 2.03,
+      "duration": 8,
+      "elevation": 490,
+      "geometry": [
+        [
+          45.680386,
+          7.31064
+        ],
+        [
+          45.679033,
+          7.310383
+        ],
+        [
+          45.678487,
+          7.310279
+        ],
+        [
+          45.677205,
+          7.310035
+        ],
+        [
+          45.676525,
+          7.309906
+        ],
+        [
+          45.67587,
+          7.309781
+        ],
+        [
+          45.675314,
+          7.309675
+        ],
+        [
+          45.674236,
+          7.30947
+        ],
+        [
+          45.673172,
+          7.309268
+        ],
+        [
+          45.672272,
+          7.309097
+        ],
+        [
+          45.671474,
+          7.308945
+        ],
+        [
+          45.670218,
+          7.308706
+        ],
+        [
+          45.669516,
+          7.308573
+        ],
+        [
+          45.668783,
+          7.308433
+        ],
+        [
+          45.668358,
+          7.308353
+        ],
+        [
+          45.667725,
+          7.308232
+        ],
+        [
+          45.667002,
+          7.308095
+        ],
+        [
+          45.666198,
+          7.307942
+        ],
+        [
+          45.665713,
+          7.30785
+        ],
+        [
+          45.664492,
+          7.307618
+        ],
+        [
+          45.664085,
+          7.30754
+        ],
+        [
+          45.662765,
+          7.307289
+        ],
+        [
+          45.662616,
+          7.307261
+        ],
+        [
+          45.662423,
+          7.307224
+        ],
+        [
+          45.662259,
+          7.307193
+        ]
+      ],
+      "subtype": "chair_lift",
+      "operatingHours": "08:45-16:45"
+    },
+    {
+      "id": "lift_322779841",
+      "name": "Baby Gorraz",
+      "type": "lift",
+      "from": "node_149",
+      "to": "node_49",
+      "distance": 0.17,
+      "duration": 2,
+      "elevation": 25,
+      "geometry": [
+        [
+          45.684144,
+          7.310621
+        ],
+        [
+          45.682721,
+          7.311407
+        ]
+      ],
+      "subtype": "magic_carpet",
+      "operatingHours": "08:45-16:45"
+    },
+    {
+      "id": "lift_322779879",
+      "name": "Baby Pila 1",
+      "type": "lift",
+      "from": "node_150",
+      "to": "node_151",
+      "distance": 0.11,
+      "duration": 2,
+      "elevation": 17,
+      "geometry": [
+        [
+          45.689792,
+          7.309083
+        ],
+        [
+          45.689013,
+          7.309883
+        ]
+      ],
+      "subtype": "magic_carpet",
+      "operatingHours": "08:45-16:45"
+    },
+    {
+      "id": "lift_322779880",
+      "name": "Baby Pila 2",
+      "type": "lift",
+      "from": "node_151",
+      "to": "node_152",
+      "distance": 0.06,
+      "duration": 2,
+      "elevation": 6,
+      "geometry": [
+        [
+          45.688949,
+          7.309735
+        ],
+        [
+          45.688573,
+          7.310301
+        ]
+      ],
+      "subtype": "magic_carpet",
+      "operatingHours": "08:45-16:45"
+    },
+    {
       "id": "piste_571354740_0",
       "name": "Platta de Grevon",
       "type": "slope",
-      "from": "node_145",
-      "to": "node_146",
+      "from": "node_153",
+      "to": "node_154",
       "distance": 0.06,
       "duration": 1,
-      "elevation": -9,
+      "elevation": -15,
       "geometry": [
         [
           45.653618,
@@ -8605,11 +8789,11 @@
       "id": "piste_571354740_1",
       "name": "Platta de Grevon",
       "type": "slope",
-      "from": "node_146",
-      "to": "node_82",
-      "distance": 0.05,
+      "from": "node_154",
+      "to": "node_78",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -5,
       "geometry": [
         [
           45.653652,
@@ -8630,7 +8814,7 @@
       "to": "node_107",
       "distance": 0.26,
       "duration": 1,
-      "elevation": -41,
+      "elevation": -38,
       "geometry": [
         [
           45.675238,
@@ -8667,7 +8851,7 @@
       "to": "node_116",
       "distance": 0.22,
       "duration": 1,
-      "elevation": -35,
+      "elevation": -47,
       "geometry": [
         [
           45.675824,
@@ -8716,11 +8900,11 @@
       "id": "piste_571633940_2",
       "name": "Baby Pila",
       "type": "slope",
-      "from": "node_22",
-      "to": "node_20",
+      "from": "node_152",
+      "to": "node_150",
       "distance": 0.15,
       "duration": 1,
-      "elevation": -24,
+      "elevation": -23,
       "geometry": [
         [
           45.688856,
@@ -8749,11 +8933,11 @@
       "id": "piste_665034264_0",
       "name": "Raccordo Couis 1",
       "type": "slope",
-      "from": "node_69",
+      "from": "node_63",
       "to": "node_117",
       "distance": 0.17,
       "duration": 1,
-      "elevation": -27,
+      "elevation": -42,
       "geometry": [
         [
           45.668702,
@@ -8779,10 +8963,10 @@
       "name": "Raccordo Couis 1",
       "type": "slope",
       "from": "node_117",
-      "to": "node_147",
+      "to": "node_155",
       "distance": 0.12,
       "duration": 1,
-      "elevation": -19,
+      "elevation": -10,
       "geometry": [
         [
           45.668115,
@@ -8807,11 +8991,11 @@
       "id": "piste_665034264_2",
       "name": "Raccordo Couis 1",
       "type": "slope",
-      "from": "node_147",
-      "to": "node_143",
-      "distance": 0.05,
+      "from": "node_155",
+      "to": "node_146",
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -4,
       "geometry": [
         [
           45.667312,
@@ -8828,11 +9012,11 @@
       "id": "piste_665034264_4",
       "name": "Raccordo Couis 1",
       "type": "slope",
-      "from": "node_143",
+      "from": "node_146",
       "to": "node_98",
       "distance": 0.14,
       "duration": 1,
-      "elevation": -22,
+      "elevation": -15,
       "geometry": [
         [
           45.667135,
@@ -8858,10 +9042,10 @@
       "name": "Raccordo Couis 1",
       "type": "slope",
       "from": "node_98",
-      "to": "node_148",
+      "to": "node_156",
       "distance": 0.24,
       "duration": 1,
-      "elevation": -38,
+      "elevation": -11,
       "geometry": [
         [
           45.66692,
@@ -8906,11 +9090,11 @@
       "id": "piste_665034264_7",
       "name": "Raccordo Couis 1",
       "type": "slope",
-      "from": "node_148",
-      "to": "node_25",
+      "from": "node_156",
+      "to": "node_76",
       "distance": 0.05,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -5,
       "geometry": [
         [
           45.666294,
@@ -8927,11 +9111,11 @@
       "id": "piste_665034265_0",
       "name": "Platta de Grevon",
       "type": "slope",
-      "from": "node_141",
-      "to": "node_149",
+      "from": "node_144",
+      "to": "node_157",
       "distance": 0.15,
       "duration": 1,
-      "elevation": -24,
+      "elevation": -45,
       "geometry": [
         [
           45.659882,
@@ -8956,11 +9140,11 @@
       "id": "piste_665034265_2",
       "name": "Platta de Grevon",
       "type": "slope",
-      "from": "node_149",
-      "to": "node_80",
+      "from": "node_157",
+      "to": "node_75",
       "distance": 0.46,
       "duration": 1,
-      "elevation": -73,
+      "elevation": -94,
       "geometry": [
         [
           45.660523,
@@ -8994,14 +9178,136 @@
       "difficulty": "black"
     },
     {
+      "id": "lift_917788066",
+      "name": "Plan Praz - Pila",
+      "type": "lift",
+      "from": "node_57",
+      "to": "node_52",
+      "distance": 1.06,
+      "duration": 4,
+      "elevation": 256,
+      "geometry": [
+        [
+          45.697946,
+          7.311341
+        ],
+        [
+          45.697655,
+          7.311325
+        ],
+        [
+          45.697555,
+          7.311319
+        ],
+        [
+          45.696936,
+          7.311279
+        ],
+        [
+          45.696124,
+          7.311264
+        ],
+        [
+          45.695746,
+          7.311249
+        ],
+        [
+          45.694417,
+          7.311183
+        ],
+        [
+          45.693686,
+          7.311163
+        ],
+        [
+          45.691567,
+          7.311087
+        ],
+        [
+          45.690521,
+          7.311045
+        ],
+        [
+          45.689433,
+          7.310992
+        ],
+        [
+          45.688771,
+          7.310961
+        ],
+        [
+          45.688443,
+          7.310958
+        ]
+      ],
+      "subtype": "gondola",
+      "bidirectional": true,
+      "operatingHours": "08:30-17:00"
+    },
+    {
+      "id": "lift_917788067",
+      "name": "Les Fleurs - Plan Praz",
+      "type": "lift",
+      "from": "node_1",
+      "to": "node_57",
+      "distance": 0.54,
+      "duration": 2,
+      "elevation": 170,
+      "geometry": [
+        [
+          45.702788,
+          7.311542
+        ],
+        [
+          45.702487,
+          7.311527
+        ],
+        [
+          45.702418,
+          7.311523
+        ],
+        [
+          45.702351,
+          7.31152
+        ],
+        [
+          45.701716,
+          7.311486
+        ],
+        [
+          45.700723,
+          7.311471
+        ],
+        [
+          45.699319,
+          7.311402
+        ],
+        [
+          45.698893,
+          7.311381
+        ],
+        [
+          45.69836,
+          7.311369
+        ],
+        [
+          45.697946,
+          7.311341
+        ]
+      ],
+      "subtype": "gondola",
+      "bidirectional": true,
+      "operatingHours": "08:30-17:00"
+    },
+    {
       "id": "piste_917788069_0",
-      "name": "Piste 917788069",
+      "name": "",
       "type": "slope",
-      "from": "node_22",
-      "to": "node_24",
+      "from": "node_152",
+      "to": "node_52",
       "distance": 0.05,
       "duration": 1,
-      "elevation": -8,
+      "elevation": 4,
       "geometry": [
         [
           45.688856,
@@ -9022,7 +9328,7 @@
       "to": "node_105",
       "distance": 0.45,
       "duration": 1,
-      "elevation": -72,
+      "elevation": -74,
       "geometry": [
         [
           45.679395,
@@ -9071,11 +9377,11 @@
       "id": "piste_917788072_0",
       "name": "Raccordo Couis 1",
       "type": "slope",
-      "from": "node_25",
-      "to": "node_150",
-      "distance": 0.05,
+      "from": "node_76",
+      "to": "node_158",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": 1,
       "geometry": [
         [
           45.666572,
@@ -9092,11 +9398,11 @@
       "id": "piste_917788072_1",
       "name": "Raccordo Couis 1",
       "type": "slope",
-      "from": "node_150",
+      "from": "node_158",
       "to": "node_127",
       "distance": 0.46,
       "duration": 1,
-      "elevation": -73,
+      "elevation": -28,
       "geometry": [
         [
           45.666671,
@@ -9157,7 +9463,7 @@
       "to": "node_120",
       "distance": 0.33,
       "duration": 1,
-      "elevation": -52,
+      "elevation": -26,
       "geometry": [
         [
           45.668232,
@@ -9206,11 +9512,11 @@
       "id": "piste_917788074_0",
       "name": "Du Lac (Luciano Poli)",
       "type": "slope",
-      "from": "node_75",
-      "to": "node_151",
+      "from": "node_70",
+      "to": "node_159",
       "distance": 0.19,
       "duration": 1,
-      "elevation": -30,
+      "elevation": -70,
       "geometry": [
         [
           45.661892,
@@ -9235,11 +9541,11 @@
       "id": "piste_917788074_1",
       "name": "Du Lac (Luciano Poli)",
       "type": "slope",
-      "from": "node_151",
+      "from": "node_159",
       "to": "node_125",
       "distance": 0.13,
       "duration": 1,
-      "elevation": -20,
+      "elevation": -29,
       "geometry": [
         [
           45.66343,
@@ -9260,11 +9566,11 @@
       "id": "piste_917788075_0",
       "name": "Raccordo",
       "type": "slope",
-      "from": "node_151",
-      "to": "node_152",
+      "from": "node_159",
+      "to": "node_160",
       "distance": 0.19,
       "duration": 1,
-      "elevation": -30,
+      "elevation": -21,
       "geometry": [
         [
           45.66343,
@@ -9289,11 +9595,11 @@
       "id": "piste_917788075_2",
       "name": "Raccordo",
       "type": "slope",
-      "from": "node_152",
-      "to": "node_79",
+      "from": "node_160",
+      "to": "node_74",
       "distance": 0.06,
       "duration": 1,
-      "elevation": -9,
+      "elevation": -2,
       "geometry": [
         [
           45.663441,
@@ -9310,11 +9616,11 @@
       "id": "piste_917788076_0",
       "name": "Variante Cousin 1",
       "type": "slope",
-      "from": "node_77",
-      "to": "node_152",
+      "from": "node_72",
+      "to": "node_160",
       "distance": 0.18,
       "duration": 1,
-      "elevation": -28,
+      "elevation": -43,
       "geometry": [
         [
           45.661925,
@@ -9339,11 +9645,11 @@
       "id": "piste_917788077_0",
       "name": "Variante Du Lac",
       "type": "slope",
-      "from": "node_38",
+      "from": "node_27",
       "to": "node_126",
       "distance": 0.36,
       "duration": 1,
-      "elevation": -57,
+      "elevation": -97,
       "geometry": [
         [
           45.662852,
@@ -9373,10 +9679,10 @@
       "name": "Variante Leissé",
       "type": "slope",
       "from": "node_128",
-      "to": "node_153",
+      "to": "node_161",
       "distance": 0.1,
       "duration": 1,
-      "elevation": -16,
+      "elevation": -20,
       "geometry": [
         [
           45.671335,
@@ -9393,11 +9699,11 @@
       "id": "piste_917788078_1",
       "name": "Variante Leissé",
       "type": "slope",
-      "from": "node_153",
-      "to": "node_154",
+      "from": "node_161",
+      "to": "node_162",
       "distance": 0.13,
       "duration": 1,
-      "elevation": -20,
+      "elevation": -40,
       "geometry": [
         [
           45.671669,
@@ -9422,11 +9728,11 @@
       "id": "piste_917788078_3",
       "name": "Variante Leissé",
       "type": "slope",
-      "from": "node_154",
+      "from": "node_162",
       "to": "node_130",
       "distance": 0.09,
       "duration": 1,
-      "elevation": -14,
+      "elevation": -5,
       "geometry": [
         [
           45.672785,
@@ -9441,13 +9747,13 @@
     },
     {
       "id": "piste_917788079_0",
-      "name": "Piste 917788079",
+      "name": "",
       "type": "slope",
-      "from": "node_153",
-      "to": "node_154",
+      "from": "node_161",
+      "to": "node_162",
       "distance": 0.14,
       "duration": 1,
-      "elevation": -22,
+      "elevation": -40,
       "geometry": [
         [
           45.671669,
@@ -9473,10 +9779,10 @@
       "name": "Prè Noir",
       "type": "slope",
       "from": "node_5",
-      "to": "node_155",
-      "distance": 0.05,
+      "to": "node_163",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": 1,
       "geometry": [
         [
           45.667323,
@@ -9493,11 +9799,11 @@
       "id": "piste_917788080_1",
       "name": "Prè Noir",
       "type": "slope",
-      "from": "node_155",
+      "from": "node_163",
       "to": "node_132",
       "distance": 0.07,
       "duration": 1,
-      "elevation": -11,
+      "elevation": -24,
       "geometry": [
         [
           45.667212,
@@ -9520,7 +9826,7 @@
       "type": "slope",
       "from": "node_9",
       "to": "node_131",
-      "distance": 0.05,
+      "distance": 0.04,
       "duration": 1,
       "elevation": -8,
       "geometry": [
@@ -9543,7 +9849,7 @@
       "to": "node_129",
       "distance": 0.08,
       "duration": 1,
-      "elevation": -12,
+      "elevation": -21,
       "geometry": [
         [
           45.669495,
@@ -9564,7 +9870,7 @@
       "to": "node_128",
       "distance": 0.11,
       "duration": 1,
-      "elevation": -17,
+      "elevation": -12,
       "geometry": [
         [
           45.670896,
@@ -9585,11 +9891,11 @@
       "id": "piste_917788084_1",
       "name": "Raccordo Grimod-Prè Noir",
       "type": "slope",
-      "from": "node_144",
+      "from": "node_148",
       "to": "node_137",
       "distance": 0.35,
       "duration": 1,
-      "elevation": -56,
+      "elevation": -45,
       "geometry": [
         [
           45.675753,
@@ -9650,11 +9956,11 @@
       "id": "piste_917788085_0",
       "name": "Grimod",
       "type": "slope",
-      "from": "node_74",
-      "to": "node_36",
+      "from": "node_69",
+      "to": "node_25",
       "distance": 0.07,
       "duration": 1,
-      "elevation": -11,
+      "elevation": -20,
       "geometry": [
         [
           45.661905,
@@ -9671,11 +9977,11 @@
       "id": "piste_917788086_0",
       "name": "Grimod",
       "type": "slope",
-      "from": "node_41",
-      "to": "node_34",
-      "distance": 0.39,
+      "from": "node_30",
+      "to": "node_142",
+      "distance": 0.24,
       "duration": 1,
-      "elevation": -62,
+      "elevation": -25,
       "geometry": [
         [
           45.666671,
@@ -9704,6 +10010,23 @@
         [
           45.66724,
           7.296822
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_917788086_1",
+      "name": "Grimod",
+      "type": "slope",
+      "from": "node_142",
+      "to": "node_23",
+      "distance": 0.15,
+      "duration": 1,
+      "elevation": -14,
+      "geometry": [
+        [
+          45.66724,
+          7.296822
         ],
         [
           45.667354,
@@ -9728,16 +10051,33 @@
       "id": "piste_917788087_0",
       "name": "Grimod",
       "type": "slope",
-      "from": "node_47",
-      "to": "node_8",
-      "distance": 0.27,
+      "from": "node_36",
+      "to": "node_140",
+      "distance": 0.06,
       "duration": 1,
-      "elevation": -43,
+      "elevation": 0,
       "geometry": [
         [
           45.66983,
           7.295894
         ],
+        [
+          45.669951,
+          7.29519
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_917788087_1",
+      "name": "Grimod",
+      "type": "slope",
+      "from": "node_140",
+      "to": "node_8",
+      "distance": 0.22,
+      "duration": 1,
+      "elevation": -36,
+      "geometry": [
         [
           45.669951,
           7.29519
@@ -9766,10 +10106,10 @@
       "name": "Grimod",
       "type": "slope",
       "from": "node_8",
-      "to": "node_49",
-      "distance": 0.05,
+      "to": "node_38",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": 0,
       "geometry": [
         [
           45.671997,
@@ -9786,11 +10126,11 @@
       "id": "piste_917788090_0",
       "name": "Raccordo",
       "type": "slope",
-      "from": "node_86",
-      "to": "node_156",
-      "distance": 0.05,
+      "from": "node_85",
+      "to": "node_164",
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -15,
       "geometry": [
         [
           45.658653,
@@ -9807,11 +10147,11 @@
       "id": "piste_917788090_1",
       "name": "Raccordo",
       "type": "slope",
-      "from": "node_156",
+      "from": "node_164",
       "to": "node_122",
       "distance": 0.06,
       "duration": 1,
-      "elevation": -9,
+      "elevation": -63,
       "geometry": [
         [
           45.658724,
@@ -9836,7 +10176,7 @@
       "to": "node_123",
       "distance": 0.05,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -19,
       "geometry": [
         [
           45.659133,
@@ -9853,11 +10193,11 @@
       "id": "piste_917788091_1",
       "name": "Platta de Grevon",
       "type": "slope",
-      "from": "node_149",
+      "from": "node_157",
       "to": "node_124",
       "distance": 0.11,
       "duration": 1,
-      "elevation": -17,
+      "elevation": 7,
       "geometry": [
         [
           45.660322,
@@ -9878,11 +10218,11 @@
       "id": "piste_917788092_0",
       "name": "Platta de Grevon",
       "type": "slope",
-      "from": "node_142",
+      "from": "node_145",
       "to": "node_97",
       "distance": 0.14,
       "duration": 1,
-      "elevation": -22,
+      "elevation": -12,
       "geometry": [
         [
           45.665474,
@@ -9904,10 +10244,10 @@
       "name": "Bellevue",
       "type": "slope",
       "from": "node_96",
-      "to": "node_37",
+      "to": "node_26",
       "distance": 0.26,
       "duration": 1,
-      "elevation": -41,
+      "elevation": -46,
       "geometry": [
         [
           45.659923,
@@ -9928,11 +10268,11 @@
       "id": "piste_917788094_0",
       "name": "Resselin",
       "type": "slope",
-      "from": "node_44",
+      "from": "node_33",
       "to": "node_94",
       "distance": 0.12,
       "duration": 1,
-      "elevation": -19,
+      "elevation": -63,
       "geometry": [
         [
           45.658409,
@@ -9950,10 +10290,10 @@
       "name": "Resselin",
       "type": "slope",
       "from": "node_94",
-      "to": "node_45",
+      "to": "node_34",
       "distance": 0.28,
       "duration": 1,
-      "elevation": -44,
+      "elevation": -127,
       "geometry": [
         [
           45.658604,
@@ -9975,10 +10315,10 @@
       "name": "16 Couis 2",
       "type": "slope",
       "from": "node_11",
-      "to": "node_157",
-      "distance": 0.05,
+      "to": "node_165",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": 4,
       "geometry": [
         [
           45.657465,
@@ -9995,11 +10335,11 @@
       "id": "piste_917788096_1",
       "name": "16 Couis 2",
       "type": "slope",
-      "from": "node_157",
+      "from": "node_165",
       "to": "node_89",
       "distance": 0.28,
       "duration": 1,
-      "elevation": -44,
+      "elevation": -120,
       "geometry": [
         [
           45.657476,
@@ -10029,10 +10369,10 @@
       "name": "Couis 2",
       "type": "slope",
       "from": "node_92",
-      "to": "node_139",
+      "to": "node_141",
       "distance": 0.19,
       "duration": 1,
-      "elevation": -30,
+      "elevation": -53,
       "geometry": [
         [
           45.662979,
@@ -10061,11 +10401,11 @@
       "id": "piste_917788099_0",
       "name": "Grimondet",
       "type": "slope",
-      "from": "node_138",
-      "to": "node_158",
+      "from": "node_139",
+      "to": "node_166",
       "distance": 0.18,
       "duration": 1,
-      "elevation": -28,
+      "elevation": -24,
       "geometry": [
         [
           45.66897,
@@ -10094,11 +10434,11 @@
       "id": "piste_917788100_0",
       "name": "Variante Grimondet",
       "type": "slope",
-      "from": "node_32",
-      "to": "node_65",
+      "from": "node_21",
+      "to": "node_59",
       "distance": 0.48,
       "duration": 1,
-      "elevation": -76,
+      "elevation": -113,
       "geometry": [
         [
           45.675013,
@@ -10147,7 +10487,7 @@
       "id": "piste_917788100_1",
       "name": "Variante Grimondet",
       "type": "slope",
-      "from": "node_65",
+      "from": "node_59",
       "to": "node_12",
       "distance": 0.07,
       "duration": 1,
@@ -10176,11 +10516,11 @@
       "id": "piste_917788101_0",
       "name": "Raccordo Couis-Grimondet",
       "type": "slope",
-      "from": "node_29",
-      "to": "node_64",
+      "from": "node_18",
+      "to": "node_58",
       "distance": 0.19,
       "duration": 1,
-      "elevation": -30,
+      "elevation": -61,
       "geometry": [
         [
           45.674324,
@@ -10201,11 +10541,11 @@
       "id": "piste_917788102_0",
       "name": "Raccordo Couis-Grimondet",
       "type": "slope",
-      "from": "node_29",
-      "to": "node_31",
-      "distance": 0.05,
+      "from": "node_18",
+      "to": "node_20",
+      "distance": 0.04,
       "duration": 1,
-      "elevation": -8,
+      "elevation": 2,
       "geometry": [
         [
           45.674324,
@@ -10220,13 +10560,13 @@
     },
     {
       "id": "piste_917788103_1",
-      "name": "Piste 917788103",
+      "name": "",
       "type": "slope",
-      "from": "node_58",
-      "to": "node_19",
+      "from": "node_48",
+      "to": "node_49",
       "distance": 0.05,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -3,
       "geometry": [
         [
           45.682337,
@@ -10241,13 +10581,13 @@
     },
     {
       "id": "piste_917788103_2",
-      "name": "Piste 917788103",
+      "name": "",
       "type": "slope",
-      "from": "node_19",
-      "to": "node_58",
-      "distance": 0.05,
+      "from": "node_49",
+      "to": "node_48",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": 3,
       "geometry": [
         [
           45.682721,
@@ -10264,11 +10604,11 @@
       "id": "piste_917788105_0",
       "name": "Rientro Villaggio",
       "type": "slope",
-      "from": "node_19",
-      "to": "node_159",
-      "distance": 0.05,
+      "from": "node_49",
+      "to": "node_167",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": 0,
       "geometry": [
         [
           45.682721,
@@ -10285,11 +10625,11 @@
       "id": "piste_917788105_1",
       "name": "Rientro Villaggio",
       "type": "slope",
-      "from": "node_159",
-      "to": "node_160",
+      "from": "node_167",
+      "to": "node_168",
       "distance": 0.29,
       "duration": 1,
-      "elevation": -46,
+      "elevation": -31,
       "geometry": [
         [
           45.682556,
@@ -10334,11 +10674,11 @@
       "id": "piste_917788105_3",
       "name": "Rientro Villaggio",
       "type": "slope",
-      "from": "node_160",
-      "to": "node_18",
-      "distance": 0.05,
+      "from": "node_168",
+      "to": "node_149",
+      "distance": 0.04,
       "duration": 1,
-      "elevation": -8,
+      "elevation": 6,
       "geometry": [
         [
           45.684459,
@@ -10353,13 +10693,13 @@
     },
     {
       "id": "piste_917788106_0",
-      "name": "Piste 917788106",
+      "name": "",
       "type": "slope",
-      "from": "node_60",
-      "to": "node_160",
+      "from": "node_51",
+      "to": "node_168",
       "distance": 0.05,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -3,
       "geometry": [
         [
           45.684431,
@@ -10374,13 +10714,13 @@
     },
     {
       "id": "piste_1138344204_0",
-      "name": "Connection 1138344204",
+      "name": "",
       "type": "slope",
-      "from": "node_24",
+      "from": "node_52",
       "to": "node_6",
       "distance": 0.06,
       "duration": 1,
-      "elevation": -9,
+      "elevation": 4,
       "geometry": [
         [
           45.688443,
@@ -10395,13 +10735,13 @@
     },
     {
       "id": "piste_1263512716_0",
-      "name": "Connection 1263512716",
-      "type": "slope",
-      "from": "node_16",
-      "to": "node_57",
-      "distance": 0.05,
+      "name": "",
+      "type": "walk",
+      "from": "node_138",
+      "to": "node_47",
+      "distance": 0.04,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -3,
       "geometry": [
         [
           45.680386,
@@ -10412,446 +10752,17 @@
           7.310716
         ]
       ],
-      "difficulty": "blue"
-    },
-    {
-      "id": "piste_1263513695_0",
-      "name": "Piste 1263513695",
-      "type": "slope",
-      "from": "node_161",
-      "to": "node_94",
-      "distance": 0.45,
-      "duration": 1,
-      "elevation": -72,
-      "geometry": [
-        [
-          45.659753,
-          7.30621
-        ],
-        [
-          45.65976,
-          7.307469
-        ],
-        [
-          45.659516,
-          7.307364
-        ],
-        [
-          45.658978,
-          7.307197
-        ],
-        [
-          45.658694,
-          7.306965
-        ],
-        [
-          45.658562,
-          7.30658
-        ],
-        [
-          45.658431,
-          7.306129
-        ],
-        [
-          45.658259,
-          7.305703
-        ],
-        [
-          45.658179,
-          7.30547
-        ],
-        [
-          45.658183,
-          7.305258
-        ],
-        [
-          45.658268,
-          7.304792
-        ],
-        [
-          45.658367,
-          7.304535
-        ],
-        [
-          45.658363,
-          7.304258
-        ]
-      ],
-      "difficulty": "black"
-    },
-    {
-      "id": "piste_1263513695_2",
-      "name": "Piste 1263513695",
-      "type": "slope",
-      "from": "node_94",
-      "to": "node_161",
-      "distance": 0.87,
-      "duration": 1,
-      "elevation": -139,
-      "geometry": [
-        [
-          45.658264,
-          7.304049
-        ],
-        [
-          45.658091,
-          7.304008
-        ],
-        [
-          45.657692,
-          7.304143
-        ],
-        [
-          45.657183,
-          7.304366
-        ],
-        [
-          45.656937,
-          7.30442
-        ],
-        [
-          45.656467,
-          7.304098
-        ],
-        [
-          45.657145,
-          7.302556
-        ],
-        [
-          45.657545,
-          7.303026
-        ],
-        [
-          45.657924,
-          7.303348
-        ],
-        [
-          45.658332,
-          7.303365
-        ],
-        [
-          45.658566,
-          7.303415
-        ],
-        [
-          45.658768,
-          7.303553
-        ],
-        [
-          45.658879,
-          7.303784
-        ],
-        [
-          45.658953,
-          7.304076
-        ],
-        [
-          45.659001,
-          7.304326
-        ],
-        [
-          45.658959,
-          7.304762
-        ],
-        [
-          45.658791,
-          7.304961
-        ],
-        [
-          45.658678,
-          7.305253
-        ],
-        [
-          45.658628,
-          7.305507
-        ],
-        [
-          45.658714,
-          7.305706
-        ],
-        [
-          45.659217,
-          7.306057
-        ],
-        [
-          45.659753,
-          7.30621
-        ]
-      ],
-      "difficulty": "black"
-    },
-    {
-      "id": "piste_1263513926_0",
-      "name": "Piste 1263513926",
-      "type": "slope",
-      "from": "node_140",
-      "to": "node_139",
-      "distance": 0.22,
-      "duration": 1,
-      "elevation": -35,
-      "geometry": [
-        [
-          45.665884,
-          7.299341
-        ],
-        [
-          45.665442,
-          7.299469
-        ],
-        [
-          45.665675,
-          7.298659
-        ],
-        [
-          45.665618,
-          7.298254
-        ],
-        [
-          45.665335,
-          7.297928
-        ],
-        [
-          45.665043,
-          7.297896
-        ]
-      ],
-      "difficulty": "red"
-    },
-    {
-      "id": "piste_1263513926_2",
-      "name": "Piste 1263513926",
-      "type": "slope",
-      "from": "node_139",
-      "to": "node_162",
-      "distance": 1.65,
-      "duration": 2,
-      "elevation": -264,
-      "geometry": [
-        [
-          45.66477,
-          7.298155
-        ],
-        [
-          45.664544,
-          7.298446
-        ],
-        [
-          45.664229,
-          7.298474
-        ],
-        [
-          45.663874,
-          7.298538
-        ],
-        [
-          45.663407,
-          7.298723
-        ],
-        [
-          45.663043,
-          7.298947
-        ],
-        [
-          45.662879,
-          7.299042
-        ],
-        [
-          45.662819,
-          7.297542
-        ],
-        [
-          45.663359,
-          7.297731
-        ],
-        [
-          45.663819,
-          7.297679
-        ],
-        [
-          45.664163,
-          7.297584
-        ],
-        [
-          45.664642,
-          7.2975
-        ],
-        [
-          45.664851,
-          7.296932
-        ],
-        [
-          45.664925,
-          7.296374
-        ],
-        [
-          45.664833,
-          7.295864
-        ],
-        [
-          45.664654,
-          7.294797
-        ],
-        [
-          45.664834,
-          7.294417
-        ],
-        [
-          45.665127,
-          7.294373
-        ],
-        [
-          45.665355,
-          7.294429
-        ],
-        [
-          45.665615,
-          7.294565
-        ],
-        [
-          45.665915,
-          7.294901
-        ],
-        [
-          45.666238,
-          7.295312
-        ],
-        [
-          45.666625,
-          7.295618
-        ],
-        [
-          45.666932,
-          7.295921
-        ],
-        [
-          45.667139,
-          7.296062
-        ],
-        [
-          45.667328,
-          7.296085
-        ],
-        [
-          45.666983,
-          7.296611
-        ],
-        [
-          45.666898,
-          7.296345
-        ],
-        [
-          45.666819,
-          7.296233
-        ],
-        [
-          45.666602,
-          7.296122
-        ],
-        [
-          45.666534,
-          7.296076
-        ],
-        [
-          45.666467,
-          7.295959
-        ],
-        [
-          45.666402,
-          7.295846
-        ],
-        [
-          45.666266,
-          7.295697
-        ],
-        [
-          45.665991,
-          7.295423
-        ],
-        [
-          45.665842,
-          7.295216
-        ],
-        [
-          45.665683,
-          7.295034
-        ],
-        [
-          45.665429,
-          7.294871
-        ],
-        [
-          45.665215,
-          7.294805
-        ],
-        [
-          45.665103,
-          7.294897
-        ],
-        [
-          45.665073,
-          7.295225
-        ],
-        [
-          45.665217,
-          7.295746
-        ],
-        [
-          45.665247,
-          7.296808
-        ],
-        [
-          45.665127,
-          7.297506
-        ]
-      ],
-      "difficulty": "red"
-    },
-    {
-      "id": "piste_1263513926_3",
-      "name": "Piste 1263513926",
-      "type": "slope",
-      "from": "node_162",
-      "to": "node_140",
-      "distance": 0.17,
-      "duration": 1,
-      "elevation": -27,
-      "geometry": [
-        [
-          45.665127,
-          7.297506
-        ],
-        [
-          45.665509,
-          7.297685
-        ],
-        [
-          45.665751,
-          7.297904
-        ],
-        [
-          45.665858,
-          7.298226
-        ],
-        [
-          45.665844,
-          7.298715
-        ],
-        [
-          45.665846,
-          7.299119
-        ]
-      ],
-      "difficulty": "red"
+      "bidirectional": true
     },
     {
       "id": "piste_1263515406_0",
-      "name": "Connection 1263515406",
-      "type": "slope",
+      "name": "",
+      "type": "walk",
       "from": "node_4",
-      "to": "node_58",
-      "distance": 0.05,
+      "to": "node_48",
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": 1,
       "geometry": [
         [
           45.682139,
@@ -10862,17 +10773,64 @@
           7.311113
         ]
       ],
-      "difficulty": "blue"
+      "bidirectional": true
+    },
+    {
+      "id": "lift_1353796324",
+      "name": "Couis - Platta de Grévon",
+      "type": "lift",
+      "from": "node_76",
+      "to": "node_153",
+      "distance": 1.43,
+      "duration": 4,
+      "elevation": 555,
+      "geometry": [
+        [
+          45.666613,
+          7.311697
+        ],
+        [
+          45.665528,
+          7.311679
+        ],
+        [
+          45.663894,
+          7.31172
+        ],
+        [
+          45.662159,
+          7.311739
+        ],
+        [
+          45.659662,
+          7.311751
+        ],
+        [
+          45.657267,
+          7.311708
+        ],
+        [
+          45.654235,
+          7.311768
+        ],
+        [
+          45.653776,
+          7.311767
+        ]
+      ],
+      "subtype": "gondola",
+      "bidirectional": true,
+      "operatingHours": "08:30-17:00"
     },
     {
       "id": "piste_1356358982_0",
       "name": "Raccordo",
       "type": "slope",
-      "from": "node_84",
+      "from": "node_80",
       "to": "node_11",
       "distance": 0.64,
       "duration": 1,
-      "elevation": -102,
+      "elevation": -43,
       "geometry": [
         [
           45.65542,
@@ -10933,11 +10891,11 @@
       "id": "piste_1387054960_0",
       "name": "8 Tsa Creusia",
       "type": "slope",
-      "from": "node_82",
-      "to": "node_163",
+      "from": "node_78",
+      "to": "node_169",
       "distance": 0.31,
       "duration": 1,
-      "elevation": -49,
+      "elevation": -156,
       "geometry": [
         [
           45.653652,
@@ -10966,11 +10924,11 @@
       "id": "piste_1387054960_1",
       "name": "8 Tsa Creusia",
       "type": "slope",
-      "from": "node_163",
+      "from": "node_169",
       "to": "node_121",
       "distance": 0.2,
       "duration": 1,
-      "elevation": -32,
+      "elevation": -83,
       "geometry": [
         [
           45.656275,
@@ -10991,11 +10949,11 @@
       "id": "piste_1387054961_0",
       "name": "8 Tsa Creusia",
       "type": "slope",
-      "from": "node_163",
-      "to": "node_85",
+      "from": "node_169",
+      "to": "node_84",
       "distance": 0.09,
       "duration": 1,
-      "elevation": -14,
+      "elevation": -11,
       "geometry": [
         [
           45.656275,
@@ -11013,10 +10971,10 @@
       "name": "8 Tsa Creusia",
       "type": "slope",
       "from": "node_121",
-      "to": "node_86",
+      "to": "node_85",
       "distance": 0.06,
       "duration": 1,
-      "elevation": -9,
+      "elevation": -8,
       "geometry": [
         [
           45.657806,
@@ -11034,15 +10992,32 @@
       "name": "9a",
       "type": "slope",
       "from": "node_96",
-      "to": "node_76",
-      "distance": 0.27,
+      "to": "node_86",
+      "distance": 0.07,
       "duration": 1,
-      "elevation": -43,
+      "elevation": -3,
       "geometry": [
         [
           45.659923,
           7.30699
         ],
+        [
+          45.660319,
+          7.307707
+        ]
+      ],
+      "difficulty": "black"
+    },
+    {
+      "id": "piste_1387054963_1",
+      "name": "9a",
+      "type": "slope",
+      "from": "node_86",
+      "to": "node_71",
+      "distance": 0.2,
+      "duration": 1,
+      "elevation": -45,
+      "geometry": [
         [
           45.660319,
           7.307707
@@ -11058,11 +11033,11 @@
       "id": "piste_1387055313_0",
       "name": "9b",
       "type": "slope",
-      "from": "node_152",
-      "to": "node_150",
+      "from": "node_160",
+      "to": "node_76",
       "distance": 0.34,
       "duration": 1,
-      "elevation": -54,
+      "elevation": -104,
       "geometry": [
         [
           45.663474,
@@ -11092,14 +11067,77 @@
       "difficulty": "black"
     },
     {
+      "id": "lift_1457620430",
+      "name": "Gorraz - Couis",
+      "type": "lift",
+      "from": "node_7",
+      "to": "node_76",
+      "distance": 1.62,
+      "duration": 4,
+      "elevation": 290,
+      "geometry": [
+        [
+          45.681165,
+          7.311607
+        ],
+        [
+          45.680848,
+          7.311598
+        ],
+        [
+          45.679885,
+          7.311559
+        ],
+        [
+          45.677915,
+          7.311583
+        ],
+        [
+          45.676197,
+          7.311615
+        ],
+        [
+          45.674613,
+          7.311629
+        ],
+        [
+          45.672408,
+          7.311623
+        ],
+        [
+          45.671147,
+          7.311619
+        ],
+        [
+          45.669808,
+          7.311616
+        ],
+        [
+          45.668678,
+          7.311612
+        ],
+        [
+          45.666991,
+          7.311686
+        ],
+        [
+          45.666613,
+          7.311697
+        ]
+      ],
+      "subtype": "gondola",
+      "bidirectional": true,
+      "operatingHours": "08:30-17:00"
+    },
+    {
       "id": "piste_1473566435_1",
-      "name": "Piste 1473566435",
+      "name": "",
       "type": "slope",
-      "from": "node_148",
+      "from": "node_156",
       "to": "node_119",
       "distance": 0.08,
       "duration": 1,
-      "elevation": -12,
+      "elevation": -8,
       "geometry": [
         [
           45.666512,
@@ -11122,13 +11160,13 @@
     },
     {
       "id": "piste_1544579284_0",
-      "name": "Piste 1544579284",
+      "name": "",
       "type": "slope",
       "from": "node_122",
-      "to": "node_149",
+      "to": "node_157",
       "distance": 0.21,
       "duration": 1,
-      "elevation": -33,
+      "elevation": -48,
       "geometry": [
         [
           45.659053,
@@ -11151,13 +11189,13 @@
     },
     {
       "id": "piste_1551198630_0",
-      "name": "Piste 1551198630",
+      "name": "",
       "type": "slope",
-      "from": "node_83",
-      "to": "node_85",
-      "distance": 0.34,
+      "from": "node_79",
+      "to": "node_81",
+      "distance": 0.1,
       "duration": 1,
-      "elevation": -54,
+      "elevation": -41,
       "geometry": [
         [
           45.654841,
@@ -11166,11 +11204,62 @@
         [
           45.65567,
           7.308805
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
+      "id": "piste_1551198630_1",
+      "name": "",
+      "type": "slope",
+      "from": "node_81",
+      "to": "node_82",
+      "distance": 0.1,
+      "duration": 1,
+      "elevation": -40,
+      "geometry": [
+        [
+          45.65567,
+          7.308805
         ],
         [
           45.656515,
           7.309256
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
+      "id": "piste_1551198630_2",
+      "name": "",
+      "type": "slope",
+      "from": "node_82",
+      "to": "node_83",
+      "distance": 0.06,
+      "duration": 1,
+      "elevation": -23,
+      "geometry": [
+        [
+          45.656515,
+          7.309256
         ],
+        [
+          45.656629,
+          7.310027
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
+      "id": "piste_1551198630_3",
+      "name": "",
+      "type": "slope",
+      "from": "node_83",
+      "to": "node_84",
+      "distance": 0.08,
+      "duration": 1,
+      "elevation": -27,
+      "geometry": [
         [
           45.656629,
           7.310027
@@ -11183,35 +11272,14 @@
       "difficulty": "red"
     },
     {
-      "id": "walk_node_2_node_62",
-      "name": "Walk: Chamolé (Base) ↔ Junction: Grimod",
-      "type": "walk",
-      "from": "node_2",
-      "to": "node_62",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          45.689989,
-          7.311459
-        ],
-        [
-          45.689762,
-          7.311066
-        ]
-      ]
-    },
-    {
       "id": "walk_node_4_node_7",
       "name": "Walk: Gorraz - Grand Grimod (Base) ↔ Gorraz - Couis (Mid-Station / Hub)",
       "type": "walk",
       "from": "node_4",
       "to": "node_7",
       "distance": 0.12,
-      "duration": 1,
-      "elevation": 0,
+      "duration": 2,
+      "elevation": 8,
       "bidirectional": true,
       "geometry": [
         [
@@ -11219,20 +11287,20 @@
           7.311008
         ],
         [
-          45.681119,
-          7.311488
+          45.68109,
+          7.311424
         ]
       ]
     },
     {
-      "id": "walk_node_4_node_19",
+      "id": "walk_node_4_node_49",
       "name": "Walk: Gorraz - Grand Grimod (Base) ↔ Baby Gorraz (Summit / Top)",
       "type": "walk",
       "from": "node_4",
-      "to": "node_19",
+      "to": "node_49",
       "distance": 0.08,
       "duration": 1,
-      "elevation": 0,
+      "elevation": -2,
       "bidirectional": true,
       "geometry": [
         [
@@ -11246,35 +11314,14 @@
       ]
     },
     {
-      "id": "walk_node_4_node_58",
-      "name": "Walk: Gorraz - Grand Grimod (Base) ↔ Junction: Grimod",
-      "type": "walk",
-      "from": "node_4",
-      "to": "node_58",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          45.682139,
-          7.311008
-        ],
-        [
-          45.68222,
-          7.311476
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_4_node_159",
+      "id": "walk_node_4_node_167",
       "name": "Walk: Gorraz - Grand Grimod (Base) ↔ Junction: Rientro Villaggio",
       "type": "walk",
       "from": "node_4",
-      "to": "node_159",
+      "to": "node_167",
       "distance": 0.05,
       "duration": 1,
-      "elevation": 0,
+      "elevation": -2,
       "bidirectional": true,
       "geometry": [
         [
@@ -11288,56 +11335,14 @@
       ]
     },
     {
-      "id": "walk_node_5_node_33",
-      "name": "Walk: Gorraz - Grand Grimod (Summit / Top) ↔ Junction: Grimod",
-      "type": "walk",
-      "from": "node_5",
-      "to": "node_33",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          45.66744,
-          7.300092
-        ],
-        [
-          45.667525,
-          7.299572
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_5_node_155",
-      "name": "Walk: Gorraz - Grand Grimod (Summit / Top) ↔ Junction: Prè Noir",
-      "type": "walk",
-      "from": "node_5",
-      "to": "node_155",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          45.66744,
-          7.300092
-        ],
-        [
-          45.667212,
-          7.30048
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_6_node_22",
+      "id": "walk_node_6_node_152",
       "name": "Walk: Pila-Gorraz (Base) ↔ Baby Pila 2 (Summit / Top)",
       "type": "walk",
       "from": "node_6",
-      "to": "node_22",
+      "to": "node_152",
       "distance": 0.13,
       "duration": 2,
-      "elevation": 0,
+      "elevation": -8,
       "bidirectional": true,
       "geometry": [
         [
@@ -11351,40 +11356,19 @@
       ]
     },
     {
-      "id": "walk_node_6_node_24",
-      "name": "Walk: Pila-Gorraz (Base) ↔ Plan Praz - Pila (Summit / Top)",
-      "type": "walk",
-      "from": "node_6",
-      "to": "node_24",
-      "distance": 0.1,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          45.687665,
-          7.31115
-        ],
-        [
-          45.688592,
-          7.311133
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_7_node_16",
+      "id": "walk_node_7_node_138",
       "name": "Walk: Gorraz - Couis (Mid-Station / Hub) ↔ Leissé (Base)",
       "type": "walk",
       "from": "node_7",
-      "to": "node_16",
-      "distance": 0.11,
+      "to": "node_138",
+      "distance": 0.1,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 2,
       "bidirectional": true,
       "geometry": [
         [
-          45.681119,
-          7.311488
+          45.68109,
+          7.311424
         ],
         [
           45.680304,
@@ -11393,116 +11377,11 @@
       ]
     },
     {
-      "id": "walk_node_7_node_57",
-      "name": "Walk: Gorraz - Couis (Mid-Station / Hub) ↔ Junction: Grimod",
-      "type": "walk",
-      "from": "node_7",
-      "to": "node_57",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          45.681119,
-          7.311488
-        ],
-        [
-          45.680705,
-          7.31098
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_8_node_48",
-      "name": "Walk: Grimod (Base) ↔ Junction: Grimod",
-      "type": "walk",
-      "from": "node_8",
-      "to": "node_48",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          45.671865,
-          7.296315
-        ],
-        [
-          45.671627,
-          7.296856
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_8_node_49",
-      "name": "Walk: Grimod (Base) ↔ Junction: Grimod",
-      "type": "walk",
-      "from": "node_8",
-      "to": "node_49",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          45.671865,
-          7.296315
-        ],
-        [
-          45.672072,
-          7.297013
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_9_node_131",
-      "name": "Walk: Grimod (Summit / Top) ↔ Junction: Prè Noir",
-      "type": "walk",
-      "from": "node_9",
-      "to": "node_131",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          45.666154,
-          7.300386
-        ],
-        [
-          45.66657,
-          7.300933
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_10_node_28",
-      "name": "Walk: Couis 2 (Base) ↔ Junction: Raccordo Couis-Grimondet",
-      "type": "walk",
-      "from": "node_10",
-      "to": "node_28",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          45.67079,
-          7.294288
-        ],
-        [
-          45.670669,
-          7.294725
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_10_node_158",
+      "id": "walk_node_10_node_166",
       "name": "Walk: Couis 2 (Base) ↔ Junction: Grimondet",
       "type": "walk",
       "from": "node_10",
-      "to": "node_158",
+      "to": "node_166",
       "distance": 0.03,
       "duration": 1,
       "elevation": 0,
@@ -11519,14 +11398,14 @@
       ]
     },
     {
-      "id": "walk_node_11_node_43",
+      "id": "walk_node_11_node_32",
       "name": "Walk: Couis 2 (Summit / Top) ↔ Junction: Resselin",
       "type": "walk",
       "from": "node_11",
-      "to": "node_43",
+      "to": "node_32",
       "distance": 0.06,
       "duration": 1,
-      "elevation": 0,
+      "elevation": -23,
       "bidirectional": true,
       "geometry": [
         [
@@ -11540,32 +11419,11 @@
       ]
     },
     {
-      "id": "walk_node_11_node_157",
-      "name": "Walk: Couis 2 (Summit / Top) ↔ Junction: 16 Couis 2",
-      "type": "walk",
-      "from": "node_11",
-      "to": "node_157",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          45.657497,
-          7.301678
-        ],
-        [
-          45.657476,
-          7.301095
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_14_node_55",
+      "id": "walk_node_14_node_45",
       "name": "Walk: La Nouva (Base) ↔ Junction: Grimod",
       "type": "walk",
       "from": "node_14",
-      "to": "node_55",
+      "to": "node_45",
       "distance": 0.04,
       "duration": 1,
       "elevation": 0,
@@ -11582,14 +11440,14 @@
       ]
     },
     {
-      "id": "walk_node_14_node_56",
+      "id": "walk_node_14_node_46",
       "name": "Walk: La Nouva (Base) ↔ Junction: Grimod",
       "type": "walk",
       "from": "node_14",
-      "to": "node_56",
+      "to": "node_46",
       "distance": 0.02,
       "duration": 1,
-      "elevation": 0,
+      "elevation": -4,
       "bidirectional": true,
       "geometry": [
         [
@@ -11603,392 +11461,14 @@
       ]
     },
     {
-      "id": "walk_node_15_node_69",
-      "name": "Walk: La Nouva (Summit / Top) ↔ Junction: La Châtelaine",
-      "type": "walk",
-      "from": "node_15",
-      "to": "node_69",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          45.668906,
-          7.321343
-        ],
-        [
-          45.668733,
-          7.320719
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_16_node_57",
-      "name": "Walk: Leissé (Base) ↔ Junction: Grimod",
-      "type": "walk",
-      "from": "node_16",
-      "to": "node_57",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          45.680304,
-          7.310784
-        ],
-        [
-          45.680705,
-          7.31098
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_17_node_74",
-      "name": "Walk: Leissé (Summit / Top) ↔ Junction: Couis 1",
-      "type": "walk",
-      "from": "node_17",
-      "to": "node_74",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          45.662259,
-          7.307193
-        ],
-        [
-          45.661896,
-          7.307091
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_17_node_75",
-      "name": "Walk: Leissé (Summit / Top) ↔ Junction: Couis 1",
-      "type": "walk",
-      "from": "node_17",
-      "to": "node_75",
-      "distance": 0.07,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          45.662259,
-          7.307193
-        ],
-        [
-          45.66189,
-          7.307856
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_18_node_60",
-      "name": "Walk: Baby Gorraz (Base) ↔ Junction: Grimod",
-      "type": "walk",
-      "from": "node_18",
-      "to": "node_60",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          45.684144,
-          7.310621
-        ],
-        [
-          45.684383,
-          7.31107
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_18_node_160",
-      "name": "Walk: Baby Gorraz (Base) ↔ Junction: Rientro Villaggio",
-      "type": "walk",
-      "from": "node_18",
-      "to": "node_160",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          45.684144,
-          7.310621
-        ],
-        [
-          45.684456,
-          7.310266
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_19_node_58",
-      "name": "Walk: Baby Gorraz (Summit / Top) ↔ Junction: Grimod",
-      "type": "walk",
-      "from": "node_19",
-      "to": "node_58",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          45.682674,
-          7.311615
-        ],
-        [
-          45.68222,
-          7.311476
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_19_node_159",
-      "name": "Walk: Baby Gorraz (Summit / Top) ↔ Junction: Rientro Villaggio",
-      "type": "walk",
-      "from": "node_19",
-      "to": "node_159",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          45.682674,
-          7.311615
-        ],
-        [
-          45.682556,
-          7.311089
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_20_node_21",
-      "name": "Walk: Baby Pila 1 (Base) ↔ Baby Pila 2 (Mid-Station / Hub)",
-      "type": "walk",
-      "from": "node_20",
-      "to": "node_21",
-      "distance": 0.11,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          45.689867,
-          7.309148
-        ],
-        [
-          45.688981,
-          7.309809
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_21_node_22",
-      "name": "Walk: Baby Pila 2 (Mid-Station / Hub) ↔ Baby Pila 2 (Summit / Top)",
-      "type": "walk",
-      "from": "node_21",
-      "to": "node_22",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          45.688981,
-          7.309809
-        ],
-        [
-          45.688756,
-          7.310463
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_21_node_24",
-      "name": "Walk: Baby Pila 2 (Mid-Station / Hub) ↔ Plan Praz - Pila (Summit / Top)",
-      "type": "walk",
-      "from": "node_21",
-      "to": "node_24",
-      "distance": 0.11,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          45.688981,
-          7.309809
-        ],
-        [
-          45.688592,
-          7.311133
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_22_node_24",
-      "name": "Walk: Baby Pila 2 (Summit / Top) ↔ Plan Praz - Pila (Summit / Top)",
-      "type": "walk",
-      "from": "node_22",
-      "to": "node_24",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          45.688756,
-          7.310463
-        ],
-        [
-          45.688592,
-          7.311133
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_22_node_61",
-      "name": "Walk: Baby Pila 2 (Summit / Top) ↔ Junction: Grimod",
-      "type": "walk",
-      "from": "node_22",
-      "to": "node_61",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          45.688756,
-          7.310463
-        ],
-        [
-          45.688946,
-          7.311151
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_24_node_61",
-      "name": "Walk: Plan Praz - Pila (Summit / Top) ↔ Junction: Grimod",
-      "type": "walk",
-      "from": "node_24",
-      "to": "node_61",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          45.688592,
-          7.311133
-        ],
-        [
-          45.688946,
-          7.311151
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_25_node_119",
-      "name": "Walk: Couis - Platta de Grévon (Mid-Station / Hub) ↔ Junction: Plan de l'Eyvie",
-      "type": "walk",
-      "from": "node_25",
-      "to": "node_119",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          45.666635,
-          7.311933
-        ],
-        [
-          45.667094,
-          7.311885
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_25_node_150",
-      "name": "Walk: Couis - Platta de Grévon (Mid-Station / Hub) ↔ Junction: Raccordo Couis 1",
-      "type": "walk",
-      "from": "node_25",
-      "to": "node_150",
-      "distance": 0.03,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          45.666635,
-          7.311933
-        ],
-        [
-          45.666566,
-          7.311619
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_26_node_145",
-      "name": "Walk: Couis - Platta de Grévon (Summit / Top) ↔ Junction: Platta de Grevon",
-      "type": "walk",
-      "from": "node_26",
-      "to": "node_145",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          45.653874,
-          7.311973
-        ],
-        [
-          45.653618,
-          7.311457
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_27_node_138",
-      "name": "Walk: Junction: Grimondet ↔ Junction: Grimondet",
-      "type": "walk",
-      "from": "node_27",
-      "to": "node_138",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          45.669395,
-          7.294922
-        ],
-        [
-          45.668984,
-          7.294351
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_28_node_158",
+      "id": "walk_node_17_node_166",
       "name": "Walk: Junction: Raccordo Couis-Grimondet ↔ Junction: Grimondet",
       "type": "walk",
-      "from": "node_28",
-      "to": "node_158",
+      "from": "node_17",
+      "to": "node_166",
       "distance": 0.06,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 1,
       "bidirectional": true,
       "geometry": [
         [
@@ -12002,98 +11482,14 @@
       ]
     },
     {
-      "id": "walk_node_29_node_31",
-      "name": "Walk: Junction: Raccordo Couis-Grimondet ↔ Junction: Variante Grimondet",
-      "type": "walk",
-      "from": "node_29",
-      "to": "node_31",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          45.674324,
-          7.294136
-        ],
-        [
-          45.674705,
-          7.293539
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_31_node_32",
-      "name": "Walk: Junction: Variante Grimondet ↔ Junction: Variante Grimondet",
-      "type": "walk",
-      "from": "node_31",
-      "to": "node_32",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          45.674705,
-          7.293539
-        ],
-        [
-          45.675013,
-          7.293862
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_35_node_36",
-      "name": "Walk: Junction: Grimod ↔ Junction: Grimod",
-      "type": "walk",
-      "from": "node_35",
-      "to": "node_36",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          45.661727,
-          7.306556
-        ],
-        [
-          45.661871,
-          7.306028
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_35_node_74",
+      "id": "walk_node_24_node_87",
       "name": "Walk: Junction: Grimod ↔ Junction: Couis 1",
       "type": "walk",
-      "from": "node_35",
-      "to": "node_74",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          45.661727,
-          7.306556
-        ],
-        [
-          45.661896,
-          7.307091
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_35_node_87",
-      "name": "Walk: Junction: Grimod ↔ Junction: Couis 1",
-      "type": "walk",
-      "from": "node_35",
+      "from": "node_24",
       "to": "node_87",
       "distance": 0.05,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 9,
       "bidirectional": true,
       "geometry": [
         [
@@ -12107,35 +11503,14 @@
       ]
     },
     {
-      "id": "walk_node_36_node_37",
-      "name": "Walk: Junction: Grimod ↔ Junction: Grimod",
-      "type": "walk",
-      "from": "node_36",
-      "to": "node_37",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          45.661871,
-          7.306028
-        ],
-        [
-          45.662073,
-          7.305386
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_38_node_46",
+      "id": "walk_node_27_node_35",
       "name": "Walk: Junction: Grimod ↔ Junction: Resselin",
       "type": "walk",
-      "from": "node_38",
-      "to": "node_46",
+      "from": "node_27",
+      "to": "node_35",
       "distance": 0.03,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 4,
       "bidirectional": true,
       "geometry": [
         [
@@ -12149,140 +11524,14 @@
       ]
     },
     {
-      "id": "walk_node_43_node_44",
-      "name": "Walk: Junction: Resselin ↔ Junction: Resselin",
-      "type": "walk",
-      "from": "node_43",
-      "to": "node_44",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          45.657994,
-          7.301738
-        ],
-        [
-          45.658409,
-          7.302056
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_48_node_49",
-      "name": "Walk: Junction: Grimod ↔ Junction: Grimod",
-      "type": "walk",
-      "from": "node_48",
-      "to": "node_49",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          45.671627,
-          7.296856
-        ],
-        [
-          45.672072,
-          7.297013
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_49_node_50",
-      "name": "Walk: Junction: Grimod ↔ Junction: Grimod",
-      "type": "walk",
-      "from": "node_49",
-      "to": "node_50",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          45.672072,
-          7.297013
-        ],
-        [
-          45.672296,
-          7.297501
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_50_node_51",
-      "name": "Walk: Junction: Grimod ↔ Junction: Grimod",
-      "type": "walk",
-      "from": "node_50",
-      "to": "node_51",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          45.672296,
-          7.297501
-        ],
-        [
-          45.67257,
-          7.297921
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_53_node_54",
-      "name": "Walk: Junction: Grimod ↔ Junction: Grimod",
-      "type": "walk",
-      "from": "node_53",
-      "to": "node_54",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          45.675315,
-          7.311151
-        ],
-        [
-          45.675742,
-          7.311295
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_55_node_56",
-      "name": "Walk: Junction: Grimod ↔ Junction: Grimod",
-      "type": "walk",
-      "from": "node_55",
-      "to": "node_56",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          45.677263,
-          7.311353
-        ],
-        [
-          45.677638,
-          7.311382
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_58_node_159",
+      "id": "walk_node_48_node_167",
       "name": "Walk: Junction: Grimod ↔ Junction: Rientro Villaggio",
       "type": "walk",
-      "from": "node_58",
-      "to": "node_159",
+      "from": "node_48",
+      "to": "node_167",
       "distance": 0.05,
       "duration": 1,
-      "elevation": 0,
+      "elevation": -3,
       "bidirectional": true,
       "geometry": [
         [
@@ -12296,14 +11545,14 @@
       ]
     },
     {
-      "id": "walk_node_60_node_160",
-      "name": "Walk: Junction: Grimod ↔ Junction: Rientro Villaggio",
+      "id": "walk_node_51_node_149",
+      "name": "Walk: Junction: Grimod ↔ Baby Gorraz (Base)",
       "type": "walk",
-      "from": "node_60",
-      "to": "node_160",
-      "distance": 0.06,
+      "from": "node_51",
+      "to": "node_149",
+      "distance": 0.04,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 3,
       "bidirectional": true,
       "geometry": [
         [
@@ -12311,46 +11560,67 @@
           7.31107
         ],
         [
-          45.684456,
-          7.310266
+          45.684144,
+          7.310621
         ]
       ]
     },
     {
-      "id": "walk_node_72_node_73",
-      "name": "Walk: Junction: La Châtelaine ↔ Junction: La Châtelaine",
+      "id": "walk_node_52_node_151",
+      "name": "Walk: Plan Praz - Pila (Summit / Top) ↔ Baby Pila 2 (Mid-Station / Hub)",
       "type": "walk",
-      "from": "node_72",
-      "to": "node_73",
-      "distance": 0.07,
+      "from": "node_52",
+      "to": "node_151",
+      "distance": 0.11,
       "duration": 1,
-      "elevation": 0,
+      "elevation": -10,
       "bidirectional": true,
       "geometry": [
         [
-          45.675637,
-          7.314549
+          45.688592,
+          7.311133
         ],
         [
-          45.676165,
-          7.314084
+          45.688981,
+          7.309809
         ]
       ]
     },
     {
-      "id": "walk_node_74_node_75",
-      "name": "Walk: Junction: Couis 1 ↔ Junction: Couis 1",
+      "id": "walk_node_53_node_152",
+      "name": "Walk: Junction: Grimod ↔ Baby Pila 2 (Summit / Top)",
       "type": "walk",
-      "from": "node_74",
-      "to": "node_75",
+      "from": "node_53",
+      "to": "node_152",
       "distance": 0.06,
       "duration": 1,
-      "elevation": 0,
+      "elevation": -1,
       "bidirectional": true,
       "geometry": [
         [
-          45.661896,
-          7.307091
+          45.688946,
+          7.311151
+        ],
+        [
+          45.688756,
+          7.310463
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_68_node_70",
+      "name": "Walk: Leissé (Summit / Top) ↔ Junction: Couis 1",
+      "type": "walk",
+      "from": "node_68",
+      "to": "node_70",
+      "distance": 0.07,
+      "duration": 1,
+      "elevation": -7,
+      "bidirectional": true,
+      "geometry": [
+        [
+          45.662259,
+          7.307193
         ],
         [
           45.66189,
@@ -12359,14 +11629,14 @@
       ]
     },
     {
-      "id": "walk_node_74_node_87",
+      "id": "walk_node_69_node_87",
       "name": "Walk: Junction: Couis 1 ↔ Junction: Couis 1",
       "type": "walk",
-      "from": "node_74",
+      "from": "node_69",
       "to": "node_87",
       "distance": 0.04,
       "duration": 1,
-      "elevation": 0,
+      "elevation": -1,
       "bidirectional": true,
       "geometry": [
         [
@@ -12380,266 +11650,14 @@
       ]
     },
     {
-      "id": "walk_node_81_node_82",
-      "name": "Walk: Junction: Couis 1 ↔ Junction: Couis 1",
-      "type": "walk",
-      "from": "node_81",
-      "to": "node_82",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          45.65377,
-          7.309499
-        ],
-        [
-          45.653832,
-          7.310318
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_82_node_146",
-      "name": "Walk: Junction: Couis 1 ↔ Junction: Platta de Grevon",
-      "type": "walk",
-      "from": "node_82",
-      "to": "node_146",
-      "distance": 0.03,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          45.653832,
-          7.310318
-        ],
-        [
-          45.653652,
-          7.310685
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_86_node_156",
-      "name": "Walk: Junction: Couis 1 ↔ Junction: Raccordo",
-      "type": "walk",
-      "from": "node_86",
-      "to": "node_156",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          45.658473,
-          7.312217
-        ],
-        [
-          45.658724,
-          7.312542
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_89_node_90",
-      "name": "Walk: Junction: Couis 2 ↔ Junction: Couis 2",
-      "type": "walk",
-      "from": "node_89",
-      "to": "node_90",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          45.659802,
-          7.299498
-        ],
-        [
-          45.660008,
-          7.298825
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_94_node_95",
-      "name": "Walk: Junction: Bellevue ↔ Junction: Bellevue",
-      "type": "walk",
-      "from": "node_94",
-      "to": "node_95",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          45.658482,
-          7.303982
-        ],
-        [
-          45.658614,
-          7.304473
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_96_node_161",
-      "name": "Walk: Junction: Bellevue ↔ Junction #162",
-      "type": "walk",
-      "from": "node_96",
-      "to": "node_161",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          45.659923,
-          7.30699
-        ],
-        [
-          45.659753,
-          7.30621
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_97_node_98",
-      "name": "Walk: Junction: Raccordo ↔ Junction: Raccordo",
-      "type": "walk",
-      "from": "node_97",
-      "to": "node_98",
-      "distance": 0.07,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          45.666335,
-          7.315653
-        ],
-        [
-          45.66692,
-          7.315355
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_101_node_102",
-      "name": "Walk: Junction: Du Bois (Renato Rosa) ↔ Junction: Du Bois (Renato Rosa)",
-      "type": "walk",
-      "from": "node_101",
-      "to": "node_102",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          45.688262,
-          7.312936
-        ],
-        [
-          45.688584,
-          7.312632
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_106_node_107",
-      "name": "Walk: Junction: Gorraz ↔ Junction: Gorraz",
-      "type": "walk",
-      "from": "node_106",
-      "to": "node_107",
-      "distance": 0.03,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          45.677543,
-          7.318312
-        ],
-        [
-          45.677645,
-          7.317913
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_108_node_109",
-      "name": "Walk: Junction: Gorraz ↔ Junction: Gorraz",
-      "type": "walk",
-      "from": "node_108",
-      "to": "node_109",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          45.679862,
-          7.316223
-        ],
-        [
-          45.680265,
-          7.315861
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_114_node_115",
-      "name": "Walk: Junction: Plan Perdu ↔ Junction: Plan Perdu",
-      "type": "walk",
-      "from": "node_114",
-      "to": "node_115",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          45.675134,
-          7.318578
-        ],
-        [
-          45.675462,
-          7.318409
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_115_node_116",
-      "name": "Walk: Junction: Plan Perdu ↔ Junction: Plan Perdu",
-      "type": "walk",
-      "from": "node_115",
-      "to": "node_116",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          45.675462,
-          7.318409
-        ],
-        [
-          45.675758,
-          7.317806
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_119_node_150",
+      "id": "walk_node_119_node_158",
       "name": "Walk: Junction: Plan de l'Eyvie ↔ Junction: Raccordo Couis 1",
       "type": "walk",
       "from": "node_119",
-      "to": "node_150",
+      "to": "node_158",
       "distance": 0.06,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 4,
       "bidirectional": true,
       "geometry": [
         [
@@ -12647,155 +11665,29 @@
           7.311885
         ],
         [
-          45.666566,
-          7.311619
+          45.666671,
+          7.311444
         ]
       ]
     },
     {
-      "id": "walk_node_122_node_123",
-      "name": "Walk: Junction: Tsa Creuisa ↔ Junction: Tsa Creuisa",
-      "type": "walk",
-      "from": "node_122",
-      "to": "node_123",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          45.659063,
-          7.313313
-        ],
-        [
-          45.659451,
-          7.313468
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_132_node_155",
-      "name": "Walk: Junction: Prè Noir ↔ Junction: Prè Noir",
-      "type": "walk",
-      "from": "node_132",
-      "to": "node_155",
-      "distance": 0.07,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          45.667526,
-          7.301227
-        ],
-        [
-          45.667212,
-          7.30048
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_135_node_136",
-      "name": "Walk: Junction: Prè Noir ↔ Junction: Prè Noir",
-      "type": "walk",
-      "from": "node_135",
-      "to": "node_136",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          45.676026,
-          7.307792
-        ],
-        [
-          45.676202,
-          7.308289
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_135_node_144",
-      "name": "Walk: Junction: Prè Noir ↔ Junction: Raccordo Grimod-Prè Noir",
-      "type": "walk",
-      "from": "node_135",
-      "to": "node_144",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          45.676026,
-          7.307792
-        ],
-        [
-          45.675653,
-          7.307792
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_139_node_162",
-      "name": "Walk: Junction: Lo Goil ↔ Junction #163",
-      "type": "walk",
-      "from": "node_139",
-      "to": "node_162",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          45.664815,
-          7.297925
-        ],
-        [
-          45.665127,
-          7.297506
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_143_node_147",
-      "name": "Walk: Junction: Platta de Grevon ↔ Junction: Raccordo Couis 1",
+      "id": "walk_node_143_node_153",
+      "name": "Walk: Junction: Platta de Grevon ↔ Couis - Platta de Grévon (Summit / Top)",
       "type": "walk",
       "from": "node_143",
-      "to": "node_147",
+      "to": "node_153",
       "distance": 0.04,
       "duration": 1,
-      "elevation": 0,
+      "elevation": -5,
       "bidirectional": true,
       "geometry": [
         [
-          45.667146,
-          7.317352
+          45.653893,
+          7.312014
         ],
         [
-          45.667312,
-          7.317791
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_145_node_146",
-      "name": "Walk: Junction: Platta de Grevon ↔ Junction: Platta de Grevon",
-      "type": "walk",
-      "from": "node_145",
-      "to": "node_146",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          45.653618,
-          7.311457
-        ],
-        [
-          45.653652,
-          7.310685
+          45.653697,
+          7.311612
         ]
       ]
     }

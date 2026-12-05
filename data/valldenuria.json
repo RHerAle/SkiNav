@@ -2,7 +2,14 @@
   "id": "valldenuria",
   "name": "Vall de Núria",
   "country": "Spain",
+  "countryCode": "ES",
   "flag": "🇪🇸",
+  "timezone": "Europe/Madrid",
+  "season": {
+    "start": "12-01",
+    "end": "04-15",
+    "source": "Ventana genérica del 1 de diciembre al 15 de abril, sin fechas propias de la estación"
+  },
   "bounds": [
     [
       42.3873,
@@ -14,14 +21,20 @@
     ]
   ],
   "center": [
-    42.3964,
-    2.157
+    42.3965,
+    2.1571
   ],
   "stats": {
-    "slopes": "5.9 km",
+    "slopes": "5.6 km",
     "lifts": 7,
-    "elevation": "1964m - 2252m",
-    "drop": "288m"
+    "elevation": "1964m - 2253m",
+    "drop": "289m"
+  },
+  "sources": {
+    "osm": "2026-11-23T02:15:18Z",
+    "elevation": "Copernicus GLO-30",
+    "elevationNotice": "produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.",
+    "generated": "2026-12-03"
   },
   "nodes": [
     {
@@ -29,210 +42,232 @@
       "name": "Telacadira de la Pala (Base)",
       "lat": 42.397595,
       "lng": 2.155106,
-      "type": "station"
+      "type": "station",
+      "ele": 1970
     },
     {
       "id": "node_1",
       "name": "Telacadira de la Pala (Summit / Top)",
       "lat": 42.397272,
       "lng": 2.163162,
-      "type": "station"
+      "type": "station",
+      "ele": 2253
     },
     {
       "id": "node_2",
-      "name": "Junction #3",
-      "lat": 42.398023,
-      "lng": 2.153457,
-      "type": "intersection"
-    },
-    {
-      "id": "node_3",
-      "name": "Junction #4",
-      "lat": 42.398674,
-      "lng": 2.153867,
-      "type": "intersection"
-    },
-    {
-      "id": "node_4",
-      "name": "Cinta debutants Roc Malé (Base)",
-      "lat": 42.397813,
-      "lng": 2.153218,
-      "type": "station"
-    },
-    {
-      "id": "node_5",
-      "name": "Cinta debutants Roc Malé (Summit / Top)",
-      "lat": 42.398072,
-      "lng": 2.152989,
-      "type": "station"
-    },
-    {
-      "id": "node_6",
-      "name": "Telecabina Coma del Clot (Base)",
-      "lat": 42.397022,
-      "lng": 2.155455,
-      "type": "station"
-    },
-    {
-      "id": "node_7",
       "name": "Telecabina Coma del Clot (Summit / Top)",
       "lat": 42.392251,
       "lng": 2.159411,
-      "type": "station"
+      "type": "station",
+      "ele": 2112
     },
     {
-      "id": "node_8",
-      "name": "Telesquí Cabana pastors (Base)",
-      "lat": 42.397892,
-      "lng": 2.154076,
-      "type": "station"
-    },
-    {
-      "id": "node_9",
-      "name": "Telesquí Cabana pastors (Summit / Top)",
-      "lat": 42.400226,
-      "lng": 2.155743,
-      "type": "station"
-    },
-    {
-      "id": "node_10",
-      "name": "Telesquí Finestrelles (Base)",
-      "lat": 42.398251,
-      "lng": 2.152314,
-      "type": "station"
-    },
-    {
-      "id": "node_11",
-      "name": "Telesquí Finestrelles (Summit / Top)",
-      "lat": 42.399896,
-      "lng": 2.148075,
-      "type": "station"
-    },
-    {
-      "id": "node_12",
+      "id": "node_3",
       "name": "Junction: Funicular",
       "lat": 42.392582,
       "lng": 2.158842,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2098
     },
     {
-      "id": "node_13",
+      "id": "node_4",
       "name": "Junction: Funicular",
       "lat": 42.394994,
       "lng": 2.156444,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2027
     },
     {
-      "id": "node_14",
+      "id": "node_5",
       "name": "Junction: Funicular",
       "lat": 42.39551,
       "lng": 2.156157,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2011
     },
     {
-      "id": "node_15",
+      "id": "node_6",
       "name": "Junction: Soleia",
       "lat": 42.39595,
       "lng": 2.159676,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2164
     },
     {
-      "id": "node_16",
+      "id": "node_7",
       "name": "Junction: Soleia",
       "lat": 42.397841,
       "lng": 2.159425,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2104
     },
     {
-      "id": "node_17",
+      "id": "node_8",
       "name": "Junction: Pala Boja",
       "lat": 42.397383,
       "lng": 2.16251,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2237
     },
     {
-      "id": "node_18",
+      "id": "node_9",
       "name": "Junction: Pala Bèstia",
       "lat": 42.397054,
       "lng": 2.161633,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2212
+    },
+    {
+      "id": "node_10",
+      "name": "Junction #11",
+      "lat": 42.398023,
+      "lng": 2.153457,
+      "type": "intersection",
+      "ele": 1966
+    },
+    {
+      "id": "node_11",
+      "name": "Junction #12",
+      "lat": 42.398674,
+      "lng": 2.153867,
+      "type": "intersection",
+      "ele": 1978
+    },
+    {
+      "id": "node_12",
+      "name": "Cinta debutants Roc Malé (Base)",
+      "lat": 42.397813,
+      "lng": 2.153218,
+      "type": "station",
+      "ele": 1966
+    },
+    {
+      "id": "node_13",
+      "name": "Cinta debutants Roc Malé (Summit / Top)",
+      "lat": 42.398072,
+      "lng": 2.152989,
+      "type": "station",
+      "ele": 1968
+    },
+    {
+      "id": "node_14",
+      "name": "Telecabina Coma del Clot (Base)",
+      "lat": 42.397022,
+      "lng": 2.155455,
+      "type": "station",
+      "ele": 1975
+    },
+    {
+      "id": "node_15",
+      "name": "Telesquí Cabana pastors (Base)",
+      "lat": 42.397892,
+      "lng": 2.154076,
+      "type": "station",
+      "ele": 1964
+    },
+    {
+      "id": "node_16",
+      "name": "Telesquí Cabana pastors (Summit / Top)",
+      "lat": 42.400226,
+      "lng": 2.155743,
+      "type": "station",
+      "ele": 2008
+    },
+    {
+      "id": "node_17",
+      "name": "Telesquí Finestrelles (Base)",
+      "lat": 42.398251,
+      "lng": 2.152314,
+      "type": "station",
+      "ele": 1971
+    },
+    {
+      "id": "node_18",
+      "name": "Telesquí Finestrelles (Summit / Top)",
+      "lat": 42.399896,
+      "lng": 2.148075,
+      "type": "station",
+      "ele": 2004
     },
     {
       "id": "node_19",
       "name": "Junction: Les Creus",
-      "lat": 42.393574,
-      "lng": 2.155651,
-      "type": "intersection"
+      "lat": 42.394434,
+      "lng": 2.155372,
+      "type": "intersection",
+      "ele": 2000
     },
     {
       "id": "node_20",
-      "name": "Junction: Camí dels Enginyers",
-      "lat": 42.394434,
-      "lng": 2.155372,
-      "type": "intersection"
-    },
-    {
-      "id": "node_21",
       "name": "Junction: Coma del Clot",
       "lat": 42.39345,
       "lng": 2.159855,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2131
     },
     {
-      "id": "node_22",
+      "id": "node_21",
       "name": "Junction: Les Creus",
       "lat": 42.394116,
       "lng": 2.155267,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2005
+    },
+    {
+      "id": "node_22",
+      "name": "Junction: Mulleres",
+      "lat": 42.398794,
+      "lng": 2.15976,
+      "type": "intersection",
+      "ele": 2091
     },
     {
       "id": "node_23",
       "name": "Junction: Mulleres",
-      "lat": 42.398794,
-      "lng": 2.15976,
-      "type": "intersection"
+      "lat": 42.398303,
+      "lng": 2.155834,
+      "type": "intersection",
+      "ele": 1984
     },
     {
       "id": "node_24",
-      "name": "Junction: Mulleres",
-      "lat": 42.398303,
-      "lng": 2.155834,
-      "type": "intersection"
-    },
-    {
-      "id": "node_25",
       "name": "Junction: Del Bac",
       "lat": 42.394342,
       "lng": 2.159971,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2142
+    },
+    {
+      "id": "node_25",
+      "name": "Junction #26",
+      "lat": 42.392426,
+      "lng": 2.159769,
+      "type": "intersection",
+      "ele": 2120
     },
     {
       "id": "node_26",
-      "name": "Junction #27",
-      "lat": 42.392426,
-      "lng": 2.159769,
-      "type": "intersection"
-    },
-    {
-      "id": "node_27",
       "name": "Junction: Funicular",
       "lat": 42.395834,
       "lng": 2.155978,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2002
+    },
+    {
+      "id": "node_27",
+      "name": "Junction #28",
+      "lat": 42.396497,
+      "lng": 2.160391,
+      "type": "intersection",
+      "ele": 2180
     },
     {
       "id": "node_28",
       "name": "Junction #29",
-      "lat": 42.396497,
-      "lng": 2.160391,
-      "type": "intersection"
-    },
-    {
-      "id": "node_29",
-      "name": "Junction #30",
       "lat": 42.3967,
       "lng": 2.160978,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2199
     }
   ],
   "edges": [
@@ -243,8 +278,8 @@
       "from": "node_0",
       "to": "node_1",
       "distance": 0.66,
-      "duration": 2,
-      "elevation": 145,
+      "duration": 3,
+      "elevation": 283,
       "geometry": [
         [
           42.397584,
@@ -295,203 +330,14 @@
       "operatingHours": "08:45-16:45"
     },
     {
-      "id": "lift_206017771",
-      "name": "Lift 206017771",
-      "type": "lift",
-      "from": "node_2",
-      "to": "node_3",
-      "distance": 0.07,
-      "duration": 2,
-      "elevation": 15,
-      "geometry": [
-        [
-          42.398061,
-          2.153512
-        ],
-        [
-          42.398674,
-          2.153867
-        ]
-      ],
-      "subtype": "platter",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_206017772",
-      "name": "Cinta debutants Roc Malé",
-      "type": "lift",
-      "from": "node_4",
-      "to": "node_5",
-      "distance": 0.06,
-      "duration": 2,
-      "elevation": 13,
-      "geometry": [
-        [
-          42.397658,
-          2.15323
-        ],
-        [
-          42.398065,
-          2.152832
-        ]
-      ],
-      "subtype": "magic_carpet",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_250938522",
-      "name": "Telecabina Coma del Clot",
-      "type": "lift",
-      "from": "node_6",
-      "to": "node_7",
-      "distance": 0.64,
-      "duration": 2,
-      "elevation": 140,
-      "geometry": [
-        [
-          42.397023,
-          2.155248
-        ],
-        [
-          42.396195,
-          2.155957
-        ],
-        [
-          42.395684,
-          2.156385
-        ],
-        [
-          42.394965,
-          2.157004
-        ],
-        [
-          42.393894,
-          2.157982
-        ],
-        [
-          42.393527,
-          2.158304
-        ],
-        [
-          42.392995,
-          2.158795
-        ],
-        [
-          42.392184,
-          2.159561
-        ]
-      ],
-      "subtype": "gondola",
-      "bidirectional": true,
-      "operatingHours": "08:30-17:00"
-    },
-    {
-      "id": "lift_259978422",
-      "name": "Telesquí Cabana pastors",
-      "type": "lift",
-      "from": "node_8",
-      "to": "node_9",
-      "distance": 0.31,
-      "duration": 2,
-      "elevation": 68,
-      "geometry": [
-        [
-          42.39783,
-          2.153979
-        ],
-        [
-          42.398496,
-          2.154422
-        ],
-        [
-          42.399201,
-          2.154892
-        ],
-        [
-          42.400093,
-          2.155485
-        ],
-        [
-          42.400342,
-          2.155651
-        ]
-      ],
-      "subtype": "drag_lift",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_259979055",
-      "name": "Telesquí Finestrelles",
-      "type": "lift",
-      "from": "node_10",
-      "to": "node_11",
-      "distance": 0.4,
-      "duration": 2,
-      "elevation": 88,
-      "geometry": [
-        [
-          42.398281,
-          2.152455
-        ],
-        [
-          42.398411,
-          2.152101
-        ],
-        [
-          42.398764,
-          2.151146
-        ],
-        [
-          42.399134,
-          2.150141
-        ],
-        [
-          42.399496,
-          2.14916
-        ],
-        [
-          42.399779,
-          2.148391
-        ],
-        [
-          42.399896,
-          2.148075
-        ]
-      ],
-      "subtype": "drag_lift",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_259979656",
-      "name": "Lift 259979656",
-      "type": "lift",
-      "from": "node_2",
-      "to": "node_5",
-      "distance": 0.05,
-      "duration": 2,
-      "elevation": 11,
-      "geometry": [
-        [
-          42.397985,
-          2.153402
-        ],
-        [
-          42.398205,
-          2.153147
-        ]
-      ],
-      "subtype": "magic_carpet",
-      "operatingHours": "08:45-16:45"
-    },
-    {
       "id": "piste_140258070_1",
       "name": "Funicular",
       "type": "slope",
-      "from": "node_7",
-      "to": "node_12",
-      "distance": 0.05,
+      "from": "node_2",
+      "to": "node_3",
+      "distance": 0.04,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -14,
       "geometry": [
         [
           42.392166,
@@ -512,11 +358,11 @@
       "id": "piste_140258070_6",
       "name": "Funicular",
       "type": "slope",
-      "from": "node_12",
-      "to": "node_13",
+      "from": "node_3",
+      "to": "node_4",
       "distance": 0.3,
       "duration": 1,
-      "elevation": -48,
+      "elevation": -71,
       "geometry": [
         [
           42.392759,
@@ -569,11 +415,11 @@
       "id": "piste_140258070_8",
       "name": "Funicular",
       "type": "slope",
-      "from": "node_13",
-      "to": "node_14",
-      "distance": 0.05,
+      "from": "node_4",
+      "to": "node_5",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -16,
       "geometry": [
         [
           42.395095,
@@ -590,11 +436,11 @@
       "id": "piste_176987793_1",
       "name": "Soleia",
       "type": "slope",
-      "from": "node_15",
-      "to": "node_16",
+      "from": "node_6",
+      "to": "node_7",
       "distance": 0.19,
       "duration": 1,
-      "elevation": -30,
+      "elevation": -60,
       "geometry": [
         [
           42.396068,
@@ -657,13 +503,13 @@
     },
     {
       "id": "piste_205994059_6",
-      "name": "Piste 205994059",
+      "name": "",
       "type": "slope",
       "from": "node_1",
-      "to": "node_17",
-      "distance": 0.05,
+      "to": "node_8",
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -16,
       "geometry": [
         [
           42.397305,
@@ -678,13 +524,13 @@
     },
     {
       "id": "piste_205994059_8",
-      "name": "Piste 205994059",
+      "name": "",
       "type": "slope",
-      "from": "node_17",
-      "to": "node_18",
+      "from": "node_8",
+      "to": "node_9",
       "distance": 0.07,
       "duration": 1,
-      "elevation": -11,
+      "elevation": -25,
       "geometry": [
         [
           42.397277,
@@ -702,14 +548,203 @@
       "difficulty": "blue"
     },
     {
+      "id": "lift_206017771",
+      "name": "",
+      "type": "lift",
+      "from": "node_10",
+      "to": "node_11",
+      "distance": 0.07,
+      "duration": 2,
+      "elevation": 12,
+      "geometry": [
+        [
+          42.398061,
+          2.153512
+        ],
+        [
+          42.398674,
+          2.153867
+        ]
+      ],
+      "subtype": "platter",
+      "operatingHours": "08:45-16:45"
+    },
+    {
+      "id": "lift_206017772",
+      "name": "Cinta debutants Roc Malé",
+      "type": "lift",
+      "from": "node_12",
+      "to": "node_13",
+      "distance": 0.06,
+      "duration": 2,
+      "elevation": 2,
+      "geometry": [
+        [
+          42.397658,
+          2.15323
+        ],
+        [
+          42.398065,
+          2.152832
+        ]
+      ],
+      "subtype": "magic_carpet",
+      "operatingHours": "08:45-16:45"
+    },
+    {
+      "id": "lift_250938522",
+      "name": "Telecabina Coma del Clot",
+      "type": "lift",
+      "from": "node_14",
+      "to": "node_2",
+      "distance": 0.64,
+      "duration": 2,
+      "elevation": 137,
+      "geometry": [
+        [
+          42.397023,
+          2.155248
+        ],
+        [
+          42.396195,
+          2.155957
+        ],
+        [
+          42.395684,
+          2.156385
+        ],
+        [
+          42.394965,
+          2.157004
+        ],
+        [
+          42.393894,
+          2.157982
+        ],
+        [
+          42.393527,
+          2.158304
+        ],
+        [
+          42.392995,
+          2.158795
+        ],
+        [
+          42.392184,
+          2.159561
+        ]
+      ],
+      "subtype": "gondola",
+      "bidirectional": true,
+      "operatingHours": "08:30-17:00"
+    },
+    {
+      "id": "lift_259978422",
+      "name": "Telesquí Cabana pastors",
+      "type": "lift",
+      "from": "node_15",
+      "to": "node_16",
+      "distance": 0.31,
+      "duration": 2,
+      "elevation": 44,
+      "geometry": [
+        [
+          42.39783,
+          2.153979
+        ],
+        [
+          42.398496,
+          2.154422
+        ],
+        [
+          42.399201,
+          2.154892
+        ],
+        [
+          42.400093,
+          2.155485
+        ],
+        [
+          42.400342,
+          2.155651
+        ]
+      ],
+      "subtype": "drag_lift",
+      "operatingHours": "08:45-16:45"
+    },
+    {
+      "id": "lift_259979055",
+      "name": "Telesquí Finestrelles",
+      "type": "lift",
+      "from": "node_17",
+      "to": "node_18",
+      "distance": 0.4,
+      "duration": 2,
+      "elevation": 33,
+      "geometry": [
+        [
+          42.398281,
+          2.152455
+        ],
+        [
+          42.398411,
+          2.152101
+        ],
+        [
+          42.398764,
+          2.151146
+        ],
+        [
+          42.399134,
+          2.150141
+        ],
+        [
+          42.399496,
+          2.14916
+        ],
+        [
+          42.399779,
+          2.148391
+        ],
+        [
+          42.399896,
+          2.148075
+        ]
+      ],
+      "subtype": "drag_lift",
+      "operatingHours": "08:45-16:45"
+    },
+    {
+      "id": "lift_259979656",
+      "name": "",
+      "type": "lift",
+      "from": "node_10",
+      "to": "node_13",
+      "distance": 0.03,
+      "duration": 2,
+      "elevation": 2,
+      "geometry": [
+        [
+          42.397985,
+          2.153402
+        ],
+        [
+          42.398205,
+          2.153147
+        ]
+      ],
+      "subtype": "magic_carpet",
+      "operatingHours": "08:45-16:45"
+    },
+    {
       "id": "piste_296950380_1",
-      "name": "Camí dels Enginyers",
+      "name": "Les Creus",
       "type": "slope",
-      "from": "node_20",
-      "to": "node_6",
+      "from": "node_19",
+      "to": "node_14",
       "distance": 0.27,
       "duration": 1,
-      "elevation": -43,
+      "elevation": -25,
       "geometry": [
         [
           42.394515,
@@ -766,11 +801,11 @@
       "id": "piste_296950381_0",
       "name": "Coma del Clot",
       "type": "slope",
-      "from": "node_21",
-      "to": "node_13",
+      "from": "node_20",
+      "to": "node_4",
       "distance": 0.35,
       "duration": 1,
-      "elevation": -56,
+      "elevation": -104,
       "geometry": [
         [
           42.393527,
@@ -819,8 +854,8 @@
       "id": "piste_296950383_1",
       "name": "Eina",
       "type": "slope",
-      "from": "node_9",
-      "to": "node_8",
+      "from": "node_16",
+      "to": "node_15",
       "distance": 0.28,
       "duration": 1,
       "elevation": -44,
@@ -872,11 +907,11 @@
       "id": "piste_296950384_0",
       "name": "Finestrelles",
       "type": "slope",
-      "from": "node_11",
-      "to": "node_10",
+      "from": "node_18",
+      "to": "node_17",
       "distance": 0.39,
       "duration": 1,
-      "elevation": -62,
+      "elevation": -33,
       "geometry": [
         [
           42.399896,
@@ -913,11 +948,11 @@
       "id": "piste_296950385_0",
       "name": "Les Creus",
       "type": "slope",
-      "from": "node_12",
-      "to": "node_19",
-      "distance": 0.27,
+      "from": "node_3",
+      "to": "node_21",
+      "distance": 0.35,
       "duration": 1,
-      "elevation": -43,
+      "elevation": -93,
       "geometry": [
         [
           42.392591,
@@ -938,20 +973,7 @@
         [
           42.393501,
           2.15581
-        ]
-      ],
-      "difficulty": "blue"
-    },
-    {
-      "id": "piste_296950385_2",
-      "name": "Les Creus",
-      "type": "slope",
-      "from": "node_19",
-      "to": "node_22",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": -8,
-      "geometry": [
+        ],
         [
           42.393707,
           2.155526
@@ -968,14 +990,14 @@
       "difficulty": "blue"
     },
     {
-      "id": "piste_296950385_3",
+      "id": "piste_296950385_1",
       "name": "Les Creus",
       "type": "slope",
-      "from": "node_22",
-      "to": "node_20",
-      "distance": 0.05,
+      "from": "node_21",
+      "to": "node_19",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -5,
       "geometry": [
         [
           42.394116,
@@ -993,10 +1015,10 @@
       "name": "Mulleres",
       "type": "slope",
       "from": "node_1",
-      "to": "node_23",
+      "to": "node_22",
       "distance": 0.51,
       "duration": 1,
-      "elevation": -81,
+      "elevation": -162,
       "geometry": [
         [
           42.397331,
@@ -1061,11 +1083,11 @@
       "id": "piste_296950386_1",
       "name": "Mulleres",
       "type": "slope",
-      "from": "node_23",
-      "to": "node_24",
+      "from": "node_22",
+      "to": "node_23",
       "distance": 0.32,
       "duration": 1,
-      "elevation": -51,
+      "elevation": -107,
       "geometry": [
         [
           42.398794,
@@ -1106,7 +1128,7 @@
       "id": "piste_296950386_3",
       "name": "Mulleres",
       "type": "slope",
-      "from": "node_24",
+      "from": "node_23",
       "to": "node_0",
       "distance": 0.09,
       "duration": 1,
@@ -1131,11 +1153,11 @@
       "id": "piste_296950387_2",
       "name": "Pala Boja",
       "type": "slope",
-      "from": "node_17",
-      "to": "node_23",
+      "from": "node_8",
+      "to": "node_22",
       "distance": 0.27,
       "duration": 1,
-      "elevation": -43,
+      "elevation": -146,
       "geometry": [
         [
           42.3975,
@@ -1176,11 +1198,11 @@
       "id": "piste_296950388_1",
       "name": "Pala Bèstia",
       "type": "slope",
-      "from": "node_18",
-      "to": "node_16",
+      "from": "node_9",
+      "to": "node_7",
       "distance": 0.21,
       "duration": 1,
-      "elevation": -33,
+      "elevation": -108,
       "geometry": [
         [
           42.397127,
@@ -1213,11 +1235,11 @@
       "id": "piste_296950388_2",
       "name": "Pala Bèstia",
       "type": "slope",
-      "from": "node_16",
-      "to": "node_24",
+      "from": "node_7",
+      "to": "node_23",
       "distance": 0.33,
       "duration": 1,
-      "elevation": -52,
+      "elevation": -120,
       "geometry": [
         [
           42.397982,
@@ -1270,11 +1292,11 @@
       "id": "piste_296950389_2",
       "name": "Roc Malé",
       "type": "slope",
-      "from": "node_5",
-      "to": "node_4",
-      "distance": 0.05,
+      "from": "node_13",
+      "to": "node_12",
+      "distance": 0.01,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -2,
       "geometry": [
         [
           42.398008,
@@ -1291,11 +1313,11 @@
       "id": "piste_296950390_1",
       "name": "Soleia",
       "type": "slope",
-      "from": "node_16",
+      "from": "node_7",
       "to": "node_0",
       "distance": 0.35,
       "duration": 1,
-      "elevation": -56,
+      "elevation": -134,
       "geometry": [
         [
           42.397908,
@@ -1336,11 +1358,11 @@
       "id": "piste_312246969_1",
       "name": "Del Bac",
       "type": "slope",
-      "from": "node_25",
+      "from": "node_24",
       "to": "node_0",
       "distance": 0.61,
       "duration": 1,
-      "elevation": -97,
+      "elevation": -172,
       "geometry": [
         [
           42.394291,
@@ -1435,13 +1457,13 @@
     },
     {
       "id": "piste_710730191_1",
-      "name": "Piste 710730191",
+      "name": "",
       "type": "slope",
-      "from": "node_15",
-      "to": "node_25",
+      "from": "node_6",
+      "to": "node_24",
       "distance": 0.15,
       "duration": 1,
-      "elevation": -24,
+      "elevation": -22,
       "geometry": [
         [
           42.395832,
@@ -1468,10 +1490,10 @@
     },
     {
       "id": "piste_710730191_4",
-      "name": "Piste 710730191",
+      "name": "",
       "type": "slope",
-      "from": "node_25",
-      "to": "node_21",
+      "from": "node_24",
+      "to": "node_20",
       "distance": 0.07,
       "duration": 1,
       "elevation": -11,
@@ -1493,13 +1515,13 @@
     },
     {
       "id": "piste_710730191_6",
-      "name": "Piste 710730191",
+      "name": "",
       "type": "slope",
-      "from": "node_21",
-      "to": "node_26",
+      "from": "node_20",
+      "to": "node_25",
       "distance": 0.1,
       "duration": 1,
-      "elevation": -16,
+      "elevation": -11,
       "geometry": [
         [
           42.393335,
@@ -1524,11 +1546,11 @@
       "id": "piste_711117124_0",
       "name": "Funicular",
       "type": "slope",
-      "from": "node_14",
-      "to": "node_27",
-      "distance": 0.05,
+      "from": "node_5",
+      "to": "node_26",
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -9,
       "geometry": [
         [
           42.395636,
@@ -1545,11 +1567,11 @@
       "id": "piste_711117124_1",
       "name": "Funicular",
       "type": "slope",
-      "from": "node_27",
-      "to": "node_6",
+      "from": "node_26",
+      "to": "node_14",
       "distance": 0.13,
       "duration": 1,
-      "elevation": -20,
+      "elevation": -27,
       "geometry": [
         [
           42.395834,
@@ -1592,11 +1614,11 @@
     },
     {
       "id": "piste_1563288806_0",
-      "name": "Piste 1563288806",
+      "name": "",
       "type": "slope",
-      "from": "node_26",
-      "to": "node_7",
-      "distance": 0.05,
+      "from": "node_25",
+      "to": "node_2",
+      "distance": 0.03,
       "duration": 1,
       "elevation": -8,
       "geometry": [
@@ -1613,13 +1635,13 @@
     },
     {
       "id": "piste_1563288806_1",
-      "name": "Piste 1563288806",
+      "name": "",
       "type": "slope",
-      "from": "node_7",
-      "to": "node_12",
-      "distance": 0.05,
+      "from": "node_2",
+      "to": "node_3",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -14,
       "geometry": [
         [
           42.392466,
@@ -1634,13 +1656,13 @@
     },
     {
       "id": "piste_1563288807_4",
-      "name": "Piste 1563288807",
+      "name": "",
       "type": "slope",
-      "from": "node_28",
-      "to": "node_15",
+      "from": "node_27",
+      "to": "node_6",
       "distance": 0.06,
       "duration": 1,
-      "elevation": -9,
+      "elevation": -16,
       "geometry": [
         [
           42.396454,
@@ -1659,13 +1681,13 @@
     },
     {
       "id": "piste_1563288808_2",
-      "name": "Piste 1563288808",
+      "name": "",
       "type": "slope",
-      "from": "node_18",
-      "to": "node_29",
-      "distance": 0.05,
+      "from": "node_9",
+      "to": "node_28",
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -13,
       "geometry": [
         [
           42.396952,
@@ -1680,13 +1702,13 @@
     },
     {
       "id": "piste_1563288809_2",
-      "name": "Piste 1563288809",
+      "name": "",
       "type": "slope",
-      "from": "node_29",
-      "to": "node_28",
-      "distance": 0.05,
+      "from": "node_28",
+      "to": "node_27",
+      "distance": 0.01,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -19,
       "geometry": [
         [
           42.39654,
@@ -1700,14 +1722,14 @@
       "difficulty": "blue"
     },
     {
-      "id": "walk_node_0_node_6",
+      "id": "walk_node_0_node_14",
       "name": "Walk: Telacadira de la Pala (Base) ↔ Telecabina Coma del Clot (Base)",
       "type": "walk",
       "from": "node_0",
-      "to": "node_6",
+      "to": "node_14",
       "distance": 0.07,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 5,
       "bidirectional": true,
       "geometry": [
         [
@@ -1721,14 +1743,14 @@
       ]
     },
     {
-      "id": "walk_node_0_node_8",
+      "id": "walk_node_0_node_15",
       "name": "Walk: Telacadira de la Pala (Base) ↔ Telesquí Cabana pastors (Base)",
       "type": "walk",
       "from": "node_0",
-      "to": "node_8",
+      "to": "node_15",
       "distance": 0.09,
       "duration": 1,
-      "elevation": 0,
+      "elevation": -6,
       "bidirectional": true,
       "geometry": [
         [
@@ -1742,35 +1764,14 @@
       ]
     },
     {
-      "id": "walk_node_1_node_17",
-      "name": "Walk: Telacadira de la Pala (Summit / Top) ↔ Junction: Pala Boja",
+      "id": "walk_node_10_node_17",
+      "name": "Walk: Junction #11 ↔ Telesquí Finestrelles (Base)",
       "type": "walk",
-      "from": "node_1",
+      "from": "node_10",
       "to": "node_17",
-      "distance": 0.05,
+      "distance": 0.1,
       "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.397272,
-          2.163162
-        ],
-        [
-          42.397383,
-          2.16251
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_2_node_3",
-      "name": "Walk: Junction #3 ↔ Junction #4",
-      "type": "walk",
-      "from": "node_2",
-      "to": "node_3",
-      "distance": 0.08,
-      "duration": 1,
-      "elevation": 0,
+      "elevation": 5,
       "bidirectional": true,
       "geometry": [
         [
@@ -1778,17 +1779,17 @@
           2.153457
         ],
         [
-          42.398674,
-          2.153867
+          42.398251,
+          2.152314
         ]
       ]
     },
     {
-      "id": "walk_node_2_node_4",
-      "name": "Walk: Junction #3 ↔ Cinta debutants Roc Malé (Base)",
+      "id": "walk_node_10_node_12",
+      "name": "Walk: Junction #11 ↔ Cinta debutants Roc Malé (Base)",
       "type": "walk",
-      "from": "node_2",
-      "to": "node_4",
+      "from": "node_10",
+      "to": "node_12",
       "distance": 0.03,
       "duration": 1,
       "elevation": 0,
@@ -1805,35 +1806,14 @@
       ]
     },
     {
-      "id": "walk_node_2_node_5",
-      "name": "Walk: Junction #3 ↔ Cinta debutants Roc Malé (Summit / Top)",
+      "id": "walk_node_10_node_15",
+      "name": "Walk: Junction #11 ↔ Telesquí Cabana pastors (Base)",
       "type": "walk",
-      "from": "node_2",
-      "to": "node_5",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.398023,
-          2.153457
-        ],
-        [
-          42.398072,
-          2.152989
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_2_node_8",
-      "name": "Walk: Junction #3 ↔ Telesquí Cabana pastors (Base)",
-      "type": "walk",
-      "from": "node_2",
-      "to": "node_8",
+      "from": "node_10",
+      "to": "node_15",
       "distance": 0.05,
       "duration": 1,
-      "elevation": 0,
+      "elevation": -2,
       "bidirectional": true,
       "geometry": [
         [
@@ -1847,98 +1827,14 @@
       ]
     },
     {
-      "id": "walk_node_2_node_10",
-      "name": "Walk: Junction #3 ↔ Telesquí Finestrelles (Base)",
+      "id": "walk_node_11_node_17",
+      "name": "Walk: Junction #12 ↔ Telesquí Finestrelles (Base)",
       "type": "walk",
-      "from": "node_2",
-      "to": "node_10",
-      "distance": 0.1,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.398023,
-          2.153457
-        ],
-        [
-          42.398251,
-          2.152314
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_3_node_4",
-      "name": "Walk: Junction #4 ↔ Cinta debutants Roc Malé (Base)",
-      "type": "walk",
-      "from": "node_3",
-      "to": "node_4",
-      "distance": 0.11,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.398674,
-          2.153867
-        ],
-        [
-          42.397813,
-          2.153218
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_3_node_5",
-      "name": "Walk: Junction #4 ↔ Cinta debutants Roc Malé (Summit / Top)",
-      "type": "walk",
-      "from": "node_3",
-      "to": "node_5",
-      "distance": 0.1,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.398674,
-          2.153867
-        ],
-        [
-          42.398072,
-          2.152989
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_3_node_8",
-      "name": "Walk: Junction #4 ↔ Telesquí Cabana pastors (Base)",
-      "type": "walk",
-      "from": "node_3",
-      "to": "node_8",
-      "distance": 0.09,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.398674,
-          2.153867
-        ],
-        [
-          42.397892,
-          2.154076
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_3_node_10",
-      "name": "Walk: Junction #4 ↔ Telesquí Finestrelles (Base)",
-      "type": "walk",
-      "from": "node_3",
-      "to": "node_10",
+      "from": "node_11",
+      "to": "node_17",
       "distance": 0.14,
       "duration": 2,
-      "elevation": 0,
+      "elevation": -7,
       "bidirectional": true,
       "geometry": [
         [
@@ -1952,19 +1848,40 @@
       ]
     },
     {
-      "id": "walk_node_4_node_5",
-      "name": "Walk: Cinta debutants Roc Malé (Base) ↔ Cinta debutants Roc Malé (Summit / Top)",
+      "id": "walk_node_11_node_12",
+      "name": "Walk: Junction #12 ↔ Cinta debutants Roc Malé (Base)",
       "type": "walk",
-      "from": "node_4",
-      "to": "node_5",
-      "distance": 0.03,
+      "from": "node_11",
+      "to": "node_12",
+      "distance": 0.11,
       "duration": 1,
-      "elevation": 0,
+      "elevation": -12,
       "bidirectional": true,
       "geometry": [
         [
+          42.398674,
+          2.153867
+        ],
+        [
           42.397813,
           2.153218
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_11_node_13",
+      "name": "Walk: Junction #12 ↔ Cinta debutants Roc Malé (Summit / Top)",
+      "type": "walk",
+      "from": "node_11",
+      "to": "node_13",
+      "distance": 0.1,
+      "duration": 1,
+      "elevation": -10,
+      "bidirectional": true,
+      "geometry": [
+        [
+          42.398674,
+          2.153867
         ],
         [
           42.398072,
@@ -1973,19 +1890,19 @@
       ]
     },
     {
-      "id": "walk_node_4_node_8",
-      "name": "Walk: Cinta debutants Roc Malé (Base) ↔ Telesquí Cabana pastors (Base)",
+      "id": "walk_node_11_node_15",
+      "name": "Walk: Junction #12 ↔ Telesquí Cabana pastors (Base)",
       "type": "walk",
-      "from": "node_4",
-      "to": "node_8",
-      "distance": 0.07,
+      "from": "node_11",
+      "to": "node_15",
+      "distance": 0.09,
       "duration": 1,
-      "elevation": 0,
+      "elevation": -14,
       "bidirectional": true,
       "geometry": [
         [
-          42.397813,
-          2.153218
+          42.398674,
+          2.153867
         ],
         [
           42.397892,
@@ -1994,14 +1911,14 @@
       ]
     },
     {
-      "id": "walk_node_4_node_10",
+      "id": "walk_node_12_node_17",
       "name": "Walk: Cinta debutants Roc Malé (Base) ↔ Telesquí Finestrelles (Base)",
       "type": "walk",
-      "from": "node_4",
-      "to": "node_10",
+      "from": "node_12",
+      "to": "node_17",
       "distance": 0.09,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 5,
       "bidirectional": true,
       "geometry": [
         [
@@ -2015,19 +1932,19 @@
       ]
     },
     {
-      "id": "walk_node_5_node_8",
-      "name": "Walk: Cinta debutants Roc Malé (Summit / Top) ↔ Telesquí Cabana pastors (Base)",
+      "id": "walk_node_12_node_15",
+      "name": "Walk: Cinta debutants Roc Malé (Base) ↔ Telesquí Cabana pastors (Base)",
       "type": "walk",
-      "from": "node_5",
-      "to": "node_8",
-      "distance": 0.09,
+      "from": "node_12",
+      "to": "node_15",
+      "distance": 0.07,
       "duration": 1,
-      "elevation": 0,
+      "elevation": -2,
       "bidirectional": true,
       "geometry": [
         [
-          42.398072,
-          2.152989
+          42.397813,
+          2.153218
         ],
         [
           42.397892,
@@ -2036,14 +1953,14 @@
       ]
     },
     {
-      "id": "walk_node_5_node_10",
+      "id": "walk_node_13_node_17",
       "name": "Walk: Cinta debutants Roc Malé (Summit / Top) ↔ Telesquí Finestrelles (Base)",
       "type": "walk",
-      "from": "node_5",
-      "to": "node_10",
+      "from": "node_13",
+      "to": "node_17",
       "distance": 0.06,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 3,
       "bidirectional": true,
       "geometry": [
         [
@@ -2057,170 +1974,23 @@
       ]
     },
     {
-      "id": "walk_node_7_node_12",
-      "name": "Walk: Telecabina Coma del Clot (Summit / Top) ↔ Junction: Funicular",
-      "type": "walk",
-      "from": "node_7",
-      "to": "node_12",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.392251,
-          2.159411
-        ],
-        [
-          42.392582,
-          2.158842
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_7_node_26",
-      "name": "Walk: Telecabina Coma del Clot (Summit / Top) ↔ Junction #27",
-      "type": "walk",
-      "from": "node_7",
-      "to": "node_26",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.392251,
-          2.159411
-        ],
-        [
-          42.392426,
-          2.159769
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_13_node_14",
-      "name": "Walk: Junction: Funicular ↔ Junction: Funicular",
+      "id": "walk_node_13_node_15",
+      "name": "Walk: Cinta debutants Roc Malé (Summit / Top) ↔ Telesquí Cabana pastors (Base)",
       "type": "walk",
       "from": "node_13",
-      "to": "node_14",
-      "distance": 0.06,
+      "to": "node_15",
+      "distance": 0.09,
       "duration": 1,
-      "elevation": 0,
+      "elevation": -4,
       "bidirectional": true,
       "geometry": [
         [
-          42.394994,
-          2.156444
+          42.398072,
+          2.152989
         ],
         [
-          42.39551,
-          2.156157
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_14_node_27",
-      "name": "Walk: Junction: Funicular ↔ Junction: Funicular",
-      "type": "walk",
-      "from": "node_14",
-      "to": "node_27",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.39551,
-          2.156157
-        ],
-        [
-          42.395834,
-          2.155978
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_18_node_29",
-      "name": "Walk: Junction: Pala Bèstia ↔ Junction #30",
-      "type": "walk",
-      "from": "node_18",
-      "to": "node_29",
-      "distance": 0.07,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.397054,
-          2.161633
-        ],
-        [
-          42.3967,
-          2.160978
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_19_node_22",
-      "name": "Walk: Junction: Les Creus ↔ Junction: Les Creus",
-      "type": "walk",
-      "from": "node_19",
-      "to": "node_22",
-      "distance": 0.07,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.393574,
-          2.155651
-        ],
-        [
-          42.394116,
-          2.155267
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_20_node_22",
-      "name": "Walk: Junction: Camí dels Enginyers ↔ Junction: Les Creus",
-      "type": "walk",
-      "from": "node_20",
-      "to": "node_22",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.394434,
-          2.155372
-        ],
-        [
-          42.394116,
-          2.155267
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_28_node_29",
-      "name": "Walk: Junction #29 ↔ Junction #30",
-      "type": "walk",
-      "from": "node_28",
-      "to": "node_29",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.396497,
-          2.160391
-        ],
-        [
-          42.3967,
-          2.160978
+          42.397892,
+          2.154076
         ]
       ]
     }

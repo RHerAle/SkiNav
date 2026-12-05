@@ -2,11 +2,18 @@
   "id": "folgaria",
   "name": "Alpe Cimbra (Folgaria - Lavarone)",
   "country": "Italy",
+  "countryCode": "IT",
   "flag": "🇮🇹",
+  "timezone": "Europe/Rome",
+  "season": {
+    "start": "12-01",
+    "end": "04-15",
+    "source": "Ventana genérica del 1 de diciembre al 15 de abril, sin fechas propias de la estación"
+  },
   "bounds": [
     [
       45.8691,
-      11.1527
+      11.1524
     ],
     [
       45.9231,
@@ -14,14 +21,20 @@
     ]
   ],
   "center": [
-    45.8875,
-    11.2085
+    45.8877,
+    11.2073
   ],
   "stats": {
-    "slopes": "46.9 km",
+    "slopes": "43.7 km",
     "lifts": 31,
-    "elevation": "1166m - 1850m",
-    "drop": "684m"
+    "elevation": "1176m - 1818m",
+    "drop": "642m"
+  },
+  "sources": {
+    "osm": "2026-12-03T01:52:08Z",
+    "elevation": "Copernicus GLO-30",
+    "elevationNotice": "produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.",
+    "generated": "2026-12-03"
   },
   "nodes": [
     {
@@ -29,924 +42,1112 @@
       "name": "Costa - Moreta (Base)",
       "lat": 45.918021,
       "lng": 11.194473,
-      "type": "station"
+      "type": "station",
+      "ele": 1246
     },
     {
       "id": "node_1",
       "name": "Costa - Moreta (Summit / Top)",
       "lat": 45.909602,
       "lng": 11.203355,
-      "type": "station"
+      "type": "station",
+      "ele": 1452
     },
     {
       "id": "node_2",
       "name": "Malga Ortesino - Sommo Alto (Base)",
       "lat": 45.900515,
       "lng": 11.206529,
-      "type": "station"
+      "type": "station",
+      "ele": 1343
     },
     {
       "id": "node_3",
       "name": "Malga Ortesino - Sommo Alto (Summit / Top)",
       "lat": 45.893898,
       "lng": 11.199407,
-      "type": "station"
+      "type": "station",
+      "ele": 1586
     },
     {
       "id": "node_4",
       "name": "Fondo Grande - Sommo Alto (Base)",
       "lat": 45.892362,
       "lng": 11.191412,
-      "type": "station"
+      "type": "station",
+      "ele": 1337
     },
     {
       "id": "node_5",
       "name": "Fondo Grande - Sommo Alto (Summit / Top)",
-      "lat": 45.886971,
-      "lng": 11.20064,
-      "type": "station"
+      "lat": 45.887001,
+      "lng": 11.200687,
+      "type": "station",
+      "ele": 1645
     },
     {
       "id": "node_6",
       "name": "Fondo Grande - Dosso Martinella (Base)",
       "lat": 45.8931,
       "lng": 11.187794,
-      "type": "station"
+      "type": "station",
+      "ele": 1329
     },
     {
       "id": "node_7",
       "name": "Fondo Grande - Dosso Martinella (Summit / Top)",
       "lat": 45.887117,
       "lng": 11.179091,
-      "type": "station"
+      "type": "station",
+      "ele": 1619
     },
     {
       "id": "node_8",
       "name": "Fondo Piccolo - Cargaore (Base)",
       "lat": 45.880499,
       "lng": 11.200803,
-      "type": "station"
+      "type": "station",
+      "ele": 1483
     },
     {
       "id": "node_9",
       "name": "Fondo Piccolo - Cargaore (Summit / Top)",
       "lat": 45.875672,
       "lng": 11.205467,
-      "type": "station"
+      "type": "station",
+      "ele": 1632
     },
     {
       "id": "node_10",
       "name": "Fondo Piccolo - Cengio Rosso (Base)",
       "lat": 45.878032,
       "lng": 11.204037,
-      "type": "station"
+      "type": "station",
+      "ele": 1549
     },
     {
       "id": "node_11",
       "name": "Fondo Piccolo - Cengio Rosso (Summit / Top)",
       "lat": 45.874285,
       "lng": 11.208227,
-      "type": "station"
+      "type": "station",
+      "ele": 1658
     },
     {
       "id": "node_12",
-      "name": "Fondo Piccolo - Trugalait (Base)",
-      "lat": 45.881207,
-      "lng": 11.198422,
-      "type": "station"
-    },
-    {
-      "id": "node_13",
-      "name": "Fondo Piccolo - Trugalait (Summit / Top)",
-      "lat": 45.877419,
-      "lng": 11.20023,
-      "type": "station"
-    },
-    {
-      "id": "node_14",
-      "name": "Fondo Piccolo - Cima Spill (Base)",
-      "lat": 45.882216,
-      "lng": 11.195873,
-      "type": "station"
-    },
-    {
-      "id": "node_15",
-      "name": "Fondo Piccolo - Cima Spill (Summit / Top)",
-      "lat": 45.878115,
-      "lng": 11.194319,
-      "type": "station"
-    },
-    {
-      "id": "node_16",
-      "name": "Serrada - Dosso Martinella (Base)",
-      "lat": 45.890788,
-      "lng": 11.157677,
-      "type": "station"
-    },
-    {
-      "id": "node_17",
-      "name": "Serrada - Dosso Martinella (Summit / Top)",
-      "lat": 45.888199,
-      "lng": 11.176069,
-      "type": "station"
-    },
-    {
-      "id": "node_18",
-      "name": "Baby Fondo Grande (Summit / Top)",
-      "lat": 45.890865,
-      "lng": 11.194488,
-      "type": "station"
-    },
-    {
-      "id": "node_19",
-      "name": "Baby Coston (Base)",
-      "lat": 45.899572,
-      "lng": 11.256913,
-      "type": "station"
-    },
-    {
-      "id": "node_20",
-      "name": "Baby Coston (Summit / Top)",
-      "lat": 45.894477,
-      "lng": 11.25421,
-      "type": "station"
-    },
-    {
-      "id": "node_21",
-      "name": "Coston - Monte Coston (Base)",
-      "lat": 45.899085,
-      "lng": 11.258032,
-      "type": "station"
-    },
-    {
-      "id": "node_22",
-      "name": "Coston - Monte Coston (Summit / Top)",
-      "lat": 45.884385,
-      "lng": 11.256095,
-      "type": "station"
-    },
-    {
-      "id": "node_23",
-      "name": "Fiorentini (Base)",
-      "lat": 45.896611,
-      "lng": 11.263565,
-      "type": "station"
-    },
-    {
-      "id": "node_24",
-      "name": "Fiorentini (Summit / Top)",
-      "lat": 45.892884,
-      "lng": 11.259701,
-      "type": "station"
-    },
-    {
-      "id": "node_25",
-      "name": "Collegamento Ortesino - Moreta (Base)",
-      "lat": 45.900373,
-      "lng": 11.198245,
-      "type": "station"
-    },
-    {
-      "id": "node_26",
-      "name": "Collegamento Ortesino - Moreta (Summit / Top)",
-      "lat": 45.902426,
-      "lng": 11.199785,
-      "type": "station"
-    },
-    {
-      "id": "node_27",
-      "name": "Tre Sassi - Monte Coston (Base)",
-      "lat": 45.881607,
-      "lng": 11.257394,
-      "type": "station"
-    },
-    {
-      "id": "node_28",
-      "name": "Costa - Dosso della Madonna (Base)",
-      "lat": 45.918055,
-      "lng": 11.19315,
-      "type": "station"
-    },
-    {
-      "id": "node_29",
-      "name": "Costa - Dosso della Madonna (Summit / Top)",
-      "lat": 45.916318,
-      "lng": 11.193247,
-      "type": "station"
-    },
-    {
-      "id": "node_30",
-      "name": "Passo Coe - Plaut (Base)",
-      "lat": 45.877139,
-      "lng": 11.218116,
-      "type": "station"
-    },
-    {
-      "id": "node_31",
-      "name": "Passo Coe - Plaut (Summit / Top)",
-      "lat": 45.881041,
-      "lng": 11.213684,
-      "type": "station"
-    },
-    {
-      "id": "node_32",
-      "name": "Val delle Lanze - Costa d'Agra (Base)",
-      "lat": 45.88149,
-      "lng": 11.263631,
-      "type": "station"
-    },
-    {
-      "id": "node_33",
-      "name": "Val delle Lanze - Costa d'Agra (Summit / Top)",
-      "lat": 45.877958,
-      "lng": 11.241793,
-      "type": "station"
-    },
-    {
-      "id": "node_34",
-      "name": "Malga Piovernetta - Monte Pioverna (Base)",
-      "lat": 45.874844,
-      "lng": 11.226493,
-      "type": "station"
-    },
-    {
-      "id": "node_35",
-      "name": "Malga Piovernetta - Monte Pioverna (Summit / Top)",
-      "lat": 45.881275,
-      "lng": 11.235914,
-      "type": "station"
-    },
-    {
-      "id": "node_36",
-      "name": "Fondo Piccolo - Plaut (Base)",
-      "lat": 45.881001,
-      "lng": 11.200203,
-      "type": "station"
-    },
-    {
-      "id": "node_37",
-      "name": "Fondo Piccolo - Plaut (Summit / Top)",
-      "lat": 45.881109,
-      "lng": 11.212927,
-      "type": "station"
-    },
-    {
-      "id": "node_38",
-      "name": "Malga Piovernetta - Termental (Base)",
-      "lat": 45.874926,
-      "lng": 11.226028,
-      "type": "station"
-    },
-    {
-      "id": "node_39",
-      "name": "Malga Piovernetta - Termental (Summit / Top)",
-      "lat": 45.880449,
-      "lng": 11.218479,
-      "type": "station"
-    },
-    {
-      "id": "node_40",
-      "name": "Baby Passo Coe (Base)",
-      "lat": 45.876452,
-      "lng": 11.219412,
-      "type": "station"
-    },
-    {
-      "id": "node_41",
-      "name": "Baby Passo Coe (Summit / Top)",
-      "lat": 45.877424,
-      "lng": 11.220853,
-      "type": "station"
-    },
-    {
-      "id": "node_42",
-      "name": "Baby Fondo Piccolo (Base)",
-      "lat": 45.881008,
-      "lng": 11.199507,
-      "type": "station"
-    },
-    {
-      "id": "node_43",
-      "name": "Junction: Cengio Rosso",
-      "lat": 45.880678,
-      "lng": 11.200436,
-      "type": "intersection"
-    },
-    {
-      "id": "node_44",
-      "name": "Junction: Serrada",
-      "lat": 45.887968,
-      "lng": 11.17726,
-      "type": "intersection"
-    },
-    {
-      "id": "node_45",
-      "name": "Baby Costa (Summit / Top)",
-      "lat": 45.917531,
-      "lng": 11.196497,
-      "type": "station"
-    },
-    {
-      "id": "node_46",
-      "name": "Junction: Maso Spilzi",
-      "lat": 45.916928,
-      "lng": 11.198201,
-      "type": "intersection"
-    },
-    {
-      "id": "node_47",
-      "name": "Baby Fondo Piccolo (Summit / Top)",
-      "lat": 45.881598,
-      "lng": 11.201683,
-      "type": "station"
-    },
-    {
-      "id": "node_48",
-      "name": "Junction #49",
-      "lat": 45.881288,
-      "lng": 11.199441,
-      "type": "intersection"
-    },
-    {
-      "id": "node_49",
-      "name": "Junction #50",
-      "lat": 45.882153,
-      "lng": 11.201381,
-      "type": "intersection"
-    },
-    {
-      "id": "node_50",
-      "name": "Campo Scuola Fondo Grande (Base)",
-      "lat": 45.892533,
-      "lng": 11.192403,
-      "type": "station"
-    },
-    {
-      "id": "node_51",
-      "name": "Campo Scuola Fondo Grande (Summit / Top)",
-      "lat": 45.892067,
-      "lng": 11.193255,
-      "type": "station"
-    },
-    {
-      "id": "node_52",
-      "name": "Francolini - Sommo Alto (Base)",
-      "lat": 45.907196,
-      "lng": 11.181144,
-      "type": "station"
-    },
-    {
-      "id": "node_53",
-      "name": "Francolini - Sommo Alto (Summit / Top)",
-      "lat": 45.887326,
-      "lng": 11.200709,
-      "type": "station"
-    },
-    {
-      "id": "node_54",
       "name": "Junction: Pra Grant",
       "lat": 45.88933,
       "lng": 11.162185,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1388
     },
     {
-      "id": "node_55",
+      "id": "node_13",
+      "name": "Serrada - Dosso Martinella (Base)",
+      "lat": 45.890788,
+      "lng": 11.157677,
+      "type": "station",
+      "ele": 1271
+    },
+    {
+      "id": "node_14",
       "name": "Junction: Slalom Toll",
       "lat": 45.891936,
       "lng": 11.165377,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1463
     },
     {
-      "id": "node_56",
+      "id": "node_15",
       "name": "Junction: Pra Grant",
       "lat": 45.888901,
       "lng": 11.175084,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1591
     },
     {
-      "id": "node_57",
+      "id": "node_16",
       "name": "Junction: Pra Grant",
       "lat": 45.888671,
       "lng": 11.16526,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1427
     },
     {
-      "id": "node_58",
+      "id": "node_17",
       "name": "Junction: Mazinga Park",
       "lat": 45.874065,
       "lng": 11.207749,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1655
     },
     {
-      "id": "node_59",
+      "id": "node_18",
       "name": "Junction: Mazinga Park",
       "lat": 45.874224,
       "lng": 11.207141,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1647
     },
     {
-      "id": "node_60",
+      "id": "node_19",
       "name": "Junction: Mazinga Park",
       "lat": 45.87563,
       "lng": 11.206266,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1625
     },
     {
-      "id": "node_61",
+      "id": "node_20",
+      "name": "Fondo Piccolo - Trugalait (Base)",
+      "lat": 45.881207,
+      "lng": 11.198422,
+      "type": "station",
+      "ele": 1480
+    },
+    {
+      "id": "node_21",
+      "name": "Fondo Piccolo - Trugalait (Summit / Top)",
+      "lat": 45.877419,
+      "lng": 11.20023,
+      "type": "station",
+      "ele": 1614
+    },
+    {
+      "id": "node_22",
       "name": "Junction: Cima Spill",
-      "lat": 45.878247,
-      "lng": 11.194441,
-      "type": "intersection"
+      "lat": 45.878232,
+      "lng": 11.19441,
+      "type": "intersection",
+      "ele": 1619
     },
     {
-      "id": "node_62",
+      "id": "node_23",
+      "name": "Fondo Piccolo - Cima Spill (Base)",
+      "lat": 45.882216,
+      "lng": 11.195873,
+      "type": "station",
+      "ele": 1470
+    },
+    {
+      "id": "node_24",
+      "name": "Fondo Piccolo - Cima Spill (Summit / Top)",
+      "lat": 45.878112,
+      "lng": 11.194321,
+      "type": "station",
+      "ele": 1624
+    },
+    {
+      "id": "node_25",
+      "name": "Junction: Cengio Rosso",
+      "lat": 45.876012,
+      "lng": 11.206712,
+      "type": "intersection",
+      "ele": 1618
+    },
+    {
+      "id": "node_26",
       "name": "Junction: Passo Coe",
       "lat": 45.877195,
       "lng": 11.209417,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1589
     },
     {
-      "id": "node_63",
+      "id": "node_27",
       "name": "Junction: Cargaore",
       "lat": 45.875764,
       "lng": 11.205223,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1632
     },
     {
-      "id": "node_64",
+      "id": "node_28",
       "name": "Junction: Cargaore",
       "lat": 45.876818,
       "lng": 11.202973,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1584
     },
     {
-      "id": "node_65",
+      "id": "node_29",
       "name": "Junction: Cargaore",
       "lat": 45.87775,
       "lng": 11.20341,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1559
     },
     {
-      "id": "node_66",
+      "id": "node_30",
       "name": "Junction: Cargaore",
       "lat": 45.878141,
       "lng": 11.203527,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1546
     },
     {
-      "id": "node_67",
+      "id": "node_31",
       "name": "Junction: Cargaore",
       "lat": 45.878885,
       "lng": 11.203236,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1523
     },
     {
-      "id": "node_68",
+      "id": "node_32",
       "name": "Junction: Collegamento Fondo Piccolo-Fondo Grande",
       "lat": 45.882555,
       "lng": 11.196076,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1466
     },
     {
-      "id": "node_69",
+      "id": "node_33",
       "name": "Junction: Collegamento Fondo Piccolo-Fondo Grande",
       "lat": 45.891752,
       "lng": 11.190987,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1337
     },
     {
-      "id": "node_70",
+      "id": "node_34",
+      "name": "Junction: Salizzona",
+      "lat": 45.887375,
+      "lng": 11.200623,
+      "type": "intersection",
+      "ele": 1641
+    },
+    {
+      "id": "node_35",
+      "name": "Serrada - Dosso Martinella (Summit / Top)",
+      "lat": 45.888199,
+      "lng": 11.176069,
+      "type": "station",
+      "ele": 1606
+    },
+    {
+      "id": "node_36",
+      "name": "Baby Fondo Grande (Summit / Top)",
+      "lat": 45.890865,
+      "lng": 11.194488,
+      "type": "station",
+      "ele": 1388
+    },
+    {
+      "id": "node_37",
       "name": "Junction: Cengio Rosso",
       "lat": 45.879889,
       "lng": 11.201563,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1496
     },
     {
-      "id": "node_71",
+      "id": "node_38",
       "name": "Junction: Cengio Rosso",
-      "lat": 45.881191,
-      "lng": 11.198721,
-      "type": "intersection"
+      "lat": 45.880678,
+      "lng": 11.200436,
+      "type": "intersection",
+      "ele": 1481
     },
     {
-      "id": "node_72",
+      "id": "node_39",
+      "name": "Baby Fondo Piccolo (Base)",
+      "lat": 45.881005,
+      "lng": 11.199555,
+      "type": "station",
+      "ele": 1477
+    },
+    {
+      "id": "node_40",
+      "name": "Junction: Cengio Rosso",
+      "lat": 45.881129,
+      "lng": 11.198878,
+      "type": "intersection",
+      "ele": 1478
+    },
+    {
+      "id": "node_41",
       "name": "Junction: Trugalait",
       "lat": 45.878088,
       "lng": 11.200082,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1596
     },
     {
-      "id": "node_73",
+      "id": "node_42",
       "name": "Junction: Trugalait",
       "lat": 45.878898,
       "lng": 11.199517,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1565
     },
     {
-      "id": "node_74",
+      "id": "node_43",
       "name": "Junction: Trugalait",
       "lat": 45.879298,
       "lng": 11.199243,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1549
     },
     {
-      "id": "node_75",
+      "id": "node_44",
       "name": "Junction: Trugalait",
-      "lat": 45.881207,
-      "lng": 11.198002,
-      "type": "intersection"
+      "lat": 45.881232,
+      "lng": 11.19812,
+      "type": "intersection",
+      "ele": 1480
     },
     {
-      "id": "node_76",
+      "id": "node_45",
       "name": "Junction: Trugalait",
       "lat": 45.877386,
       "lng": 11.200824,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1609
     },
     {
-      "id": "node_77",
+      "id": "node_46",
       "name": "Junction: Passo Coe",
       "lat": 45.877357,
       "lng": 11.208847,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1588
     },
     {
-      "id": "node_78",
+      "id": "node_47",
+      "name": "Junction: Passo Coe",
+      "lat": 45.87789,
+      "lng": 11.204681,
+      "type": "intersection",
+      "ele": 1553
+    },
+    {
+      "id": "node_48",
+      "name": "Baby Coston (Base)",
+      "lat": 45.899572,
+      "lng": 11.256913,
+      "type": "station",
+      "ele": 1439
+    },
+    {
+      "id": "node_49",
+      "name": "Baby Coston (Summit / Top)",
+      "lat": 45.894477,
+      "lng": 11.25421,
+      "type": "station",
+      "ele": 1567
+    },
+    {
+      "id": "node_50",
       "name": "Junction: Larici",
       "lat": 45.890547,
       "lng": 11.259539,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1619
     },
     {
-      "id": "node_79",
+      "id": "node_51",
       "name": "Junction: Larici",
       "lat": 45.893126,
       "lng": 11.261095,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1545
     },
     {
-      "id": "node_80",
+      "id": "node_52",
+      "name": "Fiorentini (Base)",
+      "lat": 45.896611,
+      "lng": 11.263565,
+      "type": "station",
+      "ele": 1454
+    },
+    {
+      "id": "node_53",
+      "name": "Fiorentini (Summit / Top)",
+      "lat": 45.892884,
+      "lng": 11.259701,
+      "type": "station",
+      "ele": 1562
+    },
+    {
+      "id": "node_54",
+      "name": "Junction: Fiorentini",
+      "lat": 45.89322,
+      "lng": 11.259005,
+      "type": "intersection",
+      "ele": 1560
+    },
+    {
+      "id": "node_55",
+      "name": "Coston - Monte Coston (Base)",
+      "lat": 45.899085,
+      "lng": 11.258032,
+      "type": "station",
+      "ele": 1439
+    },
+    {
+      "id": "node_56",
+      "name": "Coston - Monte Coston (Summit / Top)",
+      "lat": 45.884385,
+      "lng": 11.256095,
+      "type": "station",
+      "ele": 1734
+    },
+    {
+      "id": "node_57",
       "name": "Junction: Dosso del gallo",
       "lat": 45.885083,
       "lng": 11.256888,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1724
     },
     {
-      "id": "node_81",
+      "id": "node_58",
       "name": "Junction: Dosso del gallo",
       "lat": 45.899339,
       "lng": 11.257673,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1437
     },
     {
-      "id": "node_82",
+      "id": "node_59",
       "name": "Junction: Stella d'Italia",
       "lat": 45.895131,
       "lng": 11.198038,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1564
     },
     {
-      "id": "node_83",
+      "id": "node_60",
       "name": "Junction: Stella d'Italia",
       "lat": 45.895388,
       "lng": 11.197699,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1559
     },
     {
-      "id": "node_84",
+      "id": "node_61",
+      "name": "Collegamento Ortesino - Moreta (Base)",
+      "lat": 45.900373,
+      "lng": 11.198245,
+      "type": "station",
+      "ele": 1458
+    },
+    {
+      "id": "node_62",
       "name": "Junction: Stella d'Italia",
       "lat": 45.901144,
       "lng": 11.203521,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1381
     },
     {
-      "id": "node_85",
+      "id": "node_63",
       "name": "Junction: Stella d'Italia",
       "lat": 45.900921,
       "lng": 11.206716,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1335
     },
     {
-      "id": "node_86",
+      "id": "node_64",
+      "name": "Collegamento Ortesino - Moreta (Summit / Top)",
+      "lat": 45.902426,
+      "lng": 11.199785,
+      "type": "station",
+      "ele": 1485
+    },
+    {
+      "id": "node_65",
       "name": "Junction: Collegamento Mora-Costa",
       "lat": 45.90711,
       "lng": 11.201201,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1435
     },
     {
-      "id": "node_87",
+      "id": "node_66",
       "name": "Junction: Collegamento Mora-Costa",
       "lat": 45.915507,
       "lng": 11.205368,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1342
     },
     {
-      "id": "node_88",
+      "id": "node_67",
       "name": "Junction: Panoramica",
       "lat": 45.888072,
       "lng": 11.200438,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1630
     },
     {
-      "id": "node_89",
+      "id": "node_68",
+      "name": "Junction: Maso Spilzi",
+      "lat": 45.916928,
+      "lng": 11.198201,
+      "type": "intersection",
+      "ele": 1277
+    },
+    {
+      "id": "node_69",
+      "name": "Junction: Maso Spilzi",
+      "lat": 45.917458,
+      "lng": 11.195435,
+      "type": "intersection",
+      "ele": 1251
+    },
+    {
+      "id": "node_70",
       "name": "Junction: Francolini",
       "lat": 45.897116,
       "lng": 11.189888,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1423
     },
     {
-      "id": "node_90",
-      "name": "Junction: Baby Fondo Grande",
-      "lat": 45.89247,
-      "lng": 11.191956,
-      "type": "intersection"
+      "id": "node_71",
+      "name": "Campo Scuola Fondo Grande (Base)",
+      "lat": 45.892516,
+      "lng": 11.192194,
+      "type": "station",
+      "ele": 1341
     },
     {
-      "id": "node_91",
+      "id": "node_72",
       "name": "Junction: Francolini",
       "lat": 45.897129,
       "lng": 11.193733,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1507
     },
     {
-      "id": "node_92",
+      "id": "node_73",
       "name": "Junction: Francolini",
       "lat": 45.906409,
       "lng": 11.182139,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1184
     },
     {
-      "id": "node_93",
+      "id": "node_74",
       "name": "Junction: Baby Fondo Grande",
-      "lat": 45.89182,
-      "lng": 11.193497,
-      "type": "intersection"
+      "lat": 45.891728,
+      "lng": 11.193605,
+      "type": "intersection",
+      "ele": 1357
     },
     {
-      "id": "node_94",
+      "id": "node_75",
+      "name": "Campo Scuola Fondo Grande (Summit / Top)",
+      "lat": 45.892015,
+      "lng": 11.1933,
+      "type": "station",
+      "ele": 1351
+    },
+    {
+      "id": "node_76",
       "name": "Junction: Martinella Nord",
       "lat": 45.8873,
       "lng": 11.180862,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1598
     },
     {
-      "id": "node_95",
+      "id": "node_77",
       "name": "Junction: Martinella Nord",
       "lat": 45.890963,
       "lng": 11.184871,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1416
     },
     {
-      "id": "node_96",
+      "id": "node_78",
+      "name": "Tre Sassi - Monte Coston (Base)",
+      "lat": 45.881607,
+      "lng": 11.257394,
+      "type": "station",
+      "ele": 1619
+    },
+    {
+      "id": "node_79",
       "name": "Junction: Collegamento Fondo Grande-Fondo Piccolo",
       "lat": 45.883585,
       "lng": 11.19928,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1547
     },
     {
-      "id": "node_97",
+      "id": "node_80",
+      "name": "Costa - Dosso della Madonna (Base)",
+      "lat": 45.918055,
+      "lng": 11.19315,
+      "type": "station",
+      "ele": 1241
+    },
+    {
+      "id": "node_81",
+      "name": "Costa - Dosso della Madonna (Summit / Top)",
+      "lat": 45.916322,
+      "lng": 11.193396,
+      "type": "station",
+      "ele": 1301
+    },
+    {
+      "id": "node_82",
       "name": "Junction: Dosso della Madonna 2",
       "lat": 45.917953,
       "lng": 11.19369,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1243
     },
     {
-      "id": "node_98",
+      "id": "node_83",
+      "name": "Passo Coe - Plaut (Base)",
+      "lat": 45.877019,
+      "lng": 11.217782,
+      "type": "station",
+      "ele": 1614
+    },
+    {
+      "id": "node_84",
+      "name": "Passo Coe - Plaut (Summit / Top)",
+      "lat": 45.881014,
+      "lng": 11.213656,
+      "type": "station",
+      "ele": 1705
+    },
+    {
+      "id": "node_85",
+      "name": "Val delle Lanze - Costa d'Agra (Base)",
+      "lat": 45.88149,
+      "lng": 11.263631,
+      "type": "station",
+      "ele": 1572
+    },
+    {
+      "id": "node_86",
+      "name": "Val delle Lanze - Costa d'Agra (Summit / Top)",
+      "lat": 45.877958,
+      "lng": 11.241793,
+      "type": "station",
+      "ele": 1818
+    },
+    {
+      "id": "node_87",
+      "name": "Malga Piovernetta - Monte Pioverna (Base)",
+      "lat": 45.874844,
+      "lng": 11.226493,
+      "type": "station",
+      "ele": 1572
+    },
+    {
+      "id": "node_88",
+      "name": "Malga Piovernetta - Monte Pioverna (Summit / Top)",
+      "lat": 45.881275,
+      "lng": 11.235914,
+      "type": "station",
+      "ele": 1776
+    },
+    {
+      "id": "node_89",
+      "name": "Fondo Piccolo - Plaut (Base)",
+      "lat": 45.881001,
+      "lng": 11.200203,
+      "type": "station",
+      "ele": 1480
+    },
+    {
+      "id": "node_90",
+      "name": "Fondo Piccolo - Plaut (Summit / Top)",
+      "lat": 45.881109,
+      "lng": 11.212927,
+      "type": "station",
+      "ele": 1706
+    },
+    {
+      "id": "node_91",
+      "name": "Malga Piovernetta - Termental (Base)",
+      "lat": 45.874926,
+      "lng": 11.226028,
+      "type": "station",
+      "ele": 1572
+    },
+    {
+      "id": "node_92",
+      "name": "Malga Piovernetta - Termental (Summit / Top)",
+      "lat": 45.880449,
+      "lng": 11.218479,
+      "type": "station",
+      "ele": 1675
+    },
+    {
+      "id": "node_93",
+      "name": "Baby Passo Coe (Base)",
+      "lat": 45.876452,
+      "lng": 11.219412,
+      "type": "station",
+      "ele": 1610
+    },
+    {
+      "id": "node_94",
+      "name": "Baby Passo Coe (Summit / Top)",
+      "lat": 45.877424,
+      "lng": 11.220853,
+      "type": "station",
+      "ele": 1631
+    },
+    {
+      "id": "node_95",
       "name": "Junction: Collegamento Martinella-Fondo Piccolo",
       "lat": 45.887273,
       "lng": 11.181371,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1594
     },
     {
-      "id": "node_99",
+      "id": "node_96",
       "name": "Junction: Collegamento Martinella-Fondo Piccolo",
       "lat": 45.882263,
       "lng": 11.195592,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1469
+    },
+    {
+      "id": "node_97",
+      "name": "Junction: Serrada",
+      "lat": 45.887909,
+      "lng": 11.177359,
+      "type": "intersection",
+      "ele": 1603
+    },
+    {
+      "id": "node_98",
+      "name": "Junction: Serrada",
+      "lat": 45.888139,
+      "lng": 11.177106,
+      "type": "intersection",
+      "ele": 1604
+    },
+    {
+      "id": "node_99",
+      "name": "Junction: Serrada",
+      "lat": 45.88919,
+      "lng": 11.162601,
+      "type": "intersection",
+      "ele": 1394
     },
     {
       "id": "node_100",
-      "name": "Junction: Serrada",
-      "lat": 45.888183,
-      "lng": 11.176755,
-      "type": "intersection"
+      "name": "Baby Serrada (Summit / Top)",
+      "lat": 45.889308,
+      "lng": 11.157768,
+      "type": "station",
+      "ele": 1283
     },
     {
       "id": "node_101",
       "name": "Junction: Serrada",
-      "lat": 45.88919,
-      "lng": 11.162601,
-      "type": "intersection"
+      "lat": 45.889563,
+      "lng": 11.157694,
+      "type": "intersection",
+      "ele": 1280
     },
     {
       "id": "node_102",
       "name": "Junction: Pioverna",
       "lat": 45.880808,
       "lng": 11.236982,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1770
     },
     {
       "id": "node_103",
       "name": "Junction: Pioverna",
       "lat": 45.880504,
       "lng": 11.236608,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1765
     },
     {
       "id": "node_104",
       "name": "Junction: Variante Rainer",
       "lat": 45.883619,
       "lng": 11.204128,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1596
     },
     {
       "id": "node_105",
       "name": "Junction: Variante Rainer",
       "lat": 45.883577,
       "lng": 11.201912,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1521
     },
     {
       "id": "node_106",
       "name": "Junction #107",
       "lat": 45.882812,
       "lng": 11.201542,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1505
     },
     {
       "id": "node_107",
       "name": "Junction: Rives Rosso",
       "lat": 45.879323,
       "lng": 11.252261,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1670
     },
     {
       "id": "node_108",
       "name": "Junction: Rives Rosso",
       "lat": 45.88146,
       "lng": 11.257068,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1620
     },
     {
       "id": "node_109",
       "name": "Junction #110",
       "lat": 45.880084,
       "lng": 11.237417,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1780
     },
     {
       "id": "node_110",
       "name": "Junction #111",
       "lat": 45.880473,
       "lng": 11.237018,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1769
     },
     {
       "id": "node_111",
       "name": "Junction #112",
       "lat": 45.878981,
       "lng": 11.214702,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1673
     },
     {
       "id": "node_112",
       "name": "Junction: Leite",
-      "lat": 45.876999,
-      "lng": 11.217866,
-      "type": "intersection"
+      "lat": 45.876947,
+      "lng": 11.218036,
+      "type": "intersection",
+      "ele": 1613
     },
     {
       "id": "node_113",
-      "name": "Junction #114",
-      "lat": 45.876762,
-      "lng": 11.218237,
-      "type": "intersection"
+      "name": "Junction: Termental",
+      "lat": 45.879019,
+      "lng": 11.218845,
+      "type": "intersection",
+      "ele": 1662
     },
     {
       "id": "node_114",
       "name": "Junction: Termental",
-      "lat": 45.879019,
-      "lng": 11.218845,
-      "type": "intersection"
+      "lat": 45.876228,
+      "lng": 11.223605,
+      "type": "intersection",
+      "ele": 1587
     },
     {
       "id": "node_115",
-      "name": "Junction: Termental",
-      "lat": 45.876228,
-      "lng": 11.223605,
-      "type": "intersection"
+      "name": "Junction: Leite",
+      "lat": 45.877917,
+      "lng": 11.217323,
+      "type": "intersection",
+      "ele": 1621
     },
     {
       "id": "node_116",
       "name": "Junction: Leite",
-      "lat": 45.877917,
-      "lng": 11.217323,
-      "type": "intersection"
+      "lat": 45.877595,
+      "lng": 11.217367,
+      "type": "intersection",
+      "ele": 1618
     },
     {
       "id": "node_117",
-      "name": "Junction: Leite",
-      "lat": 45.877595,
-      "lng": 11.217367,
-      "type": "intersection"
+      "name": "Junction #118",
+      "lat": 45.877724,
+      "lng": 11.210914,
+      "type": "intersection",
+      "ele": 1611
     },
     {
       "id": "node_118",
-      "name": "Junction #119",
-      "lat": 45.877724,
-      "lng": 11.210914,
-      "type": "intersection"
+      "name": "Junction: Skiweg Costa D'Agra",
+      "lat": 45.880691,
+      "lng": 11.237643,
+      "type": "intersection",
+      "ele": 1769
     },
     {
       "id": "node_119",
       "name": "Junction: Skiweg Costa D'Agra",
-      "lat": 45.880691,
-      "lng": 11.237643,
-      "type": "intersection"
+      "lat": 45.880517,
+      "lng": 11.237991,
+      "type": "intersection",
+      "ele": 1767
     },
     {
       "id": "node_120",
-      "name": "Junction: Skiweg Costa D'Agra",
-      "lat": 45.880517,
-      "lng": 11.237991,
-      "type": "intersection"
+      "name": "Junction: Trugalait",
+      "lat": 45.880552,
+      "lng": 11.197525,
+      "type": "intersection",
+      "ele": 1494
     },
     {
       "id": "node_121",
       "name": "Junction: Trugalait",
-      "lat": 45.880552,
-      "lng": 11.197525,
-      "type": "intersection"
+      "lat": 45.881269,
+      "lng": 11.196899,
+      "type": "intersection",
+      "ele": 1486
     },
     {
       "id": "node_122",
-      "name": "Junction: Trugalait",
-      "lat": 45.881269,
-      "lng": 11.196899,
-      "type": "intersection"
+      "name": "Junction: Variante Tre Sassi",
+      "lat": 45.883606,
+      "lng": 11.256437,
+      "type": "intersection",
+      "ele": 1691
     },
     {
       "id": "node_123",
       "name": "Junction: Variante Tre Sassi",
-      "lat": 45.883606,
-      "lng": 11.256437,
-      "type": "intersection"
+      "lat": 45.881628,
+      "lng": 11.256795,
+      "type": "intersection",
+      "ele": 1623
     },
     {
       "id": "node_124",
-      "name": "Junction: Variante Tre Sassi",
-      "lat": 45.881628,
-      "lng": 11.256795,
-      "type": "intersection"
+      "name": "Baby Costa (Summit / Top)",
+      "lat": 45.917531,
+      "lng": 11.196497,
+      "type": "station",
+      "ele": 1258
     },
     {
       "id": "node_125",
-      "name": "Junction #126",
-      "lat": 45.882557,
-      "lng": 11.201404,
-      "type": "intersection"
+      "name": "Baby Serrada (Base)",
+      "lat": 45.890236,
+      "lng": 11.157438,
+      "type": "station",
+      "ele": 1272
     },
     {
       "id": "node_126",
-      "name": "Junction #127",
-      "lat": 45.877357,
-      "lng": 11.210539,
-      "type": "intersection"
+      "name": "Baby Fondo Piccolo (Summit / Top)",
+      "lat": 45.881598,
+      "lng": 11.201683,
+      "type": "station",
+      "ele": 1496
     },
     {
       "id": "node_127",
-      "name": "Junction: Baby Costa",
-      "lat": 45.917938,
-      "lng": 11.19485,
-      "type": "intersection"
+      "name": "Junction #128",
+      "lat": 45.881292,
+      "lng": 11.199422,
+      "type": "intersection",
+      "ele": 1476
     },
     {
       "id": "node_128",
-      "name": "Junction: Dosso della Madonna 1",
-      "lat": 45.917129,
-      "lng": 11.195727,
-      "type": "intersection"
+      "name": "Junction #129",
+      "lat": 45.882153,
+      "lng": 11.201381,
+      "type": "intersection",
+      "ele": 1496
     },
     {
       "id": "node_129",
-      "name": "Junction: Dosso della Madonna 1",
-      "lat": 45.917605,
-      "lng": 11.194748,
-      "type": "intersection"
+      "name": "Junction #130",
+      "lat": 45.888075,
+      "lng": 11.176739,
+      "type": "intersection",
+      "ele": 1604
     },
     {
       "id": "node_130",
-      "name": "Junction: Pioverna",
-      "lat": 45.881118,
-      "lng": 11.236846,
-      "type": "intersection"
+      "name": "Junction #131",
+      "lat": 45.882557,
+      "lng": 11.201404,
+      "type": "intersection",
+      "ele": 1501
     },
     {
       "id": "node_131",
+      "name": "Junction #132",
+      "lat": 45.877357,
+      "lng": 11.210539,
+      "type": "intersection",
+      "ele": 1604
+    },
+    {
+      "id": "node_132",
+      "name": "Junction: Baby Costa",
+      "lat": 45.917938,
+      "lng": 11.19485,
+      "type": "intersection",
+      "ele": 1247
+    },
+    {
+      "id": "node_133",
+      "name": "Junction: Campo Scuola Fondo Grande",
+      "lat": 45.892501,
+      "lng": 11.192659,
+      "type": "intersection",
+      "ele": 1345
+    },
+    {
+      "id": "node_134",
+      "name": "Junction: Dosso della Madonna 1",
+      "lat": 45.917129,
+      "lng": 11.195727,
+      "type": "intersection",
+      "ele": 1255
+    },
+    {
+      "id": "node_135",
+      "name": "Junction: Dosso della Madonna 1",
+      "lat": 45.917605,
+      "lng": 11.194748,
+      "type": "intersection",
+      "ele": 1248
+    },
+    {
+      "id": "node_136",
+      "name": "Junction: Pioverna",
+      "lat": 45.881118,
+      "lng": 11.236846,
+      "type": "intersection",
+      "ele": 1773
+    },
+    {
+      "id": "node_137",
       "name": "Junction: Collegamento",
       "lat": 45.877918,
       "lng": 11.19401,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1634
+    },
+    {
+      "id": "node_138",
+      "name": "Francolini - Sommo Alto (Base)",
+      "lat": 45.907196,
+      "lng": 11.181144,
+      "type": "station",
+      "ele": 1176
     }
   ],
   "edges": [
@@ -958,7 +1159,7 @@
       "to": "node_1",
       "distance": 1.16,
       "duration": 4,
-      "elevation": 255,
+      "elevation": 206,
       "geometry": [
         [
           45.91803,
@@ -1031,8 +1232,8 @@
       "from": "node_2",
       "to": "node_3",
       "distance": 0.91,
-      "duration": 3,
-      "elevation": 200,
+      "duration": 6,
+      "elevation": 243,
       "geometry": [
         [
           45.900515,
@@ -1105,8 +1306,8 @@
       "from": "node_4",
       "to": "node_5",
       "distance": 0.92,
-      "duration": 3,
-      "elevation": 202,
+      "duration": 6,
+      "elevation": 308,
       "geometry": [
         [
           45.892271,
@@ -1179,8 +1380,8 @@
       "from": "node_6",
       "to": "node_7",
       "distance": 0.92,
-      "duration": 3,
-      "elevation": 202,
+      "duration": 6,
+      "elevation": 290,
       "geometry": [
         [
           45.893074,
@@ -1249,8 +1450,8 @@
       "from": "node_8",
       "to": "node_9",
       "distance": 0.64,
-      "duration": 2,
-      "elevation": 140,
+      "duration": 6,
+      "elevation": 149,
       "geometry": [
         [
           45.880651,
@@ -1315,8 +1516,8 @@
       "from": "node_10",
       "to": "node_11",
       "distance": 0.5,
-      "duration": 2,
-      "elevation": 110,
+      "duration": 5,
+      "elevation": 109,
       "geometry": [
         [
           45.877937,
@@ -1363,1069 +1564,14 @@
       "operatingHours": "08:45-16:45"
     },
     {
-      "id": "lift_50823787",
-      "name": "Fondo Piccolo - Trugalait",
-      "type": "lift",
-      "from": "node_12",
-      "to": "node_13",
-      "distance": 0.44,
-      "duration": 2,
-      "elevation": 96,
-      "geometry": [
-        [
-          45.881207,
-          11.198422
-        ],
-        [
-          45.881104,
-          11.198474
-        ],
-        [
-          45.881046,
-          11.198503
-        ],
-        [
-          45.880676,
-          11.19869
-        ],
-        [
-          45.880018,
-          11.199023
-        ],
-        [
-          45.879353,
-          11.19936
-        ],
-        [
-          45.87858,
-          11.199751
-        ],
-        [
-          45.877865,
-          11.200113
-        ],
-        [
-          45.877566,
-          11.200264
-        ],
-        [
-          45.877489,
-          11.200303
-        ]
-      ],
-      "subtype": "chair_lift",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_50823789",
-      "name": "Fondo Piccolo - Cima Spill",
-      "type": "lift",
-      "from": "node_14",
-      "to": "node_15",
-      "distance": 0.48,
-      "duration": 2,
-      "elevation": 105,
-      "geometry": [
-        [
-          45.882181,
-          11.19556
-        ],
-        [
-          45.882078,
-          11.195519
-        ],
-        [
-          45.881615,
-          11.195336
-        ],
-        [
-          45.880818,
-          11.195022
-        ],
-        [
-          45.880015,
-          11.194704
-        ],
-        [
-          45.879304,
-          11.194423
-        ],
-        [
-          45.878271,
-          11.194015
-        ],
-        [
-          45.878155,
-          11.193969
-        ],
-        [
-          45.878023,
-          11.193917
-        ]
-      ],
-      "subtype": "chair_lift",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_67220309",
-      "name": "Serrada - Dosso Martinella",
-      "type": "lift",
-      "from": "node_16",
-      "to": "node_17",
-      "distance": 1.43,
-      "duration": 5,
-      "elevation": 314,
-      "geometry": [
-        [
-          45.890923,
-          11.157729
-        ],
-        [
-          45.890884,
-          11.157988
-        ],
-        [
-          45.890803,
-          11.158518
-        ],
-        [
-          45.890718,
-          11.159081
-        ],
-        [
-          45.890583,
-          11.159979
-        ],
-        [
-          45.890422,
-          11.161033
-        ],
-        [
-          45.890301,
-          11.161829
-        ],
-        [
-          45.890148,
-          11.162843
-        ],
-        [
-          45.88999,
-          11.163901
-        ],
-        [
-          45.889877,
-          11.164644
-        ],
-        [
-          45.889792,
-          11.165148
-        ],
-        [
-          45.889738,
-          11.165562
-        ],
-        [
-          45.889528,
-          11.166958
-        ],
-        [
-          45.889339,
-          11.168219
-        ],
-        [
-          45.889124,
-          11.169628
-        ],
-        [
-          45.888869,
-          11.171298
-        ],
-        [
-          45.888648,
-          11.17275
-        ],
-        [
-          45.888393,
-          11.174448
-        ],
-        [
-          45.888247,
-          11.175422
-        ],
-        [
-          45.88819,
-          11.175785
-        ]
-      ],
-      "subtype": "chair_lift",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_71376308",
-      "name": "Baby Fondo Grande",
-      "type": "lift",
-      "from": "node_4",
-      "to": "node_18",
-      "distance": 0.27,
-      "duration": 2,
-      "elevation": 59,
-      "geometry": [
-        [
-          45.892274,
-          11.191643
-        ],
-        [
-          45.892079,
-          11.191996
-        ],
-        [
-          45.891763,
-          11.192646
-        ],
-        [
-          45.891429,
-          11.193331
-        ],
-        [
-          45.891092,
-          11.194021
-        ],
-        [
-          45.890865,
-          11.194488
-        ]
-      ],
-      "subtype": "platter",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_96883645",
-      "name": "Baby Coston",
-      "type": "lift",
-      "from": "node_19",
-      "to": "node_20",
-      "distance": 0.6,
-      "duration": 2,
-      "elevation": 132,
-      "geometry": [
-        [
-          45.899572,
-          11.256913
-        ],
-        [
-          45.894477,
-          11.25421
-        ]
-      ],
-      "subtype": "platter",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_96883654",
-      "name": "Coston - Monte Coston",
-      "type": "lift",
-      "from": "node_21",
-      "to": "node_22",
-      "distance": 1.63,
-      "duration": 6,
-      "elevation": 358,
-      "geometry": [
-        [
-          45.899085,
-          11.258032
-        ],
-        [
-          45.898481,
-          11.257954
-        ],
-        [
-          45.897529,
-          11.257832
-        ],
-        [
-          45.896566,
-          11.257709
-        ],
-        [
-          45.895769,
-          11.257607
-        ],
-        [
-          45.894764,
-          11.257478
-        ],
-        [
-          45.893818,
-          11.257357
-        ],
-        [
-          45.892965,
-          11.257247
-        ],
-        [
-          45.892159,
-          11.257144
-        ],
-        [
-          45.891596,
-          11.257072
-        ],
-        [
-          45.891208,
-          11.257022
-        ],
-        [
-          45.89055,
-          11.256938
-        ],
-        [
-          45.89014,
-          11.256885
-        ],
-        [
-          45.889576,
-          11.256813
-        ],
-        [
-          45.888778,
-          11.25671
-        ],
-        [
-          45.887947,
-          11.256604
-        ],
-        [
-          45.887201,
-          11.256508
-        ],
-        [
-          45.886373,
-          11.256402
-        ],
-        [
-          45.885497,
-          11.25629
-        ],
-        [
-          45.884688,
-          11.256186
-        ],
-        [
-          45.884468,
-          11.256158
-        ]
-      ],
-      "subtype": "chair_lift",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_96883666",
-      "name": "Fiorentini",
-      "type": "lift",
-      "from": "node_23",
-      "to": "node_24",
-      "distance": 0.5,
-      "duration": 2,
-      "elevation": 110,
-      "geometry": [
-        [
-          45.896542,
-          11.263466
-        ],
-        [
-          45.892885,
-          11.259758
-        ]
-      ],
-      "subtype": "platter",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_96887659",
-      "name": "Collegamento Ortesino - Moreta",
-      "type": "lift",
-      "from": "node_25",
-      "to": "node_26",
-      "distance": 0.25,
-      "duration": 2,
-      "elevation": 55,
-      "geometry": [
-        [
-          45.900485,
-          11.198204
-        ],
-        [
-          45.902426,
-          11.199785
-        ]
-      ],
-      "subtype": "magic_carpet",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_97166948",
-      "name": "Tre Sassi - Monte Coston",
-      "type": "lift",
-      "from": "node_27",
-      "to": "node_22",
-      "distance": 0.31,
-      "duration": 2,
-      "elevation": 68,
-      "geometry": [
-        [
-          45.881607,
-          11.257394
-        ],
-        [
-          45.881806,
-          11.25729
-        ],
-        [
-          45.881915,
-          11.257233
-        ],
-        [
-          45.882095,
-          11.257138
-        ],
-        [
-          45.882393,
-          11.256981
-        ],
-        [
-          45.88289,
-          11.25672
-        ],
-        [
-          45.883402,
-          11.256451
-        ],
-        [
-          45.883977,
-          11.256149
-        ],
-        [
-          45.884261,
-          11.256001
-        ]
-      ],
-      "subtype": "chair_lift",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_97177172",
-      "name": "Costa - Dosso della Madonna",
-      "type": "lift",
-      "from": "node_28",
-      "to": "node_29",
-      "distance": 0.19,
-      "duration": 2,
-      "elevation": 41,
-      "geometry": [
-        [
-          45.917989,
-          11.19288
-        ],
-        [
-          45.917542,
-          11.192943
-        ],
-        [
-          45.916762,
-          11.193052
-        ],
-        [
-          45.916308,
-          11.193116
-        ]
-      ],
-      "subtype": "chair_lift",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_97736969",
-      "name": "Passo Coe - Plaut",
-      "type": "lift",
-      "from": "node_30",
-      "to": "node_31",
-      "distance": 0.56,
-      "duration": 2,
-      "elevation": 123,
-      "geometry": [
-        [
-          45.877139,
-          11.218116
-        ],
-        [
-          45.881142,
-          11.213703
-        ]
-      ],
-      "subtype": "chair_lift",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_97736973",
-      "name": "Val delle Lanze - Costa d'Agra",
-      "type": "lift",
-      "from": "node_32",
-      "to": "node_33",
-      "distance": 1.72,
-      "duration": 6,
-      "elevation": 378,
-      "geometry": [
-        [
-          45.881411,
-          11.263634
-        ],
-        [
-          45.881327,
-          11.263093
-        ],
-        [
-          45.881193,
-          11.262225
-        ],
-        [
-          45.880921,
-          11.260471
-        ],
-        [
-          45.880604,
-          11.25843
-        ],
-        [
-          45.880336,
-          11.256703
-        ],
-        [
-          45.880016,
-          11.254638
-        ],
-        [
-          45.879867,
-          11.253678
-        ],
-        [
-          45.879762,
-          11.253001
-        ],
-        [
-          45.879568,
-          11.25175
-        ],
-        [
-          45.879403,
-          11.250687
-        ],
-        [
-          45.879208,
-          11.249433
-        ],
-        [
-          45.87908,
-          11.248605
-        ],
-        [
-          45.878869,
-          11.247248
-        ],
-        [
-          45.878603,
-          11.245536
-        ],
-        [
-          45.878428,
-          11.244407
-        ],
-        [
-          45.878228,
-          11.243114
-        ],
-        [
-          45.878098,
-          11.242277
-        ],
-        [
-          45.878042,
-          11.241918
-        ]
-      ],
-      "subtype": "chair_lift",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_97736975",
-      "name": "Malga Piovernetta - Monte Pioverna",
-      "type": "lift",
-      "from": "node_34",
-      "to": "node_35",
-      "distance": 0.98,
-      "duration": 3,
-      "elevation": 215,
-      "geometry": [
-        [
-          45.874994,
-          11.226801
-        ],
-        [
-          45.875531,
-          11.22757
-        ],
-        [
-          45.876277,
-          11.228636
-        ],
-        [
-          45.877433,
-          11.230289
-        ],
-        [
-          45.87821,
-          11.231401
-        ],
-        [
-          45.87917,
-          11.232772
-        ],
-        [
-          45.879999,
-          11.233959
-        ],
-        [
-          45.880516,
-          11.234698
-        ],
-        [
-          45.881102,
-          11.235536
-        ],
-        [
-          45.88126,
-          11.235762
-        ]
-      ],
-      "subtype": "chair_lift",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_97736977",
-      "name": "Fondo Piccolo - Plaut",
-      "type": "lift",
-      "from": "node_36",
-      "to": "node_37",
-      "distance": 0.98,
-      "duration": 3,
-      "elevation": 215,
-      "geometry": [
-        [
-          45.881001,
-          11.200203
-        ],
-        [
-          45.881001,
-          11.200518
-        ],
-        [
-          45.881,
-          11.201439
-        ],
-        [
-          45.881007,
-          11.203087
-        ],
-        [
-          45.881016,
-          11.204562
-        ],
-        [
-          45.881018,
-          11.20568
-        ],
-        [
-          45.881024,
-          11.206951
-        ],
-        [
-          45.881028,
-          11.2083
-        ],
-        [
-          45.881031,
-          11.209358
-        ],
-        [
-          45.881037,
-          11.210471
-        ],
-        [
-          45.881042,
-          11.211333
-        ],
-        [
-          45.881045,
-          11.212254
-        ],
-        [
-          45.881049,
-          11.212839
-        ]
-      ],
-      "subtype": "chair_lift",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_97736981",
-      "name": "Malga Piovernetta - Termental",
-      "type": "lift",
-      "from": "node_38",
-      "to": "node_39",
-      "distance": 0.84,
-      "duration": 3,
-      "elevation": 184,
-      "geometry": [
-        [
-          45.875013,
-          11.226234
-        ],
-        [
-          45.87522,
-          11.225941
-        ],
-        [
-          45.875855,
-          11.225043
-        ],
-        [
-          45.87636,
-          11.224329
-        ],
-        [
-          45.877176,
-          11.223175
-        ],
-        [
-          45.878035,
-          11.221959
-        ],
-        [
-          45.878777,
-          11.220911
-        ],
-        [
-          45.879576,
-          11.219781
-        ],
-        [
-          45.880221,
-          11.218868
-        ],
-        [
-          45.880384,
-          11.218638
-        ]
-      ],
-      "subtype": "chair_lift",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_97736983",
-      "name": "Baby Passo Coe",
-      "type": "lift",
-      "from": "node_40",
-      "to": "node_41",
-      "distance": 0.15,
-      "duration": 2,
-      "elevation": 33,
-      "geometry": [
-        [
-          45.876476,
-          11.219462
-        ],
-        [
-          45.877373,
-          11.220945
-        ]
-      ],
-      "subtype": "magic_carpet",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_258608509",
-      "name": "Lift 258608509",
-      "type": "lift",
-      "from": "node_42",
-      "to": "node_43",
-      "distance": 0.06,
-      "duration": 2,
-      "elevation": 13,
-      "geometry": [
-        [
-          45.880843,
-          11.199574
-        ],
-        [
-          45.880523,
-          11.200211
-        ]
-      ],
-      "subtype": "magic_carpet",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_258608510",
-      "name": "Lift 258608510",
-      "type": "lift",
-      "from": "node_42",
-      "to": "node_43",
-      "distance": 0.05,
-      "duration": 2,
-      "elevation": 11,
-      "geometry": [
-        [
-          45.880933,
-          11.199796
-        ],
-        [
-          45.880743,
-          11.200378
-        ]
-      ],
-      "subtype": "magic_carpet",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_312387754",
-      "name": "Lift 312387754",
-      "type": "lift",
-      "from": "node_44",
-      "to": "node_7",
-      "distance": 0.15,
-      "duration": 2,
-      "elevation": 33,
-      "geometry": [
-        [
-          45.88783,
-          11.177417
-        ],
-        [
-          45.887034,
-          11.178915
-        ]
-      ],
-      "subtype": "magic_carpet",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_327009381",
-      "name": "Baby Costa",
-      "type": "lift",
-      "from": "node_0",
-      "to": "node_45",
-      "distance": 0.14,
-      "duration": 2,
-      "elevation": 30,
-      "geometry": [
-        [
-          45.918014,
-          11.194781
-        ],
-        [
-          45.917531,
-          11.196497
-        ]
-      ],
-      "subtype": "magic_carpet",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_327009382",
-      "name": "Lift 327009382",
-      "type": "lift",
-      "from": "node_0",
-      "to": "node_46",
-      "distance": 0.31,
-      "duration": 2,
-      "elevation": 68,
-      "geometry": [
-        [
-          45.918117,
-          11.194541
-        ],
-        [
-          45.917982,
-          11.19502
-        ],
-        [
-          45.917763,
-          11.195797
-        ],
-        [
-          45.91752,
-          11.196657
-        ],
-        [
-          45.917439,
-          11.196945
-        ],
-        [
-          45.917352,
-          11.197256
-        ],
-        [
-          45.917294,
-          11.197461
-        ],
-        [
-          45.917138,
-          11.198012
-        ],
-        [
-          45.917075,
-          11.198236
-        ]
-      ],
-      "subtype": "drag_lift",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_327010032",
-      "name": "Baby Fondo Piccolo",
-      "type": "lift",
-      "from": "node_42",
-      "to": "node_47",
-      "distance": 0.16,
-      "duration": 2,
-      "elevation": 35,
-      "geometry": [
-        [
-          45.881067,
-          11.199726
-        ],
-        [
-          45.881498,
-          11.20167
-        ]
-      ],
-      "subtype": "magic_carpet",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_327010033",
-      "name": "Lift 327010033",
-      "type": "lift",
-      "from": "node_48",
-      "to": "node_49",
-      "distance": 0.18,
-      "duration": 2,
-      "elevation": 39,
-      "geometry": [
-        [
-          45.881316,
-          11.199325
-        ],
-        [
-          45.881354,
-          11.199414
-        ],
-        [
-          45.881483,
-          11.199725
-        ],
-        [
-          45.881745,
-          11.200372
-        ],
-        [
-          45.88199,
-          11.20097
-        ],
-        [
-          45.882124,
-          11.201313
-        ]
-      ],
-      "subtype": "drag_lift",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_751859443",
-      "name": "Campo Scuola Fondo Grande",
-      "type": "lift",
-      "from": "node_50",
-      "to": "node_51",
-      "distance": 0.08,
-      "duration": 2,
-      "elevation": 17,
-      "geometry": [
-        [
-          45.892493,
-          11.192541
-        ],
-        [
-          45.892028,
-          11.193335
-        ]
-      ],
-      "subtype": "magic_carpet",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_1478606378",
-      "name": "Francolini - Sommo Alto",
-      "type": "lift",
-      "from": "node_52",
-      "to": "node_53",
-      "distance": 2.7,
-      "duration": 7,
-      "elevation": 594,
-      "geometry": [
-        [
-          45.907196,
-          11.181144
-        ],
-        [
-          45.903445,
-          11.184784
-        ],
-        [
-          45.899646,
-          11.188526
-        ],
-        [
-          45.896433,
-          11.191822
-        ],
-        [
-          45.893099,
-          11.195032
-        ],
-        [
-          45.889623,
-          11.198465
-        ],
-        [
-          45.888643,
-          11.199461
-        ],
-        [
-          45.887178,
-          11.200967
-        ]
-      ],
-      "subtype": "gondola",
-      "bidirectional": true,
-      "operatingHours": "08:30-17:00"
-    },
-    {
       "id": "piste_50364566_1",
       "name": "Pra Grant",
       "type": "slope",
-      "from": "node_54",
-      "to": "node_16",
+      "from": "node_12",
+      "to": "node_13",
       "distance": 0.37,
       "duration": 1,
-      "elevation": -59,
+      "elevation": -117,
       "geometry": [
         [
           45.889495,
@@ -2478,11 +1624,11 @@
       "id": "piste_50364568_0",
       "name": "Slalom Toll",
       "type": "slope",
-      "from": "node_55",
-      "to": "node_16",
+      "from": "node_14",
+      "to": "node_13",
       "distance": 0.64,
       "duration": 1,
-      "elevation": -102,
+      "elevation": -192,
       "geometry": [
         [
           45.89197,
@@ -2579,11 +1725,11 @@
       "id": "piste_50364579_0",
       "name": "Pra Grant",
       "type": "slope",
-      "from": "node_56",
-      "to": "node_57",
+      "from": "node_15",
+      "to": "node_16",
       "distance": 0.77,
       "duration": 1,
-      "elevation": -123,
+      "elevation": -164,
       "geometry": [
         [
           45.888883,
@@ -2660,9 +1806,9 @@
       "id": "piste_50823786_2",
       "name": "Mazinga Park",
       "type": "slope",
-      "from": "node_58",
-      "to": "node_59",
-      "distance": 0.05,
+      "from": "node_17",
+      "to": "node_18",
+      "distance": 0.02,
       "duration": 1,
       "elevation": -8,
       "geometry": [
@@ -2681,11 +1827,11 @@
       "id": "piste_50823786_3",
       "name": "Mazinga Park",
       "type": "slope",
-      "from": "node_59",
-      "to": "node_60",
+      "from": "node_18",
+      "to": "node_19",
       "distance": 0.15,
       "duration": 1,
-      "elevation": -24,
+      "elevation": -22,
       "geometry": [
         [
           45.874227,
@@ -2711,35 +1857,68 @@
       "difficulty": "red"
     },
     {
-      "id": "piste_50823788_0",
-      "name": "Cima Spill",
-      "type": "slope",
-      "from": "node_15",
-      "to": "node_61",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": -8,
+      "id": "lift_50823787",
+      "name": "Fondo Piccolo - Trugalait",
+      "type": "lift",
+      "from": "node_20",
+      "to": "node_21",
+      "distance": 0.44,
+      "duration": 5,
+      "elevation": 134,
       "geometry": [
         [
-          45.87817,
-          11.194286
+          45.881207,
+          11.198422
         ],
         [
-          45.878399,
-          11.194343
+          45.881104,
+          11.198474
+        ],
+        [
+          45.881046,
+          11.198503
+        ],
+        [
+          45.880676,
+          11.19869
+        ],
+        [
+          45.880018,
+          11.199023
+        ],
+        [
+          45.879353,
+          11.19936
+        ],
+        [
+          45.87858,
+          11.199751
+        ],
+        [
+          45.877865,
+          11.200113
+        ],
+        [
+          45.877566,
+          11.200264
+        ],
+        [
+          45.877489,
+          11.200303
         ]
       ],
-      "difficulty": "red"
+      "subtype": "chair_lift",
+      "operatingHours": "08:45-16:45"
     },
     {
       "id": "piste_50823788_1",
       "name": "Cima Spill",
       "type": "slope",
-      "from": "node_61",
-      "to": "node_14",
+      "from": "node_22",
+      "to": "node_23",
       "distance": 0.43,
       "duration": 1,
-      "elevation": -68,
+      "elevation": -149,
       "geometry": [
         [
           45.878399,
@@ -2785,14 +1964,64 @@
       "difficulty": "red"
     },
     {
+      "id": "lift_50823789",
+      "name": "Fondo Piccolo - Cima Spill",
+      "type": "lift",
+      "from": "node_23",
+      "to": "node_24",
+      "distance": 0.48,
+      "duration": 6,
+      "elevation": 154,
+      "geometry": [
+        [
+          45.882181,
+          11.19556
+        ],
+        [
+          45.882078,
+          11.195519
+        ],
+        [
+          45.881615,
+          11.195336
+        ],
+        [
+          45.880818,
+          11.195022
+        ],
+        [
+          45.880015,
+          11.194704
+        ],
+        [
+          45.879304,
+          11.194423
+        ],
+        [
+          45.878271,
+          11.194015
+        ],
+        [
+          45.878155,
+          11.193969
+        ],
+        [
+          45.878023,
+          11.193917
+        ]
+      ],
+      "subtype": "chair_lift",
+      "operatingHours": "08:45-16:45"
+    },
+    {
       "id": "piste_50823790_2",
-      "name": "Piste 50823790",
+      "name": "",
       "type": "slope",
       "from": "node_9",
-      "to": "node_60",
-      "distance": 0.05,
+      "to": "node_19",
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -7,
       "geometry": [
         [
           45.875617,
@@ -2807,13 +2036,13 @@
     },
     {
       "id": "piste_50823790_7",
-      "name": "Piste 50823790",
+      "name": "",
       "type": "slope",
-      "from": "node_60",
-      "to": "node_62",
-      "distance": 0.31,
+      "from": "node_19",
+      "to": "node_25",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -49,
+      "elevation": -7,
       "geometry": [
         [
           45.875814,
@@ -2823,6 +2052,23 @@
           45.875916,
           11.20663
         ],
+        [
+          45.876012,
+          11.206712
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_50823790_8",
+      "name": "",
+      "type": "slope",
+      "from": "node_25",
+      "to": "node_26",
+      "distance": 0.28,
+      "duration": 1,
+      "elevation": -29,
+      "geometry": [
         [
           45.876012,
           11.206712
@@ -2931,10 +2177,10 @@
       "name": "Cargaore",
       "type": "slope",
       "from": "node_9",
-      "to": "node_63",
-      "distance": 0.05,
+      "to": "node_27",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": 0,
       "geometry": [
         [
           45.875603,
@@ -2951,11 +2197,11 @@
       "id": "piste_50823791_2",
       "name": "Cargaore",
       "type": "slope",
-      "from": "node_63",
-      "to": "node_64",
+      "from": "node_27",
+      "to": "node_28",
       "distance": 0.18,
       "duration": 1,
-      "elevation": -28,
+      "elevation": -48,
       "geometry": [
         [
           45.875773,
@@ -2996,11 +2242,11 @@
       "id": "piste_50823791_6",
       "name": "Cargaore",
       "type": "slope",
-      "from": "node_64",
-      "to": "node_65",
+      "from": "node_28",
+      "to": "node_29",
       "distance": 0.05,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -25,
       "geometry": [
         [
           45.877059,
@@ -3021,11 +2267,11 @@
       "id": "piste_50823791_9",
       "name": "Cargaore",
       "type": "slope",
-      "from": "node_65",
-      "to": "node_66",
-      "distance": 0.05,
+      "from": "node_29",
+      "to": "node_30",
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -13,
       "geometry": [
         [
           45.877964,
@@ -3042,11 +2288,11 @@
       "id": "piste_50823791_10",
       "name": "Cargaore",
       "type": "slope",
-      "from": "node_66",
-      "to": "node_67",
+      "from": "node_30",
+      "to": "node_31",
       "distance": 0.06,
       "duration": 1,
-      "elevation": -9,
+      "elevation": -23,
       "geometry": [
         [
           45.878141,
@@ -3071,11 +2317,11 @@
       "id": "piste_50823793_0",
       "name": "Collegamento Fondo Piccolo-Fondo Grande",
       "type": "slope",
-      "from": "node_14",
-      "to": "node_68",
-      "distance": 0.05,
+      "from": "node_23",
+      "to": "node_32",
+      "distance": 0.01,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -4,
       "geometry": [
         [
           45.882435,
@@ -3092,11 +2338,11 @@
       "id": "piste_50823793_5",
       "name": "Collegamento Fondo Piccolo-Fondo Grande",
       "type": "slope",
-      "from": "node_68",
-      "to": "node_69",
+      "from": "node_32",
+      "to": "node_33",
       "distance": 1.14,
       "duration": 2,
-      "elevation": -182,
+      "elevation": -129,
       "geometry": [
         [
           45.88264,
@@ -3325,11 +2571,11 @@
       "id": "piste_50824057_0",
       "name": "Salizzona",
       "type": "slope",
-      "from": "node_53",
-      "to": "node_69",
+      "from": "node_34",
+      "to": "node_33",
       "distance": 0.93,
-      "duration": 1,
-      "elevation": -148,
+      "duration": 2,
+      "elevation": -304,
       "geometry": [
         [
           45.887375,
@@ -3391,14 +2637,146 @@
       "difficulty": "red"
     },
     {
+      "id": "lift_67220309",
+      "name": "Serrada - Dosso Martinella",
+      "type": "lift",
+      "from": "node_13",
+      "to": "node_35",
+      "distance": 1.43,
+      "duration": 6,
+      "elevation": 335,
+      "geometry": [
+        [
+          45.890923,
+          11.157729
+        ],
+        [
+          45.890884,
+          11.157988
+        ],
+        [
+          45.890803,
+          11.158518
+        ],
+        [
+          45.890718,
+          11.159081
+        ],
+        [
+          45.890583,
+          11.159979
+        ],
+        [
+          45.890422,
+          11.161033
+        ],
+        [
+          45.890301,
+          11.161829
+        ],
+        [
+          45.890148,
+          11.162843
+        ],
+        [
+          45.88999,
+          11.163901
+        ],
+        [
+          45.889877,
+          11.164644
+        ],
+        [
+          45.889792,
+          11.165148
+        ],
+        [
+          45.889738,
+          11.165562
+        ],
+        [
+          45.889528,
+          11.166958
+        ],
+        [
+          45.889339,
+          11.168219
+        ],
+        [
+          45.889124,
+          11.169628
+        ],
+        [
+          45.888869,
+          11.171298
+        ],
+        [
+          45.888648,
+          11.17275
+        ],
+        [
+          45.888393,
+          11.174448
+        ],
+        [
+          45.888247,
+          11.175422
+        ],
+        [
+          45.88819,
+          11.175785
+        ]
+      ],
+      "subtype": "chair_lift",
+      "operatingHours": "08:45-16:45"
+    },
+    {
+      "id": "lift_71376308",
+      "name": "Baby Fondo Grande",
+      "type": "lift",
+      "from": "node_4",
+      "to": "node_36",
+      "distance": 0.27,
+      "duration": 1,
+      "elevation": 51,
+      "geometry": [
+        [
+          45.892274,
+          11.191643
+        ],
+        [
+          45.892079,
+          11.191996
+        ],
+        [
+          45.891763,
+          11.192646
+        ],
+        [
+          45.891429,
+          11.193331
+        ],
+        [
+          45.891092,
+          11.194021
+        ],
+        [
+          45.890865,
+          11.194488
+        ]
+      ],
+      "subtype": "platter",
+      "operatingHours": "08:45-16:45"
+    },
+    {
       "id": "piste_96821946_1",
       "name": "Cengio Rosso",
       "type": "slope",
-      "from": "node_70",
-      "to": "node_43",
+      "from": "node_37",
+      "to": "node_38",
       "distance": 0.09,
       "duration": 1,
-      "elevation": -14,
+      "elevation": -15,
       "geometry": [
         [
           45.879923,
@@ -3431,11 +2809,11 @@
       "id": "piste_96821946_3",
       "name": "Cengio Rosso",
       "type": "slope",
-      "from": "node_43",
-      "to": "node_42",
-      "distance": 0.05,
+      "from": "node_38",
+      "to": "node_39",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -4,
       "geometry": [
         [
           45.880504,
@@ -3449,22 +2827,22 @@
       "difficulty": "red"
     },
     {
-      "id": "piste_96821946_5",
+      "id": "piste_96821946_4",
       "name": "Cengio Rosso",
       "type": "slope",
-      "from": "node_42",
-      "to": "node_71",
-      "distance": 0.05,
+      "from": "node_39",
+      "to": "node_40",
+      "distance": 0.04,
       "duration": 1,
-      "elevation": -8,
+      "elevation": 1,
       "geometry": [
+        [
+          45.880651,
+          11.199735
+        ],
         [
           45.880832,
           11.199265
-        ],
-        [
-          45.880995,
-          11.19886
         ]
       ],
       "difficulty": "red"
@@ -3473,11 +2851,11 @@
       "id": "piste_96821947_5",
       "name": "Trugalait",
       "type": "slope",
-      "from": "node_13",
-      "to": "node_72",
+      "from": "node_21",
+      "to": "node_41",
       "distance": 0.05,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -18,
       "geometry": [
         [
           45.87756,
@@ -3498,11 +2876,11 @@
       "id": "piste_96821947_7",
       "name": "Trugalait",
       "type": "slope",
-      "from": "node_72",
-      "to": "node_73",
+      "from": "node_41",
+      "to": "node_42",
       "distance": 0.09,
       "duration": 1,
-      "elevation": -14,
+      "elevation": -31,
       "geometry": [
         [
           45.878188,
@@ -3523,11 +2901,11 @@
       "id": "piste_96821947_8",
       "name": "Trugalait",
       "type": "slope",
-      "from": "node_73",
-      "to": "node_74",
-      "distance": 0.05,
+      "from": "node_42",
+      "to": "node_43",
+      "distance": 0.04,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -16,
       "geometry": [
         [
           45.878971,
@@ -3544,11 +2922,11 @@
       "id": "piste_96821947_9",
       "name": "Trugalait",
       "type": "slope",
-      "from": "node_74",
-      "to": "node_75",
+      "from": "node_43",
+      "to": "node_44",
       "distance": 0.23,
       "duration": 1,
-      "elevation": -36,
+      "elevation": -69,
       "geometry": [
         [
           45.879274,
@@ -3583,13 +2961,13 @@
     },
     {
       "id": "piste_96821948_1",
-      "name": "Piste 96821948",
+      "name": "",
       "type": "slope",
-      "from": "node_76",
-      "to": "node_64",
+      "from": "node_45",
+      "to": "node_28",
       "distance": 0.15,
       "duration": 1,
-      "elevation": -24,
+      "elevation": -25,
       "geometry": [
         [
           45.877233,
@@ -3627,10 +3005,10 @@
       "name": "Passo Coe",
       "type": "slope",
       "from": "node_11",
-      "to": "node_62",
+      "to": "node_26",
       "distance": 0.69,
       "duration": 1,
-      "elevation": -110,
+      "elevation": -69,
       "geometry": [
         [
           45.874053,
@@ -3767,11 +3145,11 @@
       "id": "piste_96823316_3",
       "name": "Passo Coe",
       "type": "slope",
-      "from": "node_62",
-      "to": "node_77",
-      "distance": 0.05,
+      "from": "node_26",
+      "to": "node_46",
+      "distance": 0.04,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -1,
       "geometry": [
         [
           45.877244,
@@ -3788,11 +3166,11 @@
       "id": "piste_96823316_5",
       "name": "Passo Coe",
       "type": "slope",
-      "from": "node_77",
-      "to": "node_10",
-      "distance": 0.34,
+      "from": "node_46",
+      "to": "node_47",
+      "distance": 0.32,
       "duration": 1,
-      "elevation": -54,
+      "elevation": -35,
       "geometry": [
         [
           45.877374,
@@ -3853,6 +3231,23 @@
         [
           45.87789,
           11.204681
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_96823316_6",
+      "name": "Passo Coe",
+      "type": "slope",
+      "from": "node_47",
+      "to": "node_10",
+      "distance": 0.02,
+      "duration": 1,
+      "elevation": -4,
+      "geometry": [
+        [
+          45.87789,
+          11.204681
         ],
         [
           45.877948,
@@ -3862,14 +3257,36 @@
       "difficulty": "blue"
     },
     {
+      "id": "lift_96883645",
+      "name": "Baby Coston",
+      "type": "lift",
+      "from": "node_48",
+      "to": "node_49",
+      "distance": 0.6,
+      "duration": 1,
+      "elevation": 128,
+      "geometry": [
+        [
+          45.899572,
+          11.256913
+        ],
+        [
+          45.894477,
+          11.25421
+        ]
+      ],
+      "subtype": "platter",
+      "operatingHours": "08:45-16:45"
+    },
+    {
       "id": "piste_96883647_0",
       "name": "Larici",
       "type": "slope",
-      "from": "node_78",
-      "to": "node_79",
+      "from": "node_50",
+      "to": "node_51",
       "distance": 0.33,
       "duration": 1,
-      "elevation": -52,
+      "elevation": -74,
       "geometry": [
         [
           45.890547,
@@ -3910,11 +3327,11 @@
       "id": "piste_96883647_1",
       "name": "Larici",
       "type": "slope",
-      "from": "node_79",
-      "to": "node_23",
+      "from": "node_51",
+      "to": "node_52",
       "distance": 0.52,
       "duration": 1,
-      "elevation": -83,
+      "elevation": -91,
       "geometry": [
         [
           45.893126,
@@ -3971,16 +3388,33 @@
       "id": "piste_96883651_1",
       "name": "Fiorentini",
       "type": "slope",
-      "from": "node_24",
-      "to": "node_23",
-      "distance": 0.57,
+      "from": "node_53",
+      "to": "node_54",
+      "distance": 0.04,
       "duration": 1,
-      "elevation": -91,
+      "elevation": -2,
       "geometry": [
         [
           45.89294,
           11.259396
         ],
+        [
+          45.89322,
+          11.259005
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
+      "id": "piste_96883651_2",
+      "name": "Fiorentini",
+      "type": "slope",
+      "from": "node_54",
+      "to": "node_52",
+      "distance": 0.53,
+      "duration": 1,
+      "elevation": -106,
+      "geometry": [
         [
           45.89322,
           11.259005
@@ -4041,14 +3475,112 @@
       "difficulty": "red"
     },
     {
+      "id": "lift_96883654",
+      "name": "Coston - Monte Coston",
+      "type": "lift",
+      "from": "node_55",
+      "to": "node_56",
+      "distance": 1.63,
+      "duration": 6,
+      "elevation": 295,
+      "geometry": [
+        [
+          45.899085,
+          11.258032
+        ],
+        [
+          45.898481,
+          11.257954
+        ],
+        [
+          45.897529,
+          11.257832
+        ],
+        [
+          45.896566,
+          11.257709
+        ],
+        [
+          45.895769,
+          11.257607
+        ],
+        [
+          45.894764,
+          11.257478
+        ],
+        [
+          45.893818,
+          11.257357
+        ],
+        [
+          45.892965,
+          11.257247
+        ],
+        [
+          45.892159,
+          11.257144
+        ],
+        [
+          45.891596,
+          11.257072
+        ],
+        [
+          45.891208,
+          11.257022
+        ],
+        [
+          45.89055,
+          11.256938
+        ],
+        [
+          45.89014,
+          11.256885
+        ],
+        [
+          45.889576,
+          11.256813
+        ],
+        [
+          45.888778,
+          11.25671
+        ],
+        [
+          45.887947,
+          11.256604
+        ],
+        [
+          45.887201,
+          11.256508
+        ],
+        [
+          45.886373,
+          11.256402
+        ],
+        [
+          45.885497,
+          11.25629
+        ],
+        [
+          45.884688,
+          11.256186
+        ],
+        [
+          45.884468,
+          11.256158
+        ]
+      ],
+      "subtype": "chair_lift",
+      "operatingHours": "08:45-16:45"
+    },
+    {
       "id": "piste_96883660_1",
       "name": "Dosso del gallo",
       "type": "slope",
-      "from": "node_22",
-      "to": "node_80",
+      "from": "node_56",
+      "to": "node_57",
       "distance": 0.08,
       "duration": 1,
-      "elevation": -12,
+      "elevation": -10,
       "geometry": [
         [
           45.884468,
@@ -4065,8 +3597,8 @@
       "id": "piste_96883660_2",
       "name": "Dosso del gallo",
       "type": "slope",
-      "from": "node_80",
-      "to": "node_78",
+      "from": "node_57",
+      "to": "node_50",
       "distance": 0.66,
       "duration": 1,
       "elevation": -105,
@@ -4114,11 +3646,11 @@
       "id": "piste_96883660_3",
       "name": "Dosso del gallo",
       "type": "slope",
-      "from": "node_78",
-      "to": "node_81",
-      "distance": 1.04,
+      "from": "node_50",
+      "to": "node_54",
+      "distance": 0.3,
       "duration": 1,
-      "elevation": -166,
+      "elevation": -59,
       "geometry": [
         [
           45.890547,
@@ -4136,6 +3668,23 @@
           45.892471,
           11.258973
         ],
+        [
+          45.89322,
+          11.259005
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
+      "id": "piste_96883660_4",
+      "name": "Dosso del gallo",
+      "type": "slope",
+      "from": "node_54",
+      "to": "node_58",
+      "distance": 0.74,
+      "duration": 1,
+      "elevation": -123,
+      "geometry": [
         [
           45.89322,
           11.259005
@@ -4184,14 +3733,14 @@
       "difficulty": "red"
     },
     {
-      "id": "piste_96883660_4",
+      "id": "piste_96883660_5",
       "name": "Dosso del gallo",
       "type": "slope",
-      "from": "node_81",
-      "to": "node_21",
-      "distance": 0.05,
+      "from": "node_58",
+      "to": "node_55",
+      "distance": 0.04,
       "duration": 1,
-      "elevation": -8,
+      "elevation": 2,
       "geometry": [
         [
           45.899339,
@@ -4205,14 +3754,36 @@
       "difficulty": "red"
     },
     {
+      "id": "lift_96883666",
+      "name": "Fiorentini",
+      "type": "lift",
+      "from": "node_52",
+      "to": "node_53",
+      "distance": 0.5,
+      "duration": 4,
+      "elevation": 108,
+      "geometry": [
+        [
+          45.896542,
+          11.263466
+        ],
+        [
+          45.892885,
+          11.259758
+        ]
+      ],
+      "subtype": "platter",
+      "operatingHours": "08:45-16:45"
+    },
+    {
       "id": "piste_96887649_1",
       "name": "Stella d'Italia",
       "type": "slope",
       "from": "node_3",
-      "to": "node_82",
+      "to": "node_59",
       "distance": 0.17,
       "duration": 1,
-      "elevation": -27,
+      "elevation": -22,
       "geometry": [
         [
           45.89388,
@@ -4233,11 +3804,11 @@
       "id": "piste_96887649_2",
       "name": "Stella d'Italia",
       "type": "slope",
-      "from": "node_82",
-      "to": "node_83",
-      "distance": 0.05,
+      "from": "node_59",
+      "to": "node_60",
+      "distance": 0.04,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -5,
       "geometry": [
         [
           45.895131,
@@ -4254,11 +3825,11 @@
       "id": "piste_96887649_3",
       "name": "Stella d'Italia",
       "type": "slope",
-      "from": "node_83",
-      "to": "node_25",
+      "from": "node_60",
+      "to": "node_61",
       "distance": 0.59,
       "duration": 1,
-      "elevation": -94,
+      "elevation": -101,
       "geometry": [
         [
           45.895388,
@@ -4303,11 +3874,11 @@
       "id": "piste_96887649_5",
       "name": "Stella d'Italia",
       "type": "slope",
-      "from": "node_25",
-      "to": "node_84",
+      "from": "node_61",
+      "to": "node_62",
       "distance": 0.42,
       "duration": 1,
-      "elevation": -67,
+      "elevation": -77,
       "geometry": [
         [
           45.9004,
@@ -4348,11 +3919,11 @@
       "id": "piste_96887649_6",
       "name": "Stella d'Italia",
       "type": "slope",
-      "from": "node_84",
-      "to": "node_85",
+      "from": "node_62",
+      "to": "node_63",
       "distance": 0.26,
       "duration": 1,
-      "elevation": -41,
+      "elevation": -46,
       "geometry": [
         [
           45.901144,
@@ -4381,11 +3952,11 @@
       "id": "piste_96887650_0",
       "name": "Collegamento Mora-Costa",
       "type": "slope",
-      "from": "node_26",
-      "to": "node_86",
+      "from": "node_64",
+      "to": "node_65",
       "distance": 0.54,
       "duration": 1,
-      "elevation": -86,
+      "elevation": -50,
       "geometry": [
         [
           45.902426,
@@ -4414,11 +3985,11 @@
       "id": "piste_96887650_1",
       "name": "Collegamento Mora-Costa",
       "type": "slope",
-      "from": "node_86",
-      "to": "node_87",
+      "from": "node_65",
+      "to": "node_66",
       "distance": 1.16,
       "duration": 2,
-      "elevation": -185,
+      "elevation": -93,
       "geometry": [
         [
           45.90711,
@@ -4500,10 +4071,10 @@
       "name": "Panoramica",
       "type": "slope",
       "from": "node_5",
-      "to": "node_53",
-      "distance": 0.05,
+      "to": "node_34",
+      "distance": 0.04,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -4,
       "geometry": [
         [
           45.887002,
@@ -4520,11 +4091,11 @@
       "id": "piste_96887651_3",
       "name": "Panoramica",
       "type": "slope",
-      "from": "node_53",
-      "to": "node_88",
+      "from": "node_34",
+      "to": "node_67",
       "distance": 0.08,
       "duration": 1,
-      "elevation": -12,
+      "elevation": -11,
       "geometry": [
         [
           45.887375,
@@ -4541,11 +4112,11 @@
       "id": "piste_96887651_4",
       "name": "Panoramica",
       "type": "slope",
-      "from": "node_88",
-      "to": "node_82",
+      "from": "node_67",
+      "to": "node_59",
       "distance": 0.82,
-      "duration": 1,
-      "elevation": -131,
+      "duration": 2,
+      "elevation": -66,
       "geometry": [
         [
           45.888072,
@@ -4583,10 +4154,10 @@
       "name": "Maso Spilzi",
       "type": "slope",
       "from": "node_1",
-      "to": "node_87",
+      "to": "node_66",
       "distance": 0.93,
-      "duration": 1,
-      "elevation": -148,
+      "duration": 2,
+      "elevation": -110,
       "geometry": [
         [
           45.909566,
@@ -4651,11 +4222,11 @@
       "id": "piste_96887652_1",
       "name": "Maso Spilzi",
       "type": "slope",
-      "from": "node_87",
-      "to": "node_46",
+      "from": "node_66",
+      "to": "node_68",
       "distance": 0.6,
       "duration": 1,
-      "elevation": -96,
+      "elevation": -65,
       "geometry": [
         [
           45.915507,
@@ -4716,11 +4287,11 @@
       "id": "piste_96887652_2",
       "name": "Maso Spilzi",
       "type": "slope",
-      "from": "node_46",
-      "to": "node_0",
-      "distance": 0.31,
+      "from": "node_68",
+      "to": "node_69",
+      "distance": 0.23,
       "duration": 1,
-      "elevation": -49,
+      "elevation": -26,
       "geometry": [
         [
           45.916829,
@@ -4730,6 +4301,23 @@
           45.91694,
           11.197014
         ],
+        [
+          45.917458,
+          11.195435
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_96887652_3",
+      "name": "Maso Spilzi",
+      "type": "slope",
+      "from": "node_69",
+      "to": "node_0",
+      "distance": 0.09,
+      "duration": 1,
+      "elevation": -5,
+      "geometry": [
         [
           45.917458,
           11.195435
@@ -4743,13 +4331,13 @@
     },
     {
       "id": "piste_96887653_0",
-      "name": "Piste 96887653",
+      "name": "",
       "type": "slope",
-      "from": "node_89",
-      "to": "node_50",
+      "from": "node_70",
+      "to": "node_71",
       "distance": 0.65,
       "duration": 1,
-      "elevation": -104,
+      "elevation": -82,
       "geometry": [
         [
           45.897116,
@@ -4819,35 +4407,14 @@
       "difficulty": "blue"
     },
     {
-      "id": "piste_96887653_2",
-      "name": "Piste 96887653",
-      "type": "slope",
-      "from": "node_50",
-      "to": "node_90",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": -8,
-      "geometry": [
-        [
-          45.892524,
-          11.192105
-        ],
-        [
-          45.89247,
-          11.191956
-        ]
-      ],
-      "difficulty": "blue"
-    },
-    {
       "id": "piste_96887654_0",
       "name": "Ortesino",
       "type": "slope",
       "from": "node_3",
-      "to": "node_85",
+      "to": "node_63",
       "distance": 1.0,
-      "duration": 1,
-      "elevation": -160,
+      "duration": 2,
+      "elevation": -251,
       "geometry": [
         [
           45.89388,
@@ -4916,11 +4483,11 @@
       "id": "piste_96887654_4",
       "name": "Ortesino",
       "type": "slope",
-      "from": "node_85",
+      "from": "node_63",
       "to": "node_2",
-      "distance": 0.05,
+      "distance": 0.04,
       "duration": 1,
-      "elevation": -8,
+      "elevation": 8,
       "geometry": [
         [
           45.900818,
@@ -4938,10 +4505,10 @@
       "name": "Collegamento Mora-Ortesino",
       "type": "slope",
       "from": "node_1",
-      "to": "node_86",
+      "to": "node_65",
       "distance": 0.32,
       "duration": 1,
-      "elevation": -51,
+      "elevation": -17,
       "geometry": [
         [
           45.909566,
@@ -4962,11 +4529,11 @@
       "id": "piste_96887656_1",
       "name": "Collegamento Mora-Ortesino",
       "type": "slope",
-      "from": "node_86",
-      "to": "node_84",
+      "from": "node_65",
+      "to": "node_62",
       "distance": 0.8,
-      "duration": 1,
-      "elevation": -128,
+      "duration": 2,
+      "elevation": -54,
       "geometry": [
         [
           45.907126,
@@ -5039,11 +4606,11 @@
       "id": "piste_96887657_0",
       "name": "Francolini",
       "type": "slope",
-      "from": "node_83",
-      "to": "node_91",
+      "from": "node_60",
+      "to": "node_72",
       "distance": 0.38,
       "duration": 1,
-      "elevation": -60,
+      "elevation": -52,
       "geometry": [
         [
           45.895388,
@@ -5080,11 +4647,11 @@
       "id": "piste_96887657_1",
       "name": "Francolini",
       "type": "slope",
-      "from": "node_91",
-      "to": "node_89",
+      "from": "node_72",
+      "to": "node_70",
       "distance": 0.3,
       "duration": 1,
-      "elevation": -48,
+      "elevation": -84,
       "geometry": [
         [
           45.897129,
@@ -5113,11 +4680,11 @@
       "id": "piste_96887657_2",
       "name": "Francolini",
       "type": "slope",
-      "from": "node_89",
-      "to": "node_92",
+      "from": "node_70",
+      "to": "node_73",
       "distance": 1.33,
       "duration": 2,
-      "elevation": -212,
+      "elevation": -239,
       "geometry": [
         [
           45.897116,
@@ -5190,11 +4757,11 @@
       "id": "piste_96887658_0",
       "name": "Baby Fondo Grande",
       "type": "slope",
-      "from": "node_18",
-      "to": "node_93",
+      "from": "node_36",
+      "to": "node_74",
       "distance": 0.11,
       "duration": 1,
-      "elevation": -17,
+      "elevation": -31,
       "geometry": [
         [
           45.890865,
@@ -5215,11 +4782,11 @@
       "id": "piste_96887658_2",
       "name": "Baby Fondo Grande",
       "type": "slope",
-      "from": "node_93",
-      "to": "node_51",
-      "distance": 0.05,
+      "from": "node_74",
+      "to": "node_75",
+      "distance": 0.04,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -6,
       "geometry": [
         [
           45.891783,
@@ -5236,11 +4803,11 @@
       "id": "piste_96887658_3",
       "name": "Baby Fondo Grande",
       "type": "slope",
-      "from": "node_51",
-      "to": "node_90",
+      "from": "node_75",
+      "to": "node_71",
       "distance": 0.1,
       "duration": 1,
-      "elevation": -16,
+      "elevation": -10,
       "geometry": [
         [
           45.891967,
@@ -5254,14 +4821,36 @@
       "difficulty": "blue"
     },
     {
+      "id": "lift_96887659",
+      "name": "Collegamento Ortesino - Moreta",
+      "type": "lift",
+      "from": "node_61",
+      "to": "node_64",
+      "distance": 0.25,
+      "duration": 3,
+      "elevation": 27,
+      "geometry": [
+        [
+          45.900485,
+          11.198204
+        ],
+        [
+          45.902426,
+          11.199785
+        ]
+      ],
+      "subtype": "magic_carpet",
+      "operatingHours": "08:45-16:45"
+    },
+    {
       "id": "piste_97158610_0",
       "name": "Martinella Nord",
       "type": "slope",
-      "from": "node_94",
-      "to": "node_95",
+      "from": "node_76",
+      "to": "node_77",
       "distance": 0.57,
       "duration": 1,
-      "elevation": -91,
+      "elevation": -182,
       "geometry": [
         [
           45.887298,
@@ -5306,11 +4895,11 @@
       "id": "piste_97158610_2",
       "name": "Martinella Nord",
       "type": "slope",
-      "from": "node_95",
+      "from": "node_77",
       "to": "node_6",
       "distance": 0.33,
       "duration": 1,
-      "elevation": -52,
+      "elevation": -87,
       "geometry": [
         [
           45.891052,
@@ -5328,14 +4917,64 @@
       "difficulty": "black"
     },
     {
+      "id": "lift_97166948",
+      "name": "Tre Sassi - Monte Coston",
+      "type": "lift",
+      "from": "node_78",
+      "to": "node_56",
+      "distance": 0.31,
+      "duration": 2,
+      "elevation": 115,
+      "geometry": [
+        [
+          45.881607,
+          11.257394
+        ],
+        [
+          45.881806,
+          11.25729
+        ],
+        [
+          45.881915,
+          11.257233
+        ],
+        [
+          45.882095,
+          11.257138
+        ],
+        [
+          45.882393,
+          11.256981
+        ],
+        [
+          45.88289,
+          11.25672
+        ],
+        [
+          45.883402,
+          11.256451
+        ],
+        [
+          45.883977,
+          11.256149
+        ],
+        [
+          45.884261,
+          11.256001
+        ]
+      ],
+      "subtype": "chair_lift",
+      "operatingHours": "08:45-16:45"
+    },
+    {
       "id": "piste_97177046_0",
       "name": "Collegamento Fondo Grande-Fondo Piccolo",
       "type": "slope",
-      "from": "node_88",
-      "to": "node_96",
+      "from": "node_67",
+      "to": "node_79",
       "distance": 0.77,
-      "duration": 1,
-      "elevation": -123,
+      "duration": 2,
+      "elevation": -83,
       "geometry": [
         [
           45.888072,
@@ -5433,19 +5072,45 @@
       "difficulty": "blue"
     },
     {
-      "id": "piste_97177173_0",
-      "name": "Dosso della Madonna 2",
-      "type": "slope",
-      "from": "node_29",
-      "to": "node_97",
-      "distance": 0.2,
-      "duration": 1,
-      "elevation": -32,
+      "id": "lift_97177172",
+      "name": "Costa - Dosso della Madonna",
+      "type": "lift",
+      "from": "node_80",
+      "to": "node_81",
+      "distance": 0.19,
+      "duration": 3,
+      "elevation": 60,
       "geometry": [
+        [
+          45.917989,
+          11.19288
+        ],
+        [
+          45.917542,
+          11.192943
+        ],
+        [
+          45.916762,
+          11.193052
+        ],
         [
           45.916308,
           11.193116
-        ],
+        ]
+      ],
+      "subtype": "chair_lift",
+      "operatingHours": "08:45-16:45"
+    },
+    {
+      "id": "piste_97177173_1",
+      "name": "Dosso della Madonna 2",
+      "type": "slope",
+      "from": "node_81",
+      "to": "node_82",
+      "distance": 0.16,
+      "duration": 1,
+      "elevation": -58,
+      "geometry": [
         [
           45.916327,
           11.193582
@@ -5474,14 +5139,14 @@
       "difficulty": "red"
     },
     {
-      "id": "piste_97177173_1",
+      "id": "piste_97177173_2",
       "name": "Dosso della Madonna 2",
       "type": "slope",
-      "from": "node_97",
-      "to": "node_28",
-      "distance": 0.05,
+      "from": "node_82",
+      "to": "node_80",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -2,
       "geometry": [
         [
           45.917802,
@@ -5495,14 +5160,342 @@
       "difficulty": "red"
     },
     {
+      "id": "lift_97736969",
+      "name": "Passo Coe - Plaut",
+      "type": "lift",
+      "from": "node_83",
+      "to": "node_84",
+      "distance": 0.55,
+      "duration": 2,
+      "elevation": 91,
+      "geometry": [
+        [
+          45.877166,
+          11.218004
+        ],
+        [
+          45.877467,
+          11.217669
+        ],
+        [
+          45.878572,
+          11.216436
+        ],
+        [
+          45.879472,
+          11.215431
+        ],
+        [
+          45.88042,
+          11.214374
+        ],
+        [
+          45.880966,
+          11.213764
+        ],
+        [
+          45.88108,
+          11.213637
+        ]
+      ],
+      "subtype": "chair_lift",
+      "operatingHours": "08:45-16:45"
+    },
+    {
+      "id": "lift_97736973",
+      "name": "Val delle Lanze - Costa d'Agra",
+      "type": "lift",
+      "from": "node_85",
+      "to": "node_86",
+      "distance": 1.72,
+      "duration": 4,
+      "elevation": 246,
+      "geometry": [
+        [
+          45.881411,
+          11.263634
+        ],
+        [
+          45.881327,
+          11.263093
+        ],
+        [
+          45.881193,
+          11.262225
+        ],
+        [
+          45.880921,
+          11.260471
+        ],
+        [
+          45.880604,
+          11.25843
+        ],
+        [
+          45.880336,
+          11.256703
+        ],
+        [
+          45.880016,
+          11.254638
+        ],
+        [
+          45.879867,
+          11.253678
+        ],
+        [
+          45.879762,
+          11.253001
+        ],
+        [
+          45.879568,
+          11.25175
+        ],
+        [
+          45.879403,
+          11.250687
+        ],
+        [
+          45.879208,
+          11.249433
+        ],
+        [
+          45.87908,
+          11.248605
+        ],
+        [
+          45.878869,
+          11.247248
+        ],
+        [
+          45.878603,
+          11.245536
+        ],
+        [
+          45.878428,
+          11.244407
+        ],
+        [
+          45.878228,
+          11.243114
+        ],
+        [
+          45.878098,
+          11.242277
+        ],
+        [
+          45.878042,
+          11.241918
+        ]
+      ],
+      "subtype": "chair_lift",
+      "operatingHours": "08:45-16:45"
+    },
+    {
+      "id": "lift_97736975",
+      "name": "Malga Piovernetta - Monte Pioverna",
+      "type": "lift",
+      "from": "node_87",
+      "to": "node_88",
+      "distance": 0.98,
+      "duration": 4,
+      "elevation": 204,
+      "geometry": [
+        [
+          45.874994,
+          11.226801
+        ],
+        [
+          45.875531,
+          11.22757
+        ],
+        [
+          45.876277,
+          11.228636
+        ],
+        [
+          45.877433,
+          11.230289
+        ],
+        [
+          45.87821,
+          11.231401
+        ],
+        [
+          45.87917,
+          11.232772
+        ],
+        [
+          45.879999,
+          11.233959
+        ],
+        [
+          45.880516,
+          11.234698
+        ],
+        [
+          45.881102,
+          11.235536
+        ],
+        [
+          45.88126,
+          11.235762
+        ]
+      ],
+      "subtype": "chair_lift",
+      "operatingHours": "08:45-16:45"
+    },
+    {
+      "id": "lift_97736977",
+      "name": "Fondo Piccolo - Plaut",
+      "type": "lift",
+      "from": "node_89",
+      "to": "node_90",
+      "distance": 0.98,
+      "duration": 3,
+      "elevation": 226,
+      "geometry": [
+        [
+          45.881001,
+          11.200203
+        ],
+        [
+          45.881001,
+          11.200518
+        ],
+        [
+          45.881,
+          11.201439
+        ],
+        [
+          45.881007,
+          11.203087
+        ],
+        [
+          45.881016,
+          11.204562
+        ],
+        [
+          45.881018,
+          11.20568
+        ],
+        [
+          45.881024,
+          11.206951
+        ],
+        [
+          45.881028,
+          11.2083
+        ],
+        [
+          45.881031,
+          11.209358
+        ],
+        [
+          45.881037,
+          11.210471
+        ],
+        [
+          45.881042,
+          11.211333
+        ],
+        [
+          45.881045,
+          11.212254
+        ],
+        [
+          45.881049,
+          11.212839
+        ]
+      ],
+      "subtype": "chair_lift",
+      "operatingHours": "08:45-16:45"
+    },
+    {
+      "id": "lift_97736981",
+      "name": "Malga Piovernetta - Termental",
+      "type": "lift",
+      "from": "node_91",
+      "to": "node_92",
+      "distance": 0.84,
+      "duration": 3,
+      "elevation": 103,
+      "geometry": [
+        [
+          45.875013,
+          11.226234
+        ],
+        [
+          45.87522,
+          11.225941
+        ],
+        [
+          45.875855,
+          11.225043
+        ],
+        [
+          45.87636,
+          11.224329
+        ],
+        [
+          45.877176,
+          11.223175
+        ],
+        [
+          45.878035,
+          11.221959
+        ],
+        [
+          45.878777,
+          11.220911
+        ],
+        [
+          45.879576,
+          11.219781
+        ],
+        [
+          45.880221,
+          11.218868
+        ],
+        [
+          45.880384,
+          11.218638
+        ]
+      ],
+      "subtype": "chair_lift",
+      "operatingHours": "08:45-16:45"
+    },
+    {
+      "id": "lift_97736983",
+      "name": "Baby Passo Coe",
+      "type": "lift",
+      "from": "node_93",
+      "to": "node_94",
+      "distance": 0.15,
+      "duration": 2,
+      "elevation": 21,
+      "geometry": [
+        [
+          45.876476,
+          11.219462
+        ],
+        [
+          45.877373,
+          11.220945
+        ]
+      ],
+      "subtype": "magic_carpet",
+      "operatingHours": "08:45-16:45"
+    },
+    {
       "id": "piste_128666993_4",
       "name": "Collegamento Martinella-Fondo Piccolo",
       "type": "slope",
       "from": "node_7",
-      "to": "node_94",
+      "to": "node_76",
       "distance": 0.09,
       "duration": 1,
-      "elevation": -14,
+      "elevation": -21,
       "geometry": [
         [
           45.887095,
@@ -5527,11 +5520,11 @@
       "id": "piste_128666993_6",
       "name": "Collegamento Martinella-Fondo Piccolo",
       "type": "slope",
-      "from": "node_94",
-      "to": "node_98",
-      "distance": 0.05,
+      "from": "node_76",
+      "to": "node_95",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -4,
       "geometry": [
         [
           45.887298,
@@ -5548,11 +5541,11 @@
       "id": "piste_128666993_7",
       "name": "Collegamento Martinella-Fondo Piccolo",
       "type": "slope",
-      "from": "node_98",
-      "to": "node_99",
+      "from": "node_95",
+      "to": "node_96",
       "distance": 1.36,
-      "duration": 2,
-      "elevation": -217,
+      "duration": 3,
+      "elevation": -125,
       "geometry": [
         [
           45.887273,
@@ -5902,10 +5895,10 @@
       "name": "Serrada",
       "type": "slope",
       "from": "node_7",
-      "to": "node_44",
+      "to": "node_97",
       "distance": 0.13,
       "duration": 1,
-      "elevation": -20,
+      "elevation": -16,
       "geometry": [
         [
           45.887128,
@@ -5923,22 +5916,22 @@
       "difficulty": "blue"
     },
     {
-      "id": "piste_128666994_3",
+      "id": "piste_128666994_1",
       "name": "Serrada",
       "type": "slope",
-      "from": "node_44",
-      "to": "node_100",
-      "distance": 0.05,
+      "from": "node_97",
+      "to": "node_98",
+      "distance": 0.04,
       "duration": 1,
-      "elevation": -8,
+      "elevation": 1,
       "geometry": [
         [
-          45.888123,
-          11.177111
+          45.88789,
+          11.177689
         ],
         [
-          45.888244,
-          11.176959
+          45.888049,
+          11.177249
         ]
       ],
       "difficulty": "blue"
@@ -5947,11 +5940,11 @@
       "id": "piste_128666994_4",
       "name": "Serrada",
       "type": "slope",
-      "from": "node_100",
-      "to": "node_56",
+      "from": "node_98",
+      "to": "node_15",
       "distance": 0.16,
       "duration": 1,
-      "elevation": -25,
+      "elevation": -13,
       "geometry": [
         [
           45.888244,
@@ -6004,11 +5997,11 @@
       "id": "piste_128666994_7",
       "name": "Serrada",
       "type": "slope",
-      "from": "node_56",
-      "to": "node_55",
+      "from": "node_15",
+      "to": "node_14",
       "distance": 0.87,
-      "duration": 1,
-      "elevation": -139,
+      "duration": 2,
+      "elevation": -128,
       "geometry": [
         [
           45.88908,
@@ -6089,11 +6082,11 @@
       "id": "piste_128666994_11",
       "name": "Serrada",
       "type": "slope",
-      "from": "node_55",
-      "to": "node_57",
+      "from": "node_14",
+      "to": "node_16",
       "distance": 0.37,
       "duration": 1,
-      "elevation": -59,
+      "elevation": -36,
       "geometry": [
         [
           45.891823,
@@ -6158,11 +6151,11 @@
       "id": "piste_128666994_13",
       "name": "Serrada",
       "type": "slope",
-      "from": "node_57",
-      "to": "node_101",
+      "from": "node_16",
+      "to": "node_99",
       "distance": 0.22,
       "duration": 1,
-      "elevation": -35,
+      "elevation": -33,
       "geometry": [
         [
           45.888621,
@@ -6199,11 +6192,11 @@
       "id": "piste_128666994_14",
       "name": "Serrada",
       "type": "slope",
-      "from": "node_101",
-      "to": "node_54",
-      "distance": 0.05,
+      "from": "node_99",
+      "to": "node_12",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -6,
       "geometry": [
         [
           45.88919,
@@ -6220,11 +6213,11 @@
       "id": "piste_128666994_18",
       "name": "Serrada",
       "type": "slope",
-      "from": "node_54",
-      "to": "node_16",
-      "distance": 0.77,
+      "from": "node_12",
+      "to": "node_100",
+      "distance": 0.59,
       "duration": 1,
-      "elevation": -123,
+      "elevation": -105,
       "geometry": [
         [
           45.889172,
@@ -6285,7 +6278,41 @@
         [
           45.889181,
           11.158058
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_128666994_19",
+      "name": "Serrada",
+      "type": "slope",
+      "from": "node_100",
+      "to": "node_101",
+      "distance": 0.04,
+      "duration": 1,
+      "elevation": -3,
+      "geometry": [
+        [
+          45.889181,
+          11.158058
         ],
+        [
+          45.889559,
+          11.15791
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_128666994_20",
+      "name": "Serrada",
+      "type": "slope",
+      "from": "node_101",
+      "to": "node_13",
+      "distance": 0.13,
+      "duration": 1,
+      "elevation": -9,
+      "geometry": [
         [
           45.889559,
           11.15791
@@ -6303,9 +6330,9 @@
       "type": "slope",
       "from": "node_102",
       "to": "node_103",
-      "distance": 0.05,
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -5,
       "geometry": [
         [
           45.880603,
@@ -6323,10 +6350,10 @@
       "name": "Pioverna",
       "type": "slope",
       "from": "node_103",
-      "to": "node_34",
+      "to": "node_87",
       "distance": 1.17,
       "duration": 2,
-      "elevation": -187,
+      "elevation": -193,
       "geometry": [
         [
           45.880504,
@@ -6437,13 +6464,13 @@
     },
     {
       "id": "piste_182261362_1",
-      "name": "Piste 182261362",
+      "name": "",
       "type": "slope",
-      "from": "node_37",
+      "from": "node_90",
       "to": "node_104",
       "distance": 0.74,
       "duration": 1,
-      "elevation": -118,
+      "elevation": -110,
       "geometry": [
         [
           45.88126,
@@ -6502,13 +6529,13 @@
     },
     {
       "id": "piste_182261362_2",
-      "name": "Piste 182261362",
+      "name": "",
       "type": "slope",
       "from": "node_104",
-      "to": "node_96",
+      "to": "node_79",
       "distance": 0.47,
       "duration": 1,
-      "elevation": -75,
+      "elevation": -49,
       "geometry": [
         [
           45.883619,
@@ -6555,13 +6582,13 @@
     },
     {
       "id": "piste_182261362_6",
-      "name": "Piste 182261362",
+      "name": "",
       "type": "slope",
-      "from": "node_96",
+      "from": "node_79",
       "to": "node_105",
       "distance": 0.18,
       "duration": 1,
-      "elevation": -28,
+      "elevation": -26,
       "geometry": [
         [
           45.883504,
@@ -6588,13 +6615,13 @@
     },
     {
       "id": "piste_182261362_12",
-      "name": "Piste 182261362",
+      "name": "",
       "type": "slope",
       "from": "node_105",
       "to": "node_106",
       "distance": 0.07,
       "duration": 1,
-      "elevation": -11,
+      "elevation": -16,
       "geometry": [
         [
           45.883439,
@@ -6611,11 +6638,11 @@
       "id": "piste_182261363_1",
       "name": "Rives Rosso",
       "type": "slope",
-      "from": "node_33",
+      "from": "node_86",
       "to": "node_107",
       "distance": 0.87,
       "duration": 1,
-      "elevation": -139,
+      "elevation": -148,
       "geometry": [
         [
           45.877801,
@@ -6704,7 +6731,7 @@
       "to": "node_108",
       "distance": 0.43,
       "duration": 1,
-      "elevation": -68,
+      "elevation": -50,
       "geometry": [
         [
           45.87938,
@@ -6766,10 +6793,10 @@
       "name": "Rives Rosso",
       "type": "slope",
       "from": "node_108",
-      "to": "node_32",
+      "to": "node_85",
       "distance": 0.56,
       "duration": 1,
-      "elevation": -89,
+      "elevation": -48,
       "geometry": [
         [
           45.881277,
@@ -6848,13 +6875,13 @@
     },
     {
       "id": "piste_182261366_1",
-      "name": "Piste 182261366",
+      "name": "",
       "type": "slope",
-      "from": "node_33",
+      "from": "node_86",
       "to": "node_109",
       "distance": 0.41,
       "duration": 1,
-      "elevation": -65,
+      "elevation": -38,
       "geometry": [
         [
           45.878006,
@@ -6901,13 +6928,13 @@
     },
     {
       "id": "piste_182261366_3",
-      "name": "Piste 182261366",
+      "name": "",
       "type": "slope",
       "from": "node_109",
       "to": "node_110",
-      "distance": 0.05,
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -11,
       "geometry": [
         [
           45.880169,
@@ -6922,13 +6949,13 @@
     },
     {
       "id": "piste_182261367_0",
-      "name": "Piste 182261367",
+      "name": "",
       "type": "slope",
-      "from": "node_37",
+      "from": "node_90",
       "to": "node_111",
       "distance": 0.26,
       "duration": 1,
-      "elevation": -41,
+      "elevation": -33,
       "geometry": [
         [
           45.881064,
@@ -6951,13 +6978,13 @@
     },
     {
       "id": "piste_182261367_1",
-      "name": "Piste 182261367",
+      "name": "",
       "type": "slope",
       "from": "node_111",
-      "to": "node_112",
+      "to": "node_83",
       "distance": 0.34,
       "duration": 1,
-      "elevation": -54,
+      "elevation": -59,
       "geometry": [
         [
           45.879067,
@@ -6988,13 +7015,13 @@
     },
     {
       "id": "piste_182261367_3",
-      "name": "Piste 182261367",
+      "name": "",
       "type": "slope",
-      "from": "node_112",
-      "to": "node_113",
-      "distance": 0.05,
+      "from": "node_83",
+      "to": "node_112",
+      "distance": 0.04,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -1,
       "geometry": [
         [
           45.876928,
@@ -7011,11 +7038,11 @@
       "id": "piste_182261368_2",
       "name": "Baby Coe",
       "type": "slope",
-      "from": "node_41",
-      "to": "node_40",
+      "from": "node_94",
+      "to": "node_93",
       "distance": 0.15,
       "duration": 1,
-      "elevation": -24,
+      "elevation": -21,
       "geometry": [
         [
           45.877389,
@@ -7036,11 +7063,11 @@
       "id": "piste_182261369_2",
       "name": "Termental",
       "type": "slope",
-      "from": "node_39",
-      "to": "node_114",
+      "from": "node_92",
+      "to": "node_113",
       "distance": 0.15,
       "duration": 1,
-      "elevation": -24,
+      "elevation": -13,
       "geometry": [
         [
           45.880456,
@@ -7061,11 +7088,11 @@
       "id": "piste_182261369_3",
       "name": "Termental",
       "type": "slope",
-      "from": "node_114",
-      "to": "node_41",
+      "from": "node_113",
+      "to": "node_94",
       "distance": 0.24,
       "duration": 1,
-      "elevation": -38,
+      "elevation": -31,
       "geometry": [
         [
           45.879124,
@@ -7094,11 +7121,11 @@
       "id": "piste_182261369_4",
       "name": "Termental",
       "type": "slope",
-      "from": "node_41",
-      "to": "node_115",
+      "from": "node_94",
+      "to": "node_114",
       "distance": 0.32,
       "duration": 1,
-      "elevation": -51,
+      "elevation": -44,
       "geometry": [
         [
           45.877466,
@@ -7143,11 +7170,11 @@
       "id": "piste_182261369_6",
       "name": "Termental",
       "type": "slope",
-      "from": "node_115",
-      "to": "node_38",
+      "from": "node_114",
+      "to": "node_91",
       "distance": 0.23,
       "duration": 1,
-      "elevation": -36,
+      "elevation": -15,
       "geometry": [
         [
           45.876155,
@@ -7180,11 +7207,11 @@
       "id": "piste_182261369_7",
       "name": "Termental",
       "type": "slope",
-      "from": "node_38",
-      "to": "node_34",
-      "distance": 0.05,
+      "from": "node_91",
+      "to": "node_87",
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": 0,
       "geometry": [
         [
           45.874882,
@@ -7201,11 +7228,11 @@
       "id": "piste_211959294_2",
       "name": "Leite",
       "type": "slope",
-      "from": "node_31",
-      "to": "node_116",
+      "from": "node_84",
+      "to": "node_115",
       "distance": 0.45,
       "duration": 1,
-      "elevation": -72,
+      "elevation": -84,
       "geometry": [
         [
           45.880908,
@@ -7254,11 +7281,11 @@
       "id": "piste_211959294_4",
       "name": "Leite",
       "type": "slope",
-      "from": "node_116",
-      "to": "node_117",
-      "distance": 0.05,
+      "from": "node_115",
+      "to": "node_116",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -3,
       "geometry": [
         [
           45.877749,
@@ -7275,11 +7302,11 @@
       "id": "piste_211959294_5",
       "name": "Leite",
       "type": "slope",
-      "from": "node_117",
-      "to": "node_112",
+      "from": "node_116",
+      "to": "node_83",
       "distance": 0.06,
       "duration": 1,
-      "elevation": -9,
+      "elevation": -4,
       "geometry": [
         [
           45.877518,
@@ -7293,14 +7320,35 @@
       "difficulty": "red"
     },
     {
+      "id": "piste_211959294_6",
+      "name": "Leite",
+      "type": "slope",
+      "from": "node_83",
+      "to": "node_112",
+      "distance": 0.02,
+      "duration": 1,
+      "elevation": -1,
+      "geometry": [
+        [
+          45.877082,
+          11.217846
+        ],
+        [
+          45.876989,
+          11.218005
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
       "id": "piste_226563619_3",
       "name": "Cengio Rosso",
       "type": "slope",
       "from": "node_11",
-      "to": "node_10",
-      "distance": 0.53,
+      "to": "node_25",
+      "distance": 0.22,
       "duration": 1,
-      "elevation": -84,
+      "elevation": -40,
       "geometry": [
         [
           45.874437,
@@ -7326,6 +7374,23 @@
           45.875912,
           11.206998
         ],
+        [
+          45.876012,
+          11.206712
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
+      "id": "piste_226563619_4",
+      "name": "Cengio Rosso",
+      "type": "slope",
+      "from": "node_25",
+      "to": "node_47",
+      "distance": 0.27,
+      "duration": 1,
+      "elevation": -65,
+      "geometry": [
         [
           45.876012,
           11.206712
@@ -7365,6 +7430,23 @@
         [
           45.87789,
           11.204681
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
+      "id": "piste_226563619_5",
+      "name": "Cengio Rosso",
+      "type": "slope",
+      "from": "node_47",
+      "to": "node_10",
+      "distance": 0.04,
+      "duration": 1,
+      "elevation": -4,
+      "geometry": [
+        [
+          45.87789,
+          11.204681
         ],
         [
           45.878155,
@@ -7374,14 +7456,14 @@
       "difficulty": "red"
     },
     {
-      "id": "piste_226563619_4",
+      "id": "piste_226563619_6",
       "name": "Cengio Rosso",
       "type": "slope",
       "from": "node_10",
-      "to": "node_67",
+      "to": "node_31",
       "distance": 0.11,
       "duration": 1,
-      "elevation": -17,
+      "elevation": -26,
       "geometry": [
         [
           45.878155,
@@ -7403,14 +7485,14 @@
       "difficulty": "red"
     },
     {
-      "id": "piste_226563619_6",
+      "id": "piste_226563619_8",
       "name": "Cengio Rosso",
       "type": "slope",
-      "from": "node_67",
-      "to": "node_70",
+      "from": "node_31",
+      "to": "node_37",
       "distance": 0.14,
       "duration": 1,
-      "elevation": -22,
+      "elevation": -27,
       "geometry": [
         [
           45.879048,
@@ -7436,14 +7518,14 @@
       "difficulty": "red"
     },
     {
-      "id": "piste_226563619_7",
+      "id": "piste_226563619_9",
       "name": "Cengio Rosso",
       "type": "slope",
-      "from": "node_70",
+      "from": "node_37",
       "to": "node_8",
       "distance": 0.09,
       "duration": 1,
-      "elevation": -14,
+      "elevation": -13,
       "geometry": [
         [
           45.879866,
@@ -7461,22 +7543,22 @@
       "difficulty": "red"
     },
     {
-      "id": "piste_226563619_8",
+      "id": "piste_226563619_10",
       "name": "Cengio Rosso",
       "type": "slope",
-      "from": "node_43",
-      "to": "node_8",
-      "distance": 0.05,
+      "from": "node_8",
+      "to": "node_38",
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -2,
       "geometry": [
-        [
-          45.880529,
-          11.200577
-        ],
         [
           45.880423,
           11.200771
+        ],
+        [
+          45.880529,
+          11.200577
         ]
       ],
       "difficulty": "red"
@@ -7489,7 +7571,7 @@
       "to": "node_105",
       "distance": 0.17,
       "duration": 1,
-      "elevation": -27,
+      "elevation": -75,
       "geometry": [
         [
           45.883619,
@@ -7512,13 +7594,13 @@
     },
     {
       "id": "piste_258608505_1",
-      "name": "Piste 258608505",
+      "name": "",
       "type": "slope",
       "from": "node_111",
-      "to": "node_118",
+      "to": "node_117",
       "distance": 0.33,
       "duration": 1,
-      "elevation": -52,
+      "elevation": -62,
       "geometry": [
         [
           45.87885,
@@ -7576,10 +7658,10 @@
       "name": "Skiweg Costa D'Agra",
       "type": "slope",
       "from": "node_102",
-      "to": "node_119",
+      "to": "node_118",
       "distance": 0.05,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -1,
       "geometry": [
         [
           45.881027,
@@ -7596,11 +7678,11 @@
       "id": "piste_258608506_2",
       "name": "Skiweg Costa D'Agra",
       "type": "slope",
-      "from": "node_119",
-      "to": "node_120",
-      "distance": 0.05,
+      "from": "node_118",
+      "to": "node_119",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -2,
       "geometry": [
         [
           45.880608,
@@ -7617,11 +7699,11 @@
       "id": "piste_258608506_3",
       "name": "Skiweg Costa D'Agra",
       "type": "slope",
-      "from": "node_120",
+      "from": "node_119",
       "to": "node_107",
       "distance": 1.25,
-      "duration": 2,
-      "elevation": -200,
+      "duration": 3,
+      "elevation": -97,
       "geometry": [
         [
           45.880472,
@@ -7882,11 +7964,11 @@
       "id": "piste_258608507_1",
       "name": "Trugalait",
       "type": "slope",
-      "from": "node_74",
-      "to": "node_121",
+      "from": "node_43",
+      "to": "node_120",
       "distance": 0.3,
       "duration": 1,
-      "elevation": -48,
+      "elevation": -55,
       "geometry": [
         [
           45.879334,
@@ -7971,11 +8053,11 @@
       "id": "piste_258608507_5",
       "name": "Trugalait",
       "type": "slope",
-      "from": "node_121",
-      "to": "node_122",
+      "from": "node_120",
+      "to": "node_121",
       "distance": 0.07,
       "duration": 1,
-      "elevation": -11,
+      "elevation": -8,
       "geometry": [
         [
           45.880661,
@@ -7996,11 +8078,11 @@
       "id": "piste_258608507_7",
       "name": "Trugalait",
       "type": "slope",
-      "from": "node_122",
-      "to": "node_14",
+      "from": "node_121",
+      "to": "node_23",
       "distance": 0.11,
       "duration": 1,
-      "elevation": -17,
+      "elevation": -16,
       "geometry": [
         [
           45.881347,
@@ -8029,11 +8111,11 @@
       "id": "piste_258608507_9",
       "name": "Trugalait",
       "type": "slope",
-      "from": "node_14",
-      "to": "node_99",
-      "distance": 0.05,
+      "from": "node_23",
+      "to": "node_96",
+      "distance": 0.01,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -1,
       "geometry": [
         [
           45.882188,
@@ -8047,14 +8129,36 @@
       "difficulty": "red"
     },
     {
+      "id": "lift_258608509",
+      "name": "",
+      "type": "lift",
+      "from": "node_39",
+      "to": "node_38",
+      "distance": 0.06,
+      "duration": 2,
+      "elevation": 4,
+      "geometry": [
+        [
+          45.880843,
+          11.199574
+        ],
+        [
+          45.880523,
+          11.200211
+        ]
+      ],
+      "subtype": "magic_carpet",
+      "operatingHours": "08:45-16:45"
+    },
+    {
       "id": "piste_262016851_1",
       "name": "Variante Tre Sassi",
       "type": "slope",
-      "from": "node_80",
-      "to": "node_123",
+      "from": "node_57",
+      "to": "node_122",
       "distance": 0.19,
       "duration": 1,
-      "elevation": -30,
+      "elevation": -33,
       "geometry": [
         [
           45.885128,
@@ -8083,11 +8187,11 @@
       "id": "piste_262016851_2",
       "name": "Variante Tre Sassi",
       "type": "slope",
-      "from": "node_123",
-      "to": "node_124",
+      "from": "node_122",
+      "to": "node_123",
       "distance": 0.42,
       "duration": 1,
-      "elevation": -67,
+      "elevation": -68,
       "geometry": [
         [
           45.883606,
@@ -8144,11 +8248,11 @@
       "id": "piste_262016853_0",
       "name": "Stella d'Italia facile",
       "type": "slope",
-      "from": "node_91",
-      "to": "node_25",
+      "from": "node_72",
+      "to": "node_61",
       "distance": 0.55,
       "duration": 1,
-      "elevation": -88,
+      "elevation": -49,
       "geometry": [
         [
           45.897129,
@@ -8250,14 +8354,190 @@
       "difficulty": "blue"
     },
     {
+      "id": "lift_312387754",
+      "name": "",
+      "type": "lift",
+      "from": "node_97",
+      "to": "node_7",
+      "distance": 0.15,
+      "duration": 2,
+      "elevation": 16,
+      "geometry": [
+        [
+          45.88783,
+          11.177417
+        ],
+        [
+          45.887034,
+          11.178915
+        ]
+      ],
+      "subtype": "magic_carpet",
+      "operatingHours": "08:45-16:45"
+    },
+    {
+      "id": "lift_327009381",
+      "name": "Baby Costa",
+      "type": "lift",
+      "from": "node_0",
+      "to": "node_124",
+      "distance": 0.14,
+      "duration": 2,
+      "elevation": 12,
+      "geometry": [
+        [
+          45.918014,
+          11.194781
+        ],
+        [
+          45.917531,
+          11.196497
+        ]
+      ],
+      "subtype": "magic_carpet",
+      "operatingHours": "08:45-16:45"
+    },
+    {
+      "id": "lift_327009382",
+      "name": "",
+      "type": "lift",
+      "from": "node_0",
+      "to": "node_68",
+      "distance": 0.31,
+      "duration": 2,
+      "elevation": 31,
+      "geometry": [
+        [
+          45.918117,
+          11.194541
+        ],
+        [
+          45.917982,
+          11.19502
+        ],
+        [
+          45.917763,
+          11.195797
+        ],
+        [
+          45.91752,
+          11.196657
+        ],
+        [
+          45.917439,
+          11.196945
+        ],
+        [
+          45.917352,
+          11.197256
+        ],
+        [
+          45.917294,
+          11.197461
+        ],
+        [
+          45.917138,
+          11.198012
+        ],
+        [
+          45.917075,
+          11.198236
+        ]
+      ],
+      "subtype": "drag_lift",
+      "operatingHours": "08:45-16:45"
+    },
+    {
+      "id": "lift_327009741",
+      "name": "Baby Serrada",
+      "type": "lift",
+      "from": "node_125",
+      "to": "node_100",
+      "distance": 0.11,
+      "duration": 2,
+      "elevation": 11,
+      "geometry": [
+        [
+          45.890316,
+          11.157532
+        ],
+        [
+          45.889372,
+          11.157754
+        ]
+      ],
+      "subtype": "magic_carpet",
+      "operatingHours": "08:45-16:45"
+    },
+    {
+      "id": "lift_327010032",
+      "name": "Baby Fondo Piccolo",
+      "type": "lift",
+      "from": "node_39",
+      "to": "node_126",
+      "distance": 0.16,
+      "duration": 2,
+      "elevation": 19,
+      "geometry": [
+        [
+          45.881067,
+          11.199726
+        ],
+        [
+          45.881498,
+          11.20167
+        ]
+      ],
+      "subtype": "magic_carpet",
+      "operatingHours": "08:45-16:45"
+    },
+    {
+      "id": "lift_327010033",
+      "name": "",
+      "type": "lift",
+      "from": "node_127",
+      "to": "node_128",
+      "distance": 0.18,
+      "duration": 2,
+      "elevation": 20,
+      "geometry": [
+        [
+          45.881316,
+          11.199325
+        ],
+        [
+          45.881354,
+          11.199414
+        ],
+        [
+          45.881483,
+          11.199725
+        ],
+        [
+          45.881745,
+          11.200372
+        ],
+        [
+          45.88199,
+          11.20097
+        ],
+        [
+          45.882124,
+          11.201313
+        ]
+      ],
+      "subtype": "drag_lift",
+      "operatingHours": "08:45-16:45"
+    },
+    {
       "id": "piste_327412032_2",
       "name": "Collegamento",
       "type": "slope",
-      "from": "node_69",
+      "from": "node_33",
       "to": "node_6",
       "distance": 0.27,
       "duration": 1,
-      "elevation": -43,
+      "elevation": -8,
       "geometry": [
         [
           45.891753,
@@ -8330,11 +8610,11 @@
       "id": "piste_327412033_4",
       "name": "Collegamento",
       "type": "slope",
-      "from": "node_15",
-      "to": "node_61",
-      "distance": 0.05,
+      "from": "node_24",
+      "to": "node_22",
+      "distance": 0.01,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -5,
       "geometry": [
         [
           45.87821,
@@ -8351,11 +8631,11 @@
       "id": "piste_327412033_5",
       "name": "Collegamento",
       "type": "slope",
-      "from": "node_61",
-      "to": "node_73",
+      "from": "node_22",
+      "to": "node_42",
       "distance": 0.52,
       "duration": 1,
-      "elevation": -83,
+      "elevation": -54,
       "geometry": [
         [
           45.878095,
@@ -8489,10 +8769,10 @@
       "name": "Martinella Nord",
       "type": "slope",
       "from": "node_7",
-      "to": "node_95",
+      "to": "node_77",
       "distance": 0.63,
       "duration": 1,
-      "elevation": -100,
+      "elevation": -203,
       "geometry": [
         [
           45.887082,
@@ -8523,13 +8803,13 @@
     },
     {
       "id": "piste_751649413_2",
-      "name": "Connection 751649413",
+      "name": "",
       "type": "slope",
       "from": "node_11",
-      "to": "node_58",
-      "distance": 0.05,
+      "to": "node_17",
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -3,
       "geometry": [
         [
           45.874236,
@@ -8544,13 +8824,13 @@
     },
     {
       "id": "piste_751649415_0",
-      "name": "Connection 751649415",
+      "name": "",
       "type": "slope",
-      "from": "node_43",
-      "to": "node_42",
+      "from": "node_38",
+      "to": "node_39",
       "distance": 0.06,
       "duration": 1,
-      "elevation": -9,
+      "elevation": -4,
       "geometry": [
         [
           45.88061,
@@ -8565,13 +8845,13 @@
     },
     {
       "id": "piste_751649417_3",
-      "name": "Connection 751649417",
+      "name": "",
       "type": "slope",
-      "from": "node_43",
-      "to": "node_36",
-      "distance": 0.05,
+      "from": "node_38",
+      "to": "node_89",
+      "distance": 0.01,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -1,
       "geometry": [
         [
           45.880905,
@@ -8585,35 +8865,35 @@
       "difficulty": "blue"
     },
     {
-      "id": "piste_751649418_3",
-      "name": "Connection 751649418",
+      "id": "piste_751649418_2",
+      "name": "",
       "type": "slope",
-      "from": "node_42",
-      "to": "node_71",
-      "distance": 0.05,
+      "from": "node_39",
+      "to": "node_40",
+      "distance": 0.01,
       "duration": 1,
-      "elevation": -8,
+      "elevation": 1,
       "geometry": [
+        [
+          45.88097,
+          11.1993
+        ],
         [
           45.880992,
           11.199188
-        ],
-        [
-          45.88103,
-          11.199046
         ]
       ],
       "difficulty": "blue"
     },
     {
       "id": "piste_751649420_6",
-      "name": "Piste 751649420",
+      "name": "",
       "type": "slope",
-      "from": "node_47",
-      "to": "node_48",
+      "from": "node_126",
+      "to": "node_127",
       "distance": 0.15,
       "duration": 1,
-      "elevation": -24,
+      "elevation": -20,
       "geometry": [
         [
           45.881684,
@@ -8636,13 +8916,13 @@
     },
     {
       "id": "piste_751649420_7",
-      "name": "Piste 751649420",
+      "name": "",
       "type": "slope",
-      "from": "node_48",
-      "to": "node_42",
-      "distance": 0.05,
+      "from": "node_127",
+      "to": "node_39",
+      "distance": 0.01,
       "duration": 1,
-      "elevation": -8,
+      "elevation": 1,
       "geometry": [
         [
           45.881223,
@@ -8657,13 +8937,13 @@
     },
     {
       "id": "piste_751649422_2",
-      "name": "Connection 751649422",
+      "name": "",
       "type": "slope",
-      "from": "node_122",
-      "to": "node_75",
+      "from": "node_121",
+      "to": "node_44",
       "distance": 0.06,
       "duration": 1,
-      "elevation": -9,
+      "elevation": -6,
       "geometry": [
         [
           45.881192,
@@ -8689,35 +8969,35 @@
       "difficulty": "blue"
     },
     {
-      "id": "piste_751649422_7",
-      "name": "Connection 751649422",
+      "id": "piste_751649422_8",
+      "name": "",
       "type": "slope",
-      "from": "node_75",
-      "to": "node_71",
-      "distance": 0.05,
+      "from": "node_44",
+      "to": "node_40",
+      "distance": 0.01,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -2,
       "geometry": [
-        [
-          45.881363,
-          11.198385
-        ],
         [
           45.881364,
           11.198468
+        ],
+        [
+          45.881335,
+          11.198566
         ]
       ],
       "difficulty": "blue"
     },
     {
       "id": "piste_751660303_0",
-      "name": "Connection 751660303",
-      "type": "slope",
-      "from": "node_19",
-      "to": "node_81",
+      "name": "",
+      "type": "walk",
+      "from": "node_48",
+      "to": "node_58",
       "distance": 0.06,
       "duration": 1,
-      "elevation": -9,
+      "elevation": -2,
       "geometry": [
         [
           45.899572,
@@ -8728,17 +9008,17 @@
           11.257673
         ]
       ],
-      "difficulty": "blue"
+      "bidirectional": true
     },
     {
       "id": "piste_751660305_0",
-      "name": "Piste 751660305",
+      "name": "",
       "type": "slope",
       "from": "node_109",
-      "to": "node_120",
+      "to": "node_119",
       "distance": 0.06,
       "duration": 1,
-      "elevation": -9,
+      "elevation": -13,
       "geometry": [
         [
           45.880169,
@@ -8753,17 +9033,17 @@
     },
     {
       "id": "piste_751660310_0",
-      "name": "Connection 751660310",
+      "name": "",
       "type": "slope",
-      "from": "node_31",
-      "to": "node_37",
-      "distance": 0.05,
+      "from": "node_84",
+      "to": "node_90",
+      "distance": 0.04,
       "duration": 1,
-      "elevation": -8,
+      "elevation": 1,
       "geometry": [
         [
-          45.881142,
-          11.213703
+          45.88108,
+          11.213637
         ],
         [
           45.881064,
@@ -8774,13 +9054,13 @@
     },
     {
       "id": "piste_751660313_1",
-      "name": "Connection 751660313",
+      "name": "",
       "type": "slope",
-      "from": "node_17",
-      "to": "node_100",
-      "distance": 0.05,
+      "from": "node_35",
+      "to": "node_129",
+      "distance": 0.01,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -2,
       "geometry": [
         [
           45.888174,
@@ -8794,35 +9074,35 @@
       "difficulty": "blue"
     },
     {
-      "id": "piste_751660313_2",
-      "name": "Connection 751660313",
+      "id": "piste_751660313_3",
+      "name": "",
       "type": "slope",
-      "from": "node_100",
-      "to": "node_44",
-      "distance": 0.05,
+      "from": "node_129",
+      "to": "node_97",
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -1,
       "geometry": [
-        [
-          45.888123,
-          11.176551
-        ],
         [
           45.888027,
           11.176927
+        ],
+        [
+          45.887952,
+          11.177156
         ]
       ],
       "difficulty": "blue"
     },
     {
       "id": "piste_751660320_0",
-      "name": "Connection 751660320",
+      "name": "",
       "type": "slope",
-      "from": "node_90",
+      "from": "node_71",
       "to": "node_4",
-      "distance": 0.05,
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -4,
       "geometry": [
         [
           45.89247,
@@ -8839,11 +9119,11 @@
       "id": "piste_751660322_1",
       "name": "Collegamento Fondo Piccolo-Fondo Grande",
       "type": "slope",
-      "from": "node_69",
+      "from": "node_33",
       "to": "node_4",
-      "distance": 0.05,
+      "distance": 0.04,
       "duration": 1,
-      "elevation": -8,
+      "elevation": 0,
       "geometry": [
         [
           45.891885,
@@ -8858,13 +9138,13 @@
     },
     {
       "id": "piste_751662241_1",
-      "name": "Piste 751662241",
+      "name": "",
       "type": "slope",
-      "from": "node_24",
-      "to": "node_79",
+      "from": "node_53",
+      "to": "node_51",
       "distance": 0.1,
       "duration": 1,
-      "elevation": -16,
+      "elevation": -17,
       "geometry": [
         [
           45.892827,
@@ -8883,13 +9163,13 @@
     },
     {
       "id": "piste_751803853_1",
-      "name": "Piste 751803853",
+      "name": "",
       "type": "slope",
-      "from": "node_40",
-      "to": "node_115",
+      "from": "node_93",
+      "to": "node_114",
       "distance": 0.32,
       "duration": 1,
-      "elevation": -51,
+      "elevation": -23,
       "geometry": [
         [
           45.876397,
@@ -8955,14 +9235,36 @@
       "difficulty": "blue"
     },
     {
+      "id": "lift_751859443",
+      "name": "Campo Scuola Fondo Grande",
+      "type": "lift",
+      "from": "node_71",
+      "to": "node_75",
+      "distance": 0.08,
+      "duration": 2,
+      "elevation": 10,
+      "geometry": [
+        [
+          45.892493,
+          11.192541
+        ],
+        [
+          45.892028,
+          11.193335
+        ]
+      ],
+      "subtype": "magic_carpet",
+      "operatingHours": "08:45-16:45"
+    },
+    {
       "id": "piste_752309589_0",
       "name": "Tre Sassi",
       "type": "slope",
-      "from": "node_123",
+      "from": "node_122",
       "to": "node_108",
       "distance": 0.25,
       "duration": 1,
-      "elevation": -40,
+      "elevation": -71,
       "geometry": [
         [
           45.883606,
@@ -8989,13 +9291,13 @@
     },
     {
       "id": "piste_753212324_0",
-      "name": "Piste 753212324",
+      "name": "",
       "type": "slope",
-      "from": "node_113",
-      "to": "node_40",
+      "from": "node_112",
+      "to": "node_93",
       "distance": 0.08,
       "duration": 1,
-      "elevation": -12,
+      "elevation": -3,
       "geometry": [
         [
           45.876762,
@@ -9018,13 +9320,13 @@
     },
     {
       "id": "piste_753257664_0",
-      "name": "Piste 753257664",
+      "name": "",
       "type": "slope",
-      "from": "node_125",
-      "to": "node_49",
-      "distance": 0.05,
+      "from": "node_130",
+      "to": "node_128",
+      "distance": 0.01,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -5,
       "geometry": [
         [
           45.882473,
@@ -9039,13 +9341,13 @@
     },
     {
       "id": "piste_753257664_11",
-      "name": "Piste 753257664",
+      "name": "",
       "type": "slope",
-      "from": "node_49",
-      "to": "node_42",
+      "from": "node_128",
+      "to": "node_39",
       "distance": 0.16,
       "duration": 1,
-      "elevation": -25,
+      "elevation": -19,
       "geometry": [
         [
           45.881848,
@@ -9075,14 +9377,56 @@
       "difficulty": "red"
     },
     {
-      "id": "piste_753257666_0",
-      "name": "Piste 753257666",
+      "id": "piste_753257664_13",
+      "name": "",
       "type": "slope",
-      "from": "node_118",
-      "to": "node_126",
-      "distance": 0.05,
+      "from": "node_39",
+      "to": "node_40",
+      "distance": 0.01,
       "duration": 1,
-      "elevation": -8,
+      "elevation": 1,
+      "geometry": [
+        [
+          45.881209,
+          11.199305
+        ],
+        [
+          45.881139,
+          11.19928
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
+      "id": "piste_753257664_14",
+      "name": "",
+      "type": "slope",
+      "from": "node_40",
+      "to": "node_39",
+      "distance": 0.02,
+      "duration": 1,
+      "elevation": -1,
+      "geometry": [
+        [
+          45.881139,
+          11.19928
+        ],
+        [
+          45.88097,
+          11.1993
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
+      "id": "piste_753257666_0",
+      "name": "",
+      "type": "slope",
+      "from": "node_117",
+      "to": "node_131",
+      "distance": 0.03,
+      "duration": 1,
+      "elevation": -7,
       "geometry": [
         [
           45.877614,
@@ -9097,13 +9441,13 @@
     },
     {
       "id": "piste_753257667_4",
-      "name": "Piste 753257667",
+      "name": "",
       "type": "slope",
-      "from": "node_126",
-      "to": "node_62",
+      "from": "node_131",
+      "to": "node_26",
       "distance": 0.07,
       "duration": 1,
-      "elevation": -11,
+      "elevation": -15,
       "geometry": [
         [
           45.877352,
@@ -9130,13 +9474,13 @@
     },
     {
       "id": "piste_753257667_5",
-      "name": "Piste 753257667",
+      "name": "",
       "type": "slope",
-      "from": "node_62",
-      "to": "node_77",
-      "distance": 0.05,
+      "from": "node_26",
+      "to": "node_46",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -1,
       "geometry": [
         [
           45.87741,
@@ -9153,11 +9497,11 @@
       "id": "piste_753260224_0",
       "name": "Collegamento Fondo Piccolo-Fondo Grande",
       "type": "slope",
-      "from": "node_99",
-      "to": "node_14",
-      "distance": 0.05,
+      "from": "node_96",
+      "to": "node_23",
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": 1,
       "geometry": [
         [
           45.882299,
@@ -9172,13 +9516,13 @@
     },
     {
       "id": "piste_753292781_0",
-      "name": "Connection 753292781",
+      "name": "",
       "type": "slope",
-      "from": "node_40",
+      "from": "node_93",
       "to": "node_112",
       "distance": 0.12,
       "duration": 1,
-      "elevation": -19,
+      "elevation": 3,
       "geometry": [
         [
           45.876506,
@@ -9195,11 +9539,11 @@
       "id": "piste_1105237472_0",
       "name": "Baby Costa",
       "type": "slope",
-      "from": "node_45",
-      "to": "node_127",
+      "from": "node_124",
+      "to": "node_132",
       "distance": 0.12,
       "duration": 1,
-      "elevation": -19,
+      "elevation": -11,
       "geometry": [
         [
           45.917531,
@@ -9217,35 +9561,14 @@
       "difficulty": "green"
     },
     {
-      "id": "piste_1105237475_0",
-      "name": "Connection 1105237475",
-      "type": "slope",
-      "from": "node_42",
-      "to": "node_71",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": -8,
-      "geometry": [
-        [
-          45.880992,
-          11.199188
-        ],
-        [
-          45.881292,
-          11.19915
-        ]
-      ],
-      "difficulty": "blue"
-    },
-    {
       "id": "piste_1105237476_2",
       "name": "Campo Scuola Fondo Grande",
       "type": "slope",
-      "from": "node_51",
-      "to": "node_50",
+      "from": "node_75",
+      "to": "node_133",
       "distance": 0.06,
       "duration": 1,
-      "elevation": -9,
+      "elevation": -6,
       "geometry": [
         [
           45.892162,
@@ -9263,35 +9586,35 @@
       "difficulty": "green"
     },
     {
-      "id": "piste_1105237478_0",
-      "name": "Connection 1105237478",
+      "id": "piste_1105237476_3",
+      "name": "Campo Scuola Fondo Grande",
       "type": "slope",
-      "from": "node_90",
-      "to": "node_50",
-      "distance": 0.05,
+      "from": "node_133",
+      "to": "node_71",
+      "distance": 0.01,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -4,
       "geometry": [
         [
-          45.89247,
-          11.191956
+          45.892501,
+          11.192659
         ],
         [
           45.892493,
           11.192541
         ]
       ],
-      "difficulty": "blue"
+      "difficulty": "green"
     },
     {
       "id": "piste_1105237480_0",
-      "name": "Connection 1105237480",
+      "name": "",
       "type": "slope",
-      "from": "node_28",
-      "to": "node_97",
-      "distance": 0.05,
+      "from": "node_80",
+      "to": "node_82",
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": 2,
       "geometry": [
         [
           45.918055,
@@ -9306,13 +9629,13 @@
     },
     {
       "id": "piste_1105237480_2",
-      "name": "Connection 1105237480",
+      "name": "",
       "type": "slope",
-      "from": "node_97",
+      "from": "node_82",
       "to": "node_0",
-      "distance": 0.05,
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": 3,
       "geometry": [
         [
           45.917985,
@@ -9326,19 +9649,15 @@
       "difficulty": "blue"
     },
     {
-      "id": "piste_1267916038_1",
+      "id": "piste_1267916038_2",
       "name": "Dosso della Madonna 1",
       "type": "slope",
-      "from": "node_29",
-      "to": "node_128",
-      "distance": 0.49,
+      "from": "node_81",
+      "to": "node_134",
+      "distance": 0.48,
       "duration": 1,
-      "elevation": -78,
+      "elevation": -46,
       "geometry": [
-        [
-          45.916333,
-          11.193444
-        ],
         [
           45.916327,
           11.193582
@@ -9407,14 +9726,14 @@
       "difficulty": "blue"
     },
     {
-      "id": "piste_1267916038_2",
+      "id": "piste_1267916038_3",
       "name": "Dosso della Madonna 1",
       "type": "slope",
-      "from": "node_128",
-      "to": "node_129",
+      "from": "node_134",
+      "to": "node_135",
       "distance": 0.09,
       "duration": 1,
-      "elevation": -14,
+      "elevation": -7,
       "geometry": [
         [
           45.917129,
@@ -9432,14 +9751,14 @@
       "difficulty": "blue"
     },
     {
-      "id": "piste_1267916038_4",
+      "id": "piste_1267916038_5",
       "name": "Dosso della Madonna 1",
       "type": "slope",
-      "from": "node_129",
+      "from": "node_135",
       "to": "node_0",
-      "distance": 0.05,
+      "distance": 0.04,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -2,
       "geometry": [
         [
           45.917639,
@@ -9453,14 +9772,14 @@
       "difficulty": "blue"
     },
     {
-      "id": "piste_1267916038_5",
+      "id": "piste_1267916038_6",
       "name": "Dosso della Madonna 1",
       "type": "slope",
       "from": "node_0",
-      "to": "node_97",
+      "to": "node_82",
       "distance": 0.05,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -3,
       "geometry": [
         [
           45.917866,
@@ -9478,14 +9797,14 @@
       "difficulty": "blue"
     },
     {
-      "id": "piste_1267916038_6",
+      "id": "piste_1267916038_7",
       "name": "Dosso della Madonna 1",
       "type": "slope",
-      "from": "node_97",
-      "to": "node_28",
-      "distance": 0.05,
+      "from": "node_82",
+      "to": "node_80",
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -2,
       "geometry": [
         [
           45.918013,
@@ -9500,18 +9819,35 @@
     },
     {
       "id": "piste_1267918300_0",
-      "name": "Piste 1267918300",
+      "name": "",
       "type": "slope",
-      "from": "node_128",
-      "to": "node_129",
-      "distance": 0.09,
+      "from": "node_134",
+      "to": "node_69",
+      "distance": 0.04,
       "duration": 1,
-      "elevation": -14,
+      "elevation": -4,
       "geometry": [
         [
           45.917129,
           11.195727
         ],
+        [
+          45.917458,
+          11.195435
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_1267918300_1",
+      "name": "",
+      "type": "slope",
+      "from": "node_69",
+      "to": "node_135",
+      "distance": 0.05,
+      "duration": 1,
+      "elevation": -3,
+      "geometry": [
         [
           45.917458,
           11.195435
@@ -9525,13 +9861,13 @@
     },
     {
       "id": "piste_1333760756_1",
-      "name": "Piste 1333760756",
+      "name": "",
       "type": "slope",
-      "from": "node_114",
-      "to": "node_116",
+      "from": "node_113",
+      "to": "node_115",
       "distance": 0.14,
       "duration": 1,
-      "elevation": -22,
+      "elevation": -41,
       "geometry": [
         [
           45.878861,
@@ -9546,13 +9882,13 @@
     },
     {
       "id": "piste_1333760756_2",
-      "name": "Piste 1333760756",
+      "name": "",
       "type": "slope",
-      "from": "node_116",
-      "to": "node_117",
-      "distance": 0.05,
+      "from": "node_115",
+      "to": "node_116",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -3,
       "geometry": [
         [
           45.877969,
@@ -9569,11 +9905,11 @@
       "id": "piste_1333763349_1",
       "name": "Pioverna",
       "type": "slope",
-      "from": "node_35",
-      "to": "node_130",
+      "from": "node_88",
+      "to": "node_136",
       "distance": 0.05,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -3,
       "geometry": [
         [
           45.88129,
@@ -9588,13 +9924,13 @@
     },
     {
       "id": "piste_1365099361_1",
-      "name": "Piste 1365099361",
+      "name": "",
       "type": "slope",
-      "from": "node_17",
-      "to": "node_56",
+      "from": "node_35",
+      "to": "node_15",
       "distance": 0.08,
       "duration": 1,
-      "elevation": -12,
+      "elevation": -15,
       "geometry": [
         [
           45.888352,
@@ -9613,13 +9949,13 @@
     },
     {
       "id": "piste_1365099363_2",
-      "name": "Piste 1365099363",
+      "name": "",
       "type": "slope",
-      "from": "node_121",
-      "to": "node_75",
-      "distance": 0.05,
+      "from": "node_120",
+      "to": "node_44",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -14,
       "geometry": [
         [
           45.880781,
@@ -9634,13 +9970,13 @@
     },
     {
       "id": "piste_1365099364_0",
-      "name": "Piste 1365099364",
+      "name": "",
       "type": "slope",
-      "from": "node_13",
-      "to": "node_76",
-      "distance": 0.05,
+      "from": "node_21",
+      "to": "node_45",
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -5,
       "geometry": [
         [
           45.877352,
@@ -9657,11 +9993,11 @@
       "id": "piste_1365099365_3",
       "name": "Trugalait",
       "type": "slope",
-      "from": "node_76",
-      "to": "node_72",
+      "from": "node_45",
+      "to": "node_41",
       "distance": 0.07,
       "duration": 1,
-      "elevation": -11,
+      "elevation": -13,
       "geometry": [
         [
           45.877569,
@@ -9683,35 +10019,14 @@
       "difficulty": "red"
     },
     {
-      "id": "piste_1365099366_0",
-      "name": "Piste 1365099366",
-      "type": "slope",
-      "from": "node_125",
-      "to": "node_49",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": -8,
-      "geometry": [
-        [
-          45.882641,
-          11.201442
-        ],
-        [
-          45.882473,
-          11.201366
-        ]
-      ],
-      "difficulty": "red"
-    },
-    {
       "id": "piste_1365099367_0",
-      "name": "Piste 1365099367",
+      "name": "",
       "type": "slope",
-      "from": "node_65",
+      "from": "node_29",
       "to": "node_10",
-      "distance": 0.05,
+      "distance": 0.04,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -10,
       "geometry": [
         [
           45.877762,
@@ -9728,11 +10043,11 @@
       "id": "piste_1365099368_1",
       "name": "Mazinga Park",
       "type": "slope",
-      "from": "node_59",
-      "to": "node_63",
+      "from": "node_18",
+      "to": "node_27",
       "distance": 0.21,
       "duration": 1,
-      "elevation": -33,
+      "elevation": -15,
       "geometry": [
         [
           45.874221,
@@ -9769,11 +10084,11 @@
       "id": "piste_1365099370_6",
       "name": "Collegamento",
       "type": "slope",
-      "from": "node_131",
-      "to": "node_15",
-      "distance": 0.05,
+      "from": "node_137",
+      "to": "node_24",
+      "distance": 0.01,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -10,
       "geometry": [
         [
           45.877865,
@@ -9787,14 +10102,58 @@
       "difficulty": "blue"
     },
     {
-      "id": "piste_1365099381_0",
-      "name": "Connection 1365099381",
+      "id": "piste_1365099379_3",
+      "name": "",
       "type": "slope",
-      "from": "node_71",
-      "to": "node_48",
-      "distance": 0.05,
+      "from": "node_100",
+      "to": "node_101",
+      "distance": 0.02,
+      "duration": 1,
+      "elevation": -3,
+      "geometry": [
+        [
+          45.889365,
+          11.157591
+        ],
+        [
+          45.889567,
+          11.157477
+        ]
+      ]
+    },
+    {
+      "id": "piste_1365099379_4",
+      "name": "",
+      "type": "slope",
+      "from": "node_101",
+      "to": "node_125",
+      "distance": 0.06,
       "duration": 1,
       "elevation": -8,
+      "geometry": [
+        [
+          45.889567,
+          11.157477
+        ],
+        [
+          45.889841,
+          11.157411
+        ],
+        [
+          45.89014,
+          11.15739
+        ]
+      ]
+    },
+    {
+      "id": "piste_1365099381_0",
+      "name": "",
+      "type": "walk",
+      "from": "node_40",
+      "to": "node_127",
+      "distance": 0.01,
+      "duration": 1,
+      "elevation": -2,
       "geometry": [
         [
           45.881292,
@@ -9805,80 +10164,64 @@
           11.199274
         ]
       ],
-      "difficulty": "blue"
+      "bidirectional": true
     },
     {
-      "id": "piste_1365099381_1",
-      "name": "Connection 1365099381",
-      "type": "slope",
-      "from": "node_48",
-      "to": "node_42",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": -8,
+      "id": "lift_1478606378",
+      "name": "Francolini - Sommo Alto",
+      "type": "lift",
+      "from": "node_138",
+      "to": "node_5",
+      "distance": 2.7,
+      "duration": 8,
+      "elevation": 469,
       "geometry": [
         [
-          45.881338,
-          11.199274
+          45.907196,
+          11.181144
         ],
         [
-          45.881316,
-          11.199325
+          45.903445,
+          11.184784
+        ],
+        [
+          45.899646,
+          11.188526
+        ],
+        [
+          45.896433,
+          11.191822
+        ],
+        [
+          45.893099,
+          11.195032
+        ],
+        [
+          45.889623,
+          11.198465
+        ],
+        [
+          45.888643,
+          11.199461
+        ],
+        [
+          45.887178,
+          11.200967
         ]
       ],
-      "difficulty": "blue"
-    },
-    {
-      "id": "walk_node_0_node_28",
-      "name": "Walk: Costa - Moreta (Base) ↔ Costa - Dosso della Madonna (Base)",
-      "type": "walk",
-      "from": "node_0",
-      "to": "node_28",
-      "distance": 0.1,
-      "duration": 1,
-      "elevation": 0,
+      "subtype": "gondola",
       "bidirectional": true,
-      "geometry": [
-        [
-          45.918021,
-          11.194473
-        ],
-        [
-          45.918055,
-          11.19315
-        ]
-      ]
+      "operatingHours": "08:30-17:00"
     },
     {
-      "id": "walk_node_0_node_97",
-      "name": "Walk: Costa - Moreta (Base) ↔ Junction: Dosso della Madonna 2",
-      "type": "walk",
-      "from": "node_0",
-      "to": "node_97",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          45.918021,
-          11.194473
-        ],
-        [
-          45.917953,
-          11.19369
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_0_node_127",
+      "id": "walk_node_0_node_132",
       "name": "Walk: Costa - Moreta (Base) ↔ Junction: Baby Costa",
       "type": "walk",
       "from": "node_0",
-      "to": "node_127",
+      "to": "node_132",
       "distance": 0.03,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 1,
       "bidirectional": true,
       "geometry": [
         [
@@ -9892,14 +10235,14 @@
       ]
     },
     {
-      "id": "walk_node_0_node_129",
-      "name": "Walk: Costa - Moreta (Base) ↔ Junction: Dosso della Madonna 1",
+      "id": "walk_node_0_node_80",
+      "name": "Walk: Costa - Moreta (Base) ↔ Costa - Dosso della Madonna (Base)",
       "type": "walk",
       "from": "node_0",
-      "to": "node_129",
-      "distance": 0.05,
+      "to": "node_80",
+      "distance": 0.1,
       "duration": 1,
-      "elevation": 0,
+      "elevation": -5,
       "bidirectional": true,
       "geometry": [
         [
@@ -9907,104 +10250,41 @@
           11.194473
         ],
         [
-          45.917605,
-          11.194748
+          45.918055,
+          11.19315
         ]
       ]
     },
     {
-      "id": "walk_node_2_node_85",
-      "name": "Walk: Malga Ortesino - Sommo Alto (Base) ↔ Junction: Stella d'Italia",
+      "id": "walk_node_8_node_39",
+      "name": "Walk: Fondo Piccolo - Cargaore (Base) ↔ Baby Fondo Piccolo (Base)",
       "type": "walk",
-      "from": "node_2",
-      "to": "node_85",
-      "distance": 0.05,
+      "from": "node_8",
+      "to": "node_39",
+      "distance": 0.11,
       "duration": 1,
-      "elevation": 0,
+      "elevation": -6,
       "bidirectional": true,
       "geometry": [
         [
-          45.900515,
-          11.206529
+          45.880499,
+          11.200803
         ],
         [
-          45.900921,
-          11.206716
+          45.881005,
+          11.199555
         ]
       ]
     },
     {
-      "id": "walk_node_4_node_50",
-      "name": "Walk: Fondo Grande - Sommo Alto (Base) ↔ Campo Scuola Fondo Grande (Base)",
-      "type": "walk",
-      "from": "node_4",
-      "to": "node_50",
-      "distance": 0.08,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          45.892362,
-          11.191412
-        ],
-        [
-          45.892533,
-          11.192403
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_4_node_90",
-      "name": "Walk: Fondo Grande - Sommo Alto (Base) ↔ Junction: Baby Fondo Grande",
-      "type": "walk",
-      "from": "node_4",
-      "to": "node_90",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          45.892362,
-          11.191412
-        ],
-        [
-          45.89247,
-          11.191956
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_5_node_53",
-      "name": "Walk: Fondo Grande - Sommo Alto (Summit / Top) ↔ Francolini - Sommo Alto (Summit / Top)",
-      "type": "walk",
-      "from": "node_5",
-      "to": "node_53",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          45.886971,
-          11.20064
-        ],
-        [
-          45.887326,
-          11.200709
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_8_node_36",
+      "id": "walk_node_8_node_89",
       "name": "Walk: Fondo Piccolo - Cargaore (Base) ↔ Fondo Piccolo - Plaut (Base)",
       "type": "walk",
       "from": "node_8",
-      "to": "node_36",
+      "to": "node_89",
       "distance": 0.07,
       "duration": 1,
-      "elevation": 0,
+      "elevation": -3,
       "bidirectional": true,
       "geometry": [
         [
@@ -10018,14 +10298,14 @@
       ]
     },
     {
-      "id": "walk_node_8_node_42",
-      "name": "Walk: Fondo Piccolo - Cargaore (Base) ↔ Baby Fondo Piccolo (Base)",
+      "id": "walk_node_8_node_127",
+      "name": "Walk: Fondo Piccolo - Cargaore (Base) ↔ Junction #128",
       "type": "walk",
       "from": "node_8",
-      "to": "node_42",
-      "distance": 0.12,
-      "duration": 1,
-      "elevation": 0,
+      "to": "node_127",
+      "distance": 0.14,
+      "duration": 2,
+      "elevation": -7,
       "bidirectional": true,
       "geometry": [
         [
@@ -10033,41 +10313,20 @@
           11.200803
         ],
         [
-          45.881008,
-          11.199507
+          45.881292,
+          11.199422
         ]
       ]
     },
     {
-      "id": "walk_node_8_node_43",
-      "name": "Walk: Fondo Piccolo - Cargaore (Base) ↔ Junction: Cengio Rosso",
-      "type": "walk",
-      "from": "node_8",
-      "to": "node_43",
-      "distance": 0.03,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          45.880499,
-          11.200803
-        ],
-        [
-          45.880678,
-          11.200436
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_8_node_47",
+      "id": "walk_node_8_node_126",
       "name": "Walk: Fondo Piccolo - Cargaore (Base) ↔ Baby Fondo Piccolo (Summit / Top)",
       "type": "walk",
       "from": "node_8",
-      "to": "node_47",
+      "to": "node_126",
       "distance": 0.14,
       "duration": 2,
-      "elevation": 0,
+      "elevation": 13,
       "bidirectional": true,
       "geometry": [
         [
@@ -10081,98 +10340,14 @@
       ]
     },
     {
-      "id": "walk_node_8_node_48",
-      "name": "Walk: Fondo Piccolo - Cargaore (Base) ↔ Junction #49",
-      "type": "walk",
-      "from": "node_8",
-      "to": "node_48",
-      "distance": 0.14,
-      "duration": 2,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          45.880499,
-          11.200803
-        ],
-        [
-          45.881288,
-          11.199441
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_9_node_60",
-      "name": "Walk: Fondo Piccolo - Cargaore (Summit / Top) ↔ Junction: Mazinga Park",
-      "type": "walk",
-      "from": "node_9",
-      "to": "node_60",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          45.875672,
-          11.205467
-        ],
-        [
-          45.87563,
-          11.206266
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_9_node_63",
-      "name": "Walk: Fondo Piccolo - Cargaore (Summit / Top) ↔ Junction: Cargaore",
-      "type": "walk",
-      "from": "node_9",
-      "to": "node_63",
-      "distance": 0.02,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          45.875672,
-          11.205467
-        ],
-        [
-          45.875764,
-          11.205223
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_10_node_65",
+      "id": "walk_node_10_node_30",
       "name": "Walk: Fondo Piccolo - Cengio Rosso (Base) ↔ Junction: Cargaore",
       "type": "walk",
       "from": "node_10",
-      "to": "node_65",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          45.878032,
-          11.204037
-        ],
-        [
-          45.87775,
-          11.20341
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_10_node_66",
-      "name": "Walk: Fondo Piccolo - Cengio Rosso (Base) ↔ Junction: Cargaore",
-      "type": "walk",
-      "from": "node_10",
-      "to": "node_66",
+      "to": "node_30",
       "distance": 0.04,
       "duration": 1,
-      "elevation": 0,
+      "elevation": -3,
       "bidirectional": true,
       "geometry": [
         [
@@ -10186,32 +10361,95 @@
       ]
     },
     {
-      "id": "walk_node_11_node_58",
-      "name": "Walk: Fondo Piccolo - Cengio Rosso (Summit / Top) ↔ Junction: Mazinga Park",
+      "id": "walk_node_13_node_125",
+      "name": "Walk: Serrada - Dosso Martinella (Base) ↔ Baby Serrada (Base)",
       "type": "walk",
-      "from": "node_11",
-      "to": "node_58",
+      "from": "node_13",
+      "to": "node_125",
+      "distance": 0.06,
+      "duration": 1,
+      "elevation": 1,
+      "bidirectional": true,
+      "geometry": [
+        [
+          45.890788,
+          11.157677
+        ],
+        [
+          45.890236,
+          11.157438
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_20_node_40",
+      "name": "Walk: Fondo Piccolo - Trugalait (Base) ↔ Junction: Cengio Rosso",
+      "type": "walk",
+      "from": "node_20",
+      "to": "node_40",
       "distance": 0.04,
+      "duration": 1,
+      "elevation": -2,
+      "bidirectional": true,
+      "geometry": [
+        [
+          45.881207,
+          11.198422
+        ],
+        [
+          45.881129,
+          11.198878
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_20_node_44",
+      "name": "Walk: Fondo Piccolo - Trugalait (Base) ↔ Junction: Trugalait",
+      "type": "walk",
+      "from": "node_20",
+      "to": "node_44",
+      "distance": 0.02,
       "duration": 1,
       "elevation": 0,
       "bidirectional": true,
       "geometry": [
         [
-          45.874285,
-          11.208227
+          45.881207,
+          11.198422
         ],
         [
-          45.874065,
-          11.207749
+          45.881232,
+          11.19812
         ]
       ]
     },
     {
-      "id": "walk_node_12_node_36",
+      "id": "walk_node_20_node_39",
+      "name": "Walk: Fondo Piccolo - Trugalait (Base) ↔ Baby Fondo Piccolo (Base)",
+      "type": "walk",
+      "from": "node_20",
+      "to": "node_39",
+      "distance": 0.09,
+      "duration": 1,
+      "elevation": -3,
+      "bidirectional": true,
+      "geometry": [
+        [
+          45.881207,
+          11.198422
+        ],
+        [
+          45.881005,
+          11.199555
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_20_node_89",
       "name": "Walk: Fondo Piccolo - Trugalait (Base) ↔ Fondo Piccolo - Plaut (Base)",
       "type": "walk",
-      "from": "node_12",
-      "to": "node_36",
+      "from": "node_20",
+      "to": "node_89",
       "distance": 0.14,
       "duration": 2,
       "elevation": 0,
@@ -10228,35 +10466,14 @@
       ]
     },
     {
-      "id": "walk_node_12_node_42",
-      "name": "Walk: Fondo Piccolo - Trugalait (Base) ↔ Baby Fondo Piccolo (Base)",
+      "id": "walk_node_20_node_127",
+      "name": "Walk: Fondo Piccolo - Trugalait (Base) ↔ Junction #128",
       "type": "walk",
-      "from": "node_12",
-      "to": "node_42",
-      "distance": 0.09,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          45.881207,
-          11.198422
-        ],
-        [
-          45.881008,
-          11.199507
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_12_node_48",
-      "name": "Walk: Fondo Piccolo - Trugalait (Base) ↔ Junction #49",
-      "type": "walk",
-      "from": "node_12",
-      "to": "node_48",
+      "from": "node_20",
+      "to": "node_127",
       "distance": 0.08,
       "duration": 1,
-      "elevation": 0,
+      "elevation": -4,
       "bidirectional": true,
       "geometry": [
         [
@@ -10264,151 +10481,25 @@
           11.198422
         ],
         [
-          45.881288,
-          11.199441
+          45.881292,
+          11.199422
         ]
       ]
     },
     {
-      "id": "walk_node_12_node_71",
-      "name": "Walk: Fondo Piccolo - Trugalait (Base) ↔ Junction: Cengio Rosso",
+      "id": "walk_node_22_node_137",
+      "name": "Walk: Junction: Cima Spill ↔ Junction: Collegamento",
       "type": "walk",
-      "from": "node_12",
-      "to": "node_71",
-      "distance": 0.02,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          45.881207,
-          11.198422
-        ],
-        [
-          45.881191,
-          11.198721
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_12_node_75",
-      "name": "Walk: Fondo Piccolo - Trugalait (Base) ↔ Junction: Trugalait",
-      "type": "walk",
-      "from": "node_12",
-      "to": "node_75",
-      "distance": 0.03,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          45.881207,
-          11.198422
-        ],
-        [
-          45.881207,
-          11.198002
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_13_node_76",
-      "name": "Walk: Fondo Piccolo - Trugalait (Summit / Top) ↔ Junction: Trugalait",
-      "type": "walk",
-      "from": "node_13",
-      "to": "node_76",
+      "from": "node_22",
+      "to": "node_137",
       "distance": 0.05,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 15,
       "bidirectional": true,
       "geometry": [
         [
-          45.877419,
-          11.20023
-        ],
-        [
-          45.877386,
-          11.200824
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_14_node_68",
-      "name": "Walk: Fondo Piccolo - Cima Spill (Base) ↔ Junction: Collegamento Fondo Piccolo-Fondo Grande",
-      "type": "walk",
-      "from": "node_14",
-      "to": "node_68",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          45.882216,
-          11.195873
-        ],
-        [
-          45.882555,
-          11.196076
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_14_node_99",
-      "name": "Walk: Fondo Piccolo - Cima Spill (Base) ↔ Junction: Collegamento Martinella-Fondo Piccolo",
-      "type": "walk",
-      "from": "node_14",
-      "to": "node_99",
-      "distance": 0.02,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          45.882216,
-          11.195873
-        ],
-        [
-          45.882263,
-          11.195592
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_15_node_61",
-      "name": "Walk: Fondo Piccolo - Cima Spill (Summit / Top) ↔ Junction: Cima Spill",
-      "type": "walk",
-      "from": "node_15",
-      "to": "node_61",
-      "distance": 0.02,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          45.878115,
-          11.194319
-        ],
-        [
-          45.878247,
-          11.194441
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_15_node_131",
-      "name": "Walk: Fondo Piccolo - Cima Spill (Summit / Top) ↔ Junction: Collegamento",
-      "type": "walk",
-      "from": "node_15",
-      "to": "node_131",
-      "distance": 0.03,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          45.878115,
-          11.194319
+          45.878232,
+          11.19441
         ],
         [
           45.877918,
@@ -10417,35 +10508,35 @@
       ]
     },
     {
-      "id": "walk_node_17_node_44",
-      "name": "Walk: Serrada - Dosso Martinella (Summit / Top) ↔ Junction: Serrada",
+      "id": "walk_node_32_node_96",
+      "name": "Walk: Junction: Collegamento Fondo Piccolo-Fondo Grande ↔ Junction: Collegamento Martinella-Fondo Piccolo",
       "type": "walk",
-      "from": "node_17",
-      "to": "node_44",
-      "distance": 0.1,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          45.888199,
-          11.176069
-        ],
-        [
-          45.887968,
-          11.17726
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_17_node_100",
-      "name": "Walk: Serrada - Dosso Martinella (Summit / Top) ↔ Junction: Serrada",
-      "type": "walk",
-      "from": "node_17",
-      "to": "node_100",
+      "from": "node_32",
+      "to": "node_96",
       "distance": 0.05,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 3,
+      "bidirectional": true,
+      "geometry": [
+        [
+          45.882555,
+          11.196076
+        ],
+        [
+          45.882263,
+          11.195592
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_35_node_97",
+      "name": "Walk: Serrada - Dosso Martinella (Summit / Top) ↔ Junction: Serrada",
+      "type": "walk",
+      "from": "node_35",
+      "to": "node_97",
+      "distance": 0.1,
+      "duration": 1,
+      "elevation": -3,
       "bidirectional": true,
       "geometry": [
         [
@@ -10453,17 +10544,59 @@
           11.176069
         ],
         [
-          45.888183,
-          11.176755
+          45.887909,
+          11.177359
         ]
       ]
     },
     {
-      "id": "walk_node_19_node_21",
+      "id": "walk_node_38_node_127",
+      "name": "Walk: Junction: Cengio Rosso ↔ Junction #128",
+      "type": "walk",
+      "from": "node_38",
+      "to": "node_127",
+      "distance": 0.1,
+      "duration": 1,
+      "elevation": -5,
+      "bidirectional": true,
+      "geometry": [
+        [
+          45.880678,
+          11.200436
+        ],
+        [
+          45.881292,
+          11.199422
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_39_node_89",
+      "name": "Walk: Baby Fondo Piccolo (Base) ↔ Fondo Piccolo - Plaut (Base)",
+      "type": "walk",
+      "from": "node_39",
+      "to": "node_89",
+      "distance": 0.05,
+      "duration": 1,
+      "elevation": 3,
+      "bidirectional": true,
+      "geometry": [
+        [
+          45.881005,
+          11.199555
+        ],
+        [
+          45.881001,
+          11.200203
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_48_node_55",
       "name": "Walk: Baby Coston (Base) ↔ Coston - Monte Coston (Base)",
       "type": "walk",
-      "from": "node_19",
-      "to": "node_21",
+      "from": "node_48",
+      "to": "node_55",
       "distance": 0.1,
       "duration": 1,
       "elevation": 0,
@@ -10480,56 +10613,35 @@
       ]
     },
     {
-      "id": "walk_node_19_node_81",
-      "name": "Walk: Baby Coston (Base) ↔ Junction: Dosso del gallo",
+      "id": "walk_node_69_node_132",
+      "name": "Walk: Junction: Maso Spilzi ↔ Junction: Baby Costa",
       "type": "walk",
-      "from": "node_19",
-      "to": "node_81",
-      "distance": 0.06,
+      "from": "node_69",
+      "to": "node_132",
+      "distance": 0.07,
       "duration": 1,
-      "elevation": 0,
+      "elevation": -4,
       "bidirectional": true,
       "geometry": [
         [
-          45.899572,
-          11.256913
+          45.917458,
+          11.195435
         ],
         [
-          45.899339,
-          11.257673
+          45.917938,
+          11.19485
         ]
       ]
     },
     {
-      "id": "walk_node_21_node_81",
-      "name": "Walk: Coston - Monte Coston (Base) ↔ Junction: Dosso del gallo",
-      "type": "walk",
-      "from": "node_21",
-      "to": "node_81",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          45.899085,
-          11.258032
-        ],
-        [
-          45.899339,
-          11.257673
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_27_node_108",
+      "id": "walk_node_78_node_108",
       "name": "Walk: Tre Sassi - Monte Coston (Base) ↔ Junction: Rives Rosso",
       "type": "walk",
-      "from": "node_27",
+      "from": "node_78",
       "to": "node_108",
       "distance": 0.03,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 1,
       "bidirectional": true,
       "geometry": [
         [
@@ -10543,14 +10655,14 @@
       ]
     },
     {
-      "id": "walk_node_27_node_124",
+      "id": "walk_node_78_node_123",
       "name": "Walk: Tre Sassi - Monte Coston (Base) ↔ Junction: Variante Tre Sassi",
       "type": "walk",
-      "from": "node_27",
-      "to": "node_124",
+      "from": "node_78",
+      "to": "node_123",
       "distance": 0.05,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 4,
       "bidirectional": true,
       "geometry": [
         [
@@ -10564,140 +10676,14 @@
       ]
     },
     {
-      "id": "walk_node_28_node_97",
-      "name": "Walk: Costa - Dosso della Madonna (Base) ↔ Junction: Dosso della Madonna 2",
+      "id": "walk_node_89_node_127",
+      "name": "Walk: Fondo Piccolo - Plaut (Base) ↔ Junction #128",
       "type": "walk",
-      "from": "node_28",
-      "to": "node_97",
-      "distance": 0.04,
+      "from": "node_89",
+      "to": "node_127",
+      "distance": 0.07,
       "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          45.918055,
-          11.19315
-        ],
-        [
-          45.917953,
-          11.19369
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_30_node_40",
-      "name": "Walk: Passo Coe - Plaut (Base) ↔ Baby Passo Coe (Base)",
-      "type": "walk",
-      "from": "node_30",
-      "to": "node_40",
-      "distance": 0.13,
-      "duration": 2,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          45.877139,
-          11.218116
-        ],
-        [
-          45.876452,
-          11.219412
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_30_node_112",
-      "name": "Walk: Passo Coe - Plaut (Base) ↔ Junction: Leite",
-      "type": "walk",
-      "from": "node_30",
-      "to": "node_112",
-      "distance": 0.02,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          45.877139,
-          11.218116
-        ],
-        [
-          45.876999,
-          11.217866
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_30_node_113",
-      "name": "Walk: Passo Coe - Plaut (Base) ↔ Junction #114",
-      "type": "walk",
-      "from": "node_30",
-      "to": "node_113",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          45.877139,
-          11.218116
-        ],
-        [
-          45.876762,
-          11.218237
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_31_node_37",
-      "name": "Walk: Passo Coe - Plaut (Summit / Top) ↔ Fondo Piccolo - Plaut (Summit / Top)",
-      "type": "walk",
-      "from": "node_31",
-      "to": "node_37",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          45.881041,
-          11.213684
-        ],
-        [
-          45.881109,
-          11.212927
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_34_node_38",
-      "name": "Walk: Malga Piovernetta - Monte Pioverna (Base) ↔ Malga Piovernetta - Termental (Base)",
-      "type": "walk",
-      "from": "node_34",
-      "to": "node_38",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          45.874844,
-          11.226493
-        ],
-        [
-          45.874926,
-          11.226028
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_36_node_42",
-      "name": "Walk: Fondo Piccolo - Plaut (Base) ↔ Baby Fondo Piccolo (Base)",
-      "type": "walk",
-      "from": "node_36",
-      "to": "node_42",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
+      "elevation": -4,
       "bidirectional": true,
       "geometry": [
         [
@@ -10705,41 +10691,20 @@
           11.200203
         ],
         [
-          45.881008,
-          11.199507
+          45.881292,
+          11.199422
         ]
       ]
     },
     {
-      "id": "walk_node_36_node_43",
-      "name": "Walk: Fondo Piccolo - Plaut (Base) ↔ Junction: Cengio Rosso",
-      "type": "walk",
-      "from": "node_36",
-      "to": "node_43",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          45.881001,
-          11.200203
-        ],
-        [
-          45.880678,
-          11.200436
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_36_node_47",
+      "id": "walk_node_89_node_126",
       "name": "Walk: Fondo Piccolo - Plaut (Base) ↔ Baby Fondo Piccolo (Summit / Top)",
       "type": "walk",
-      "from": "node_36",
-      "to": "node_47",
+      "from": "node_89",
+      "to": "node_126",
       "distance": 0.13,
       "duration": 2,
-      "elevation": 0,
+      "elevation": 16,
       "bidirectional": true,
       "geometry": [
         [
@@ -10753,485 +10718,23 @@
       ]
     },
     {
-      "id": "walk_node_36_node_48",
-      "name": "Walk: Fondo Piccolo - Plaut (Base) ↔ Junction #49",
+      "id": "walk_node_98_node_129",
+      "name": "Walk: Junction: Serrada ↔ Junction #130",
       "type": "walk",
-      "from": "node_36",
-      "to": "node_48",
-      "distance": 0.07,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          45.881001,
-          11.200203
-        ],
-        [
-          45.881288,
-          11.199441
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_42_node_43",
-      "name": "Walk: Baby Fondo Piccolo (Base) ↔ Junction: Cengio Rosso",
-      "type": "walk",
-      "from": "node_42",
-      "to": "node_43",
-      "distance": 0.08,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          45.881008,
-          11.199507
-        ],
-        [
-          45.880678,
-          11.200436
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_42_node_48",
-      "name": "Walk: Baby Fondo Piccolo (Base) ↔ Junction #49",
-      "type": "walk",
-      "from": "node_42",
-      "to": "node_48",
+      "from": "node_98",
+      "to": "node_129",
       "distance": 0.03,
       "duration": 1,
       "elevation": 0,
       "bidirectional": true,
       "geometry": [
         [
-          45.881008,
-          11.199507
+          45.888139,
+          11.177106
         ],
         [
-          45.881288,
-          11.199441
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_42_node_71",
-      "name": "Walk: Baby Fondo Piccolo (Base) ↔ Junction: Cengio Rosso",
-      "type": "walk",
-      "from": "node_42",
-      "to": "node_71",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          45.881008,
-          11.199507
-        ],
-        [
-          45.881191,
-          11.198721
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_43_node_48",
-      "name": "Walk: Junction: Cengio Rosso ↔ Junction #49",
-      "type": "walk",
-      "from": "node_43",
-      "to": "node_48",
-      "distance": 0.1,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          45.880678,
-          11.200436
-        ],
-        [
-          45.881288,
-          11.199441
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_44_node_100",
-      "name": "Walk: Junction: Serrada ↔ Junction: Serrada",
-      "type": "walk",
-      "from": "node_44",
-      "to": "node_100",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          45.887968,
-          11.17726
-        ],
-        [
-          45.888183,
-          11.176755
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_47_node_49",
-      "name": "Walk: Baby Fondo Piccolo (Summit / Top) ↔ Junction #50",
-      "type": "walk",
-      "from": "node_47",
-      "to": "node_49",
-      "distance": 0.07,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          45.881598,
-          11.201683
-        ],
-        [
-          45.882153,
-          11.201381
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_48_node_71",
-      "name": "Walk: Junction #49 ↔ Junction: Cengio Rosso",
-      "type": "walk",
-      "from": "node_48",
-      "to": "node_71",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          45.881288,
-          11.199441
-        ],
-        [
-          45.881191,
-          11.198721
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_49_node_125",
-      "name": "Walk: Junction #50 ↔ Junction #126",
-      "type": "walk",
-      "from": "node_49",
-      "to": "node_125",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          45.882153,
-          11.201381
-        ],
-        [
-          45.882557,
-          11.201404
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_50_node_51",
-      "name": "Walk: Campo Scuola Fondo Grande (Base) ↔ Campo Scuola Fondo Grande (Summit / Top)",
-      "type": "walk",
-      "from": "node_50",
-      "to": "node_51",
-      "distance": 0.08,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          45.892533,
-          11.192403
-        ],
-        [
-          45.892067,
-          11.193255
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_50_node_90",
-      "name": "Walk: Campo Scuola Fondo Grande (Base) ↔ Junction: Baby Fondo Grande",
-      "type": "walk",
-      "from": "node_50",
-      "to": "node_90",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          45.892533,
-          11.192403
-        ],
-        [
-          45.89247,
-          11.191956
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_51_node_93",
-      "name": "Walk: Campo Scuola Fondo Grande (Summit / Top) ↔ Junction: Baby Fondo Grande",
-      "type": "walk",
-      "from": "node_51",
-      "to": "node_93",
-      "distance": 0.03,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          45.892067,
-          11.193255
-        ],
-        [
-          45.89182,
-          11.193497
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_54_node_101",
-      "name": "Walk: Junction: Pra Grant ↔ Junction: Serrada",
-      "type": "walk",
-      "from": "node_54",
-      "to": "node_101",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          45.88933,
-          11.162185
-        ],
-        [
-          45.88919,
-          11.162601
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_58_node_59",
-      "name": "Walk: Junction: Mazinga Park ↔ Junction: Mazinga Park",
-      "type": "walk",
-      "from": "node_58",
-      "to": "node_59",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          45.874065,
-          11.207749
-        ],
-        [
-          45.874224,
-          11.207141
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_61_node_131",
-      "name": "Walk: Junction: Cima Spill ↔ Junction: Collegamento",
-      "type": "walk",
-      "from": "node_61",
-      "to": "node_131",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          45.878247,
-          11.194441
-        ],
-        [
-          45.877918,
-          11.19401
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_62_node_77",
-      "name": "Walk: Junction: Passo Coe ↔ Junction: Passo Coe",
-      "type": "walk",
-      "from": "node_62",
-      "to": "node_77",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          45.877195,
-          11.209417
-        ],
-        [
-          45.877357,
-          11.208847
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_65_node_66",
-      "name": "Walk: Junction: Cargaore ↔ Junction: Cargaore",
-      "type": "walk",
-      "from": "node_65",
-      "to": "node_66",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          45.87775,
-          11.20341
-        ],
-        [
-          45.878141,
-          11.203527
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_68_node_99",
-      "name": "Walk: Junction: Collegamento Fondo Piccolo-Fondo Grande ↔ Junction: Collegamento Martinella-Fondo Piccolo",
-      "type": "walk",
-      "from": "node_68",
-      "to": "node_99",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          45.882555,
-          11.196076
-        ],
-        [
-          45.882263,
-          11.195592
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_71_node_75",
-      "name": "Walk: Junction: Cengio Rosso ↔ Junction: Trugalait",
-      "type": "walk",
-      "from": "node_71",
-      "to": "node_75",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          45.881191,
-          11.198721
-        ],
-        [
-          45.881207,
-          11.198002
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_73_node_74",
-      "name": "Walk: Junction: Trugalait ↔ Junction: Trugalait",
-      "type": "walk",
-      "from": "node_73",
-      "to": "node_74",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          45.878898,
-          11.199517
-        ],
-        [
-          45.879298,
-          11.199243
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_82_node_83",
-      "name": "Walk: Junction: Stella d'Italia ↔ Junction: Stella d'Italia",
-      "type": "walk",
-      "from": "node_82",
-      "to": "node_83",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          45.895131,
-          11.198038
-        ],
-        [
-          45.895388,
-          11.197699
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_94_node_98",
-      "name": "Walk: Junction: Martinella Nord ↔ Junction: Collegamento Martinella-Fondo Piccolo",
-      "type": "walk",
-      "from": "node_94",
-      "to": "node_98",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          45.8873,
-          11.180862
-        ],
-        [
-          45.887273,
-          11.181371
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_102_node_103",
-      "name": "Walk: Junction: Pioverna ↔ Junction: Pioverna",
-      "type": "walk",
-      "from": "node_102",
-      "to": "node_103",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          45.880808,
-          11.236982
-        ],
-        [
-          45.880504,
-          11.236608
+          45.888075,
+          11.176739
         ]
       ]
     },
@@ -11243,7 +10746,7 @@
       "to": "node_110",
       "distance": 0.04,
       "duration": 1,
-      "elevation": 0,
+      "elevation": -1,
       "bidirectional": true,
       "geometry": [
         [
@@ -11257,35 +10760,14 @@
       ]
     },
     {
-      "id": "walk_node_102_node_119",
-      "name": "Walk: Junction: Pioverna ↔ Junction: Skiweg Costa D'Agra",
-      "type": "walk",
-      "from": "node_102",
-      "to": "node_119",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          45.880808,
-          11.236982
-        ],
-        [
-          45.880691,
-          11.237643
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_102_node_130",
+      "id": "walk_node_102_node_136",
       "name": "Walk: Junction: Pioverna ↔ Junction: Pioverna",
       "type": "walk",
       "from": "node_102",
-      "to": "node_130",
+      "to": "node_136",
       "distance": 0.04,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 3,
       "bidirectional": true,
       "geometry": [
         [
@@ -11306,7 +10788,7 @@
       "to": "node_110",
       "distance": 0.03,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 4,
       "bidirectional": true,
       "geometry": [
         [
@@ -11320,14 +10802,14 @@
       ]
     },
     {
-      "id": "walk_node_106_node_125",
-      "name": "Walk: Junction #107 ↔ Junction #126",
+      "id": "walk_node_106_node_130",
+      "name": "Walk: Junction #107 ↔ Junction #131",
       "type": "walk",
       "from": "node_106",
-      "to": "node_125",
+      "to": "node_130",
       "distance": 0.03,
       "duration": 1,
-      "elevation": 0,
+      "elevation": -4,
       "bidirectional": true,
       "geometry": [
         [
@@ -11341,14 +10823,14 @@
       ]
     },
     {
-      "id": "walk_node_108_node_124",
+      "id": "walk_node_108_node_123",
       "name": "Walk: Junction: Rives Rosso ↔ Junction: Variante Tre Sassi",
       "type": "walk",
       "from": "node_108",
-      "to": "node_124",
+      "to": "node_123",
       "distance": 0.03,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 3,
       "bidirectional": true,
       "geometry": [
         [
@@ -11362,35 +10844,14 @@
       ]
     },
     {
-      "id": "walk_node_109_node_110",
-      "name": "Walk: Junction #110 ↔ Junction #111",
-      "type": "walk",
-      "from": "node_109",
-      "to": "node_110",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          45.880084,
-          11.237417
-        ],
-        [
-          45.880473,
-          11.237018
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_109_node_119",
+      "id": "walk_node_109_node_118",
       "name": "Walk: Junction #110 ↔ Junction: Skiweg Costa D'Agra",
       "type": "walk",
       "from": "node_109",
-      "to": "node_119",
+      "to": "node_118",
       "distance": 0.07,
       "duration": 1,
-      "elevation": 0,
+      "elevation": -11,
       "bidirectional": true,
       "geometry": [
         [
@@ -11404,32 +10865,11 @@
       ]
     },
     {
-      "id": "walk_node_109_node_120",
-      "name": "Walk: Junction #110 ↔ Junction: Skiweg Costa D'Agra",
-      "type": "walk",
-      "from": "node_109",
-      "to": "node_120",
-      "distance": 0.07,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          45.880084,
-          11.237417
-        ],
-        [
-          45.880517,
-          11.237991
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_110_node_119",
+      "id": "walk_node_110_node_118",
       "name": "Walk: Junction #111 ↔ Junction: Skiweg Costa D'Agra",
       "type": "walk",
       "from": "node_110",
-      "to": "node_119",
+      "to": "node_118",
       "distance": 0.05,
       "duration": 1,
       "elevation": 0,
@@ -11446,98 +10886,35 @@
       ]
     },
     {
-      "id": "walk_node_112_node_113",
-      "name": "Walk: Junction: Leite ↔ Junction #114",
+      "id": "walk_node_126_node_128",
+      "name": "Walk: Baby Fondo Piccolo (Summit / Top) ↔ Junction #129",
       "type": "walk",
-      "from": "node_112",
-      "to": "node_113",
-      "distance": 0.04,
+      "from": "node_126",
+      "to": "node_128",
+      "distance": 0.07,
       "duration": 1,
       "elevation": 0,
       "bidirectional": true,
       "geometry": [
         [
-          45.876999,
-          11.217866
+          45.881598,
+          11.201683
         ],
         [
-          45.876762,
-          11.218237
+          45.882153,
+          11.201381
         ]
       ]
     },
     {
-      "id": "walk_node_116_node_117",
-      "name": "Walk: Junction: Leite ↔ Junction: Leite",
-      "type": "walk",
-      "from": "node_116",
-      "to": "node_117",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          45.877917,
-          11.217323
-        ],
-        [
-          45.877595,
-          11.217367
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_118_node_126",
-      "name": "Walk: Junction #119 ↔ Junction #127",
-      "type": "walk",
-      "from": "node_118",
-      "to": "node_126",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          45.877724,
-          11.210914
-        ],
-        [
-          45.877357,
-          11.210539
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_119_node_120",
-      "name": "Walk: Junction: Skiweg Costa D'Agra ↔ Junction: Skiweg Costa D'Agra",
-      "type": "walk",
-      "from": "node_119",
-      "to": "node_120",
-      "distance": 0.03,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          45.880691,
-          11.237643
-        ],
-        [
-          45.880517,
-          11.237991
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_127_node_129",
+      "id": "walk_node_132_node_135",
       "name": "Walk: Junction: Baby Costa ↔ Junction: Dosso della Madonna 1",
       "type": "walk",
-      "from": "node_127",
-      "to": "node_129",
+      "from": "node_132",
+      "to": "node_135",
       "distance": 0.04,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 1,
       "bidirectional": true,
       "geometry": [
         [
@@ -11547,69 +10924,6 @@
         [
           45.917605,
           11.194748
-        ]
-      ]
-    },
-    {
-      "id": "summit_access_node_20_node_79",
-      "name": "Piste Access: Baby Coston (Summit / Top) ➔ Junction: Larici",
-      "type": "slope",
-      "difficulty": "blue",
-      "from": "node_20",
-      "to": "node_79",
-      "distance": 0.55,
-      "duration": 1,
-      "elevation": -20,
-      "geometry": [
-        [
-          45.894477,
-          11.25421
-        ],
-        [
-          45.893126,
-          11.261095
-        ]
-      ]
-    },
-    {
-      "id": "slope_return_node_20_node_21",
-      "name": "Skiway: Baby Coston (Summit / Top) ➔ Coston - Monte Coston (Base)",
-      "type": "slope",
-      "difficulty": "blue",
-      "from": "node_20",
-      "to": "node_21",
-      "distance": 0.59,
-      "duration": 1,
-      "elevation": -15,
-      "geometry": [
-        [
-          45.894477,
-          11.25421
-        ],
-        [
-          45.899085,
-          11.258032
-        ]
-      ]
-    },
-    {
-      "id": "slope_return_node_23_node_21",
-      "name": "Skiway: Fiorentini (Base) ➔ Coston - Monte Coston (Base)",
-      "type": "slope",
-      "difficulty": "blue",
-      "from": "node_23",
-      "to": "node_21",
-      "distance": 0.51,
-      "duration": 1,
-      "elevation": -15,
-      "geometry": [
-        [
-          45.896611,
-          11.263565
-        ],
-        [
-          45.899085,
-          11.258032
         ]
       ]
     }

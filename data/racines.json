@@ -2,7 +2,14 @@
   "id": "racines",
   "name": "Racines-Giovo (Ratschings-Jaufen)",
   "country": "Italy",
+  "countryCode": "IT",
   "flag": "🇮🇹",
+  "timezone": "Europe/Rome",
+  "season": {
+    "start": "12-01",
+    "end": "04-15",
+    "source": "Ventana genérica del 1 de diciembre al 15 de abril, sin fechas propias de la estación"
+  },
   "bounds": [
     [
       46.8353,
@@ -18,10 +25,16 @@
     11.3037
   ],
   "stats": {
-    "slopes": "23.7 km",
-    "lifts": 11,
-    "elevation": "1300m - 2150m",
-    "drop": "850m"
+    "slopes": "23.6 km",
+    "lifts": 12,
+    "elevation": "1294m - 2140m",
+    "drop": "846m"
+  },
+  "sources": {
+    "osm": "2026-12-03T01:52:08Z",
+    "elevation": "Copernicus GLO-30",
+    "elevationNotice": "produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.",
+    "generated": "2026-12-03"
   },
   "nodes": [
     {
@@ -29,385 +42,448 @@
       "name": "Ratschings-Jaufen - Racines-Giovo (Base)",
       "lat": 46.864052,
       "lng": 11.308885,
-      "type": "station"
+      "type": "station",
+      "ele": 1294
     },
     {
       "id": "node_1",
       "name": "Ratschings-Jaufen - Racines-Giovo (Summit / Top)",
       "lat": 46.847663,
       "lng": 11.304847,
-      "type": "station"
+      "type": "station",
+      "ele": 1838
     },
     {
       "id": "node_2",
       "name": "Wasserfalleralm (Base)",
       "lat": 46.861046,
       "lng": 11.301944,
-      "type": "station"
+      "type": "station",
+      "ele": 1455
     },
     {
       "id": "node_3",
       "name": "Wasserfalleralm (Summit / Top)",
       "lat": 46.845821,
       "lng": 11.295383,
-      "type": "station"
+      "type": "station",
+      "ele": 1903
     },
     {
       "id": "node_4",
       "name": "Saxner (Base)",
       "lat": 46.85004,
       "lng": 11.295085,
-      "type": "station"
+      "type": "station",
+      "ele": 1803
     },
     {
       "id": "node_5",
       "name": "Saxner (Summit / Top)",
       "lat": 46.841387,
       "lng": 11.28436,
-      "type": "station"
+      "type": "station",
+      "ele": 2140
     },
     {
       "id": "node_6",
       "name": "Kalcher Alm - Malga Calice (Base)",
       "lat": 46.85076,
       "lng": 11.321663,
-      "type": "station"
+      "type": "station",
+      "ele": 1829
     },
     {
       "id": "node_7",
       "name": "Kalcher Alm - Malga Calice (Summit / Top)",
       "lat": 46.8425,
       "lng": 11.322163,
-      "type": "station"
+      "type": "station",
+      "ele": 2018
     },
     {
       "id": "node_8",
       "name": "Rinneralm - Malga Rinner (Base)",
       "lat": 46.849069,
       "lng": 11.307055,
-      "type": "station"
+      "type": "station",
+      "ele": 1828
     },
     {
       "id": "node_9",
       "name": "Rinneralm - Malga Rinner (Summit / Top)",
       "lat": 46.840335,
       "lng": 11.314337,
-      "type": "station"
+      "type": "station",
+      "ele": 2102
     },
     {
       "id": "node_10",
       "name": "Enzian (Base)",
       "lat": 46.848163,
       "lng": 11.303294,
-      "type": "station"
+      "type": "station",
+      "ele": 1825
     },
     {
       "id": "node_11",
       "name": "Enzian (Summit / Top)",
       "lat": 46.8407,
       "lng": 11.301925,
-      "type": "station"
+      "type": "station",
+      "ele": 2065
     },
     {
       "id": "node_12",
-      "name": "Blosegg - Maso Blasegger (Base)",
-      "lat": 46.864426,
-      "lng": 11.307396,
-      "type": "station"
-    },
-    {
-      "id": "node_13",
-      "name": "Blosegg - Maso Blasegger (Summit / Top)",
-      "lat": 46.859782,
-      "lng": 11.302582,
-      "type": "station"
-    },
-    {
-      "id": "node_14",
-      "name": "Junction: Aberhamwiese",
-      "lat": 46.863848,
-      "lng": 11.309726,
-      "type": "intersection"
-    },
-    {
-      "id": "node_15",
-      "name": "Junction #16",
-      "lat": 46.861493,
-      "lng": 11.309226,
-      "type": "intersection"
-    },
-    {
-      "id": "node_16",
-      "name": "Junction #17",
-      "lat": 46.849159,
-      "lng": 11.305525,
-      "type": "intersection"
-    },
-    {
-      "id": "node_17",
-      "name": "Junction #18",
-      "lat": 46.849136,
-      "lng": 11.306328,
-      "type": "intersection"
-    },
-    {
-      "id": "node_18",
-      "name": "Junction #19",
-      "lat": 46.849497,
-      "lng": 11.305786,
-      "type": "intersection"
-    },
-    {
-      "id": "node_19",
-      "name": "Junction #20",
-      "lat": 46.849432,
-      "lng": 11.306473,
-      "type": "intersection"
-    },
-    {
-      "id": "node_20",
-      "name": "Junction #21",
-      "lat": 46.84998,
-      "lng": 11.305903,
-      "type": "intersection"
-    },
-    {
-      "id": "node_21",
       "name": "Junction: 16 Saxner II",
       "lat": 46.842419,
       "lng": 11.28376,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2111
     },
     {
-      "id": "node_22",
+      "id": "node_13",
       "name": "Junction: 16 Saxner II",
       "lat": 46.84702,
       "lng": 11.288966,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1936
     },
     {
-      "id": "node_23",
+      "id": "node_14",
       "name": "Junction: 16 Saxner II",
       "lat": 46.848907,
       "lng": 11.29459,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1825
     },
     {
-      "id": "node_24",
+      "id": "node_15",
       "name": "Junction: 16 Saxner II",
       "lat": 46.849669,
       "lng": 11.295272,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1806
     },
     {
-      "id": "node_25",
+      "id": "node_16",
       "name": "Junction: Verbindung Ratschungs Jaufen",
       "lat": 46.847275,
       "lng": 11.317629,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1961
     },
     {
-      "id": "node_26",
+      "id": "node_17",
       "name": "Junction: Kalcher Alm I",
       "lat": 46.842456,
       "lng": 11.321588,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2020
     },
     {
-      "id": "node_27",
+      "id": "node_18",
       "name": "Junction: Kalcher Alm I",
       "lat": 46.847189,
       "lng": 11.321018,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1905
     },
     {
-      "id": "node_28",
+      "id": "node_19",
       "name": "Junction: Kalcher Alm I",
       "lat": 46.849955,
       "lng": 11.321307,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1841
     },
     {
-      "id": "node_29",
+      "id": "node_20",
       "name": "Junction: Verbindung Jaufen-Ratschings",
       "lat": 46.847681,
       "lng": 11.309294,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1874
     },
     {
-      "id": "node_30",
+      "id": "node_21",
       "name": "Junction: Rinneralm II",
       "lat": 46.84619,
       "lng": 11.308965,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1906
     },
     {
-      "id": "node_31",
+      "id": "node_22",
       "name": "Junction: Rinneralm I",
       "lat": 46.841579,
       "lng": 11.311645,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2052
     },
     {
-      "id": "node_32",
-      "name": "Junction: Rinneralm Profi",
+      "id": "node_23",
+      "name": "Junction: Piste 2b",
       "lat": 46.845676,
       "lng": 11.306279,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1898
     },
     {
-      "id": "node_33",
+      "id": "node_24",
       "name": "Junction: Saxner I",
       "lat": 46.843992,
       "lng": 11.290464,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1994
+    },
+    {
+      "id": "node_25",
+      "name": "Junction: Saxner I",
+      "lat": 46.845671,
+      "lng": 11.294031,
+      "type": "intersection",
+      "ele": 1901
+    },
+    {
+      "id": "node_26",
+      "name": "Junction: Saxner I",
+      "lat": 46.846257,
+      "lng": 11.294832,
+      "type": "intersection",
+      "ele": 1889
+    },
+    {
+      "id": "node_27",
+      "name": "Junction: Wasserfalleralm - Malga Cascata",
+      "lat": 46.840853,
+      "lng": 11.300755,
+      "type": "intersection",
+      "ele": 2054
+    },
+    {
+      "id": "node_28",
+      "name": "Junction: Wasserfalleralm - Malga Cascata",
+      "lat": 46.841523,
+      "lng": 11.298479,
+      "type": "intersection",
+      "ele": 2028
+    },
+    {
+      "id": "node_29",
+      "name": "Junction: Enzian I",
+      "lat": 46.841783,
+      "lng": 11.303729,
+      "type": "intersection",
+      "ele": 2017
+    },
+    {
+      "id": "node_30",
+      "name": "Junction: Enzian I",
+      "lat": 46.84663,
+      "lng": 11.305795,
+      "type": "intersection",
+      "ele": 1864
+    },
+    {
+      "id": "node_31",
+      "name": "Junction: Piste 2C",
+      "lat": 46.841774,
+      "lng": 11.306908,
+      "type": "intersection",
+      "ele": 2024
+    },
+    {
+      "id": "node_32",
+      "name": "Junction: Verbindung Wasserfalleralm-Enzian",
+      "lat": 46.846357,
+      "lng": 11.295855,
+      "type": "intersection",
+      "ele": 1891
+    },
+    {
+      "id": "node_33",
+      "name": "Junction: Blosegg",
+      "lat": 46.859738,
+      "lng": 11.302526,
+      "type": "intersection",
+      "ele": 1472
     },
     {
       "id": "node_34",
       "name": "Junction: Saxner I",
-      "lat": 46.845671,
-      "lng": 11.294031,
-      "type": "intersection"
+      "lat": 46.84584,
+      "lng": 11.290041,
+      "type": "intersection",
+      "ele": 1956
     },
     {
       "id": "node_35",
-      "name": "Junction: Saxner I",
-      "lat": 46.846257,
-      "lng": 11.294832,
-      "type": "intersection"
-    },
-    {
-      "id": "node_36",
-      "name": "Junction: Wasserfalleralm - Malga Cascata",
-      "lat": 46.840853,
-      "lng": 11.300755,
-      "type": "intersection"
-    },
-    {
-      "id": "node_37",
-      "name": "Junction: Wasserfalleralm - Malga Cascata",
-      "lat": 46.841523,
-      "lng": 11.298479,
-      "type": "intersection"
-    },
-    {
-      "id": "node_38",
-      "name": "Junction: Enzian I",
-      "lat": 46.841783,
-      "lng": 11.303729,
-      "type": "intersection"
-    },
-    {
-      "id": "node_39",
-      "name": "Junction: Enzian I",
-      "lat": 46.84663,
-      "lng": 11.305795,
-      "type": "intersection"
-    },
-    {
-      "id": "node_40",
-      "name": "Junction #41",
-      "lat": 46.841774,
-      "lng": 11.306908,
-      "type": "intersection"
-    },
-    {
-      "id": "node_41",
-      "name": "Junction: Verbindung Wasserfalleralm-Enzian",
-      "lat": 46.846357,
-      "lng": 11.295855,
-      "type": "intersection"
-    },
-    {
-      "id": "node_42",
-      "name": "Junction: Saxner I",
-      "lat": 46.84584,
-      "lng": 11.290041,
-      "type": "intersection"
-    },
-    {
-      "id": "node_43",
       "name": "Junction: Saxner II",
       "lat": 46.846759,
       "lng": 11.289336,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1941
     },
     {
-      "id": "node_44",
+      "id": "node_36",
       "name": "Junction: 12 Enzian II",
       "lat": 46.842732,
       "lng": 11.299924,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1999
     },
     {
-      "id": "node_45",
+      "id": "node_37",
       "name": "Junction: 12 Enzian II",
       "lat": 46.845901,
       "lng": 11.301728,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1894
     },
     {
-      "id": "node_46",
+      "id": "node_38",
       "name": "Junction: 12 Enzian II",
       "lat": 46.847863,
       "lng": 11.301607,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1835
     },
     {
-      "id": "node_47",
-      "name": "Junction #48",
+      "id": "node_39",
+      "name": "Junction: Piste 2b",
       "lat": 46.847932,
       "lng": 11.305926,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1834
     },
     {
-      "id": "node_48",
+      "id": "node_40",
       "name": "Junction: Aberhamwiese",
       "lat": 46.861863,
       "lng": 11.309414,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1341
     },
     {
-      "id": "node_49",
+      "id": "node_41",
+      "name": "Junction: Aberhamwiese",
+      "lat": 46.863848,
+      "lng": 11.309726,
+      "type": "intersection",
+      "ele": 1294
+    },
+    {
+      "id": "node_42",
       "name": "Junction: Blosegg",
       "lat": 46.861908,
       "lng": 11.302874,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1418
     },
     {
-      "id": "node_50",
+      "id": "node_43",
+      "name": "Junction #44",
+      "lat": 46.849119,
+      "lng": 11.306355,
+      "type": "intersection",
+      "ele": 1822
+    },
+    {
+      "id": "node_44",
       "name": "Junction: Verbindung Wasserfalleralm-Enzian - Collegamento Malga Cascata-Enzian",
       "lat": 46.846976,
       "lng": 11.29621,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1881
+    },
+    {
+      "id": "node_45",
+      "name": "Blosegg - Maso Blasegger (Summit / Top)",
+      "lat": 46.860091,
+      "lng": 11.302683,
+      "type": "station",
+      "ele": 1460
+    },
+    {
+      "id": "node_46",
+      "name": "Junction: Piste 2b",
+      "lat": 46.846697,
+      "lng": 11.304006,
+      "type": "intersection",
+      "ele": 1862
+    },
+    {
+      "id": "node_47",
+      "name": "Junction: Piste 2b",
+      "lat": 46.847426,
+      "lng": 11.305759,
+      "type": "intersection",
+      "ele": 1842
+    },
+    {
+      "id": "node_48",
+      "name": "Blosegg - Maso Blasegger (Base)",
+      "lat": 46.864426,
+      "lng": 11.307396,
+      "type": "station",
+      "ele": 1294
+    },
+    {
+      "id": "node_49",
+      "name": "Junction #50",
+      "lat": 46.861493,
+      "lng": 11.309226,
+      "type": "intersection",
+      "ele": 1359
+    },
+    {
+      "id": "node_50",
+      "name": "Junction #51",
+      "lat": 46.849159,
+      "lng": 11.305525,
+      "type": "intersection",
+      "ele": 1817
     },
     {
       "id": "node_51",
-      "name": "Junction: Blosegg",
-      "lat": 46.860135,
-      "lng": 11.302594,
-      "type": "intersection"
+      "name": "Junction #52",
+      "lat": 46.849497,
+      "lng": 11.305786,
+      "type": "intersection",
+      "ele": 1814
     },
     {
       "id": "node_52",
-      "name": "Junction: Rinneralm Profi",
-      "lat": 46.846697,
-      "lng": 11.304006,
-      "type": "intersection"
+      "name": "Junction #53",
+      "lat": 46.849318,
+      "lng": 11.306347,
+      "type": "intersection",
+      "ele": 1822
     },
     {
       "id": "node_53",
-      "name": "Junction: Rinneralm I",
-      "lat": 46.843851,
-      "lng": 11.309973,
-      "type": "intersection"
+      "name": "Junction #54",
+      "lat": 46.84998,
+      "lng": 11.305903,
+      "type": "intersection",
+      "ele": 1807
     },
     {
       "id": "node_54",
+      "name": "Junction: Rinneralm I",
+      "lat": 46.843851,
+      "lng": 11.309973,
+      "type": "intersection",
+      "ele": 1976
+    },
+    {
+      "id": "node_55",
       "name": "Junction: Verbindung Wasserfalleralm-Enzian - Collegamento Malga Cascata-Enzian",
       "lat": 46.846037,
       "lng": 11.296607,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1901
     }
   ],
   "edges": [
@@ -418,8 +494,8 @@
       "from": "node_0",
       "to": "node_1",
       "distance": 1.83,
-      "duration": 4,
-      "elevation": 402,
+      "duration": 5,
+      "elevation": 544,
       "geometry": [
         [
           46.864084,
@@ -489,8 +565,8 @@
       "from": "node_2",
       "to": "node_3",
       "distance": 1.74,
-      "duration": 6,
-      "elevation": 382,
+      "duration": 7,
+      "elevation": 448,
       "geometry": [
         [
           46.860966,
@@ -567,8 +643,8 @@
       "from": "node_4",
       "to": "node_5",
       "distance": 1.22,
-      "duration": 4,
-      "elevation": 268,
+      "duration": 5,
+      "elevation": 337,
       "geometry": [
         [
           46.849972,
@@ -637,8 +713,8 @@
       "from": "node_6",
       "to": "node_7",
       "distance": 0.91,
-      "duration": 3,
-      "elevation": 200,
+      "duration": 4,
+      "elevation": 189,
       "geometry": [
         [
           46.850682,
@@ -688,7 +764,7 @@
       "to": "node_9",
       "distance": 1.1,
       "duration": 4,
-      "elevation": 242,
+      "elevation": 274,
       "geometry": [
         [
           46.848908,
@@ -750,7 +826,7 @@
       "to": "node_11",
       "distance": 0.8,
       "duration": 3,
-      "elevation": 176,
+      "elevation": 240,
       "geometry": [
         [
           46.847916,
@@ -805,172 +881,14 @@
       "operatingHours": "08:45-16:45"
     },
     {
-      "id": "lift_207590650",
-      "name": "Blosegg - Maso Blasegger",
-      "type": "lift",
-      "from": "node_12",
-      "to": "node_13",
-      "distance": 0.6,
-      "duration": 2,
-      "elevation": 132,
-      "geometry": [
-        [
-          46.864426,
-          11.307396
-        ],
-        [
-          46.864318,
-          11.307285
-        ],
-        [
-          46.864019,
-          11.306979
-        ],
-        [
-          46.863468,
-          11.306413
-        ],
-        [
-          46.863111,
-          11.306048
-        ],
-        [
-          46.861743,
-          11.304646
-        ],
-        [
-          46.860795,
-          11.303673
-        ],
-        [
-          46.860304,
-          11.303162
-        ],
-        [
-          46.860003,
-          11.302861
-        ]
-      ],
-      "subtype": "chair_lift",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_207590654",
-      "name": "Lift 207590654",
-      "type": "lift",
-      "from": "node_14",
-      "to": "node_15",
-      "distance": 0.27,
-      "duration": 2,
-      "elevation": 59,
-      "geometry": [
-        [
-          46.863934,
-          11.309601
-        ],
-        [
-          46.863879,
-          11.309593
-        ],
-        [
-          46.863509,
-          11.309536
-        ],
-        [
-          46.862784,
-          11.309425
-        ],
-        [
-          46.861919,
-          11.309291
-        ],
-        [
-          46.861879,
-          11.309285
-        ],
-        [
-          46.861493,
-          11.309226
-        ]
-      ],
-      "subtype": "drag_lift",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_208062338",
-      "name": "Lift 208062338",
-      "type": "lift",
-      "from": "node_16",
-      "to": "node_17",
-      "distance": 0.05,
-      "duration": 2,
-      "elevation": 11,
-      "geometry": [
-        [
-          46.849159,
-          11.305525
-        ],
-        [
-          46.84904,
-          11.306138
-        ]
-      ],
-      "subtype": "magic_carpet",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_208062339",
-      "name": "Lift 208062339",
-      "type": "lift",
-      "from": "node_18",
-      "to": "node_19",
-      "distance": 0.05,
-      "duration": 2,
-      "elevation": 11,
-      "geometry": [
-        [
-          46.849507,
-          11.305821
-        ],
-        [
-          46.849432,
-          11.306473
-        ]
-      ],
-      "subtype": "magic_carpet",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_208062341",
-      "name": "Lift 208062341",
-      "type": "lift",
-      "from": "node_20",
-      "to": "node_18",
-      "distance": 0.06,
-      "duration": 2,
-      "elevation": 13,
-      "geometry": [
-        [
-          46.84998,
-          11.305903
-        ],
-        [
-          46.849488,
-          11.305751
-        ]
-      ],
-      "subtype": "magic_carpet",
-      "operatingHours": "08:45-16:45"
-    },
-    {
       "id": "piste_22789203_1",
       "name": "16 Saxner II",
       "type": "slope",
       "from": "node_5",
-      "to": "node_21",
+      "to": "node_12",
       "distance": 0.12,
       "duration": 1,
-      "elevation": -19,
+      "elevation": -29,
       "geometry": [
         [
           46.841462,
@@ -999,11 +917,11 @@
       "id": "piste_22789203_2",
       "name": "16 Saxner II",
       "type": "slope",
-      "from": "node_21",
-      "to": "node_22",
+      "from": "node_12",
+      "to": "node_13",
       "distance": 0.97,
-      "duration": 1,
-      "elevation": -155,
+      "duration": 2,
+      "elevation": -175,
       "geometry": [
         [
           46.842419,
@@ -1080,11 +998,11 @@
       "id": "piste_22789203_3",
       "name": "16 Saxner II",
       "type": "slope",
-      "from": "node_22",
-      "to": "node_23",
+      "from": "node_13",
+      "to": "node_14",
       "distance": 0.5,
       "duration": 1,
-      "elevation": -80,
+      "elevation": -111,
       "geometry": [
         [
           46.84702,
@@ -1121,11 +1039,11 @@
       "id": "piste_22789203_5",
       "name": "16 Saxner II",
       "type": "slope",
-      "from": "node_23",
-      "to": "node_24",
+      "from": "node_14",
+      "to": "node_15",
       "distance": 0.08,
       "duration": 1,
-      "elevation": -12,
+      "elevation": -19,
       "geometry": [
         [
           46.848937,
@@ -1142,11 +1060,11 @@
       "id": "piste_22789203_7",
       "name": "16 Saxner II",
       "type": "slope",
-      "from": "node_24",
+      "from": "node_15",
       "to": "node_4",
-      "distance": 0.05,
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -3,
       "geometry": [
         [
           46.849839,
@@ -1168,10 +1086,10 @@
       "name": "Verbindung Ratschungs Jaufen",
       "type": "slope",
       "from": "node_9",
-      "to": "node_25",
+      "to": "node_16",
       "distance": 0.81,
-      "duration": 1,
-      "elevation": -129,
+      "duration": 2,
+      "elevation": -141,
       "geometry": [
         [
           46.840411,
@@ -1232,11 +1150,11 @@
       "id": "piste_22789249_0",
       "name": "Kalcher Alm I",
       "type": "slope",
-      "from": "node_26",
-      "to": "node_27",
+      "from": "node_17",
+      "to": "node_18",
       "distance": 0.54,
       "duration": 1,
-      "elevation": -86,
+      "elevation": -115,
       "geometry": [
         [
           46.842403,
@@ -1285,11 +1203,11 @@
       "id": "piste_22789249_2",
       "name": "Kalcher Alm I",
       "type": "slope",
-      "from": "node_27",
-      "to": "node_28",
+      "from": "node_18",
+      "to": "node_19",
       "distance": 0.31,
       "duration": 1,
-      "elevation": -49,
+      "elevation": -64,
       "geometry": [
         [
           46.847291,
@@ -1322,7 +1240,7 @@
       "id": "piste_22789249_3",
       "name": "Kalcher Alm I",
       "type": "slope",
-      "from": "node_28",
+      "from": "node_19",
       "to": "node_6",
       "distance": 0.08,
       "duration": 1,
@@ -1347,11 +1265,11 @@
       "id": "piste_22789257_1",
       "name": "Verbindung Jaufen-Ratschings",
       "type": "slope",
-      "from": "node_25",
-      "to": "node_29",
+      "from": "node_16",
+      "to": "node_20",
       "distance": 0.73,
-      "duration": 1,
-      "elevation": -116,
+      "duration": 2,
+      "elevation": -87,
       "geometry": [
         [
           46.847327,
@@ -1448,11 +1366,11 @@
       "id": "piste_22789257_2",
       "name": "Verbindung Jaufen-Ratschings",
       "type": "slope",
-      "from": "node_29",
+      "from": "node_20",
       "to": "node_8",
       "distance": 0.2,
       "duration": 1,
-      "elevation": -32,
+      "elevation": -46,
       "geometry": [
         [
           46.84773,
@@ -1479,13 +1397,13 @@
     },
     {
       "id": "piste_22789260_0",
-      "name": "Piste 22789260",
+      "name": "",
       "type": "slope",
-      "from": "node_30",
-      "to": "node_29",
+      "from": "node_21",
+      "to": "node_20",
       "distance": 0.17,
       "duration": 1,
-      "elevation": -27,
+      "elevation": -32,
       "geometry": [
         [
           46.84619,
@@ -1508,13 +1426,13 @@
     },
     {
       "id": "piste_22789264_0",
-      "name": "Piste 22789264",
+      "name": "",
       "type": "slope",
       "from": "node_9",
-      "to": "node_31",
+      "to": "node_22",
       "distance": 0.24,
       "duration": 1,
-      "elevation": -38,
+      "elevation": -50,
       "geometry": [
         [
           46.840285,
@@ -1533,13 +1451,13 @@
     },
     {
       "id": "piste_22789264_1",
-      "name": "Piste 22789264",
+      "name": "",
       "type": "slope",
-      "from": "node_31",
-      "to": "node_32",
+      "from": "node_22",
+      "to": "node_23",
       "distance": 0.63,
       "duration": 1,
-      "elevation": -100,
+      "elevation": -154,
       "geometry": [
         [
           46.841579,
@@ -1589,10 +1507,10 @@
       "name": "Saxner I",
       "type": "slope",
       "from": "node_5",
-      "to": "node_33",
+      "to": "node_24",
       "distance": 0.71,
       "duration": 1,
-      "elevation": -113,
+      "elevation": -146,
       "geometry": [
         [
           46.841297,
@@ -1673,11 +1591,11 @@
       "id": "piste_22789291_3",
       "name": "Saxner I",
       "type": "slope",
-      "from": "node_33",
-      "to": "node_34",
+      "from": "node_24",
+      "to": "node_25",
       "distance": 0.35,
       "duration": 1,
-      "elevation": -56,
+      "elevation": -93,
       "geometry": [
         [
           46.843992,
@@ -1730,11 +1648,11 @@
       "id": "piste_22789291_6",
       "name": "Saxner I",
       "type": "slope",
-      "from": "node_34",
-      "to": "node_35",
+      "from": "node_25",
+      "to": "node_26",
       "distance": 0.06,
       "duration": 1,
-      "elevation": -9,
+      "elevation": -12,
       "geometry": [
         [
           46.845782,
@@ -1751,11 +1669,11 @@
       "id": "piste_22789291_9",
       "name": "Saxner I",
       "type": "slope",
-      "from": "node_35",
-      "to": "node_23",
+      "from": "node_26",
+      "to": "node_14",
       "distance": 0.28,
       "duration": 1,
-      "elevation": -44,
+      "elevation": -64,
       "geometry": [
         [
           46.846405,
@@ -1776,11 +1694,11 @@
       "id": "piste_22789291_10",
       "name": "Saxner I",
       "type": "slope",
-      "from": "node_23",
-      "to": "node_24",
+      "from": "node_14",
+      "to": "node_15",
       "distance": 0.08,
       "duration": 1,
-      "elevation": -12,
+      "elevation": -19,
       "geometry": [
         [
           46.848937,
@@ -1798,7 +1716,7 @@
       "name": "Wasserfalleralm - Malga Cascata",
       "type": "slope",
       "from": "node_11",
-      "to": "node_36",
+      "to": "node_27",
       "distance": 0.07,
       "duration": 1,
       "elevation": -11,
@@ -1818,11 +1736,11 @@
       "id": "piste_22789301_4",
       "name": "Wasserfalleralm - Malga Cascata",
       "type": "slope",
-      "from": "node_36",
-      "to": "node_37",
+      "from": "node_27",
+      "to": "node_28",
       "distance": 0.2,
       "duration": 1,
-      "elevation": -32,
+      "elevation": -26,
       "geometry": [
         [
           46.840886,
@@ -1859,11 +1777,11 @@
       "id": "piste_22789301_5",
       "name": "Wasserfalleralm - Malga Cascata",
       "type": "slope",
-      "from": "node_37",
+      "from": "node_28",
       "to": "node_3",
       "distance": 0.52,
       "duration": 1,
-      "elevation": -83,
+      "elevation": -125,
       "geometry": [
         [
           46.841523,
@@ -1913,10 +1831,10 @@
       "name": "Wasserfalleralm - Malga Cascata",
       "type": "slope",
       "from": "node_3",
-      "to": "node_35",
+      "to": "node_26",
       "distance": 0.06,
       "duration": 1,
-      "elevation": -9,
+      "elevation": -14,
       "geometry": [
         [
           46.845755,
@@ -1934,10 +1852,10 @@
       "name": "Enzian I",
       "type": "slope",
       "from": "node_11",
-      "to": "node_38",
+      "to": "node_29",
       "distance": 0.23,
       "duration": 1,
-      "elevation": -36,
+      "elevation": -48,
       "geometry": [
         [
           46.840751,
@@ -1978,11 +1896,11 @@
       "id": "piste_22789311_1",
       "name": "Enzian I",
       "type": "slope",
-      "from": "node_38",
-      "to": "node_39",
+      "from": "node_29",
+      "to": "node_30",
       "distance": 0.57,
       "duration": 1,
-      "elevation": -91,
+      "elevation": -153,
       "geometry": [
         [
           46.841783,
@@ -2044,10 +1962,10 @@
       "name": "Piste 2C",
       "type": "slope",
       "from": "node_11",
-      "to": "node_40",
+      "to": "node_31",
       "distance": 0.39,
       "duration": 1,
-      "elevation": -62,
+      "elevation": -41,
       "geometry": [
         [
           46.840546,
@@ -2088,7 +2006,7 @@
       "to": "node_10",
       "distance": 0.1,
       "duration": 1,
-      "elevation": -16,
+      "elevation": -13,
       "geometry": [
         [
           46.847679,
@@ -2110,10 +2028,10 @@
       "name": "Verbindung Wasserfalleralm-Enzian",
       "type": "slope",
       "from": "node_3",
-      "to": "node_41",
+      "to": "node_32",
       "distance": 0.07,
       "duration": 1,
-      "elevation": -11,
+      "elevation": -12,
       "geometry": [
         [
           46.846,
@@ -2132,13 +2050,13 @@
     },
     {
       "id": "piste_52390078_0",
-      "name": "Piste 52390078",
+      "name": "",
       "type": "slope",
-      "from": "node_13",
+      "from": "node_33",
       "to": "node_2",
       "distance": 0.13,
       "duration": 1,
-      "elevation": -20,
+      "elevation": -17,
       "geometry": [
         [
           46.859814,
@@ -2159,11 +2077,11 @@
       "id": "piste_52624809_0",
       "name": "Saxner I",
       "type": "slope",
-      "from": "node_33",
-      "to": "node_42",
+      "from": "node_24",
+      "to": "node_34",
       "distance": 0.22,
       "duration": 1,
-      "elevation": -35,
+      "elevation": -38,
       "geometry": [
         [
           46.843992,
@@ -2188,11 +2106,11 @@
       "id": "piste_52624810_0",
       "name": "Saxner II",
       "type": "slope",
-      "from": "node_21",
-      "to": "node_42",
+      "from": "node_12",
+      "to": "node_34",
       "distance": 0.61,
       "duration": 1,
-      "elevation": -97,
+      "elevation": -155,
       "geometry": [
         [
           46.842419,
@@ -2257,11 +2175,11 @@
       "id": "piste_52624810_2",
       "name": "Saxner II",
       "type": "slope",
-      "from": "node_42",
-      "to": "node_43",
+      "from": "node_34",
+      "to": "node_35",
       "distance": 0.11,
       "duration": 1,
-      "elevation": -17,
+      "elevation": -15,
       "geometry": [
         [
           46.845929,
@@ -2286,11 +2204,11 @@
       "id": "piste_52624810_3",
       "name": "Saxner II",
       "type": "slope",
-      "from": "node_43",
-      "to": "node_22",
-      "distance": 0.05,
+      "from": "node_35",
+      "to": "node_13",
+      "distance": 0.04,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -5,
       "geometry": [
         [
           46.846731,
@@ -2307,11 +2225,11 @@
       "id": "piste_52624813_0",
       "name": "Waldabfahrt",
       "type": "slope",
-      "from": "node_24",
+      "from": "node_15",
       "to": "node_2",
       "distance": 1.46,
-      "duration": 2,
-      "elevation": -233,
+      "duration": 3,
+      "elevation": -351,
       "geometry": [
         [
           46.849583,
@@ -2445,10 +2363,10 @@
       "name": "Verbindung Jaufen-Ratschings",
       "type": "slope",
       "from": "node_7",
-      "to": "node_26",
-      "distance": 0.05,
+      "to": "node_17",
+      "distance": 0.04,
       "duration": 1,
-      "elevation": -8,
+      "elevation": 2,
       "geometry": [
         [
           46.842553,
@@ -2465,11 +2383,11 @@
       "id": "piste_91154014_2",
       "name": "Verbindung Jaufen-Ratschings",
       "type": "slope",
-      "from": "node_26",
-      "to": "node_25",
+      "from": "node_17",
+      "to": "node_16",
       "distance": 0.6,
       "duration": 1,
-      "elevation": -96,
+      "elevation": -59,
       "geometry": [
         [
           46.842535,
@@ -2510,11 +2428,11 @@
       "id": "piste_91154016_2",
       "name": "Verbindung Ratschungs Jaufen",
       "type": "slope",
-      "from": "node_25",
-      "to": "node_27",
+      "from": "node_16",
+      "to": "node_18",
       "distance": 0.32,
       "duration": 1,
-      "elevation": -51,
+      "elevation": -56,
       "geometry": [
         [
           46.847285,
@@ -2563,11 +2481,11 @@
       "id": "piste_100064158_0",
       "name": "12 Enzian II",
       "type": "slope",
-      "from": "node_37",
-      "to": "node_44",
+      "from": "node_28",
+      "to": "node_36",
       "distance": 0.2,
       "duration": 1,
-      "elevation": -32,
+      "elevation": -29,
       "geometry": [
         [
           46.841523,
@@ -2596,11 +2514,11 @@
       "id": "piste_100064158_1",
       "name": "12 Enzian II",
       "type": "slope",
-      "from": "node_44",
-      "to": "node_45",
+      "from": "node_36",
+      "to": "node_37",
       "distance": 0.48,
       "duration": 1,
-      "elevation": -76,
+      "elevation": -105,
       "geometry": [
         [
           46.842832,
@@ -2641,11 +2559,11 @@
       "id": "piste_100064158_3",
       "name": "12 Enzian II",
       "type": "slope",
-      "from": "node_45",
-      "to": "node_46",
+      "from": "node_37",
+      "to": "node_38",
       "distance": 0.24,
       "duration": 1,
-      "elevation": -38,
+      "elevation": -59,
       "geometry": [
         [
           46.845929,
@@ -2679,10 +2597,10 @@
       "name": "Rinneralm II",
       "type": "slope",
       "from": "node_9",
-      "to": "node_30",
+      "to": "node_21",
       "distance": 0.82,
       "duration": 1,
-      "elevation": -131,
+      "elevation": -196,
       "geometry": [
         [
           46.840522,
@@ -2749,13 +2667,13 @@
     },
     {
       "id": "piste_149662329_0",
-      "name": "Piste 149662329",
+      "name": "",
       "type": "slope",
-      "from": "node_29",
-      "to": "node_47",
+      "from": "node_20",
+      "to": "node_39",
       "distance": 0.29,
       "duration": 1,
-      "elevation": -46,
+      "elevation": -40,
       "geometry": [
         [
           46.84773,
@@ -2825,10 +2743,10 @@
       "name": "Kalcher Alm III",
       "type": "slope",
       "from": "node_7",
-      "to": "node_28",
+      "to": "node_19",
       "distance": 1.15,
       "duration": 2,
-      "elevation": -184,
+      "elevation": -177,
       "geometry": [
         [
           46.842422,
@@ -2885,11 +2803,11 @@
       "id": "piste_149821399_3",
       "name": "Aberhamwiese",
       "type": "slope",
-      "from": "node_48",
-      "to": "node_14",
+      "from": "node_40",
+      "to": "node_41",
       "distance": 0.22,
       "duration": 1,
-      "elevation": -35,
+      "elevation": -47,
       "geometry": [
         [
           46.8619,
@@ -2916,13 +2834,13 @@
     },
     {
       "id": "piste_149821401_0",
-      "name": "Piste 149821401",
+      "name": "",
       "type": "slope",
       "from": "node_2",
-      "to": "node_49",
+      "to": "node_42",
       "distance": 0.12,
       "duration": 1,
-      "elevation": -19,
+      "elevation": -37,
       "geometry": [
         [
           46.861158,
@@ -2937,13 +2855,13 @@
     },
     {
       "id": "piste_149821402_0",
-      "name": "Piste 149821402",
+      "name": "",
       "type": "slope",
-      "from": "node_47",
-      "to": "node_17",
+      "from": "node_39",
+      "to": "node_43",
       "distance": 0.14,
       "duration": 1,
-      "elevation": -22,
+      "elevation": -12,
       "geometry": [
         [
           46.847932,
@@ -2958,13 +2876,13 @@
     },
     {
       "id": "piste_149821402_1",
-      "name": "Piste 149821402",
+      "name": "",
       "type": "slope",
-      "from": "node_17",
+      "from": "node_43",
       "to": "node_8",
-      "distance": 0.05,
+      "distance": 0.01,
       "duration": 1,
-      "elevation": -8,
+      "elevation": 6,
       "geometry": [
         [
           46.8491,
@@ -2981,11 +2899,11 @@
       "id": "piste_179202070_3",
       "name": "Verbindung Wasserfalleralm-Enzian - Collegamento Malga Cascata-Enzian",
       "type": "slope",
-      "from": "node_50",
-      "to": "node_46",
+      "from": "node_44",
+      "to": "node_38",
       "distance": 0.46,
       "duration": 1,
-      "elevation": -73,
+      "elevation": -46,
       "geometry": [
         [
           46.847066,
@@ -3082,11 +3000,11 @@
       "id": "piste_179202070_4",
       "name": "Verbindung Wasserfalleralm-Enzian - Collegamento Malga Cascata-Enzian",
       "type": "slope",
-      "from": "node_46",
+      "from": "node_38",
       "to": "node_10",
       "distance": 0.11,
       "duration": 1,
-      "elevation": -17,
+      "elevation": -10,
       "geometry": [
         [
           46.847863,
@@ -3107,123 +3025,123 @@
       "id": "piste_179202073_1",
       "name": "Blosegg",
       "type": "slope",
-      "from": "node_13",
-      "to": "node_10",
+      "from": "node_10",
+      "to": "node_33",
       "distance": 1.56,
-      "duration": 2,
-      "elevation": -249,
+      "duration": 3,
+      "elevation": -353,
       "geometry": [
         [
-          46.859624,
-          11.302588
-        ],
-        [
-          46.859171,
-          11.302815
-        ],
-        [
-          46.858849,
-          11.303004
-        ],
-        [
-          46.857933,
-          11.303321
-        ],
-        [
-          46.857309,
-          11.30306
-        ],
-        [
-          46.856013,
-          11.301603
-        ],
-        [
-          46.855656,
-          11.301032
-        ],
-        [
-          46.855308,
-          11.300706
-        ],
-        [
-          46.854775,
-          11.300145
-        ],
-        [
-          46.854617,
-          11.299948
-        ],
-        [
-          46.8543,
-          11.299725
-        ],
-        [
-          46.853103,
-          11.299553
-        ],
-        [
-          46.852708,
-          11.299416
-        ],
-        [
-          46.852193,
-          11.299267
-        ],
-        [
-          46.851962,
-          11.299459
-        ],
-        [
-          46.851817,
-          11.299744
-        ],
-        [
-          46.851753,
-          11.300235
-        ],
-        [
-          46.851824,
-          11.301027
-        ],
-        [
-          46.851743,
-          11.30164
-        ],
-        [
-          46.851603,
-          11.301974
-        ],
-        [
-          46.851201,
-          11.302447
-        ],
-        [
-          46.850779,
-          11.302779
-        ],
-        [
-          46.850602,
-          11.302892
-        ],
-        [
-          46.849727,
-          11.302961
-        ],
-        [
-          46.849264,
-          11.303084
-        ],
-        [
-          46.8488,
-          11.303381
+          46.848266,
+          11.303363
         ],
         [
           46.84862,
           11.303416
         ],
         [
-          46.848266,
-          11.303363
+          46.8488,
+          11.303381
+        ],
+        [
+          46.849264,
+          11.303084
+        ],
+        [
+          46.849727,
+          11.302961
+        ],
+        [
+          46.850602,
+          11.302892
+        ],
+        [
+          46.850779,
+          11.302779
+        ],
+        [
+          46.851201,
+          11.302447
+        ],
+        [
+          46.851603,
+          11.301974
+        ],
+        [
+          46.851743,
+          11.30164
+        ],
+        [
+          46.851824,
+          11.301027
+        ],
+        [
+          46.851753,
+          11.300235
+        ],
+        [
+          46.851817,
+          11.299744
+        ],
+        [
+          46.851962,
+          11.299459
+        ],
+        [
+          46.852193,
+          11.299267
+        ],
+        [
+          46.852708,
+          11.299416
+        ],
+        [
+          46.853103,
+          11.299553
+        ],
+        [
+          46.8543,
+          11.299725
+        ],
+        [
+          46.854617,
+          11.299948
+        ],
+        [
+          46.854775,
+          11.300145
+        ],
+        [
+          46.855308,
+          11.300706
+        ],
+        [
+          46.855656,
+          11.301032
+        ],
+        [
+          46.856013,
+          11.301603
+        ],
+        [
+          46.857309,
+          11.30306
+        ],
+        [
+          46.857933,
+          11.303321
+        ],
+        [
+          46.858849,
+          11.303004
+        ],
+        [
+          46.859171,
+          11.302815
+        ],
+        [
+          46.859624,
+          11.302588
         ]
       ],
       "difficulty": "red"
@@ -3232,11 +3150,11 @@
       "id": "piste_179202073_3",
       "name": "Blosegg",
       "type": "slope",
-      "from": "node_13",
-      "to": "node_51",
-      "distance": 0.05,
+      "from": "node_33",
+      "to": "node_45",
+      "distance": 0.04,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -12,
       "geometry": [
         [
           46.859814,
@@ -3253,11 +3171,11 @@
       "id": "piste_179202073_4",
       "name": "Blosegg",
       "type": "slope",
-      "from": "node_51",
-      "to": "node_49",
+      "from": "node_45",
+      "to": "node_42",
       "distance": 0.2,
       "duration": 1,
-      "elevation": -32,
+      "elevation": -42,
       "geometry": [
         [
           46.860135,
@@ -3282,11 +3200,11 @@
       "id": "piste_179202073_5",
       "name": "Blosegg",
       "type": "slope",
-      "from": "node_49",
+      "from": "node_42",
       "to": "node_0",
       "distance": 0.55,
       "duration": 1,
-      "elevation": -88,
+      "elevation": -124,
       "geometry": [
         [
           46.861908,
@@ -3332,10 +3250,10 @@
       "name": "Piste 2b",
       "type": "slope",
       "from": "node_9",
-      "to": "node_40",
+      "to": "node_31",
       "distance": 0.57,
       "duration": 1,
-      "elevation": -91,
+      "elevation": -78,
       "geometry": [
         [
           46.840285,
@@ -3380,11 +3298,11 @@
       "id": "piste_197627077_7",
       "name": "Piste 2b",
       "type": "slope",
-      "from": "node_40",
-      "to": "node_32",
+      "from": "node_31",
+      "to": "node_23",
       "distance": 0.43,
       "duration": 1,
-      "elevation": -68,
+      "elevation": -126,
       "geometry": [
         [
           46.841955,
@@ -3417,11 +3335,11 @@
       "id": "piste_197627077_8",
       "name": "Piste 2b",
       "type": "slope",
-      "from": "node_32",
-      "to": "node_52",
+      "from": "node_23",
+      "to": "node_46",
       "distance": 0.2,
       "duration": 1,
-      "elevation": -32,
+      "elevation": -36,
       "geometry": [
         [
           46.845689,
@@ -3438,11 +3356,11 @@
       "id": "piste_197627077_9",
       "name": "Piste 2b",
       "type": "slope",
-      "from": "node_52",
-      "to": "node_39",
+      "from": "node_46",
+      "to": "node_30",
       "distance": 0.14,
       "duration": 1,
-      "elevation": -22,
+      "elevation": 2,
       "geometry": [
         [
           46.846697,
@@ -3459,9 +3377,9 @@
       "id": "piste_197627077_10",
       "name": "Piste 2b",
       "type": "slope",
-      "from": "node_39",
+      "from": "node_30",
       "to": "node_47",
-      "distance": 0.14,
+      "distance": 0.08,
       "duration": 1,
       "elevation": -22,
       "geometry": [
@@ -3469,6 +3387,23 @@
           46.846698,
           11.305888
         ],
+        [
+          46.847426,
+          11.305759
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
+      "id": "piste_197627077_11",
+      "name": "Piste 2b",
+      "type": "slope",
+      "from": "node_47",
+      "to": "node_39",
+      "distance": 0.06,
+      "duration": 1,
+      "elevation": -8,
+      "geometry": [
         [
           46.847426,
           11.305759
@@ -3481,14 +3416,14 @@
       "difficulty": "red"
     },
     {
-      "id": "piste_197627077_11",
+      "id": "piste_197627077_12",
       "name": "Piste 2b",
       "type": "slope",
-      "from": "node_47",
+      "from": "node_39",
       "to": "node_10",
       "distance": 0.24,
       "duration": 1,
-      "elevation": -38,
+      "elevation": -9,
       "geometry": [
         [
           46.847932,
@@ -3522,14 +3457,198 @@
       "difficulty": "red"
     },
     {
+      "id": "lift_207590650",
+      "name": "Blosegg - Maso Blasegger",
+      "type": "lift",
+      "from": "node_48",
+      "to": "node_45",
+      "distance": 0.6,
+      "duration": 2,
+      "elevation": 166,
+      "geometry": [
+        [
+          46.864426,
+          11.307396
+        ],
+        [
+          46.864318,
+          11.307285
+        ],
+        [
+          46.864019,
+          11.306979
+        ],
+        [
+          46.863468,
+          11.306413
+        ],
+        [
+          46.863111,
+          11.306048
+        ],
+        [
+          46.862408,
+          11.305327
+        ],
+        [
+          46.861743,
+          11.304646
+        ],
+        [
+          46.860795,
+          11.303673
+        ],
+        [
+          46.860304,
+          11.303162
+        ],
+        [
+          46.860003,
+          11.302861
+        ]
+      ],
+      "subtype": "chair_lift",
+      "operatingHours": "08:45-16:45"
+    },
+    {
+      "id": "lift_207590654",
+      "name": "",
+      "type": "lift",
+      "from": "node_41",
+      "to": "node_49",
+      "distance": 0.27,
+      "duration": 2,
+      "elevation": 65,
+      "geometry": [
+        [
+          46.863934,
+          11.309601
+        ],
+        [
+          46.863879,
+          11.309593
+        ],
+        [
+          46.863509,
+          11.309536
+        ],
+        [
+          46.862784,
+          11.309425
+        ],
+        [
+          46.861919,
+          11.309291
+        ],
+        [
+          46.861879,
+          11.309285
+        ],
+        [
+          46.861493,
+          11.309226
+        ]
+      ],
+      "subtype": "drag_lift",
+      "operatingHours": "08:45-16:45"
+    },
+    {
+      "id": "lift_208062338",
+      "name": "",
+      "type": "lift",
+      "from": "node_50",
+      "to": "node_43",
+      "distance": 0.05,
+      "duration": 2,
+      "elevation": 5,
+      "geometry": [
+        [
+          46.849159,
+          11.305525
+        ],
+        [
+          46.84904,
+          11.306138
+        ]
+      ],
+      "subtype": "magic_carpet",
+      "operatingHours": "08:45-16:45"
+    },
+    {
+      "id": "lift_208062339",
+      "name": "",
+      "type": "lift",
+      "from": "node_51",
+      "to": "node_52",
+      "distance": 0.05,
+      "duration": 2,
+      "elevation": 8,
+      "geometry": [
+        [
+          46.849507,
+          11.305821
+        ],
+        [
+          46.849432,
+          11.306473
+        ]
+      ],
+      "subtype": "magic_carpet",
+      "operatingHours": "08:45-16:45"
+    },
+    {
+      "id": "lift_208062340",
+      "name": "",
+      "type": "lift",
+      "from": "node_43",
+      "to": "node_52",
+      "distance": 0.01,
+      "duration": 2,
+      "elevation": 0,
+      "geometry": [
+        [
+          46.849238,
+          11.306045
+        ],
+        [
+          46.849203,
+          11.30622
+        ]
+      ],
+      "subtype": "magic_carpet",
+      "operatingHours": "08:45-16:45"
+    },
+    {
+      "id": "lift_208062341",
+      "name": "",
+      "type": "lift",
+      "from": "node_53",
+      "to": "node_51",
+      "distance": 0.06,
+      "duration": 2,
+      "elevation": 7,
+      "geometry": [
+        [
+          46.84998,
+          11.305903
+        ],
+        [
+          46.849488,
+          11.305751
+        ]
+      ],
+      "subtype": "magic_carpet",
+      "operatingHours": "08:45-16:45"
+    },
+    {
       "id": "piste_675382284_0",
       "name": "Rinneralm I",
       "type": "slope",
-      "from": "node_31",
-      "to": "node_53",
+      "from": "node_22",
+      "to": "node_54",
       "distance": 0.32,
       "duration": 1,
-      "elevation": -51,
+      "elevation": -76,
       "geometry": [
         [
           46.841579,
@@ -3558,11 +3677,11 @@
       "id": "piste_675382285_0",
       "name": "Rinneralm I",
       "type": "slope",
-      "from": "node_53",
-      "to": "node_1",
-      "distance": 0.61,
+      "from": "node_54",
+      "to": "node_47",
+      "distance": 0.54,
       "duration": 1,
-      "elevation": -97,
+      "elevation": -134,
       "geometry": [
         [
           46.843851,
@@ -3603,6 +3722,23 @@
         [
           46.847426,
           11.305759
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
+      "id": "piste_675382285_1",
+      "name": "Rinneralm I",
+      "type": "slope",
+      "from": "node_47",
+      "to": "node_1",
+      "distance": 0.07,
+      "duration": 1,
+      "elevation": -4,
+      "geometry": [
+        [
+          46.847426,
+          11.305759
         ],
         [
           46.847572,
@@ -3613,13 +3749,13 @@
     },
     {
       "id": "piste_675382383_0",
-      "name": "Piste 675382383",
+      "name": "",
       "type": "slope",
-      "from": "node_36",
-      "to": "node_44",
+      "from": "node_27",
+      "to": "node_36",
       "distance": 0.21,
       "duration": 1,
-      "elevation": -33,
+      "elevation": -55,
       "geometry": [
         [
           46.840831,
@@ -3644,11 +3780,11 @@
       "id": "piste_675382786_0",
       "name": "Enzian I",
       "type": "slope",
-      "from": "node_38",
-      "to": "node_45",
+      "from": "node_29",
+      "to": "node_37",
       "distance": 0.53,
       "duration": 1,
-      "elevation": -84,
+      "elevation": -123,
       "geometry": [
         [
           46.841783,
@@ -3693,11 +3829,11 @@
       "id": "piste_898105556_2",
       "name": "Verbindung Wasserfalleralm-Enzian - Collegamento Malga Cascata-Enzian",
       "type": "slope",
-      "from": "node_54",
-      "to": "node_41",
+      "from": "node_55",
+      "to": "node_32",
       "distance": 0.06,
       "duration": 1,
-      "elevation": -9,
+      "elevation": -10,
       "geometry": [
         [
           46.846058,
@@ -3726,11 +3862,11 @@
       "id": "piste_898105556_5",
       "name": "Verbindung Wasserfalleralm-Enzian - Collegamento Malga Cascata-Enzian",
       "type": "slope",
-      "from": "node_41",
-      "to": "node_50",
+      "from": "node_32",
+      "to": "node_44",
       "distance": 0.05,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -10,
       "geometry": [
         [
           46.846481,
@@ -3745,13 +3881,13 @@
     },
     {
       "id": "piste_1265241836_0",
-      "name": "Piste 1265241836",
+      "name": "",
       "type": "slope",
-      "from": "node_34",
-      "to": "node_23",
+      "from": "node_25",
+      "to": "node_14",
       "distance": 0.37,
       "duration": 1,
-      "elevation": -59,
+      "elevation": -76,
       "geometry": [
         [
           46.845659,
@@ -3780,11 +3916,11 @@
       "id": "piste_1377225353_0",
       "name": "Rinneralm Profi",
       "type": "slope",
-      "from": "node_53",
-      "to": "node_32",
+      "from": "node_54",
+      "to": "node_23",
       "distance": 0.35,
       "duration": 1,
-      "elevation": -56,
+      "elevation": -78,
       "geometry": [
         [
           46.843851,
@@ -3813,11 +3949,11 @@
       "id": "piste_1377225353_1",
       "name": "Rinneralm Profi",
       "type": "slope",
-      "from": "node_32",
-      "to": "node_52",
+      "from": "node_23",
+      "to": "node_46",
       "distance": 0.2,
       "duration": 1,
-      "elevation": -32,
+      "elevation": -36,
       "geometry": [
         [
           46.845876,
@@ -3831,11 +3967,11 @@
       "difficulty": "black"
     },
     {
-      "id": "walk_node_0_node_12",
+      "id": "walk_node_0_node_48",
       "name": "Walk: Ratschings-Jaufen - Racines-Giovo (Base) ↔ Blosegg - Maso Blasegger (Base)",
       "type": "walk",
       "from": "node_0",
-      "to": "node_12",
+      "to": "node_48",
       "distance": 0.12,
       "duration": 2,
       "elevation": 0,
@@ -3852,11 +3988,11 @@
       ]
     },
     {
-      "id": "walk_node_0_node_14",
+      "id": "walk_node_0_node_41",
       "name": "Walk: Ratschings-Jaufen - Racines-Giovo (Base) ↔ Junction: Aberhamwiese",
       "type": "walk",
       "from": "node_0",
-      "to": "node_14",
+      "to": "node_41",
       "distance": 0.07,
       "duration": 1,
       "elevation": 0,
@@ -3873,119 +4009,35 @@
       ]
     },
     {
-      "id": "walk_node_1_node_10",
-      "name": "Walk: Ratschings-Jaufen - Racines-Giovo (Summit / Top) ↔ Enzian (Base)",
+      "id": "walk_node_2_node_45",
+      "name": "Walk: Wasserfalleralm (Base) ↔ Blosegg - Maso Blasegger (Summit / Top)",
       "type": "walk",
-      "from": "node_1",
-      "to": "node_10",
-      "distance": 0.13,
+      "from": "node_2",
+      "to": "node_45",
+      "distance": 0.12,
       "duration": 2,
-      "elevation": 0,
+      "elevation": 5,
       "bidirectional": true,
       "geometry": [
         [
-          46.847663,
-          11.304847
+          46.861046,
+          11.301944
         ],
         [
-          46.848163,
-          11.303294
+          46.860091,
+          11.302683
         ]
       ]
     },
     {
-      "id": "walk_node_3_node_35",
-      "name": "Walk: Wasserfalleralm (Summit / Top) ↔ Junction: Saxner I",
-      "type": "walk",
-      "from": "node_3",
-      "to": "node_35",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.845821,
-          11.295383
-        ],
-        [
-          46.846257,
-          11.294832
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_3_node_41",
-      "name": "Walk: Wasserfalleralm (Summit / Top) ↔ Junction: Verbindung Wasserfalleralm-Enzian",
-      "type": "walk",
-      "from": "node_3",
-      "to": "node_41",
-      "distance": 0.07,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.845821,
-          11.295383
-        ],
-        [
-          46.846357,
-          11.295855
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_4_node_24",
-      "name": "Walk: Saxner (Base) ↔ Junction: 16 Saxner II",
-      "type": "walk",
-      "from": "node_4",
-      "to": "node_24",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.85004,
-          11.295085
-        ],
-        [
-          46.849669,
-          11.295272
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_7_node_26",
-      "name": "Walk: Kalcher Alm - Malga Calice (Summit / Top) ↔ Junction: Kalcher Alm I",
-      "type": "walk",
-      "from": "node_7",
-      "to": "node_26",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.8425,
-          11.322163
-        ],
-        [
-          46.842456,
-          11.321588
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_8_node_16",
-      "name": "Walk: Rinneralm - Malga Rinner (Base) ↔ Junction #17",
+      "id": "walk_node_8_node_50",
+      "name": "Walk: Rinneralm - Malga Rinner (Base) ↔ Junction #51",
       "type": "walk",
       "from": "node_8",
-      "to": "node_16",
+      "to": "node_50",
       "distance": 0.12,
       "duration": 1,
-      "elevation": 0,
+      "elevation": -11,
       "bidirectional": true,
       "geometry": [
         [
@@ -3999,35 +4051,14 @@
       ]
     },
     {
-      "id": "walk_node_8_node_17",
-      "name": "Walk: Rinneralm - Malga Rinner (Base) ↔ Junction #18",
+      "id": "walk_node_8_node_51",
+      "name": "Walk: Rinneralm - Malga Rinner (Base) ↔ Junction #52",
       "type": "walk",
       "from": "node_8",
-      "to": "node_17",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.849069,
-          11.307055
-        ],
-        [
-          46.849136,
-          11.306328
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_8_node_18",
-      "name": "Walk: Rinneralm - Malga Rinner (Base) ↔ Junction #19",
-      "type": "walk",
-      "from": "node_8",
-      "to": "node_18",
+      "to": "node_51",
       "distance": 0.11,
       "duration": 1,
-      "elevation": 0,
+      "elevation": -14,
       "bidirectional": true,
       "geometry": [
         [
@@ -4041,14 +4072,14 @@
       ]
     },
     {
-      "id": "walk_node_8_node_19",
-      "name": "Walk: Rinneralm - Malga Rinner (Base) ↔ Junction #20",
+      "id": "walk_node_8_node_52",
+      "name": "Walk: Rinneralm - Malga Rinner (Base) ↔ Junction #53",
       "type": "walk",
       "from": "node_8",
-      "to": "node_19",
+      "to": "node_52",
       "distance": 0.06,
       "duration": 1,
-      "elevation": 0,
+      "elevation": -6,
       "bidirectional": true,
       "geometry": [
         [
@@ -4056,20 +4087,20 @@
           11.307055
         ],
         [
-          46.849432,
-          11.306473
+          46.849318,
+          11.306347
         ]
       ]
     },
     {
-      "id": "walk_node_8_node_20",
-      "name": "Walk: Rinneralm - Malga Rinner (Base) ↔ Junction #21",
+      "id": "walk_node_8_node_53",
+      "name": "Walk: Rinneralm - Malga Rinner (Base) ↔ Junction #54",
       "type": "walk",
       "from": "node_8",
-      "to": "node_20",
+      "to": "node_53",
       "distance": 0.13,
       "duration": 2,
-      "elevation": 0,
+      "elevation": -21,
       "bidirectional": true,
       "geometry": [
         [
@@ -4083,77 +4114,77 @@
       ]
     },
     {
-      "id": "walk_node_13_node_51",
-      "name": "Walk: Blosegg - Maso Blasegger (Summit / Top) ↔ Junction: Blosegg",
+      "id": "walk_node_40_node_49",
+      "name": "Walk: Junction: Aberhamwiese ↔ Junction #50",
       "type": "walk",
-      "from": "node_13",
-      "to": "node_51",
+      "from": "node_40",
+      "to": "node_49",
       "distance": 0.04,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 18,
       "bidirectional": true,
       "geometry": [
-        [
-          46.859782,
-          11.302582
-        ],
-        [
-          46.860135,
-          11.302594
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_15_node_48",
-      "name": "Walk: Junction #16 ↔ Junction: Aberhamwiese",
-      "type": "walk",
-      "from": "node_15",
-      "to": "node_48",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.861493,
-          11.309226
-        ],
         [
           46.861863,
           11.309414
+        ],
+        [
+          46.861493,
+          11.309226
         ]
       ]
     },
     {
-      "id": "walk_node_16_node_17",
-      "name": "Walk: Junction #17 ↔ Junction #18",
+      "id": "walk_node_43_node_51",
+      "name": "Walk: Junction #44 ↔ Junction #52",
       "type": "walk",
-      "from": "node_16",
-      "to": "node_17",
+      "from": "node_43",
+      "to": "node_51",
       "distance": 0.06,
       "duration": 1,
-      "elevation": 0,
+      "elevation": -8,
       "bidirectional": true,
       "geometry": [
         [
-          46.849159,
-          11.305525
+          46.849119,
+          11.306355
         ],
         [
-          46.849136,
-          11.306328
+          46.849497,
+          11.305786
         ]
       ]
     },
     {
-      "id": "walk_node_16_node_18",
-      "name": "Walk: Junction #17 ↔ Junction #19",
+      "id": "walk_node_43_node_53",
+      "name": "Walk: Junction #44 ↔ Junction #54",
       "type": "walk",
-      "from": "node_16",
-      "to": "node_18",
+      "from": "node_43",
+      "to": "node_53",
+      "distance": 0.1,
+      "duration": 1,
+      "elevation": -15,
+      "bidirectional": true,
+      "geometry": [
+        [
+          46.849119,
+          11.306355
+        ],
+        [
+          46.84998,
+          11.305903
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_50_node_51",
+      "name": "Walk: Junction #51 ↔ Junction #52",
+      "type": "walk",
+      "from": "node_50",
+      "to": "node_51",
       "distance": 0.04,
       "duration": 1,
-      "elevation": 0,
+      "elevation": -3,
       "bidirectional": true,
       "geometry": [
         [
@@ -4167,212 +4198,65 @@
       ]
     },
     {
-      "id": "walk_node_16_node_19",
-      "name": "Walk: Junction #17 ↔ Junction #20",
+      "id": "walk_node_50_node_52",
+      "name": "Walk: Junction #51 ↔ Junction #53",
       "type": "walk",
-      "from": "node_16",
-      "to": "node_19",
+      "from": "node_50",
+      "to": "node_52",
+      "distance": 0.06,
+      "duration": 1,
+      "elevation": 5,
+      "bidirectional": true,
+      "geometry": [
+        [
+          46.849159,
+          11.305525
+        ],
+        [
+          46.849318,
+          11.306347
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_50_node_53",
+      "name": "Walk: Junction #51 ↔ Junction #54",
+      "type": "walk",
+      "from": "node_50",
+      "to": "node_53",
+      "distance": 0.1,
+      "duration": 1,
+      "elevation": -10,
+      "bidirectional": true,
+      "geometry": [
+        [
+          46.849159,
+          11.305525
+        ],
+        [
+          46.84998,
+          11.305903
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_52_node_53",
+      "name": "Walk: Junction #53 ↔ Junction #54",
+      "type": "walk",
+      "from": "node_52",
+      "to": "node_53",
       "distance": 0.08,
       "duration": 1,
-      "elevation": 0,
+      "elevation": -15,
       "bidirectional": true,
       "geometry": [
         [
-          46.849159,
-          11.305525
-        ],
-        [
-          46.849432,
-          11.306473
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_16_node_20",
-      "name": "Walk: Junction #17 ↔ Junction #21",
-      "type": "walk",
-      "from": "node_16",
-      "to": "node_20",
-      "distance": 0.1,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.849159,
-          11.305525
+          46.849318,
+          11.306347
         ],
         [
           46.84998,
           11.305903
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_17_node_18",
-      "name": "Walk: Junction #18 ↔ Junction #19",
-      "type": "walk",
-      "from": "node_17",
-      "to": "node_18",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.849136,
-          11.306328
-        ],
-        [
-          46.849497,
-          11.305786
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_17_node_19",
-      "name": "Walk: Junction #18 ↔ Junction #20",
-      "type": "walk",
-      "from": "node_17",
-      "to": "node_19",
-      "distance": 0.03,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.849136,
-          11.306328
-        ],
-        [
-          46.849432,
-          11.306473
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_17_node_20",
-      "name": "Walk: Junction #18 ↔ Junction #21",
-      "type": "walk",
-      "from": "node_17",
-      "to": "node_20",
-      "distance": 0.1,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.849136,
-          11.306328
-        ],
-        [
-          46.84998,
-          11.305903
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_18_node_19",
-      "name": "Walk: Junction #19 ↔ Junction #20",
-      "type": "walk",
-      "from": "node_18",
-      "to": "node_19",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.849497,
-          11.305786
-        ],
-        [
-          46.849432,
-          11.306473
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_18_node_20",
-      "name": "Walk: Junction #19 ↔ Junction #21",
-      "type": "walk",
-      "from": "node_18",
-      "to": "node_20",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.849497,
-          11.305786
-        ],
-        [
-          46.84998,
-          11.305903
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_19_node_20",
-      "name": "Walk: Junction #20 ↔ Junction #21",
-      "type": "walk",
-      "from": "node_19",
-      "to": "node_20",
-      "distance": 0.07,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.849432,
-          11.306473
-        ],
-        [
-          46.84998,
-          11.305903
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_22_node_43",
-      "name": "Walk: Junction: 16 Saxner II ↔ Junction: Saxner II",
-      "type": "walk",
-      "from": "node_22",
-      "to": "node_43",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.84702,
-          11.288966
-        ],
-        [
-          46.846759,
-          11.289336
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_41_node_54",
-      "name": "Walk: Junction: Verbindung Wasserfalleralm-Enzian ↔ Junction: Verbindung Wasserfalleralm-Enzian - Collegamento Malga Cascata-Enzian",
-      "type": "walk",
-      "from": "node_41",
-      "to": "node_54",
-      "distance": 0.07,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.846357,
-          11.295855
-        ],
-        [
-          46.846037,
-          11.296607
         ]
       ]
     }

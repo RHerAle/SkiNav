@@ -2,7 +2,14 @@
   "id": "portaine",
   "name": "Port Ainé",
   "country": "Spain",
+  "countryCode": "ES",
   "flag": "🇪🇸",
+  "timezone": "Europe/Madrid",
+  "season": {
+    "start": "12-01",
+    "end": "04-15",
+    "source": "Ventana genérica del 1 de diciembre al 15 de abril, sin fechas propias de la estación"
+  },
   "bounds": [
     [
       42.4044,
@@ -14,14 +21,20 @@
     ]
   ],
   "center": [
-    42.4181,
+    42.4179,
     1.2121
   ],
   "stats": {
-    "slopes": "20.5 km",
+    "slopes": "20.2 km",
     "lifts": 8,
-    "elevation": "1650m - 2440m",
-    "drop": "790m"
+    "elevation": "1682m - 2425m",
+    "drop": "743m"
+  },
+  "sources": {
+    "osm": "2026-11-23T02:15:18Z",
+    "elevation": "Copernicus GLO-30",
+    "elevationNotice": "produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.",
+    "generated": "2026-12-03"
   },
   "nodes": [
     {
@@ -29,406 +42,488 @@
       "name": "Cinta Clots (Base)",
       "lat": 42.422284,
       "lng": 1.212451,
-      "type": "station"
+      "type": "station",
+      "ele": 2086
     },
     {
       "id": "node_1",
       "name": "Cinta Clots (Summit / Top)",
       "lat": 42.421203,
       "lng": 1.212298,
-      "type": "station"
+      "type": "station",
+      "ele": 2101
     },
     {
       "id": "node_2",
       "name": "Cinta La Font (Base)",
       "lat": 42.427937,
       "lng": 1.213097,
-      "type": "station"
+      "type": "station",
+      "ele": 1975
     },
     {
       "id": "node_3",
       "name": "Cinta La Font (Summit / Top)",
       "lat": 42.426858,
       "lng": 1.213735,
-      "type": "station"
+      "type": "station",
+      "ele": 1989
     },
     {
       "id": "node_4",
       "name": "Telecadira Pic de l'Orri (Base)",
       "lat": 42.428469,
       "lng": 1.213998,
-      "type": "station"
+      "type": "station",
+      "ele": 1969
     },
     {
       "id": "node_5",
       "name": "Telecadira Pic de l'Orri (Summit / Top)",
       "lat": 42.411717,
       "lng": 1.214299,
-      "type": "station"
+      "type": "station",
+      "ele": 2360
     },
     {
       "id": "node_6",
       "name": "Telecadira Jet-Cim (Summit / Top)",
       "lat": 42.409486,
       "lng": 1.214237,
-      "type": "station"
+      "type": "station",
+      "ele": 2425
     },
     {
       "id": "node_7",
       "name": "Telecadira Roní (Base)",
       "lat": 42.43478,
       "lng": 1.210752,
-      "type": "station"
+      "type": "station",
+      "ele": 1682
     },
     {
       "id": "node_8",
       "name": "Telecadira Roní (Summit / Top)",
       "lat": 42.422682,
       "lng": 1.211644,
-      "type": "station"
+      "type": "station",
+      "ele": 2087
     },
     {
       "id": "node_9",
       "name": "Telesquí de l'Olla (Base)",
       "lat": 42.41713,
       "lng": 1.211106,
-      "type": "station"
+      "type": "station",
+      "ele": 2173
     },
     {
       "id": "node_10",
       "name": "Telesquí de l'Olla (Summit / Top)",
       "lat": 42.411169,
       "lng": 1.210178,
-      "type": "station"
+      "type": "station",
+      "ele": 2387
     },
     {
       "id": "node_11",
       "name": "Telesquí Clots (Base)",
       "lat": 42.422033,
       "lng": 1.211835,
-      "type": "station"
+      "type": "station",
+      "ele": 2093
     },
     {
       "id": "node_12",
       "name": "Telesquí Clots (Summit / Top)",
       "lat": 42.416961,
       "lng": 1.209338,
-      "type": "station"
+      "type": "station",
+      "ele": 2191
     },
     {
       "id": "node_13",
       "name": "Pla de l'Olla (Summit / Top)",
       "lat": 42.414409,
       "lng": 1.209801,
-      "type": "station"
+      "type": "station",
+      "ele": 2234
     },
     {
       "id": "node_14",
       "name": "Junction: Passeig Port Ainé",
       "lat": 42.422942,
       "lng": 1.211464,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2084
     },
     {
       "id": "node_15",
       "name": "Junction: Passeig Port Ainé",
       "lat": 42.424161,
       "lng": 1.21483,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2020
     },
     {
       "id": "node_16",
-      "name": "Junction: Snow park",
-      "lat": 42.416345,
-      "lng": 1.211184,
-      "type": "intersection"
-    },
-    {
-      "id": "node_17",
       "name": "Junction: La Rabasta",
       "lat": 42.412036,
       "lng": 1.208365,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2360
+    },
+    {
+      "id": "node_17",
+      "name": "Junction: Gall Fer",
+      "lat": 42.409391,
+      "lng": 1.213569,
+      "type": "intersection",
+      "ele": 2420
     },
     {
       "id": "node_18",
       "name": "Junction: Gall Fer",
-      "lat": 42.409391,
-      "lng": 1.213569,
-      "type": "intersection"
+      "lat": 42.410234,
+      "lng": 1.214297,
+      "type": "intersection",
+      "ele": 2412
     },
     {
       "id": "node_19",
       "name": "Junction: Gall Fer",
-      "lat": 42.410234,
-      "lng": 1.214297,
-      "type": "intersection"
+      "lat": 42.413617,
+      "lng": 1.213778,
+      "type": "intersection",
+      "ele": 2297
     },
     {
       "id": "node_20",
       "name": "Junction: Gall Fer",
       "lat": 42.415587,
       "lng": 1.213091,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2208
     },
     {
       "id": "node_21",
       "name": "Junction #22",
       "lat": 42.422908,
       "lng": 1.212691,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2073
     },
     {
       "id": "node_22",
       "name": "Junction #23",
       "lat": 42.422881,
       "lng": 1.2131,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2068
     },
     {
       "id": "node_23",
       "name": "Junction: Baixant de Port-Ainé",
       "lat": 42.422427,
       "lng": 1.21374,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2059
     },
     {
       "id": "node_24",
       "name": "Junction: Mesegué Utgé",
       "lat": 42.422369,
       "lng": 1.215053,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2047
     },
     {
       "id": "node_25",
       "name": "Junction: Mesegué Utgé",
       "lat": 42.415363,
       "lng": 1.218262,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2315
     },
     {
       "id": "node_26",
       "name": "Junction: Mesegué Utgé",
       "lat": 42.417669,
       "lng": 1.216194,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2213
     },
     {
       "id": "node_27",
       "name": "Junction: Mesegué Utgé",
       "lat": 42.419427,
       "lng": 1.215395,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2133
     },
     {
       "id": "node_28",
       "name": "Junction: Estadi",
       "lat": 42.411628,
       "lng": 1.216462,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2367
     },
     {
       "id": "node_29",
       "name": "Junction: Estadi",
-      "lat": 42.414995,
-      "lng": 1.21464,
-      "type": "intersection"
+      "lat": 42.414702,
+      "lng": 1.214699,
+      "type": "intersection",
+      "ele": 2250
     },
     {
       "id": "node_30",
       "name": "Junction: Estadi",
-      "lat": 42.417722,
-      "lng": 1.214441,
-      "type": "intersection"
+      "lat": 42.415078,
+      "lng": 1.214737,
+      "type": "intersection",
+      "ele": 2237
     },
     {
       "id": "node_31",
       "name": "Junction: Estadi",
-      "lat": 42.418641,
-      "lng": 1.21435,
-      "type": "intersection"
+      "lat": 42.417722,
+      "lng": 1.214441,
+      "type": "intersection",
+      "ele": 2164
     },
     {
       "id": "node_32",
-      "name": "Junction: Barranc de Comalforn",
-      "lat": 42.417969,
-      "lng": 1.221278,
-      "type": "intersection"
+      "name": "Junction: Estadi",
+      "lat": 42.418641,
+      "lng": 1.21435,
+      "type": "intersection",
+      "ele": 2151
     },
     {
       "id": "node_33",
       "name": "Junction: Barranc de Comalforn",
-      "lat": 42.427684,
-      "lng": 1.214296,
-      "type": "intersection"
+      "lat": 42.417969,
+      "lng": 1.221278,
+      "type": "intersection",
+      "ele": 2287
     },
     {
       "id": "node_34",
-      "name": "Junction: Prats dels Clots",
-      "lat": 42.417928,
-      "lng": 1.210678,
-      "type": "intersection"
+      "name": "Junction: Barranc de Comalforn",
+      "lat": 42.427684,
+      "lng": 1.214296,
+      "type": "intersection",
+      "ele": 1982
     },
     {
       "id": "node_35",
       "name": "Junction: Prats dels Clots",
-      "lat": 42.419511,
-      "lng": 1.211233,
-      "type": "intersection"
+      "lat": 42.417928,
+      "lng": 1.210678,
+      "type": "intersection",
+      "ele": 2159
     },
     {
       "id": "node_36",
-      "name": "Junction: Carrerada I",
-      "lat": 42.415629,
-      "lng": 1.206797,
-      "type": "intersection"
+      "name": "Junction: Prats dels Clots",
+      "lat": 42.419511,
+      "lng": 1.211233,
+      "type": "intersection",
+      "ele": 2127
     },
     {
       "id": "node_37",
       "name": "Junction: Carrerada I",
-      "lat": 42.415691,
-      "lng": 1.210175,
-      "type": "intersection"
+      "lat": 42.415629,
+      "lng": 1.206797,
+      "type": "intersection",
+      "ele": 2288
     },
     {
       "id": "node_38",
-      "name": "Junction: Variant de la Rabasta",
-      "lat": 42.415204,
-      "lng": 1.206486,
-      "type": "intersection"
+      "name": "Junction: Carrerada I",
+      "lat": 42.415691,
+      "lng": 1.210175,
+      "type": "intersection",
+      "ele": 2202
     },
     {
       "id": "node_39",
       "name": "Junction: Variant de la Rabasta",
-      "lat": 42.416521,
-      "lng": 1.207472,
-      "type": "intersection"
+      "lat": 42.415204,
+      "lng": 1.206486,
+      "type": "intersection",
+      "ele": 2301
     },
     {
       "id": "node_40",
-      "name": "Junction: La Carena",
-      "lat": 42.416617,
-      "lng": 1.210443,
-      "type": "intersection"
+      "name": "Junction: Variant de la Rabasta",
+      "lat": 42.416521,
+      "lng": 1.207472,
+      "type": "intersection",
+      "ele": 2252
     },
     {
       "id": "node_41",
-      "name": "Junction: Enllaç de l'Olla",
-      "lat": 42.414829,
-      "lng": 1.210387,
-      "type": "intersection"
+      "name": "Junction: La Carena",
+      "lat": 42.416617,
+      "lng": 1.210443,
+      "type": "intersection",
+      "ele": 2187
     },
     {
       "id": "node_42",
-      "name": "Junction: Baixant del Bosc",
-      "lat": 42.428609,
-      "lng": 1.21346,
-      "type": "intersection"
+      "name": "Junction: Enllaç de l'Olla",
+      "lat": 42.414829,
+      "lng": 1.210387,
+      "type": "intersection",
+      "ele": 2217
     },
     {
       "id": "node_43",
-      "name": "Junction: La Rabasta",
-      "lat": 42.411594,
-      "lng": 1.210125,
-      "type": "intersection"
+      "name": "Junction: Baixant del Bosc",
+      "lat": 42.428609,
+      "lng": 1.21346,
+      "type": "intersection",
+      "ele": 1967
     },
     {
       "id": "node_44",
       "name": "Junction: La Rabasta",
-      "lat": 42.412216,
-      "lng": 1.207569,
-      "type": "intersection"
+      "lat": 42.411594,
+      "lng": 1.210125,
+      "type": "intersection",
+      "ele": 2377
     },
     {
       "id": "node_45",
       "name": "Junction: La Rabasta",
-      "lat": 42.413341,
-      "lng": 1.206798,
-      "type": "intersection"
+      "lat": 42.412216,
+      "lng": 1.207569,
+      "type": "intersection",
+      "ele": 2355
     },
     {
       "id": "node_46",
-      "name": "Junction #47",
-      "lat": 42.426546,
-      "lng": 1.214161,
-      "type": "intersection"
+      "name": "Junction: La Rabasta",
+      "lat": 42.413341,
+      "lng": 1.206798,
+      "type": "intersection",
+      "ele": 2335
     },
     {
       "id": "node_47",
-      "name": "Junction: Pic de l'Orri - Bellavista",
-      "lat": 42.410382,
-      "lng": 1.210337,
-      "type": "intersection"
+      "name": "Junction #48",
+      "lat": 42.426546,
+      "lng": 1.214161,
+      "type": "intersection",
+      "ele": 1995
     },
     {
       "id": "node_48",
-      "name": "Junction #49",
-      "lat": 42.424689,
-      "lng": 1.214788,
-      "type": "intersection"
+      "name": "Junction: Pic de l'Orri - Bellavista",
+      "lat": 42.410382,
+      "lng": 1.210337,
+      "type": "intersection",
+      "ele": 2400
     },
     {
       "id": "node_49",
       "name": "Junction #50",
-      "lat": 42.427847,
-      "lng": 1.212209,
-      "type": "intersection"
+      "lat": 42.424689,
+      "lng": 1.214788,
+      "type": "intersection",
+      "ele": 2017
     },
     {
       "id": "node_50",
-      "name": "Junction: Pic de l'Orri - Bellavista",
-      "lat": 42.410854,
-      "lng": 1.20898,
-      "type": "intersection"
+      "name": "Junction #51",
+      "lat": 42.427847,
+      "lng": 1.212209,
+      "type": "intersection",
+      "ele": 1978
     },
     {
       "id": "node_51",
       "name": "Junction: Pic de l'Orri - Bellavista",
-      "lat": 42.417195,
-      "lng": 1.200166,
-      "type": "intersection"
+      "lat": 42.410854,
+      "lng": 1.20898,
+      "type": "intersection",
+      "ele": 2386
     },
     {
       "id": "node_52",
-      "name": "Junction: Carrerada II",
-      "lat": 42.415935,
-      "lng": 1.207072,
-      "type": "intersection"
+      "name": "Junction: Pic de l'Orri - Bellavista",
+      "lat": 42.417195,
+      "lng": 1.200166,
+      "type": "intersection",
+      "ele": 2253
     },
     {
       "id": "node_53",
-      "name": "Junction: Variant Pic de l'Orri - l'Olla",
-      "lat": 42.411928,
-      "lng": 1.211971,
-      "type": "intersection"
+      "name": "Junction: Pic de l'Orri - Bellavista",
+      "lat": 42.421562,
+      "lng": 1.209473,
+      "type": "intersection",
+      "ele": 2153
     },
     {
       "id": "node_54",
-      "name": "Junction: Variant Pic de l'Orri - l'Olla",
-      "lat": 42.412309,
-      "lng": 1.212021,
-      "type": "intersection"
+      "name": "Junction: Carrerada II",
+      "lat": 42.415935,
+      "lng": 1.207072,
+      "type": "intersection",
+      "ele": 2276
     },
     {
       "id": "node_55",
       "name": "Junction: Variant Pic de l'Orri - l'Olla",
-      "lat": 42.41305,
-      "lng": 1.213003,
-      "type": "intersection"
+      "lat": 42.411463,
+      "lng": 1.211591,
+      "type": "intersection",
+      "ele": 2366
     },
     {
       "id": "node_56",
-      "name": "Junction: Enllaç de l'Olla",
-      "lat": 42.414028,
-      "lng": 1.210538,
-      "type": "intersection"
+      "name": "Junction: Variant Pic de l'Orri - l'Olla",
+      "lat": 42.411928,
+      "lng": 1.211971,
+      "type": "intersection",
+      "ele": 2353
     },
     {
       "id": "node_57",
+      "name": "Junction: Variant Pic de l'Orri - l'Olla",
+      "lat": 42.412309,
+      "lng": 1.212021,
+      "type": "intersection",
+      "ele": 2344
+    },
+    {
+      "id": "node_58",
+      "name": "Junction: Variant Pic de l'Orri - l'Olla",
+      "lat": 42.41305,
+      "lng": 1.213003,
+      "type": "intersection",
+      "ele": 2312
+    },
+    {
+      "id": "node_59",
+      "name": "Junction: Enllaç de l'Olla",
+      "lat": 42.414028,
+      "lng": 1.210538,
+      "type": "intersection",
+      "ele": 2257
+    },
+    {
+      "id": "node_60",
       "name": "Junction: Enllaç Estadi II",
       "lat": 42.415005,
       "lng": 1.218532,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2327
     }
   ],
   "edges": [
@@ -440,7 +535,7 @@
       "to": "node_1",
       "distance": 0.11,
       "duration": 2,
-      "elevation": 24,
+      "elevation": 15,
       "geometry": [
         [
           42.422106,
@@ -462,7 +557,7 @@
       "to": "node_3",
       "distance": 0.12,
       "duration": 2,
-      "elevation": 26,
+      "elevation": 14,
       "geometry": [
         [
           42.427849,
@@ -484,7 +579,7 @@
       "to": "node_5",
       "distance": 1.84,
       "duration": 7,
-      "elevation": 404,
+      "elevation": 391,
       "geometry": [
         [
           42.428423,
@@ -582,7 +677,7 @@
       "to": "node_6",
       "distance": 2.1,
       "duration": 8,
-      "elevation": 462,
+      "elevation": 456,
       "geometry": [
         [
           42.428418,
@@ -691,8 +786,8 @@
       "from": "node_7",
       "to": "node_8",
       "distance": 1.38,
-      "duration": 5,
-      "elevation": 303,
+      "duration": 6,
+      "elevation": 405,
       "geometry": [
         [
           42.434841,
@@ -785,8 +880,8 @@
       "from": "node_9",
       "to": "node_10",
       "distance": 0.68,
-      "duration": 2,
-      "elevation": 149,
+      "duration": 3,
+      "elevation": 214,
       "geometry": [
         [
           42.417081,
@@ -840,7 +935,7 @@
       "to": "node_12",
       "distance": 0.61,
       "duration": 2,
-      "elevation": 134,
+      "elevation": 98,
       "geometry": [
         [
           42.422053,
@@ -882,7 +977,7 @@
       "to": "node_13",
       "distance": 0.3,
       "duration": 2,
-      "elevation": 66,
+      "elevation": 61,
       "geometry": [
         [
           42.417001,
@@ -912,19 +1007,19 @@
       "id": "piste_179954351_0",
       "name": "Passeig Port Ainé",
       "type": "slope",
-      "from": "node_8",
-      "to": "node_11",
+      "from": "node_11",
+      "to": "node_8",
       "distance": 0.05,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -6,
       "geometry": [
-        [
-          42.422511,
-          1.21161
-        ],
         [
           42.422096,
           1.211801
+        ],
+        [
+          42.422511,
+          1.21161
         ]
       ],
       "difficulty": "green"
@@ -935,9 +1030,9 @@
       "type": "slope",
       "from": "node_8",
       "to": "node_14",
-      "distance": 0.05,
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -3,
       "geometry": [
         [
           42.422736,
@@ -957,8 +1052,8 @@
       "from": "node_14",
       "to": "node_15",
       "distance": 1.07,
-      "duration": 2,
-      "elevation": -171,
+      "duration": 3,
+      "elevation": -64,
       "geometry": [
         [
           42.422942,
@@ -1137,13 +1232,13 @@
     },
     {
       "id": "piste_296776821_1",
-      "name": "Piste 296776821",
+      "name": "",
       "type": "slope",
-      "from": "node_17",
+      "from": "node_16",
       "to": "node_13",
       "distance": 0.25,
       "duration": 1,
-      "elevation": -40,
+      "elevation": -126,
       "geometry": [
         [
           42.412172,
@@ -1184,11 +1279,11 @@
       "id": "piste_296776822_0",
       "name": "Gall Fer",
       "type": "slope",
-      "from": "node_18",
+      "from": "node_17",
       "to": "node_6",
       "distance": 0.05,
       "duration": 1,
-      "elevation": -8,
+      "elevation": 5,
       "geometry": [
         [
           42.409357,
@@ -1206,10 +1301,10 @@
       "name": "Gall Fer",
       "type": "slope",
       "from": "node_6",
-      "to": "node_19",
+      "to": "node_18",
       "distance": 0.05,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -13,
       "geometry": [
         [
           42.409705,
@@ -1226,11 +1321,11 @@
       "id": "piste_296776822_3",
       "name": "Gall Fer",
       "type": "slope",
-      "from": "node_19",
+      "from": "node_18",
       "to": "node_5",
       "distance": 0.14,
       "duration": 1,
-      "elevation": -22,
+      "elevation": -52,
       "geometry": [
         [
           42.410376,
@@ -1256,10 +1351,10 @@
       "name": "Gall Fer",
       "type": "slope",
       "from": "node_5",
-      "to": "node_20",
-      "distance": 0.44,
+      "to": "node_19",
+      "distance": 0.21,
       "duration": 1,
-      "elevation": -70,
+      "elevation": -63,
       "geometry": [
         [
           42.411752,
@@ -1277,6 +1372,23 @@
           42.413092,
           1.213915
         ],
+        [
+          42.413617,
+          1.213778
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
+      "id": "piste_296776822_6",
+      "name": "Gall Fer",
+      "type": "slope",
+      "from": "node_19",
+      "to": "node_20",
+      "distance": 0.23,
+      "duration": 1,
+      "elevation": -89,
+      "geometry": [
         [
           42.413617,
           1.213778
@@ -1298,13 +1410,13 @@
     },
     {
       "id": "piste_296776823_1",
-      "name": "Piste 296776823",
+      "name": "",
       "type": "slope",
       "from": "node_8",
       "to": "node_21",
       "distance": 0.06,
       "duration": 1,
-      "elevation": -9,
+      "elevation": -14,
       "geometry": [
         [
           42.422872,
@@ -1327,13 +1439,13 @@
     },
     {
       "id": "piste_296776823_5",
-      "name": "Piste 296776823",
+      "name": "",
       "type": "slope",
       "from": "node_21",
       "to": "node_22",
-      "distance": 0.05,
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -5,
       "geometry": [
         [
           42.422937,
@@ -1348,13 +1460,13 @@
     },
     {
       "id": "piste_296776823_6",
-      "name": "Piste 296776823",
+      "name": "",
       "type": "slope",
       "from": "node_22",
       "to": "node_23",
       "distance": 0.08,
       "duration": 1,
-      "elevation": -12,
+      "elevation": -9,
       "geometry": [
         [
           42.422881,
@@ -1377,7 +1489,7 @@
     },
     {
       "id": "piste_296776823_7",
-      "name": "Piste 296776823",
+      "name": "",
       "type": "slope",
       "from": "node_23",
       "to": "node_24",
@@ -1406,7 +1518,7 @@
     },
     {
       "id": "piste_296776823_11",
-      "name": "Piste 296776823",
+      "name": "",
       "type": "slope",
       "from": "node_24",
       "to": "node_15",
@@ -1437,7 +1549,7 @@
       "to": "node_26",
       "distance": 0.29,
       "duration": 1,
-      "elevation": -46,
+      "elevation": -102,
       "geometry": [
         [
           42.415479,
@@ -1470,7 +1582,7 @@
       "to": "node_27",
       "distance": 0.2,
       "duration": 1,
-      "elevation": -32,
+      "elevation": -80,
       "geometry": [
         [
           42.417669,
@@ -1499,7 +1611,7 @@
       "to": "node_24",
       "distance": 0.38,
       "duration": 1,
-      "elevation": -60,
+      "elevation": -86,
       "geometry": [
         [
           42.419581,
@@ -1548,7 +1660,7 @@
       "to": "node_28",
       "distance": 0.31,
       "duration": 1,
-      "elevation": -49,
+      "elevation": -58,
       "geometry": [
         [
           42.409385,
@@ -1583,9 +1695,9 @@
       "type": "slope",
       "from": "node_28",
       "to": "node_29",
-      "distance": 0.42,
+      "distance": 0.37,
       "duration": 1,
-      "elevation": -67,
+      "elevation": -117,
       "geometry": [
         [
           42.411628,
@@ -1622,10 +1734,6 @@
         [
           42.414617,
           1.2148
-        ],
-        [
-          42.415078,
-          1.214737
         ]
       ],
       "difficulty": "red"
@@ -1636,9 +1744,30 @@
       "type": "slope",
       "from": "node_29",
       "to": "node_30",
+      "distance": 0.05,
+      "duration": 1,
+      "elevation": -13,
+      "geometry": [
+        [
+          42.414617,
+          1.2148
+        ],
+        [
+          42.415078,
+          1.214737
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
+      "id": "piste_296776825_4",
+      "name": "Estadi",
+      "type": "slope",
+      "from": "node_30",
+      "to": "node_31",
       "distance": 0.3,
       "duration": 1,
-      "elevation": -48,
+      "elevation": -73,
       "geometry": [
         [
           42.415078,
@@ -1664,14 +1793,14 @@
       "difficulty": "red"
     },
     {
-      "id": "piste_296776825_4",
+      "id": "piste_296776825_5",
       "name": "Estadi",
       "type": "slope",
-      "from": "node_30",
-      "to": "node_31",
+      "from": "node_31",
+      "to": "node_32",
       "distance": 0.1,
       "duration": 1,
-      "elevation": -16,
+      "elevation": -13,
       "geometry": [
         [
           42.417722,
@@ -1689,14 +1818,14 @@
       "difficulty": "red"
     },
     {
-      "id": "piste_296776825_5",
+      "id": "piste_296776825_6",
       "name": "Estadi",
       "type": "slope",
-      "from": "node_31",
+      "from": "node_32",
       "to": "node_24",
       "distance": 0.41,
       "duration": 1,
-      "elevation": -65,
+      "elevation": -104,
       "geometry": [
         [
           42.418641,
@@ -1725,11 +1854,11 @@
       "id": "piste_296776831_2",
       "name": "Barranc de Comalforn",
       "type": "slope",
-      "from": "node_32",
-      "to": "node_33",
+      "from": "node_33",
+      "to": "node_34",
       "distance": 1.5,
-      "duration": 2,
-      "elevation": -240,
+      "duration": 3,
+      "elevation": -305,
       "geometry": [
         [
           42.418134,
@@ -1899,10 +2028,10 @@
       "name": "Prats dels Clots",
       "type": "slope",
       "from": "node_12",
-      "to": "node_34",
+      "to": "node_35",
       "distance": 0.17,
       "duration": 1,
-      "elevation": -27,
+      "elevation": -32,
       "geometry": [
         [
           42.41686,
@@ -1927,11 +2056,11 @@
       "id": "piste_296776832_2",
       "name": "Prats dels Clots",
       "type": "slope",
-      "from": "node_34",
-      "to": "node_35",
+      "from": "node_35",
+      "to": "node_36",
       "distance": 0.18,
       "duration": 1,
-      "elevation": -28,
+      "elevation": -32,
       "geometry": [
         [
           42.417928,
@@ -1952,11 +2081,11 @@
       "id": "piste_296776833_0",
       "name": "Carrerada I",
       "type": "slope",
-      "from": "node_36",
-      "to": "node_37",
+      "from": "node_37",
+      "to": "node_38",
       "distance": 0.31,
       "duration": 1,
-      "elevation": -49,
+      "elevation": -86,
       "geometry": [
         [
           42.415629,
@@ -1993,11 +2122,11 @@
       "id": "piste_296776834_0",
       "name": "Variant de la Rabasta",
       "type": "slope",
-      "from": "node_38",
-      "to": "node_39",
+      "from": "node_39",
+      "to": "node_40",
       "distance": 0.25,
       "duration": 1,
-      "elevation": -40,
+      "elevation": -49,
       "geometry": [
         [
           42.415099,
@@ -2034,11 +2163,11 @@
       "id": "piste_296776835_0",
       "name": "Enllaç de Clots",
       "type": "slope",
-      "from": "node_31",
+      "from": "node_32",
       "to": "node_1",
       "distance": 0.33,
       "duration": 1,
-      "elevation": -52,
+      "elevation": -50,
       "geometry": [
         [
           42.418641,
@@ -2073,13 +2202,13 @@
     },
     {
       "id": "piste_296776837_0",
-      "name": "Piste 296776837",
+      "name": "",
       "type": "slope",
       "from": "node_13",
-      "to": "node_37",
+      "to": "node_38",
       "distance": 0.15,
       "duration": 1,
-      "elevation": -24,
+      "elevation": -32,
       "geometry": [
         [
           42.414412,
@@ -2102,13 +2231,13 @@
     },
     {
       "id": "piste_296776837_1",
-      "name": "Piste 296776837",
+      "name": "",
       "type": "slope",
-      "from": "node_37",
-      "to": "node_40",
+      "from": "node_38",
+      "to": "node_41",
       "distance": 0.11,
       "duration": 1,
-      "elevation": -17,
+      "elevation": -15,
       "geometry": [
         [
           42.415691,
@@ -2127,13 +2256,13 @@
     },
     {
       "id": "piste_296776837_2",
-      "name": "Piste 296776837",
+      "name": "",
       "type": "slope",
-      "from": "node_40",
+      "from": "node_41",
       "to": "node_9",
       "distance": 0.05,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -14,
       "geometry": [
         [
           42.416617,
@@ -2148,13 +2277,13 @@
     },
     {
       "id": "piste_296776838_2",
-      "name": "Piste 296776838",
+      "name": "",
       "type": "slope",
       "from": "node_13",
-      "to": "node_41",
-      "distance": 0.05,
+      "to": "node_42",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -17,
       "geometry": [
         [
           42.414462,
@@ -2169,13 +2298,13 @@
     },
     {
       "id": "piste_296776838_5",
-      "name": "Piste 296776838",
+      "name": "",
       "type": "slope",
-      "from": "node_41",
-      "to": "node_16",
-      "distance": 0.17,
+      "from": "node_42",
+      "to": "node_9",
+      "distance": 0.24,
       "duration": 1,
-      "elevation": -27,
+      "elevation": -44,
       "geometry": [
         [
           42.414972,
@@ -2188,23 +2317,6 @@
         [
           42.416411,
           1.211151
-        ]
-      ],
-      "difficulty": "green"
-    },
-    {
-      "id": "piste_296776838_6",
-      "name": "Piste 296776838",
-      "type": "slope",
-      "from": "node_16",
-      "to": "node_9",
-      "distance": 0.07,
-      "duration": 1,
-      "elevation": -11,
-      "geometry": [
-        [
-          42.416411,
-          1.211151
         ],
         [
           42.417043,
@@ -2214,14 +2326,14 @@
       "difficulty": "green"
     },
     {
-      "id": "piste_296776838_9",
-      "name": "Piste 296776838",
+      "id": "piste_296776838_8",
+      "name": "",
       "type": "slope",
       "from": "node_9",
-      "to": "node_34",
+      "to": "node_35",
       "distance": 0.08,
       "duration": 1,
-      "elevation": -12,
+      "elevation": -14,
       "geometry": [
         [
           42.417312,
@@ -2242,11 +2354,11 @@
       "id": "piste_296776839_0",
       "name": "Baixant del Bosc",
       "type": "slope",
-      "from": "node_42",
+      "from": "node_43",
       "to": "node_7",
       "distance": 0.92,
-      "duration": 1,
-      "elevation": -147,
+      "duration": 2,
+      "elevation": -285,
       "geometry": [
         [
           42.428693,
@@ -2339,11 +2451,11 @@
       "id": "piste_296776840_2",
       "name": "La Rabasta",
       "type": "slope",
-      "from": "node_43",
-      "to": "node_17",
+      "from": "node_44",
+      "to": "node_16",
       "distance": 0.12,
       "duration": 1,
-      "elevation": -19,
+      "elevation": -17,
       "geometry": [
         [
           42.411606,
@@ -2364,11 +2476,11 @@
       "id": "piste_296776840_3",
       "name": "La Rabasta",
       "type": "slope",
-      "from": "node_17",
-      "to": "node_44",
+      "from": "node_16",
+      "to": "node_45",
       "distance": 0.07,
       "duration": 1,
-      "elevation": -11,
+      "elevation": -5,
       "geometry": [
         [
           42.411929,
@@ -2385,11 +2497,11 @@
       "id": "piste_296776840_4",
       "name": "La Rabasta",
       "type": "slope",
-      "from": "node_44",
-      "to": "node_45",
+      "from": "node_45",
+      "to": "node_46",
       "distance": 0.14,
       "duration": 1,
-      "elevation": -22,
+      "elevation": -20,
       "geometry": [
         [
           42.412216,
@@ -2412,13 +2524,13 @@
     },
     {
       "id": "piste_296776841_2",
-      "name": "Piste 296776841",
+      "name": "",
       "type": "slope",
-      "from": "node_46",
-      "to": "node_33",
+      "from": "node_47",
+      "to": "node_34",
       "distance": 0.1,
       "duration": 1,
-      "elevation": -16,
+      "elevation": -13,
       "geometry": [
         [
           42.426757,
@@ -2441,13 +2553,13 @@
     },
     {
       "id": "piste_296776841_4",
-      "name": "Piste 296776841",
+      "name": "",
       "type": "slope",
-      "from": "node_33",
+      "from": "node_34",
       "to": "node_4",
       "distance": 0.06,
       "duration": 1,
-      "elevation": -9,
+      "elevation": -13,
       "geometry": [
         [
           42.427787,
@@ -2465,10 +2577,10 @@
       "name": "Pic de l'Orri - Bellavista",
       "type": "slope",
       "from": "node_6",
-      "to": "node_18",
-      "distance": 0.05,
+      "to": "node_17",
+      "distance": 0.04,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -5,
       "geometry": [
         [
           42.409337,
@@ -2485,11 +2597,11 @@
       "id": "piste_296776842_2",
       "name": "Pic de l'Orri - Bellavista",
       "type": "slope",
-      "from": "node_18",
-      "to": "node_47",
+      "from": "node_17",
+      "to": "node_48",
       "distance": 0.26,
       "duration": 1,
-      "elevation": -41,
+      "elevation": -20,
       "geometry": [
         [
           42.409426,
@@ -2520,13 +2632,13 @@
     },
     {
       "id": "piste_296776843_0",
-      "name": "Piste 296776843",
+      "name": "",
       "type": "slope",
-      "from": "node_48",
-      "to": "node_46",
+      "from": "node_49",
+      "to": "node_47",
       "distance": 0.19,
       "duration": 1,
-      "elevation": -30,
+      "elevation": -22,
       "geometry": [
         [
           42.424689,
@@ -2557,13 +2669,13 @@
     },
     {
       "id": "piste_296776843_3",
-      "name": "Piste 296776843",
+      "name": "",
       "type": "slope",
-      "from": "node_46",
+      "from": "node_47",
       "to": "node_3",
-      "distance": 0.05,
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -6,
       "geometry": [
         [
           42.426646,
@@ -2578,13 +2690,13 @@
     },
     {
       "id": "piste_296776843_4",
-      "name": "Piste 296776843",
+      "name": "",
       "type": "slope",
       "from": "node_3",
-      "to": "node_49",
+      "to": "node_50",
       "distance": 0.21,
       "duration": 1,
-      "elevation": -33,
+      "elevation": -11,
       "geometry": [
         [
           42.426766,
@@ -2622,10 +2734,10 @@
       "name": "Barranc de Comalforn",
       "type": "slope",
       "from": "node_25",
-      "to": "node_32",
+      "to": "node_33",
       "distance": 0.36,
       "duration": 1,
-      "elevation": -57,
+      "elevation": -28,
       "geometry": [
         [
           42.415479,
@@ -2654,11 +2766,11 @@
       "id": "piste_422412729_0",
       "name": "Pic de l'Orri - Bellavista",
       "type": "slope",
-      "from": "node_47",
-      "to": "node_50",
+      "from": "node_48",
+      "to": "node_51",
       "distance": 0.11,
       "duration": 1,
-      "elevation": -17,
+      "elevation": -14,
       "geometry": [
         [
           42.410427,
@@ -2679,11 +2791,11 @@
       "id": "piste_422412729_1",
       "name": "Pic de l'Orri - Bellavista",
       "type": "slope",
-      "from": "node_50",
-      "to": "node_51",
+      "from": "node_51",
+      "to": "node_52",
       "distance": 1.01,
-      "duration": 2,
-      "elevation": -161,
+      "duration": 3,
+      "elevation": -133,
       "geometry": [
         [
           42.410854,
@@ -2740,11 +2852,11 @@
       "id": "piste_422412731_0",
       "name": "Pic de l'Orri - Bellavista",
       "type": "slope",
-      "from": "node_51",
-      "to": "node_35",
-      "distance": 1.37,
+      "from": "node_52",
+      "to": "node_53",
+      "distance": 1.1,
       "duration": 3,
-      "elevation": -219,
+      "elevation": -100,
       "geometry": [
         [
           42.417242,
@@ -2877,6 +2989,23 @@
         [
           42.421562,
           1.209473
+        ]
+      ],
+      "difficulty": "green"
+    },
+    {
+      "id": "piste_422412731_1",
+      "name": "Pic de l'Orri - Bellavista",
+      "type": "slope",
+      "from": "node_53",
+      "to": "node_36",
+      "distance": 0.27,
+      "duration": 1,
+      "elevation": -26,
+      "geometry": [
+        [
+          42.421562,
+          1.209473
         ],
         [
           42.421562,
@@ -2941,11 +3070,11 @@
       "id": "piste_422412732_2",
       "name": "Prat dels Clots",
       "type": "slope",
-      "from": "node_35",
+      "from": "node_36",
       "to": "node_1",
       "distance": 0.18,
       "duration": 1,
-      "elevation": -28,
+      "elevation": -26,
       "geometry": [
         [
           42.41959,
@@ -2986,7 +3115,7 @@
       "to": "node_11",
       "distance": 0.07,
       "duration": 1,
-      "elevation": -11,
+      "elevation": -8,
       "geometry": [
         [
           42.421365,
@@ -3015,11 +3144,11 @@
       "id": "piste_422489224_0",
       "name": "Carrerada II",
       "type": "slope",
-      "from": "node_52",
+      "from": "node_54",
       "to": "node_12",
       "distance": 0.21,
       "duration": 1,
-      "elevation": -33,
+      "elevation": -85,
       "geometry": [
         [
           42.415935,
@@ -3044,11 +3173,11 @@
       "id": "piste_422489227_0",
       "name": "Enllaç Obaga des d'Estadi",
       "type": "slope",
-      "from": "node_30",
+      "from": "node_31",
       "to": "node_27",
       "distance": 0.19,
       "duration": 1,
-      "elevation": -30,
+      "elevation": -31,
       "geometry": [
         [
           42.417722,
@@ -3074,10 +3203,10 @@
       "name": "Enllaç Estadi II",
       "type": "slope",
       "from": "node_26",
-      "to": "node_30",
+      "to": "node_31",
       "distance": 0.14,
       "duration": 1,
-      "elevation": -22,
+      "elevation": -49,
       "geometry": [
         [
           42.417669,
@@ -3098,11 +3227,11 @@
       "id": "piste_422489230_0",
       "name": "La Rabasta",
       "type": "slope",
-      "from": "node_45",
-      "to": "node_38",
+      "from": "node_46",
+      "to": "node_39",
       "distance": 0.2,
       "duration": 1,
-      "elevation": -32,
+      "elevation": -34,
       "geometry": [
         [
           42.413341,
@@ -3131,11 +3260,11 @@
       "id": "piste_422489230_2",
       "name": "La Rabasta",
       "type": "slope",
-      "from": "node_38",
-      "to": "node_36",
-      "distance": 0.05,
+      "from": "node_39",
+      "to": "node_37",
+      "distance": 0.04,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -13,
       "geometry": [
         [
           42.415361,
@@ -3152,11 +3281,11 @@
       "id": "piste_422489230_3",
       "name": "La Rabasta",
       "type": "slope",
-      "from": "node_36",
-      "to": "node_52",
-      "distance": 0.05,
+      "from": "node_37",
+      "to": "node_54",
+      "distance": 0.04,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -12,
       "geometry": [
         [
           42.415629,
@@ -3173,11 +3302,11 @@
       "id": "piste_422489230_4",
       "name": "La Rabasta",
       "type": "slope",
-      "from": "node_52",
-      "to": "node_39",
+      "from": "node_54",
+      "to": "node_40",
       "distance": 0.07,
       "duration": 1,
-      "elevation": -11,
+      "elevation": -24,
       "geometry": [
         [
           42.415935,
@@ -3194,11 +3323,11 @@
       "id": "piste_422489230_5",
       "name": "La Rabasta",
       "type": "slope",
-      "from": "node_39",
-      "to": "node_11",
-      "distance": 0.91,
+      "from": "node_40",
+      "to": "node_53",
+      "distance": 0.59,
       "duration": 1,
-      "elevation": -145,
+      "elevation": -99,
       "geometry": [
         [
           42.416521,
@@ -3228,6 +3357,23 @@
           42.421027,
           1.209324
         ],
+        [
+          42.421562,
+          1.209473
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_422489230_6",
+      "name": "La Rabasta",
+      "type": "slope",
+      "from": "node_53",
+      "to": "node_11",
+      "distance": 0.32,
+      "duration": 1,
+      "elevation": -60,
+      "geometry": [
         [
           42.421562,
           1.209473
@@ -3275,11 +3421,11 @@
       "id": "piste_422489232_1",
       "name": "La Carena",
       "type": "slope",
-      "from": "node_17",
-      "to": "node_40",
+      "from": "node_16",
+      "to": "node_41",
       "distance": 0.61,
       "duration": 1,
-      "elevation": -97,
+      "elevation": -173,
       "geometry": [
         [
           42.412116,
@@ -3347,8 +3493,8 @@
       "from": "node_12",
       "to": "node_11",
       "distance": 0.59,
-      "duration": 1,
-      "elevation": -94,
+      "duration": 2,
+      "elevation": -98,
       "geometry": [
         [
           42.417095,
@@ -3397,11 +3543,11 @@
       "id": "piste_422489237_0",
       "name": "La Rabasta",
       "type": "slope",
-      "from": "node_50",
-      "to": "node_44",
+      "from": "node_51",
+      "to": "node_45",
       "distance": 0.19,
       "duration": 1,
-      "elevation": -30,
+      "elevation": -31,
       "geometry": [
         [
           42.410854,
@@ -3430,11 +3576,11 @@
       "id": "piste_422629090_1",
       "name": "Variant Pic de l'Orri - l'Olla",
       "type": "slope",
-      "from": "node_43",
-      "to": "node_53",
-      "distance": 0.2,
+      "from": "node_44",
+      "to": "node_55",
+      "distance": 0.14,
       "duration": 1,
-      "elevation": -32,
+      "elevation": -11,
       "geometry": [
         [
           42.411565,
@@ -3471,6 +3617,23 @@
         [
           42.411463,
           1.211591
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_422629090_2",
+      "name": "Variant Pic de l'Orri - l'Olla",
+      "type": "slope",
+      "from": "node_55",
+      "to": "node_56",
+      "distance": 0.05,
+      "duration": 1,
+      "elevation": -13,
+      "geometry": [
+        [
+          42.411463,
+          1.211591
         ],
         [
           42.411869,
@@ -3480,14 +3643,14 @@
       "difficulty": "blue"
     },
     {
-      "id": "piste_422629090_3",
+      "id": "piste_422629090_4",
       "name": "Variant Pic de l'Orri - l'Olla",
       "type": "slope",
-      "from": "node_53",
-      "to": "node_54",
-      "distance": 0.05,
+      "from": "node_56",
+      "to": "node_57",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -9,
       "geometry": [
         [
           42.412059,
@@ -3501,14 +3664,14 @@
       "difficulty": "blue"
     },
     {
-      "id": "piste_422629090_4",
+      "id": "piste_422629090_5",
       "name": "Variant Pic de l'Orri - l'Olla",
       "type": "slope",
-      "from": "node_54",
-      "to": "node_55",
+      "from": "node_57",
+      "to": "node_58",
       "distance": 0.09,
       "duration": 1,
-      "elevation": -14,
+      "elevation": -32,
       "geometry": [
         [
           42.412301,
@@ -3529,9 +3692,9 @@
       "id": "piste_422629959_0",
       "name": "Pic de l'Orri - L'Olla",
       "type": "slope",
-      "from": "node_18",
-      "to": "node_53",
-      "distance": 0.34,
+      "from": "node_17",
+      "to": "node_55",
+      "distance": 0.29,
       "duration": 1,
       "elevation": -54,
       "geometry": [
@@ -3562,6 +3725,23 @@
         [
           42.411463,
           1.211591
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_422629959_1",
+      "name": "Pic de l'Orri - L'Olla",
+      "type": "slope",
+      "from": "node_55",
+      "to": "node_56",
+      "distance": 0.05,
+      "duration": 1,
+      "elevation": -13,
+      "geometry": [
+        [
+          42.411463,
+          1.211591
         ],
         [
           42.411611,
@@ -3575,14 +3755,14 @@
       "difficulty": "blue"
     },
     {
-      "id": "piste_422629959_1",
+      "id": "piste_422629959_2",
       "name": "Pic de l'Orri - L'Olla",
       "type": "slope",
-      "from": "node_53",
-      "to": "node_55",
+      "from": "node_56",
+      "to": "node_58",
       "distance": 0.22,
       "duration": 1,
-      "elevation": -35,
+      "elevation": -41,
       "geometry": [
         [
           42.411793,
@@ -3616,14 +3796,14 @@
       "difficulty": "blue"
     },
     {
-      "id": "piste_422629959_4",
+      "id": "piste_422629959_5",
       "name": "Pic de l'Orri - L'Olla",
       "type": "slope",
-      "from": "node_55",
-      "to": "node_29",
-      "distance": 0.3,
+      "from": "node_58",
+      "to": "node_19",
+      "distance": 0.08,
       "duration": 1,
-      "elevation": -48,
+      "elevation": -15,
       "geometry": [
         [
           42.413169,
@@ -3633,6 +3813,23 @@
           42.413411,
           1.213273
         ],
+        [
+          42.413617,
+          1.213778
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_422629959_6",
+      "name": "Pic de l'Orri - L'Olla",
+      "type": "slope",
+      "from": "node_19",
+      "to": "node_29",
+      "distance": 0.18,
+      "duration": 1,
+      "elevation": -47,
+      "geometry": [
         [
           42.413617,
           1.213778
@@ -3656,23 +3853,19 @@
         [
           42.414617,
           1.2148
-        ],
-        [
-          42.414872,
-          1.214496
         ]
       ],
       "difficulty": "blue"
     },
     {
-      "id": "piste_422629959_5",
+      "id": "piste_422629959_8",
       "name": "Pic de l'Orri - L'Olla",
       "type": "slope",
       "from": "node_29",
       "to": "node_20",
       "distance": 0.14,
       "duration": 1,
-      "elevation": -22,
+      "elevation": -42,
       "geometry": [
         [
           42.414872,
@@ -3690,7 +3883,7 @@
       "difficulty": "blue"
     },
     {
-      "id": "piste_422629959_6",
+      "id": "piste_422629959_9",
       "name": "Pic de l'Orri - L'Olla",
       "type": "slope",
       "from": "node_20",
@@ -3718,11 +3911,11 @@
       "id": "piste_422629960_1",
       "name": "Enllaç de l'Olla",
       "type": "slope",
-      "from": "node_43",
-      "to": "node_56",
+      "from": "node_44",
+      "to": "node_59",
       "distance": 0.26,
       "duration": 1,
-      "elevation": -41,
+      "elevation": -120,
       "geometry": [
         [
           42.411668,
@@ -3759,11 +3952,11 @@
       "id": "piste_422629960_2",
       "name": "Enllaç de l'Olla",
       "type": "slope",
-      "from": "node_56",
-      "to": "node_41",
+      "from": "node_59",
+      "to": "node_42",
       "distance": 0.09,
       "duration": 1,
-      "elevation": -14,
+      "elevation": -40,
       "geometry": [
         [
           42.414028,
@@ -3784,11 +3977,11 @@
       "id": "piste_422629961_0",
       "name": "Variant - Enllaç de l'Olla",
       "type": "slope",
-      "from": "node_53",
-      "to": "node_54",
-      "distance": 0.05,
+      "from": "node_56",
+      "to": "node_57",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -9,
       "geometry": [
         [
           42.412059,
@@ -3805,11 +3998,11 @@
       "id": "piste_422629961_1",
       "name": "Variant - Enllaç de l'Olla",
       "type": "slope",
-      "from": "node_54",
-      "to": "node_56",
+      "from": "node_57",
+      "to": "node_59",
       "distance": 0.23,
       "duration": 1,
-      "elevation": -36,
+      "elevation": -87,
       "geometry": [
         [
           42.412316,
@@ -3847,10 +4040,10 @@
       "name": "Enllaç Estadi II",
       "type": "slope",
       "from": "node_28",
-      "to": "node_57",
+      "to": "node_60",
       "distance": 0.41,
       "duration": 1,
-      "elevation": -65,
+      "elevation": -40,
       "geometry": [
         [
           42.411628,
@@ -3891,11 +4084,11 @@
       "id": "piste_422631129_1",
       "name": "Enllaç Estadi II",
       "type": "slope",
-      "from": "node_57",
+      "from": "node_60",
       "to": "node_25",
-      "distance": 0.05,
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -12,
       "geometry": [
         [
           42.415005,
@@ -3913,10 +4106,10 @@
       "name": "Enllaç Estadi I",
       "type": "slope",
       "from": "node_25",
-      "to": "node_29",
+      "to": "node_30",
       "distance": 0.33,
       "duration": 1,
-      "elevation": -52,
+      "elevation": -78,
       "geometry": [
         [
           42.415247,
@@ -3951,13 +4144,13 @@
     },
     {
       "id": "piste_474358156_1",
-      "name": "Piste 474358156",
+      "name": "",
       "type": "slope",
       "from": "node_4",
-      "to": "node_42",
-      "distance": 0.05,
+      "to": "node_43",
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -2,
       "geometry": [
         [
           42.428557,
@@ -3972,10 +4165,10 @@
     },
     {
       "id": "piste_474358157_1",
-      "name": "Piste 474358157",
+      "name": "",
       "type": "slope",
       "from": "node_2",
-      "to": "node_42",
+      "to": "node_43",
       "distance": 0.05,
       "duration": 1,
       "elevation": -8,
@@ -3993,13 +4186,13 @@
     },
     {
       "id": "piste_474358158_1",
-      "name": "Piste 474358158",
+      "name": "",
       "type": "slope",
       "from": "node_3",
       "to": "node_2",
       "distance": 0.11,
       "duration": 1,
-      "elevation": -17,
+      "elevation": -14,
       "geometry": [
         [
           42.426976,
@@ -4018,13 +4211,13 @@
     },
     {
       "id": "piste_474358159_0",
-      "name": "Piste 474358159",
+      "name": "",
       "type": "slope",
-      "from": "node_49",
+      "from": "node_50",
       "to": "node_2",
       "distance": 0.05,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -3,
       "geometry": [
         [
           42.427906,
@@ -4039,13 +4232,13 @@
     },
     {
       "id": "piste_474358160_0",
-      "name": "Piste 474358160",
+      "name": "",
       "type": "slope",
-      "from": "node_46",
+      "from": "node_47",
       "to": "node_2",
       "distance": 0.16,
       "duration": 1,
-      "elevation": -25,
+      "elevation": -20,
       "geometry": [
         [
           42.426646,
@@ -4078,7 +4271,7 @@
       "to": "node_23",
       "distance": 0.09,
       "duration": 1,
-      "elevation": -14,
+      "elevation": -27,
       "geometry": [
         [
           42.422293,
@@ -4105,13 +4298,13 @@
     },
     {
       "id": "piste_474358162_0",
-      "name": "Piste 474358162",
+      "name": "",
       "type": "slope",
       "from": "node_11",
       "to": "node_0",
-      "distance": 0.05,
+      "distance": 0.04,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -7,
       "geometry": [
         [
           42.422096,
@@ -4126,13 +4319,13 @@
     },
     {
       "id": "piste_474358162_2",
-      "name": "Piste 474358162",
+      "name": "",
       "type": "slope",
       "from": "node_0",
       "to": "node_21",
-      "distance": 0.05,
+      "distance": 0.04,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -13,
       "geometry": [
         [
           42.422476,
@@ -4151,13 +4344,13 @@
     },
     {
       "id": "piste_1231983503_0",
-      "name": "Piste 1231983503",
+      "name": "",
       "type": "slope",
       "from": "node_15",
-      "to": "node_48",
-      "distance": 0.05,
+      "to": "node_49",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -3,
       "geometry": [
         [
           42.42441,
@@ -4171,27 +4364,6 @@
       "difficulty": "green"
     },
     {
-      "id": "walk_node_0_node_1",
-      "name": "Walk: Cinta Clots (Base) ↔ Cinta Clots (Summit / Top)",
-      "type": "walk",
-      "from": "node_0",
-      "to": "node_1",
-      "distance": 0.12,
-      "duration": 2,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.422284,
-          1.212451
-        ],
-        [
-          42.421203,
-          1.212298
-        ]
-      ]
-    },
-    {
       "id": "walk_node_0_node_8",
       "name": "Walk: Cinta Clots (Base) ↔ Telecadira Roní (Summit / Top)",
       "type": "walk",
@@ -4199,7 +4371,7 @@
       "to": "node_8",
       "distance": 0.08,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 1,
       "bidirectional": true,
       "geometry": [
         [
@@ -4209,69 +4381,6 @@
         [
           42.422682,
           1.211644
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_0_node_11",
-      "name": "Walk: Cinta Clots (Base) ↔ Telesquí Clots (Base)",
-      "type": "walk",
-      "from": "node_0",
-      "to": "node_11",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.422284,
-          1.212451
-        ],
-        [
-          42.422033,
-          1.211835
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_1_node_11",
-      "name": "Walk: Cinta Clots (Summit / Top) ↔ Telesquí Clots (Base)",
-      "type": "walk",
-      "from": "node_1",
-      "to": "node_11",
-      "distance": 0.1,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.421203,
-          1.212298
-        ],
-        [
-          42.422033,
-          1.211835
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_2_node_3",
-      "name": "Walk: Cinta La Font (Base) ↔ Cinta La Font (Summit / Top)",
-      "type": "walk",
-      "from": "node_2",
-      "to": "node_3",
-      "distance": 0.13,
-      "duration": 2,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.427937,
-          1.213097
-        ],
-        [
-          42.426858,
-          1.213735
         ]
       ]
     },
@@ -4283,7 +4392,7 @@
       "to": "node_4",
       "distance": 0.09,
       "duration": 1,
-      "elevation": 0,
+      "elevation": -6,
       "bidirectional": true,
       "geometry": [
         [
@@ -4297,119 +4406,14 @@
       ]
     },
     {
-      "id": "walk_node_3_node_46",
-      "name": "Walk: Cinta La Font (Summit / Top) ↔ Junction #47",
-      "type": "walk",
-      "from": "node_3",
-      "to": "node_46",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.426858,
-          1.213735
-        ],
-        [
-          42.426546,
-          1.214161
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_4_node_42",
-      "name": "Walk: Telecadira Pic de l'Orri (Base) ↔ Junction: Baixant del Bosc",
-      "type": "walk",
-      "from": "node_4",
-      "to": "node_42",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.428469,
-          1.213998
-        ],
-        [
-          42.428609,
-          1.21346
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_6_node_18",
-      "name": "Walk: Telecadira Jet-Cim (Summit / Top) ↔ Junction: Gall Fer",
-      "type": "walk",
-      "from": "node_6",
-      "to": "node_18",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.409486,
-          1.214237
-        ],
-        [
-          42.409391,
-          1.213569
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_8_node_11",
-      "name": "Walk: Telecadira Roní (Summit / Top) ↔ Telesquí Clots (Base)",
-      "type": "walk",
-      "from": "node_8",
-      "to": "node_11",
-      "distance": 0.07,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.422682,
-          1.211644
-        ],
-        [
-          42.422033,
-          1.211835
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_8_node_14",
-      "name": "Walk: Telecadira Roní (Summit / Top) ↔ Junction: Passeig Port Ainé",
-      "type": "walk",
-      "from": "node_8",
-      "to": "node_14",
-      "distance": 0.03,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.422682,
-          1.211644
-        ],
-        [
-          42.422942,
-          1.211464
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_10_node_43",
+      "id": "walk_node_10_node_44",
       "name": "Walk: Telesquí de l'Olla (Summit / Top) ↔ Junction: La Rabasta",
       "type": "walk",
       "from": "node_10",
-      "to": "node_43",
+      "to": "node_44",
       "distance": 0.05,
       "duration": 1,
-      "elevation": 0,
+      "elevation": -10,
       "bidirectional": true,
       "geometry": [
         [
@@ -4419,195 +4423,6 @@
         [
           42.411594,
           1.210125
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_13_node_41",
-      "name": "Walk: Pla de l'Olla (Summit / Top) ↔ Junction: Enllaç de l'Olla",
-      "type": "walk",
-      "from": "node_13",
-      "to": "node_41",
-      "distance": 0.07,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.414409,
-          1.209801
-        ],
-        [
-          42.414829,
-          1.210387
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_15_node_48",
-      "name": "Walk: Junction: Passeig Port Ainé ↔ Junction #49",
-      "type": "walk",
-      "from": "node_15",
-      "to": "node_48",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.424161,
-          1.21483
-        ],
-        [
-          42.424689,
-          1.214788
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_16_node_40",
-      "name": "Walk: Junction: Snow park ↔ Junction: La Carena",
-      "type": "walk",
-      "from": "node_16",
-      "to": "node_40",
-      "distance": 0.07,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.416345,
-          1.211184
-        ],
-        [
-          42.416617,
-          1.210443
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_17_node_44",
-      "name": "Walk: Junction: La Rabasta ↔ Junction: La Rabasta",
-      "type": "walk",
-      "from": "node_17",
-      "to": "node_44",
-      "distance": 0.07,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.412036,
-          1.208365
-        ],
-        [
-          42.412216,
-          1.207569
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_21_node_22",
-      "name": "Walk: Junction #22 ↔ Junction #23",
-      "type": "walk",
-      "from": "node_21",
-      "to": "node_22",
-      "distance": 0.03,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.422908,
-          1.212691
-        ],
-        [
-          42.422881,
-          1.2131
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_25_node_57",
-      "name": "Walk: Junction: Mesegué Utgé ↔ Junction: Enllaç Estadi II",
-      "type": "walk",
-      "from": "node_25",
-      "to": "node_57",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.415363,
-          1.218262
-        ],
-        [
-          42.415005,
-          1.218532
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_36_node_38",
-      "name": "Walk: Junction: Carrerada I ↔ Junction: Variant de la Rabasta",
-      "type": "walk",
-      "from": "node_36",
-      "to": "node_38",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.415629,
-          1.206797
-        ],
-        [
-          42.415204,
-          1.206486
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_36_node_52",
-      "name": "Walk: Junction: Carrerada I ↔ Junction: Carrerada II",
-      "type": "walk",
-      "from": "node_36",
-      "to": "node_52",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.415629,
-          1.206797
-        ],
-        [
-          42.415935,
-          1.207072
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_53_node_54",
-      "name": "Walk: Junction: Variant Pic de l'Orri - l'Olla ↔ Junction: Variant Pic de l'Orri - l'Olla",
-      "type": "walk",
-      "from": "node_53",
-      "to": "node_54",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.411928,
-          1.211971
-        ],
-        [
-          42.412309,
-          1.212021
         ]
       ]
     }

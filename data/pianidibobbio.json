@@ -2,7 +2,14 @@
   "id": "pianidibobbio",
   "name": "Piani di Bobbio - Valtorta",
   "country": "Italy",
+  "countryCode": "IT",
   "flag": "🇮🇹",
+  "timezone": "Europe/Rome",
+  "season": {
+    "start": "12-01",
+    "end": "04-15",
+    "source": "Ventana genérica del 1 de diciembre al 15 de abril, sin fechas propias de la estación"
+  },
   "bounds": [
     [
       45.9467,
@@ -18,508 +25,585 @@
     9.497
   ],
   "stats": {
-    "slopes": "17.0 km",
+    "slopes": "16.3 km",
     "lifts": 12,
-    "elevation": "1340m - 1950m",
-    "drop": "610m"
+    "elevation": "811m - 1859m",
+    "drop": "1048m"
+  },
+  "sources": {
+    "osm": "2026-12-03T01:52:59Z",
+    "elevation": "Copernicus GLO-30",
+    "elevationNotice": "produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.",
+    "generated": "2026-12-03"
   },
   "nodes": [
     {
       "id": "node_0",
       "name": "Fortino (Base)",
-      "lat": 45.959862,
-      "lng": 9.489905,
-      "type": "station"
+      "lat": 45.959766,
+      "lng": 9.489795,
+      "type": "station",
+      "ele": 1624
     },
     {
       "id": "node_1",
       "name": "Fortino (Summit / Top)",
       "lat": 45.961129,
       "lng": 9.501686,
-      "type": "station"
+      "type": "station",
+      "ele": 1738
     },
     {
       "id": "node_2",
       "name": "Camosci (Base)",
       "lat": 45.959695,
       "lng": 9.494481,
-      "type": "station"
+      "type": "station",
+      "ele": 1661
     },
     {
       "id": "node_3",
       "name": "Camosci (Summit / Top)",
       "lat": 45.956807,
       "lng": 9.507406,
-      "type": "station"
+      "type": "station",
+      "ele": 1859
     },
     {
       "id": "node_4",
       "name": "Chiesetta (Base)",
       "lat": 45.961806,
       "lng": 9.494297,
-      "type": "station"
+      "type": "station",
+      "ele": 1679
     },
     {
       "id": "node_5",
       "name": "Chiesetta (Summit / Top)",
       "lat": 45.961585,
       "lng": 9.500923,
-      "type": "station"
+      "type": "station",
+      "ele": 1731
     },
     {
       "id": "node_6",
       "name": "Chiavello (Base)",
       "lat": 45.976819,
       "lng": 9.509849,
-      "type": "station"
+      "type": "station",
+      "ele": 1332
     },
     {
       "id": "node_7",
       "name": "Chiavello (Summit / Top)",
       "lat": 45.969084,
       "lng": 9.497329,
-      "type": "station"
+      "type": "station",
+      "ele": 1722
     },
     {
       "id": "node_8",
       "name": "Capanno (Base)",
       "lat": 45.977305,
       "lng": 9.509412,
-      "type": "station"
+      "type": "station",
+      "ele": 1331
     },
     {
       "id": "node_9",
       "name": "Capanno (Summit / Top)",
       "lat": 45.976406,
       "lng": 9.501503,
-      "type": "station"
+      "type": "station",
+      "ele": 1484
     },
     {
       "id": "node_10",
       "name": "Barzio - Piani di Bobbio (Base)",
       "lat": 45.955349,
       "lng": 9.463899,
-      "type": "station"
+      "type": "station",
+      "ele": 811
     },
     {
       "id": "node_11",
       "name": "Barzio - Piani di Bobbio (Summit / Top)",
       "lat": 45.96149,
       "lng": 9.488077,
-      "type": "station"
+      "type": "station",
+      "ele": 1631
     },
     {
       "id": "node_12",
-      "name": "Valtorta (Base)",
-      "lat": 45.97708,
-      "lng": 9.510713,
-      "type": "station"
+      "name": "Junction #13",
+      "lat": 45.960754,
+      "lng": 9.494391,
+      "type": "intersection",
+      "ele": 1675
     },
     {
       "id": "node_13",
-      "name": "Valtorta (Summit / Top)",
-      "lat": 45.977231,
-      "lng": 9.51185,
-      "type": "station"
-    },
-    {
-      "id": "node_14",
-      "name": "Area Bob e Slittino 1 (Base)",
-      "lat": 45.960335,
-      "lng": 9.488146,
-      "type": "station"
-    },
-    {
-      "id": "node_15",
-      "name": "Area Bob e Slittino 1 (Summit / Top)",
-      "lat": 45.960324,
-      "lng": 9.4891,
-      "type": "station"
-    },
-    {
-      "id": "node_16",
-      "name": "Nuova Orscellera (Base)",
-      "lat": 45.959714,
-      "lng": 9.489813,
-      "type": "station"
-    },
-    {
-      "id": "node_17",
-      "name": "Nuova Orscellera (Summit / Top)",
-      "lat": 45.95499,
-      "lng": 9.491728,
-      "type": "station"
-    },
-    {
-      "id": "node_18",
-      "name": "Collegamento Valtorta (Base)",
-      "lat": 45.960665,
-      "lng": 9.499902,
-      "type": "station"
-    },
-    {
-      "id": "node_19",
-      "name": "Nuova Ongania (Summit / Top)",
-      "lat": 45.95402,
-      "lng": 9.499654,
-      "type": "station"
-    },
-    {
-      "id": "node_20",
-      "name": "Junction #21",
-      "lat": 45.960063,
-      "lng": 9.486702,
-      "type": "intersection"
-    },
-    {
-      "id": "node_21",
-      "name": "Junction: Valtorta - Piani di Bobbio",
-      "lat": 45.96118,
-      "lng": 9.490518,
-      "type": "intersection"
-    },
-    {
-      "id": "node_22",
-      "name": "Junction #23",
-      "lat": 45.960754,
-      "lng": 9.494391,
-      "type": "intersection"
-    },
-    {
-      "id": "node_23",
       "name": "Junction: Valtorta - Piani di Bobbio",
       "lat": 45.961385,
       "lng": 9.491412,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1652
     },
     {
-      "id": "node_24",
+      "id": "node_14",
+      "name": "Junction: Valtorta - Piani di Bobbio",
+      "lat": 45.961177,
+      "lng": 9.490452,
+      "type": "intersection",
+      "ele": 1655
+    },
+    {
+      "id": "node_15",
+      "name": "Valtorta (Base)",
+      "lat": 45.97708,
+      "lng": 9.510713,
+      "type": "station",
+      "ele": 1331
+    },
+    {
+      "id": "node_16",
+      "name": "Valtorta (Summit / Top)",
+      "lat": 45.977231,
+      "lng": 9.51185,
+      "type": "station",
+      "ele": 1341
+    },
+    {
+      "id": "node_17",
       "name": "Junction: Valtorta - Piani di Bobbio",
       "lat": 45.963003,
       "lng": 9.494049,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1681
     },
     {
-      "id": "node_25",
+      "id": "node_18",
+      "name": "Area Bob e Slittino 1 (Base)",
+      "lat": 45.960335,
+      "lng": 9.488146,
+      "type": "station",
+      "ele": 1628
+    },
+    {
+      "id": "node_19",
+      "name": "Area Bob e Slittino 1 (Summit / Top)",
+      "lat": 45.960324,
+      "lng": 9.4891,
+      "type": "station",
+      "ele": 1635
+    },
+    {
+      "id": "node_20",
+      "name": "Nuova Orscellera (Base)",
+      "lat": 45.959347,
+      "lng": 9.49001,
+      "type": "station",
+      "ele": 1624
+    },
+    {
+      "id": "node_21",
+      "name": "Nuova Orscellera (Summit / Top)",
+      "lat": 45.95499,
+      "lng": 9.491728,
+      "type": "station",
+      "ele": 1849
+    },
+    {
+      "id": "node_22",
       "name": "Junction: Campelli",
       "lat": 45.957743,
       "lng": 9.500471,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1742
     },
     {
-      "id": "node_26",
+      "id": "node_23",
       "name": "Junction: Campelli",
       "lat": 45.959261,
       "lng": 9.495136,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1663
+    },
+    {
+      "id": "node_24",
+      "name": "Junction: Baite",
+      "lat": 45.96136,
+      "lng": 9.501608,
+      "type": "intersection",
+      "ele": 1736
+    },
+    {
+      "id": "node_25",
+      "name": "Collegamento Valtorta (Base)",
+      "lat": 45.960665,
+      "lng": 9.499902,
+      "type": "station",
+      "ele": 1715
+    },
+    {
+      "id": "node_26",
+      "name": "Junction: Baite",
+      "lat": 45.960372,
+      "lng": 9.496956,
+      "type": "intersection",
+      "ele": 1684
     },
     {
       "id": "node_27",
       "name": "Junction: Baite",
-      "lat": 45.96136,
-      "lng": 9.501608,
-      "type": "intersection"
+      "lat": 45.960012,
+      "lng": 9.494583,
+      "type": "intersection",
+      "ele": 1665
     },
     {
       "id": "node_28",
       "name": "Junction: Baite",
-      "lat": 45.960372,
-      "lng": 9.496956,
-      "type": "intersection"
+      "lat": 45.959362,
+      "lng": 9.493666,
+      "type": "intersection",
+      "ele": 1651
     },
     {
       "id": "node_29",
       "name": "Junction: Baite",
-      "lat": 45.960012,
-      "lng": 9.494583,
-      "type": "intersection"
+      "lat": 45.959299,
+      "lng": 9.493329,
+      "type": "intersection",
+      "ele": 1648
     },
     {
       "id": "node_30",
       "name": "Junction: Baite",
-      "lat": 45.959362,
-      "lng": 9.493666,
-      "type": "intersection"
+      "lat": 45.959677,
+      "lng": 9.490468,
+      "type": "intersection",
+      "ele": 1626
     },
     {
       "id": "node_31",
-      "name": "Junction: Baite",
-      "lat": 45.959299,
-      "lng": 9.493329,
-      "type": "intersection"
+      "name": "Junction: Camosci",
+      "lat": 45.958565,
+      "lng": 9.499764,
+      "type": "intersection",
+      "ele": 1724
     },
     {
       "id": "node_32",
-      "name": "Junction: Baite",
-      "lat": 45.959677,
-      "lng": 9.490468,
-      "type": "intersection"
+      "name": "Junction: Camosci",
+      "lat": 45.960136,
+      "lng": 9.497648,
+      "type": "intersection",
+      "ele": 1691
     },
     {
       "id": "node_33",
       "name": "Junction: Camosci",
-      "lat": 45.958565,
-      "lng": 9.499764,
-      "type": "intersection"
+      "lat": 45.959249,
+      "lng": 9.49557,
+      "type": "intersection",
+      "ele": 1665
     },
     {
       "id": "node_34",
-      "name": "Junction: Camosci",
-      "lat": 45.960136,
-      "lng": 9.497648,
-      "type": "intersection"
-    },
-    {
-      "id": "node_35",
-      "name": "Junction: Camosci",
-      "lat": 45.959249,
-      "lng": 9.49557,
-      "type": "intersection"
-    },
-    {
-      "id": "node_36",
       "name": "Junction: Chiesetta",
       "lat": 45.962132,
       "lng": 9.493717,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1674
     },
     {
-      "id": "node_37",
+      "id": "node_35",
       "name": "Junction: Chiesetta",
       "lat": 45.961609,
       "lng": 9.492036,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1657
     },
     {
-      "id": "node_38",
+      "id": "node_36",
       "name": "Junction: Fortino",
       "lat": 45.961479,
       "lng": 9.497873,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1706
     },
     {
-      "id": "node_39",
+      "id": "node_37",
       "name": "Junction: Skiweg Fortino",
       "lat": 45.960935,
       "lng": 9.489359,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1637
+    },
+    {
+      "id": "node_38",
+      "name": "Junction: Tre Signori",
+      "lat": 45.969086,
+      "lng": 9.499214,
+      "type": "intersection",
+      "ele": 1674
+    },
+    {
+      "id": "node_39",
+      "name": "Junction: Tre Signori",
+      "lat": 45.9691,
+      "lng": 9.501467,
+      "type": "intersection",
+      "ele": 1618
     },
     {
       "id": "node_40",
       "name": "Junction: Tre Signori",
-      "lat": 45.969086,
-      "lng": 9.499214,
-      "type": "intersection"
+      "lat": 45.972323,
+      "lng": 9.502936,
+      "type": "intersection",
+      "ele": 1525
     },
     {
       "id": "node_41",
       "name": "Junction: Tre Signori",
-      "lat": 45.9691,
-      "lng": 9.501467,
-      "type": "intersection"
+      "lat": 45.976523,
+      "lng": 9.506014,
+      "type": "intersection",
+      "ele": 1361
     },
     {
       "id": "node_42",
       "name": "Junction: Tre Signori",
-      "lat": 45.972323,
-      "lng": 9.502936,
-      "type": "intersection"
+      "lat": 45.976604,
+      "lng": 9.506535,
+      "type": "intersection",
+      "ele": 1354
     },
     {
       "id": "node_43",
-      "name": "Junction: Tre Signori",
-      "lat": 45.976523,
-      "lng": 9.506014,
-      "type": "intersection"
+      "name": "Nuova Ongania (Summit / Top)",
+      "lat": 45.95402,
+      "lng": 9.499654,
+      "type": "station",
+      "ele": 1776
     },
     {
       "id": "node_44",
-      "name": "Junction: Tre Signori",
-      "lat": 45.976604,
-      "lng": 9.506535,
-      "type": "intersection"
+      "name": "Junction: Pesciola",
+      "lat": 45.954512,
+      "lng": 9.498963,
+      "type": "intersection",
+      "ele": 1769
     },
     {
       "id": "node_45",
       "name": "Junction: Pesciola",
-      "lat": 45.954512,
-      "lng": 9.498963,
-      "type": "intersection"
+      "lat": 45.958011,
+      "lng": 9.495279,
+      "type": "intersection",
+      "ele": 1676
     },
     {
       "id": "node_46",
-      "name": "Junction: Pesciola",
-      "lat": 45.958011,
-      "lng": 9.495279,
-      "type": "intersection"
+      "name": "Junction: Orscellera Centrale",
+      "lat": 45.954171,
+      "lng": 9.492799,
+      "type": "intersection",
+      "ele": 1838
     },
     {
       "id": "node_47",
       "name": "Junction: Orscellera Centrale",
-      "lat": 45.954171,
-      "lng": 9.492799,
-      "type": "intersection"
+      "lat": 45.955801,
+      "lng": 9.495671,
+      "type": "intersection",
+      "ele": 1719
     },
     {
       "id": "node_48",
-      "name": "Junction: Orscellera Centrale",
-      "lat": 45.955801,
-      "lng": 9.495671,
-      "type": "intersection"
+      "name": "Junction: Piani di Bobbio - Valtorta",
+      "lat": 45.963061,
+      "lng": 9.498912,
+      "type": "intersection",
+      "ele": 1714
     },
     {
       "id": "node_49",
       "name": "Junction: Piani di Bobbio - Valtorta",
-      "lat": 45.963061,
-      "lng": 9.498912,
-      "type": "intersection"
+      "lat": 45.966922,
+      "lng": 9.499139,
+      "type": "intersection",
+      "ele": 1669
     },
     {
       "id": "node_50",
       "name": "Junction: Piani di Bobbio - Valtorta",
-      "lat": 45.966922,
-      "lng": 9.499139,
-      "type": "intersection"
+      "lat": 45.967945,
+      "lng": 9.49991,
+      "type": "intersection",
+      "ele": 1656
     },
     {
       "id": "node_51",
-      "name": "Junction: Piani di Bobbio - Valtorta",
-      "lat": 45.967945,
-      "lng": 9.49991,
-      "type": "intersection"
+      "name": "Junction: Nube Bianca",
+      "lat": 45.966384,
+      "lng": 9.500318,
+      "type": "intersection",
+      "ele": 1644
     },
     {
       "id": "node_52",
       "name": "Junction: Nube Bianca",
-      "lat": 45.966384,
-      "lng": 9.500318,
-      "type": "intersection"
+      "lat": 45.972251,
+      "lng": 9.504951,
+      "type": "intersection",
+      "ele": 1469
     },
     {
       "id": "node_53",
-      "name": "Junction: Nube Bianca",
-      "lat": 45.972251,
-      "lng": 9.504951,
-      "type": "intersection"
+      "name": "Junction: Cedrino",
+      "lat": 45.973695,
+      "lng": 9.497379,
+      "type": "intersection",
+      "ele": 1694
     },
     {
       "id": "node_54",
       "name": "Junction: Cedrino",
-      "lat": 45.973695,
-      "lng": 9.497379,
-      "type": "intersection"
+      "lat": 45.975529,
+      "lng": 9.498461,
+      "type": "intersection",
+      "ele": 1579
     },
     {
       "id": "node_55",
-      "name": "Junction: Cedrino",
-      "lat": 45.975529,
-      "lng": 9.498461,
-      "type": "intersection"
+      "name": "Junction: Ceresola",
+      "lat": 45.976915,
+      "lng": 9.501707,
+      "type": "intersection",
+      "ele": 1479
     },
     {
       "id": "node_56",
       "name": "Junction: Ceresola",
-      "lat": 45.976915,
-      "lng": 9.501707,
-      "type": "intersection"
+      "lat": 45.9791,
+      "lng": 9.507287,
+      "type": "intersection",
+      "ele": 1366
     },
     {
       "id": "node_57",
-      "name": "Junction: Ceresola",
-      "lat": 45.9791,
-      "lng": 9.507287,
-      "type": "intersection"
+      "name": "Junction: Orscellera",
+      "lat": 45.953512,
+      "lng": 9.494174,
+      "type": "intersection",
+      "ele": 1812
     },
     {
       "id": "node_58",
       "name": "Junction: Orscellera",
-      "lat": 45.953512,
-      "lng": 9.494174,
-      "type": "intersection"
+      "lat": 45.951691,
+      "lng": 9.498857,
+      "type": "intersection",
+      "ele": 1775
     },
     {
       "id": "node_59",
-      "name": "Junction: Orscellera",
-      "lat": 45.951691,
-      "lng": 9.498857,
-      "type": "intersection"
-    },
-    {
-      "id": "node_60",
       "name": "Junction: Valtorta - Piani di Bobbio",
       "lat": 45.961333,
       "lng": 9.489141,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1641
+    },
+    {
+      "id": "node_60",
+      "name": "Junction: Nube Bianca",
+      "lat": 45.967196,
+      "lng": 9.499993,
+      "type": "intersection",
+      "ele": 1658
     },
     {
       "id": "node_61",
       "name": "Junction: Nube Bianca",
-      "lat": 45.967196,
-      "lng": 9.499993,
-      "type": "intersection"
+      "lat": 45.966696,
+      "lng": 9.499885,
+      "type": "intersection",
+      "ele": 1653
     },
     {
       "id": "node_62",
-      "name": "Junction: Nube Bianca",
-      "lat": 45.966696,
-      "lng": 9.499885,
-      "type": "intersection"
+      "name": "Junction #63",
+      "lat": 45.960501,
+      "lng": 9.494288,
+      "type": "intersection",
+      "ele": 1672
     },
     {
       "id": "node_63",
       "name": "Junction #64",
-      "lat": 45.960501,
-      "lng": 9.494288,
-      "type": "intersection"
+      "lat": 45.959766,
+      "lng": 9.500029,
+      "type": "intersection",
+      "ele": 1709
     },
     {
       "id": "node_64",
-      "name": "Junction #65",
-      "lat": 45.959766,
-      "lng": 9.500029,
-      "type": "intersection"
+      "name": "Junction: Snowpark",
+      "lat": 45.960405,
+      "lng": 9.500033,
+      "type": "intersection",
+      "ele": 1712
     },
     {
       "id": "node_65",
-      "name": "Junction: Snow Park",
-      "lat": 45.960405,
-      "lng": 9.500033,
-      "type": "intersection"
+      "name": "Junction #66",
+      "lat": 45.958966,
+      "lng": 9.49982,
+      "type": "intersection",
+      "ele": 1717
     },
     {
       "id": "node_66",
       "name": "Junction #67",
-      "lat": 45.958966,
-      "lng": 9.49982,
-      "type": "intersection"
+      "lat": 45.959319,
+      "lng": 9.494649,
+      "type": "intersection",
+      "ele": 1660
     },
     {
       "id": "node_67",
-      "name": "Junction #68",
-      "lat": 45.959319,
-      "lng": 9.494649,
-      "type": "intersection"
-    },
-    {
-      "id": "node_68",
       "name": "Junction: Orscellera",
       "lat": 45.954648,
       "lng": 9.492087,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1845
+    },
+    {
+      "id": "node_68",
+      "name": "Junction #69",
+      "lat": 45.961053,
+      "lng": 9.489605,
+      "type": "intersection",
+      "ele": 1641
     },
     {
       "id": "node_69",
-      "name": "Junction #70",
-      "lat": 45.961089,
-      "lng": 9.489744,
-      "type": "intersection"
+      "name": "Junction: Snowpark",
+      "lat": 45.960737,
+      "lng": 9.501742,
+      "type": "intersection",
+      "ele": 1732
     },
     {
       "id": "node_70",
-      "name": "Junction: Snow Park",
-      "lat": 45.960737,
-      "lng": 9.501742,
-      "type": "intersection"
+      "name": "Junction #71",
+      "lat": 45.960063,
+      "lng": 9.486702,
+      "type": "intersection",
+      "ele": 1613
     }
   ],
   "edges": [
@@ -530,8 +614,8 @@
       "from": "node_0",
       "to": "node_1",
       "distance": 0.91,
-      "duration": 3,
-      "elevation": 200,
+      "duration": 9,
+      "elevation": 114,
       "geometry": [
         [
           45.959862,
@@ -600,8 +684,8 @@
       "from": "node_2",
       "to": "node_3",
       "distance": 1.02,
-      "duration": 4,
-      "elevation": 224,
+      "duration": 9,
+      "elevation": 198,
       "geometry": [
         [
           45.959638,
@@ -648,6 +732,10 @@
           9.505958
         ],
         [
+          45.956941,
+          9.506998
+        ],
+        [
           45.956885,
           9.50726
         ]
@@ -663,7 +751,7 @@
       "to": "node_5",
       "distance": 0.5,
       "duration": 2,
-      "elevation": 110,
+      "elevation": 52,
       "geometry": [
         [
           45.961918,
@@ -705,7 +793,7 @@
       "to": "node_7",
       "distance": 1.3,
       "duration": 5,
-      "elevation": 286,
+      "elevation": 390,
       "geometry": [
         [
           45.976757,
@@ -791,7 +879,7 @@
       "to": "node_9",
       "distance": 0.62,
       "duration": 2,
-      "elevation": 136,
+      "elevation": 153,
       "geometry": [
         [
           45.977305,
@@ -824,8 +912,8 @@
       "from": "node_10",
       "to": "node_11",
       "distance": 1.99,
-      "duration": 5,
-      "elevation": 437,
+      "duration": 6,
+      "elevation": 820,
       "geometry": [
         [
           45.955349,
@@ -913,218 +1001,14 @@
       "operatingHours": "08:30-17:00"
     },
     {
-      "id": "lift_127008973",
-      "name": "Valtorta",
-      "type": "lift",
-      "from": "node_12",
-      "to": "node_13",
-      "distance": 0.09,
-      "duration": 2,
-      "elevation": 19,
-      "geometry": [
-        [
-          45.97708,
-          9.510713
-        ],
-        [
-          45.977231,
-          9.51185
-        ]
-      ],
-      "subtype": "magic_carpet",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_277247834",
-      "name": "Area Bob e Slittino 1",
-      "type": "lift",
-      "from": "node_14",
-      "to": "node_15",
-      "distance": 0.05,
-      "duration": 2,
-      "elevation": 11,
-      "geometry": [
-        [
-          45.960366,
-          9.488323
-        ],
-        [
-          45.960354,
-          9.488913
-        ]
-      ],
-      "subtype": "magic_carpet",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_322894790",
-      "name": "Nuova Orscellera",
-      "type": "lift",
-      "from": "node_16",
-      "to": "node_17",
-      "distance": 0.48,
-      "duration": 2,
-      "elevation": 105,
-      "geometry": [
-        [
-          45.959336,
-          9.489939
-        ],
-        [
-          45.959174,
-          9.489995
-        ],
-        [
-          45.958824,
-          9.490114
-        ],
-        [
-          45.958205,
-          9.490327
-        ],
-        [
-          45.957348,
-          9.490677
-        ],
-        [
-          45.957126,
-          9.490768
-        ],
-        [
-          45.956215,
-          9.491141
-        ],
-        [
-          45.955642,
-          9.491409
-        ],
-        [
-          45.955184,
-          9.491614
-        ]
-      ],
-      "subtype": "chair_lift",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_1013448964",
-      "name": "Collegamento Valtorta",
-      "type": "lift",
-      "from": "node_18",
-      "to": "node_1",
-      "distance": 0.15,
-      "duration": 2,
-      "elevation": 33,
-      "geometry": [
-        [
-          45.960525,
-          9.499935
-        ],
-        [
-          45.960727,
-          9.500855
-        ],
-        [
-          45.960929,
-          9.501774
-        ]
-      ],
-      "subtype": "magic_carpet",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_1040520365",
-      "name": "Nuova Ongania",
-      "type": "lift",
-      "from": "node_16",
-      "to": "node_19",
-      "distance": 0.95,
-      "duration": 3,
-      "elevation": 209,
-      "geometry": [
-        [
-          45.959358,
-          9.490081
-        ],
-        [
-          45.958931,
-          9.490828
-        ],
-        [
-          45.958507,
-          9.491567
-        ],
-        [
-          45.958018,
-          9.49242
-        ],
-        [
-          45.95759,
-          9.493167
-        ],
-        [
-          45.956791,
-          9.494561
-        ],
-        [
-          45.956,
-          9.49594
-        ],
-        [
-          45.955393,
-          9.497
-        ],
-        [
-          45.954814,
-          9.498009
-        ],
-        [
-          45.9546,
-          9.498382
-        ],
-        [
-          45.954336,
-          9.498832
-        ],
-        [
-          45.953912,
-          9.499553
-        ]
-      ],
-      "subtype": "chair_lift",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_1348526252",
-      "name": "Lift 1348526252",
-      "type": "lift",
-      "from": "node_20",
-      "to": "node_14",
-      "distance": 0.1,
-      "duration": 2,
-      "elevation": 22,
-      "geometry": [
-        [
-          45.960063,
-          9.486702
-        ],
-        [
-          45.960304,
-          9.487968
-        ]
-      ],
-      "subtype": "magic_carpet",
-      "operatingHours": "08:45-16:45"
-    },
-    {
       "id": "piste_125106663_3",
-      "name": "Piste 125106663",
+      "name": "",
       "type": "slope",
       "from": "node_4",
-      "to": "node_22",
+      "to": "node_12",
       "distance": 0.06,
       "duration": 1,
-      "elevation": -9,
+      "elevation": -4,
       "geometry": [
         [
           45.961494,
@@ -1157,11 +1041,11 @@
       "id": "piste_125239647_0",
       "name": "Valtorta - Piani di Bobbio",
       "type": "slope",
-      "from": "node_23",
-      "to": "node_21",
+      "from": "node_13",
+      "to": "node_14",
       "distance": 0.05,
       "duration": 1,
-      "elevation": -8,
+      "elevation": 3,
       "geometry": [
         [
           45.961367,
@@ -1175,14 +1059,36 @@
       "difficulty": "blue"
     },
     {
+      "id": "lift_127008973",
+      "name": "Valtorta",
+      "type": "lift",
+      "from": "node_15",
+      "to": "node_16",
+      "distance": 0.09,
+      "duration": 2,
+      "elevation": 10,
+      "geometry": [
+        [
+          45.97708,
+          9.510713
+        ],
+        [
+          45.977231,
+          9.51185
+        ]
+      ],
+      "subtype": "magic_carpet",
+      "operatingHours": "08:45-16:45"
+    },
+    {
       "id": "piste_128146484_0",
       "name": "Valtorta - Piani di Bobbio",
       "type": "slope",
       "from": "node_7",
-      "to": "node_24",
+      "to": "node_17",
       "distance": 0.71,
-      "duration": 1,
-      "elevation": -113,
+      "duration": 2,
+      "elevation": -41,
       "geometry": [
         [
           45.968933,
@@ -1332,14 +1238,86 @@
       "difficulty": "blue"
     },
     {
+      "id": "lift_277247834",
+      "name": "Area Bob e Slittino 1",
+      "type": "lift",
+      "from": "node_18",
+      "to": "node_19",
+      "distance": 0.05,
+      "duration": 2,
+      "elevation": 7,
+      "geometry": [
+        [
+          45.960366,
+          9.488323
+        ],
+        [
+          45.960354,
+          9.488913
+        ]
+      ],
+      "subtype": "magic_carpet",
+      "operatingHours": "08:45-16:45"
+    },
+    {
+      "id": "lift_322894790",
+      "name": "Nuova Orscellera",
+      "type": "lift",
+      "from": "node_20",
+      "to": "node_21",
+      "distance": 0.48,
+      "duration": 2,
+      "elevation": 225,
+      "geometry": [
+        [
+          45.959336,
+          9.489939
+        ],
+        [
+          45.959174,
+          9.489995
+        ],
+        [
+          45.958824,
+          9.490114
+        ],
+        [
+          45.958205,
+          9.490327
+        ],
+        [
+          45.957348,
+          9.490677
+        ],
+        [
+          45.957126,
+          9.490768
+        ],
+        [
+          45.956215,
+          9.491141
+        ],
+        [
+          45.955642,
+          9.491409
+        ],
+        [
+          45.955184,
+          9.491614
+        ]
+      ],
+      "subtype": "chair_lift",
+      "operatingHours": "08:45-16:45"
+    },
+    {
       "id": "piste_467793171_1",
       "name": "Campelli",
       "type": "slope",
       "from": "node_3",
-      "to": "node_25",
+      "to": "node_22",
       "distance": 0.65,
       "duration": 1,
-      "elevation": -104,
+      "elevation": -117,
       "geometry": [
         [
           45.95673,
@@ -1408,11 +1386,11 @@
       "id": "piste_467793171_3",
       "name": "Campelli",
       "type": "slope",
-      "from": "node_25",
-      "to": "node_26",
+      "from": "node_22",
+      "to": "node_23",
       "distance": 0.43,
       "duration": 1,
-      "elevation": -68,
+      "elevation": -79,
       "geometry": [
         [
           45.957771,
@@ -1445,11 +1423,11 @@
       "id": "piste_467793171_5",
       "name": "Campelli",
       "type": "slope",
-      "from": "node_26",
+      "from": "node_23",
       "to": "node_2",
-      "distance": 0.05,
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -2,
       "geometry": [
         [
           45.959347,
@@ -1466,11 +1444,11 @@
       "id": "piste_467793317_0",
       "name": "Baite",
       "type": "slope",
-      "from": "node_27",
-      "to": "node_18",
+      "from": "node_24",
+      "to": "node_25",
       "distance": 0.14,
       "duration": 1,
-      "elevation": -22,
+      "elevation": -21,
       "geometry": [
         [
           45.96136,
@@ -1491,11 +1469,11 @@
       "id": "piste_467793317_2",
       "name": "Baite",
       "type": "slope",
-      "from": "node_18",
-      "to": "node_28",
+      "from": "node_25",
+      "to": "node_26",
       "distance": 0.2,
       "duration": 1,
-      "elevation": -32,
+      "elevation": -31,
       "geometry": [
         [
           45.960639,
@@ -1520,11 +1498,11 @@
       "id": "piste_467793317_4",
       "name": "Baite",
       "type": "slope",
-      "from": "node_28",
-      "to": "node_29",
+      "from": "node_26",
+      "to": "node_27",
       "distance": 0.17,
       "duration": 1,
-      "elevation": -27,
+      "elevation": -19,
       "geometry": [
         [
           45.960355,
@@ -1553,11 +1531,11 @@
       "id": "piste_467793317_5",
       "name": "Baite",
       "type": "slope",
-      "from": "node_29",
+      "from": "node_27",
       "to": "node_2",
-      "distance": 0.05,
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -4,
       "geometry": [
         [
           45.960012,
@@ -1575,10 +1553,10 @@
       "name": "Baite",
       "type": "slope",
       "from": "node_2",
-      "to": "node_30",
-      "distance": 0.05,
+      "to": "node_28",
+      "distance": 0.04,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -10,
       "geometry": [
         [
           45.959658,
@@ -1595,11 +1573,11 @@
       "id": "piste_467793317_9",
       "name": "Baite",
       "type": "slope",
-      "from": "node_30",
-      "to": "node_31",
-      "distance": 0.05,
+      "from": "node_28",
+      "to": "node_29",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -3,
       "geometry": [
         [
           45.959314,
@@ -1616,11 +1594,11 @@
       "id": "piste_467793317_10",
       "name": "Baite",
       "type": "slope",
-      "from": "node_31",
-      "to": "node_32",
+      "from": "node_29",
+      "to": "node_30",
       "distance": 0.22,
       "duration": 1,
-      "elevation": -35,
+      "elevation": -22,
       "geometry": [
         [
           45.959284,
@@ -1649,11 +1627,11 @@
       "id": "piste_467793353_0",
       "name": "Camosci",
       "type": "slope",
-      "from": "node_25",
-      "to": "node_33",
+      "from": "node_22",
+      "to": "node_31",
       "distance": 0.08,
       "duration": 1,
-      "elevation": -12,
+      "elevation": -18,
       "geometry": [
         [
           45.957771,
@@ -1670,11 +1648,11 @@
       "id": "piste_467793353_1",
       "name": "Camosci",
       "type": "slope",
-      "from": "node_33",
-      "to": "node_34",
+      "from": "node_31",
+      "to": "node_32",
       "distance": 0.26,
       "duration": 1,
-      "elevation": -41,
+      "elevation": -33,
       "geometry": [
         [
           45.958329,
@@ -1707,11 +1685,11 @@
       "id": "piste_467793353_3",
       "name": "Camosci",
       "type": "slope",
-      "from": "node_34",
-      "to": "node_35",
+      "from": "node_32",
+      "to": "node_33",
       "distance": 0.18,
       "duration": 1,
-      "elevation": -28,
+      "elevation": -26,
       "geometry": [
         [
           45.960117,
@@ -1740,11 +1718,11 @@
       "id": "piste_467793353_4",
       "name": "Camosci",
       "type": "slope",
-      "from": "node_35",
-      "to": "node_26",
-      "distance": 0.05,
+      "from": "node_33",
+      "to": "node_23",
+      "distance": 0.01,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -2,
       "geometry": [
         [
           45.959249,
@@ -1762,10 +1740,10 @@
       "name": "Chiesetta",
       "type": "slope",
       "from": "node_5",
-      "to": "node_36",
+      "to": "node_34",
       "distance": 0.56,
       "duration": 1,
-      "elevation": -89,
+      "elevation": -57,
       "geometry": [
         [
           45.961629,
@@ -1814,11 +1792,11 @@
       "id": "piste_467793536_2",
       "name": "Chiesetta",
       "type": "slope",
-      "from": "node_36",
-      "to": "node_37",
+      "from": "node_34",
+      "to": "node_35",
       "distance": 0.12,
       "duration": 1,
-      "elevation": -19,
+      "elevation": -17,
       "geometry": [
         [
           45.962151,
@@ -1847,11 +1825,11 @@
       "id": "piste_467793536_3",
       "name": "Chiesetta",
       "type": "slope",
-      "from": "node_37",
-      "to": "node_32",
+      "from": "node_35",
+      "to": "node_30",
       "distance": 0.25,
       "duration": 1,
-      "elevation": -40,
+      "elevation": -31,
       "geometry": [
         [
           45.961634,
@@ -1900,11 +1878,11 @@
       "id": "piste_467793536_6",
       "name": "Chiesetta",
       "type": "slope",
-      "from": "node_32",
-      "to": "node_16",
-      "distance": 0.05,
+      "from": "node_30",
+      "to": "node_0",
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -2,
       "geometry": [
         [
           45.959645,
@@ -1921,11 +1899,11 @@
       "id": "piste_467793876_0",
       "name": "Fortino",
       "type": "slope",
-      "from": "node_27",
-      "to": "node_38",
+      "from": "node_24",
+      "to": "node_36",
       "distance": 0.29,
       "duration": 1,
-      "elevation": -46,
+      "elevation": -30,
       "geometry": [
         [
           45.96136,
@@ -1946,11 +1924,11 @@
       "id": "piste_467793876_1",
       "name": "Fortino",
       "type": "slope",
-      "from": "node_38",
+      "from": "node_36",
       "to": "node_4",
       "distance": 0.26,
       "duration": 1,
-      "elevation": -41,
+      "elevation": -27,
       "geometry": [
         [
           45.961479,
@@ -1971,11 +1949,11 @@
       "id": "piste_467793965_0",
       "name": "Skiweg Fortino",
       "type": "slope",
-      "from": "node_39",
-      "to": "node_15",
-      "distance": 0.05,
+      "from": "node_37",
+      "to": "node_19",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -2,
       "geometry": [
         [
           45.960701,
@@ -1992,11 +1970,11 @@
       "id": "piste_467793965_3",
       "name": "Skiweg Fortino",
       "type": "slope",
-      "from": "node_15",
-      "to": "node_16",
+      "from": "node_19",
+      "to": "node_0",
       "distance": 0.05,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -11,
       "geometry": [
         [
           45.960203,
@@ -2022,10 +2000,10 @@
       "name": "Tre Signori",
       "type": "slope",
       "from": "node_7",
-      "to": "node_40",
+      "to": "node_38",
       "distance": 0.14,
       "duration": 1,
-      "elevation": -22,
+      "elevation": -48,
       "geometry": [
         [
           45.969287,
@@ -2058,11 +2036,11 @@
       "id": "piste_467795250_4",
       "name": "Tre Signori",
       "type": "slope",
-      "from": "node_40",
-      "to": "node_41",
+      "from": "node_38",
+      "to": "node_39",
       "distance": 0.17,
       "duration": 1,
-      "elevation": -27,
+      "elevation": -56,
       "geometry": [
         [
           45.969051,
@@ -2095,11 +2073,11 @@
       "id": "piste_467795250_6",
       "name": "Tre Signori",
       "type": "slope",
-      "from": "node_41",
-      "to": "node_42",
+      "from": "node_39",
+      "to": "node_40",
       "distance": 0.36,
       "duration": 1,
-      "elevation": -57,
+      "elevation": -93,
       "geometry": [
         [
           45.969211,
@@ -2132,11 +2110,11 @@
       "id": "piste_467795250_7",
       "name": "Tre Signori",
       "type": "slope",
-      "from": "node_42",
-      "to": "node_43",
+      "from": "node_40",
+      "to": "node_41",
       "distance": 0.53,
       "duration": 1,
-      "elevation": -84,
+      "elevation": -164,
       "geometry": [
         [
           45.972298,
@@ -2181,11 +2159,11 @@
       "id": "piste_467795250_9",
       "name": "Tre Signori",
       "type": "slope",
-      "from": "node_43",
-      "to": "node_44",
-      "distance": 0.05,
+      "from": "node_41",
+      "to": "node_42",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -7,
       "geometry": [
         [
           45.976565,
@@ -2202,11 +2180,11 @@
       "id": "piste_467795250_10",
       "name": "Tre Signori",
       "type": "slope",
-      "from": "node_44",
+      "from": "node_42",
       "to": "node_6",
       "distance": 0.25,
       "duration": 1,
-      "elevation": -40,
+      "elevation": -22,
       "geometry": [
         [
           45.976604,
@@ -2239,11 +2217,11 @@
       "id": "piste_467800570_3",
       "name": "Pesciola",
       "type": "slope",
-      "from": "node_19",
-      "to": "node_45",
+      "from": "node_43",
+      "to": "node_44",
       "distance": 0.06,
       "duration": 1,
-      "elevation": -9,
+      "elevation": -7,
       "geometry": [
         [
           45.954166,
@@ -2260,11 +2238,11 @@
       "id": "piste_467800570_4",
       "name": "Pesciola",
       "type": "slope",
-      "from": "node_45",
-      "to": "node_46",
+      "from": "node_44",
+      "to": "node_45",
       "distance": 0.48,
       "duration": 1,
-      "elevation": -76,
+      "elevation": -93,
       "geometry": [
         [
           45.954512,
@@ -2313,11 +2291,11 @@
       "id": "piste_467800712_0",
       "name": "Orscellera Centrale",
       "type": "slope",
-      "from": "node_47",
-      "to": "node_48",
+      "from": "node_46",
+      "to": "node_47",
       "distance": 0.28,
       "duration": 1,
-      "elevation": -44,
+      "elevation": -119,
       "geometry": [
         [
           45.954171,
@@ -2354,11 +2332,11 @@
       "id": "piste_467801142_1",
       "name": "Piani di Bobbio - Valtorta",
       "type": "slope",
-      "from": "node_49",
-      "to": "node_50",
+      "from": "node_48",
+      "to": "node_49",
       "distance": 0.4,
       "duration": 1,
-      "elevation": -64,
+      "elevation": -45,
       "geometry": [
         [
           45.963174,
@@ -2395,11 +2373,11 @@
       "id": "piste_467801142_4",
       "name": "Piani di Bobbio - Valtorta",
       "type": "slope",
-      "from": "node_50",
-      "to": "node_51",
+      "from": "node_49",
+      "to": "node_50",
       "distance": 0.11,
       "duration": 1,
-      "elevation": -17,
+      "elevation": -13,
       "geometry": [
         [
           45.967098,
@@ -2420,11 +2398,11 @@
       "id": "piste_467801486_1",
       "name": "Nube Bianca",
       "type": "slope",
-      "from": "node_52",
-      "to": "node_53",
+      "from": "node_51",
+      "to": "node_52",
       "distance": 1.01,
-      "duration": 1,
-      "elevation": -161,
+      "duration": 2,
+      "elevation": -175,
       "geometry": [
         [
           45.966237,
@@ -2509,11 +2487,11 @@
       "id": "piste_467801486_2",
       "name": "Nube Bianca",
       "type": "slope",
-      "from": "node_53",
+      "from": "node_52",
       "to": "node_6",
       "distance": 0.64,
       "duration": 1,
-      "elevation": -102,
+      "elevation": -137,
       "geometry": [
         [
           45.972251,
@@ -2582,11 +2560,11 @@
       "id": "piste_467802503_0",
       "name": "Cedrino",
       "type": "slope",
-      "from": "node_54",
-      "to": "node_55",
+      "from": "node_53",
+      "to": "node_54",
       "distance": 0.27,
       "duration": 1,
-      "elevation": -43,
+      "elevation": -115,
       "geometry": [
         [
           45.973766,
@@ -2627,11 +2605,11 @@
       "id": "piste_467802503_2",
       "name": "Cedrino",
       "type": "slope",
-      "from": "node_55",
+      "from": "node_54",
       "to": "node_9",
       "distance": 0.23,
       "duration": 1,
-      "elevation": -36,
+      "elevation": -95,
       "geometry": [
         [
           45.975553,
@@ -2657,10 +2635,10 @@
       "name": "Cedrino",
       "type": "slope",
       "from": "node_9",
-      "to": "node_43",
+      "to": "node_41",
       "distance": 0.35,
       "duration": 1,
-      "elevation": -56,
+      "elevation": -123,
       "geometry": [
         [
           45.976377,
@@ -2701,11 +2679,11 @@
       "id": "piste_467803014_0",
       "name": "Ceresola",
       "type": "slope",
-      "from": "node_55",
-      "to": "node_56",
+      "from": "node_54",
+      "to": "node_55",
       "distance": 0.31,
       "duration": 1,
-      "elevation": -49,
+      "elevation": -100,
       "geometry": [
         [
           45.975553,
@@ -2738,11 +2716,11 @@
       "id": "piste_467803014_1",
       "name": "Ceresola",
       "type": "slope",
-      "from": "node_56",
-      "to": "node_57",
+      "from": "node_55",
+      "to": "node_56",
       "distance": 0.52,
       "duration": 1,
-      "elevation": -83,
+      "elevation": -113,
       "geometry": [
         [
           45.976987,
@@ -2791,11 +2769,11 @@
       "id": "piste_523124339_0",
       "name": "Orscellera",
       "type": "slope",
-      "from": "node_58",
-      "to": "node_59",
+      "from": "node_57",
+      "to": "node_58",
       "distance": 0.4,
       "duration": 1,
-      "elevation": -64,
+      "elevation": -37,
       "geometry": [
         [
           45.953458,
@@ -2836,11 +2814,11 @@
       "id": "piste_776818060_0",
       "name": "Orscellera",
       "type": "slope",
-      "from": "node_59",
-      "to": "node_48",
+      "from": "node_58",
+      "to": "node_47",
       "distance": 0.54,
       "duration": 1,
-      "elevation": -86,
+      "elevation": -56,
       "geometry": [
         [
           45.951747,
@@ -2897,11 +2875,11 @@
       "id": "piste_776818060_1",
       "name": "Orscellera",
       "type": "slope",
-      "from": "node_48",
-      "to": "node_46",
+      "from": "node_47",
+      "to": "node_45",
       "distance": 0.23,
       "duration": 1,
-      "elevation": -36,
+      "elevation": -43,
       "geometry": [
         [
           45.955908,
@@ -2931,10 +2909,10 @@
       "name": "Cedrino",
       "type": "slope",
       "from": "node_7",
-      "to": "node_54",
+      "to": "node_53",
       "distance": 0.66,
       "duration": 1,
-      "elevation": -105,
+      "elevation": -28,
       "geometry": [
         [
           45.969074,
@@ -3047,11 +3025,11 @@
       "id": "piste_847533099_1",
       "name": "Valtorta - Piani di Bobbio",
       "type": "slope",
-      "from": "node_21",
-      "to": "node_60",
+      "from": "node_14",
+      "to": "node_59",
       "distance": 0.08,
       "duration": 1,
-      "elevation": -12,
+      "elevation": -14,
       "geometry": [
         [
           45.961198,
@@ -3081,14 +3059,40 @@
       "difficulty": "blue"
     },
     {
+      "id": "lift_1013448964",
+      "name": "Collegamento Valtorta",
+      "type": "lift",
+      "from": "node_25",
+      "to": "node_1",
+      "distance": 0.15,
+      "duration": 2,
+      "elevation": 23,
+      "geometry": [
+        [
+          45.960525,
+          9.499935
+        ],
+        [
+          45.960727,
+          9.500855
+        ],
+        [
+          45.960929,
+          9.501774
+        ]
+      ],
+      "subtype": "magic_carpet",
+      "operatingHours": "08:45-16:45"
+    },
+    {
       "id": "piste_1021937008_0",
-      "name": "Piste 1021937008",
+      "name": "",
       "type": "slope",
-      "from": "node_51",
-      "to": "node_41",
+      "from": "node_50",
+      "to": "node_39",
       "distance": 0.17,
       "duration": 1,
-      "elevation": -27,
+      "elevation": -38,
       "geometry": [
         [
           45.967945,
@@ -3117,11 +3121,11 @@
       "id": "piste_1021937009_0",
       "name": "Nube Bianca",
       "type": "slope",
-      "from": "node_40",
-      "to": "node_51",
+      "from": "node_38",
+      "to": "node_50",
       "distance": 0.13,
       "duration": 1,
-      "elevation": -20,
+      "elevation": -18,
       "geometry": [
         [
           45.969051,
@@ -3139,14 +3143,76 @@
       "difficulty": "red"
     },
     {
+      "id": "lift_1040520365",
+      "name": "Nuova Ongania",
+      "type": "lift",
+      "from": "node_20",
+      "to": "node_43",
+      "distance": 0.95,
+      "duration": 6,
+      "elevation": 152,
+      "geometry": [
+        [
+          45.959358,
+          9.490081
+        ],
+        [
+          45.958931,
+          9.490828
+        ],
+        [
+          45.958507,
+          9.491567
+        ],
+        [
+          45.958018,
+          9.49242
+        ],
+        [
+          45.95759,
+          9.493167
+        ],
+        [
+          45.956791,
+          9.494561
+        ],
+        [
+          45.956,
+          9.49594
+        ],
+        [
+          45.955393,
+          9.497
+        ],
+        [
+          45.954814,
+          9.498009
+        ],
+        [
+          45.9546,
+          9.498382
+        ],
+        [
+          45.954336,
+          9.498832
+        ],
+        [
+          45.953912,
+          9.499553
+        ]
+      ],
+      "subtype": "chair_lift",
+      "operatingHours": "08:45-16:45"
+    },
+    {
       "id": "piste_1122844069_0",
       "name": "Nube Bianca",
       "type": "slope",
-      "from": "node_51",
-      "to": "node_61",
+      "from": "node_50",
+      "to": "node_60",
       "distance": 0.06,
       "duration": 1,
-      "elevation": -9,
+      "elevation": 2,
       "geometry": [
         [
           45.967945,
@@ -3167,11 +3233,11 @@
       "id": "piste_1122844070_2",
       "name": "Nube Bianca",
       "type": "slope",
-      "from": "node_61",
-      "to": "node_62",
-      "distance": 0.05,
+      "from": "node_60",
+      "to": "node_61",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -5,
       "geometry": [
         [
           45.967008,
@@ -3188,11 +3254,11 @@
       "id": "piste_1122844070_5",
       "name": "Nube Bianca",
       "type": "slope",
-      "from": "node_62",
-      "to": "node_52",
-      "distance": 0.05,
+      "from": "node_61",
+      "to": "node_51",
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -9,
       "geometry": [
         [
           45.966592,
@@ -3207,13 +3273,13 @@
     },
     {
       "id": "piste_1122844071_1",
-      "name": "Piste 1122844071",
+      "name": "",
       "type": "slope",
-      "from": "node_50",
-      "to": "node_62",
-      "distance": 0.05,
+      "from": "node_49",
+      "to": "node_61",
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -16,
       "geometry": [
         [
           45.966891,
@@ -3230,11 +3296,11 @@
       "id": "piste_1122862708_1",
       "name": "Variante Piero Busi",
       "type": "slope",
-      "from": "node_42",
-      "to": "node_53",
+      "from": "node_40",
+      "to": "node_52",
       "distance": 0.16,
       "duration": 1,
-      "elevation": -25,
+      "elevation": -56,
       "geometry": [
         [
           45.97236,
@@ -3269,13 +3335,13 @@
     },
     {
       "id": "piste_1122865647_0",
-      "name": "Piste 1122865647",
+      "name": "",
       "type": "slope",
       "from": "node_9",
-      "to": "node_56",
-      "distance": 0.05,
+      "to": "node_55",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -5,
       "geometry": [
         [
           45.976527,
@@ -3292,11 +3358,11 @@
       "id": "piste_1123076449_0",
       "name": "Valtorta - Piani di Bobbio",
       "type": "slope",
-      "from": "node_24",
-      "to": "node_37",
+      "from": "node_17",
+      "to": "node_35",
       "distance": 0.19,
       "duration": 1,
-      "elevation": -30,
+      "elevation": -24,
       "geometry": [
         [
           45.962789,
@@ -3325,11 +3391,11 @@
       "id": "piste_1123076451_1",
       "name": "Valtorta - Piani di Bobbio",
       "type": "slope",
-      "from": "node_37",
-      "to": "node_23",
-      "distance": 0.05,
+      "from": "node_35",
+      "to": "node_13",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -5,
       "geometry": [
         [
           45.961532,
@@ -3347,10 +3413,10 @@
       "name": "Piani di Bobbio - Valtorta",
       "type": "slope",
       "from": "node_5",
-      "to": "node_49",
+      "to": "node_48",
       "distance": 0.21,
       "duration": 1,
-      "elevation": -33,
+      "elevation": -17,
       "geometry": [
         [
           45.961629,
@@ -3381,13 +3447,13 @@
     },
     {
       "id": "piste_1123134895_1",
-      "name": "Piste 1123134895",
+      "name": "",
       "type": "slope",
       "from": "node_4",
-      "to": "node_36",
-      "distance": 0.05,
+      "to": "node_34",
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -5,
       "geometry": [
         [
           45.961978,
@@ -3402,13 +3468,13 @@
     },
     {
       "id": "piste_1123148575_0",
-      "name": "Piste 1123148575",
+      "name": "",
       "type": "slope",
-      "from": "node_38",
-      "to": "node_22",
+      "from": "node_36",
+      "to": "node_12",
       "distance": 0.27,
       "duration": 1,
-      "elevation": -43,
+      "elevation": -31,
       "geometry": [
         [
           45.961479,
@@ -3439,13 +3505,13 @@
     },
     {
       "id": "piste_1123148575_3",
-      "name": "Piste 1123148575",
+      "name": "",
       "type": "slope",
-      "from": "node_22",
-      "to": "node_63",
-      "distance": 0.05,
+      "from": "node_12",
+      "to": "node_62",
+      "distance": 0.01,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -3,
       "geometry": [
         [
           45.960504,
@@ -3460,13 +3526,13 @@
     },
     {
       "id": "piste_1123148575_4",
-      "name": "Piste 1123148575",
+      "name": "",
       "type": "slope",
-      "from": "node_63",
+      "from": "node_62",
       "to": "node_2",
       "distance": 0.06,
       "duration": 1,
-      "elevation": -9,
+      "elevation": -11,
       "geometry": [
         [
           45.960375,
@@ -3480,35 +3546,14 @@
       "difficulty": "blue"
     },
     {
-      "id": "piste_1123148578_0",
-      "name": "Piste 1123148578",
-      "type": "slope",
-      "from": "node_22",
-      "to": "node_63",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": -8,
-      "geometry": [
-        [
-          45.960786,
-          9.494291
-        ],
-        [
-          45.960652,
-          9.494262
-        ]
-      ],
-      "difficulty": "blue"
-    },
-    {
       "id": "piste_1123148580_0",
-      "name": "Piste 1123148580",
+      "name": "",
       "type": "slope",
-      "from": "node_64",
-      "to": "node_65",
+      "from": "node_63",
+      "to": "node_64",
       "distance": 0.06,
       "duration": 1,
-      "elevation": -9,
+      "elevation": 3,
       "geometry": [
         [
           45.959766,
@@ -3523,13 +3568,13 @@
     },
     {
       "id": "piste_1123148581_2",
-      "name": "Piste 1123148581",
+      "name": "",
       "type": "slope",
-      "from": "node_66",
-      "to": "node_64",
+      "from": "node_65",
+      "to": "node_63",
       "distance": 0.08,
       "duration": 1,
-      "elevation": -12,
+      "elevation": -8,
       "geometry": [
         [
           45.959035,
@@ -3548,13 +3593,13 @@
     },
     {
       "id": "piste_1123148584_1",
-      "name": "Piste 1123148584",
+      "name": "",
       "type": "slope",
-      "from": "node_33",
-      "to": "node_66",
-      "distance": 0.05,
+      "from": "node_31",
+      "to": "node_65",
+      "distance": 0.01,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -7,
       "geometry": [
         [
           45.958778,
@@ -3569,13 +3614,13 @@
     },
     {
       "id": "piste_1123167375_0",
-      "name": "Piste 1123167375",
+      "name": "",
       "type": "slope",
-      "from": "node_26",
-      "to": "node_67",
-      "distance": 0.05,
+      "from": "node_23",
+      "to": "node_66",
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -3,
       "geometry": [
         [
           45.959347,
@@ -3590,10 +3635,10 @@
     },
     {
       "id": "piste_1123167375_1",
-      "name": "Piste 1123167375",
+      "name": "",
       "type": "slope",
-      "from": "node_67",
-      "to": "node_31",
+      "from": "node_66",
+      "to": "node_29",
       "distance": 0.08,
       "duration": 1,
       "elevation": -12,
@@ -3617,11 +3662,11 @@
       "id": "piste_1123169415_0",
       "name": "Orscellera",
       "type": "slope",
-      "from": "node_17",
-      "to": "node_68",
-      "distance": 0.05,
+      "from": "node_21",
+      "to": "node_67",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -4,
       "geometry": [
         [
           45.954815,
@@ -3638,11 +3683,11 @@
       "id": "piste_1123169415_1",
       "name": "Orscellera",
       "type": "slope",
-      "from": "node_68",
-      "to": "node_47",
+      "from": "node_67",
+      "to": "node_46",
       "distance": 0.08,
       "duration": 1,
-      "elevation": -12,
+      "elevation": -7,
       "geometry": [
         [
           45.954648,
@@ -3663,11 +3708,11 @@
       "id": "piste_1123169417_0",
       "name": "Orscellera",
       "type": "slope",
-      "from": "node_47",
-      "to": "node_58",
+      "from": "node_46",
+      "to": "node_57",
       "distance": 0.12,
       "duration": 1,
-      "elevation": -19,
+      "elevation": -26,
       "geometry": [
         [
           45.954171,
@@ -3690,10 +3735,10 @@
     },
     {
       "id": "piste_1123169419_1",
-      "name": "Piste 1123169419",
+      "name": "",
       "type": "slope",
-      "from": "node_46",
-      "to": "node_31",
+      "from": "node_45",
+      "to": "node_29",
       "distance": 0.18,
       "duration": 1,
       "elevation": -28,
@@ -3726,35 +3771,39 @@
       "difficulty": "red"
     },
     {
-      "id": "piste_1123172240_0",
-      "name": "Piste 1123172240",
+      "id": "piste_1123172240_1",
+      "name": "",
       "type": "slope",
-      "from": "node_21",
-      "to": "node_69",
-      "distance": 0.05,
+      "from": "node_14",
+      "to": "node_68",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -14,
       "geometry": [
-        [
-          45.96119,
-          9.490418
-        ],
         [
           45.961162,
           9.490022
+        ],
+        [
+          45.961122,
+          9.489805
+        ],
+        [
+          45.96108,
+          9.489666
         ]
       ],
       "difficulty": "blue"
     },
     {
       "id": "piste_1123172240_3",
-      "name": "Piste 1123172240",
+      "name": "",
       "type": "slope",
-      "from": "node_69",
-      "to": "node_39",
-      "distance": 0.05,
+      "from": "node_68",
+      "to": "node_37",
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -4,
       "geometry": [
         [
           45.961026,
@@ -3771,11 +3820,11 @@
       "id": "piste_1123172241_2",
       "name": "Skiweg Fortino",
       "type": "slope",
-      "from": "node_60",
-      "to": "node_39",
-      "distance": 0.05,
+      "from": "node_59",
+      "to": "node_37",
+      "distance": 0.01,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -4,
       "geometry": [
         [
           45.961204,
@@ -3790,13 +3839,13 @@
     },
     {
       "id": "piste_1123733914_0",
-      "name": "Snow Park",
+      "name": "Snowpark",
       "type": "slope",
       "from": "node_1",
-      "to": "node_70",
-      "distance": 0.05,
+      "to": "node_69",
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -6,
       "geometry": [
         [
           45.960929,
@@ -3806,15 +3855,14 @@
           45.960737,
           9.501742
         ]
-      ],
-      "difficulty": "red"
+      ]
     },
     {
       "id": "piste_1123733914_1",
-      "name": "Snow Park",
+      "name": "Snowpark",
       "type": "slope",
-      "from": "node_70",
-      "to": "node_65",
+      "from": "node_69",
+      "to": "node_64",
       "distance": 0.13,
       "duration": 1,
       "elevation": -20,
@@ -3839,18 +3887,17 @@
           45.960375,
           9.500189
         ]
-      ],
-      "difficulty": "red"
+      ]
     },
     {
       "id": "piste_1198818833_0",
       "name": "Ceresola",
       "type": "slope",
-      "from": "node_57",
+      "from": "node_56",
       "to": "node_8",
       "distance": 0.28,
       "duration": 1,
-      "elevation": -44,
+      "elevation": -35,
       "geometry": [
         [
           45.9791,
@@ -3887,7 +3934,7 @@
       "to": "node_6",
       "distance": 0.08,
       "duration": 1,
-      "elevation": -12,
+      "elevation": 1,
       "geometry": [
         [
           45.977305,
@@ -3901,14 +3948,36 @@
       "difficulty": "red"
     },
     {
+      "id": "lift_1348526252",
+      "name": "",
+      "type": "lift",
+      "from": "node_70",
+      "to": "node_18",
+      "distance": 0.1,
+      "duration": 2,
+      "elevation": 15,
+      "geometry": [
+        [
+          45.960063,
+          9.486702
+        ],
+        [
+          45.960304,
+          9.487968
+        ]
+      ],
+      "subtype": "magic_carpet",
+      "operatingHours": "08:45-16:45"
+    },
+    {
       "id": "piste_1360725066_1",
-      "name": "Piste 1360725066",
+      "name": "",
       "type": "slope",
-      "from": "node_46",
-      "to": "node_67",
+      "from": "node_45",
+      "to": "node_66",
       "distance": 0.14,
       "duration": 1,
-      "elevation": -22,
+      "elevation": -16,
       "geometry": [
         [
           45.958151,
@@ -3939,13 +4008,13 @@
     },
     {
       "id": "piste_1360725067_0",
-      "name": "Piste 1360725067",
+      "name": "",
       "type": "slope",
-      "from": "node_34",
-      "to": "node_28",
+      "from": "node_32",
+      "to": "node_26",
       "distance": 0.06,
       "duration": 1,
-      "elevation": -9,
+      "elevation": -7,
       "geometry": [
         [
           45.960149,
@@ -3966,7 +4035,7 @@
       "to": "node_5",
       "distance": 0.06,
       "duration": 1,
-      "elevation": -9,
+      "elevation": -7,
       "geometry": [
         [
           45.96136,
@@ -3983,11 +4052,11 @@
       "id": "piste_1360725069_0",
       "name": "Ongania",
       "type": "slope",
-      "from": "node_45",
-      "to": "node_46",
+      "from": "node_44",
+      "to": "node_45",
       "distance": 0.52,
       "duration": 1,
-      "elevation": -83,
+      "elevation": -93,
       "geometry": [
         [
           45.954512,
@@ -4029,98 +4098,35 @@
       "difficulty": "red"
     },
     {
-      "id": "walk_node_0_node_15",
-      "name": "Walk: Fortino (Base) ↔ Area Bob e Slittino 1 (Summit / Top)",
-      "type": "walk",
-      "from": "node_0",
-      "to": "node_15",
-      "distance": 0.08,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          45.959862,
-          9.489905
-        ],
-        [
-          45.960324,
-          9.4891
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_0_node_16",
+      "id": "walk_node_0_node_20",
       "name": "Walk: Fortino (Base) ↔ Nuova Orscellera (Base)",
       "type": "walk",
       "from": "node_0",
-      "to": "node_16",
-      "distance": 0.02,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          45.959862,
-          9.489905
-        ],
-        [
-          45.959714,
-          9.489813
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_0_node_32",
-      "name": "Walk: Fortino (Base) ↔ Junction: Baite",
-      "type": "walk",
-      "from": "node_0",
-      "to": "node_32",
+      "to": "node_20",
       "distance": 0.05,
       "duration": 1,
       "elevation": 0,
       "bidirectional": true,
       "geometry": [
         [
-          45.959862,
-          9.489905
+          45.959766,
+          9.489795
         ],
         [
-          45.959677,
-          9.490468
+          45.959347,
+          9.49001
         ]
       ]
     },
     {
-      "id": "walk_node_1_node_5",
-      "name": "Walk: Fortino (Summit / Top) ↔ Chiesetta (Summit / Top)",
-      "type": "walk",
-      "from": "node_1",
-      "to": "node_5",
-      "distance": 0.08,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          45.961129,
-          9.501686
-        ],
-        [
-          45.961585,
-          9.500923
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_1_node_27",
+      "id": "walk_node_1_node_24",
       "name": "Walk: Fortino (Summit / Top) ↔ Junction: Baite",
       "type": "walk",
       "from": "node_1",
-      "to": "node_27",
+      "to": "node_24",
       "distance": 0.03,
       "duration": 1,
-      "elevation": 0,
+      "elevation": -2,
       "bidirectional": true,
       "geometry": [
         [
@@ -4134,77 +4140,14 @@
       ]
     },
     {
-      "id": "walk_node_1_node_70",
-      "name": "Walk: Fortino (Summit / Top) ↔ Junction: Snow Park",
-      "type": "walk",
-      "from": "node_1",
-      "to": "node_70",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          45.961129,
-          9.501686
-        ],
-        [
-          45.960737,
-          9.501742
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_2_node_26",
-      "name": "Walk: Camosci (Base) ↔ Junction: Campelli",
+      "id": "walk_node_2_node_66",
+      "name": "Walk: Camosci (Base) ↔ Junction #67",
       "type": "walk",
       "from": "node_2",
-      "to": "node_26",
-      "distance": 0.07,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          45.959695,
-          9.494481
-        ],
-        [
-          45.959261,
-          9.495136
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_2_node_29",
-      "name": "Walk: Camosci (Base) ↔ Junction: Baite",
-      "type": "walk",
-      "from": "node_2",
-      "to": "node_29",
+      "to": "node_66",
       "distance": 0.04,
       "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          45.959695,
-          9.494481
-        ],
-        [
-          45.960012,
-          9.494583
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_2_node_67",
-      "name": "Walk: Camosci (Base) ↔ Junction #68",
-      "type": "walk",
-      "from": "node_2",
-      "to": "node_67",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
+      "elevation": -1,
       "bidirectional": true,
       "geometry": [
         [
@@ -4218,35 +4161,14 @@
       ]
     },
     {
-      "id": "walk_node_4_node_36",
-      "name": "Walk: Chiesetta (Base) ↔ Junction: Chiesetta",
-      "type": "walk",
-      "from": "node_4",
-      "to": "node_36",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          45.961806,
-          9.494297
-        ],
-        [
-          45.962132,
-          9.493717
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_5_node_18",
+      "id": "walk_node_5_node_25",
       "name": "Walk: Chiesetta (Summit / Top) ↔ Collegamento Valtorta (Base)",
       "type": "walk",
       "from": "node_5",
-      "to": "node_18",
+      "to": "node_25",
       "distance": 0.13,
       "duration": 2,
-      "elevation": 0,
+      "elevation": -16,
       "bidirectional": true,
       "geometry": [
         [
@@ -4260,14 +4182,14 @@
       ]
     },
     {
-      "id": "walk_node_5_node_27",
+      "id": "walk_node_5_node_24",
       "name": "Walk: Chiesetta (Summit / Top) ↔ Junction: Baite",
       "type": "walk",
       "from": "node_5",
-      "to": "node_27",
+      "to": "node_24",
       "distance": 0.06,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 5,
       "bidirectional": true,
       "geometry": [
         [
@@ -4281,35 +4203,14 @@
       ]
     },
     {
-      "id": "walk_node_6_node_8",
-      "name": "Walk: Chiavello (Base) ↔ Capanno (Base)",
-      "type": "walk",
-      "from": "node_6",
-      "to": "node_8",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          45.976819,
-          9.509849
-        ],
-        [
-          45.977305,
-          9.509412
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_6_node_12",
+      "id": "walk_node_6_node_15",
       "name": "Walk: Chiavello (Base) ↔ Valtorta (Base)",
       "type": "walk",
       "from": "node_6",
-      "to": "node_12",
+      "to": "node_15",
       "distance": 0.07,
       "duration": 1,
-      "elevation": 0,
+      "elevation": -1,
       "bidirectional": true,
       "geometry": [
         [
@@ -4323,11 +4224,11 @@
       ]
     },
     {
-      "id": "walk_node_8_node_12",
+      "id": "walk_node_8_node_15",
       "name": "Walk: Capanno (Base) ↔ Valtorta (Base)",
       "type": "walk",
       "from": "node_8",
-      "to": "node_12",
+      "to": "node_15",
       "distance": 0.1,
       "duration": 1,
       "elevation": 0,
@@ -4344,35 +4245,14 @@
       ]
     },
     {
-      "id": "walk_node_9_node_56",
-      "name": "Walk: Capanno (Summit / Top) ↔ Junction: Ceresola",
-      "type": "walk",
-      "from": "node_9",
-      "to": "node_56",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          45.976406,
-          9.501503
-        ],
-        [
-          45.976915,
-          9.501707
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_11_node_14",
+      "id": "walk_node_11_node_18",
       "name": "Walk: Barzio - Piani di Bobbio (Summit / Top) ↔ Area Bob e Slittino 1 (Base)",
       "type": "walk",
       "from": "node_11",
-      "to": "node_14",
+      "to": "node_18",
       "distance": 0.13,
       "duration": 2,
-      "elevation": 0,
+      "elevation": -3,
       "bidirectional": true,
       "geometry": [
         [
@@ -4386,77 +4266,14 @@
       ]
     },
     {
-      "id": "walk_node_12_node_13",
-      "name": "Walk: Valtorta (Base) ↔ Valtorta (Summit / Top)",
-      "type": "walk",
-      "from": "node_12",
-      "to": "node_13",
-      "distance": 0.09,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          45.97708,
-          9.510713
-        ],
-        [
-          45.977231,
-          9.51185
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_14_node_15",
-      "name": "Walk: Area Bob e Slittino 1 (Base) ↔ Area Bob e Slittino 1 (Summit / Top)",
-      "type": "walk",
-      "from": "node_14",
-      "to": "node_15",
-      "distance": 0.07,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          45.960335,
-          9.488146
-        ],
-        [
-          45.960324,
-          9.4891
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_14_node_20",
-      "name": "Walk: Area Bob e Slittino 1 (Base) ↔ Junction #21",
-      "type": "walk",
-      "from": "node_14",
-      "to": "node_20",
-      "distance": 0.12,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          45.960335,
-          9.488146
-        ],
-        [
-          45.960063,
-          9.486702
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_15_node_16",
+      "id": "walk_node_19_node_20",
       "name": "Walk: Area Bob e Slittino 1 (Summit / Top) ↔ Nuova Orscellera (Base)",
       "type": "walk",
-      "from": "node_15",
-      "to": "node_16",
-      "distance": 0.09,
-      "duration": 1,
-      "elevation": 0,
+      "from": "node_19",
+      "to": "node_20",
+      "distance": 0.13,
+      "duration": 2,
+      "elevation": -11,
       "bidirectional": true,
       "geometry": [
         [
@@ -4464,25 +4281,25 @@
           9.4891
         ],
         [
-          45.959714,
-          9.489813
+          45.959347,
+          9.49001
         ]
       ]
     },
     {
-      "id": "walk_node_16_node_32",
+      "id": "walk_node_20_node_30",
       "name": "Walk: Nuova Orscellera (Base) ↔ Junction: Baite",
       "type": "walk",
-      "from": "node_16",
-      "to": "node_32",
+      "from": "node_20",
+      "to": "node_30",
       "distance": 0.05,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 2,
       "bidirectional": true,
       "geometry": [
         [
-          45.959714,
-          9.489813
+          45.959347,
+          9.49001
         ],
         [
           45.959677,
@@ -4491,35 +4308,14 @@
       ]
     },
     {
-      "id": "walk_node_17_node_68",
-      "name": "Walk: Nuova Orscellera (Summit / Top) ↔ Junction: Orscellera",
+      "id": "walk_node_25_node_64",
+      "name": "Walk: Collegamento Valtorta (Base) ↔ Junction: Snowpark",
       "type": "walk",
-      "from": "node_17",
-      "to": "node_68",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          45.95499,
-          9.491728
-        ],
-        [
-          45.954648,
-          9.492087
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_18_node_65",
-      "name": "Walk: Collegamento Valtorta (Base) ↔ Junction: Snow Park",
-      "type": "walk",
-      "from": "node_18",
-      "to": "node_65",
+      "from": "node_25",
+      "to": "node_64",
       "distance": 0.03,
       "duration": 1,
-      "elevation": 0,
+      "elevation": -3,
       "bidirectional": true,
       "geometry": [
         [
@@ -4533,140 +4329,14 @@
       ]
     },
     {
-      "id": "walk_node_21_node_69",
-      "name": "Walk: Junction: Valtorta - Piani di Bobbio ↔ Junction #70",
+      "id": "walk_node_27_node_62",
+      "name": "Walk: Junction: Baite ↔ Junction #63",
       "type": "walk",
-      "from": "node_21",
-      "to": "node_69",
+      "from": "node_27",
+      "to": "node_62",
       "distance": 0.06,
       "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          45.96118,
-          9.490518
-        ],
-        [
-          45.961089,
-          9.489744
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_22_node_63",
-      "name": "Walk: Junction #23 ↔ Junction #64",
-      "type": "walk",
-      "from": "node_22",
-      "to": "node_63",
-      "distance": 0.03,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          45.960754,
-          9.494391
-        ],
-        [
-          45.960501,
-          9.494288
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_23_node_37",
-      "name": "Walk: Junction: Valtorta - Piani di Bobbio ↔ Junction: Chiesetta",
-      "type": "walk",
-      "from": "node_23",
-      "to": "node_37",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          45.961385,
-          9.491412
-        ],
-        [
-          45.961609,
-          9.492036
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_26_node_35",
-      "name": "Walk: Junction: Campelli ↔ Junction: Camosci",
-      "type": "walk",
-      "from": "node_26",
-      "to": "node_35",
-      "distance": 0.03,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          45.959261,
-          9.495136
-        ],
-        [
-          45.959249,
-          9.49557
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_26_node_67",
-      "name": "Walk: Junction: Campelli ↔ Junction #68",
-      "type": "walk",
-      "from": "node_26",
-      "to": "node_67",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          45.959261,
-          9.495136
-        ],
-        [
-          45.959319,
-          9.494649
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_28_node_34",
-      "name": "Walk: Junction: Baite ↔ Junction: Camosci",
-      "type": "walk",
-      "from": "node_28",
-      "to": "node_34",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          45.960372,
-          9.496956
-        ],
-        [
-          45.960136,
-          9.497648
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_29_node_63",
-      "name": "Walk: Junction: Baite ↔ Junction #64",
-      "type": "walk",
-      "from": "node_29",
-      "to": "node_63",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
+      "elevation": 7,
       "bidirectional": true,
       "geometry": [
         [
@@ -4680,158 +4350,11 @@
       ]
     },
     {
-      "id": "walk_node_30_node_31",
-      "name": "Walk: Junction: Baite ↔ Junction: Baite",
+      "id": "walk_node_59_node_68",
+      "name": "Walk: Junction: Valtorta - Piani di Bobbio ↔ Junction #69",
       "type": "walk",
-      "from": "node_30",
-      "to": "node_31",
-      "distance": 0.03,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          45.959362,
-          9.493666
-        ],
-        [
-          45.959299,
-          9.493329
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_33_node_66",
-      "name": "Walk: Junction: Camosci ↔ Junction #67",
-      "type": "walk",
-      "from": "node_33",
-      "to": "node_66",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          45.958565,
-          9.499764
-        ],
-        [
-          45.958966,
-          9.49982
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_39_node_60",
-      "name": "Walk: Junction: Skiweg Fortino ↔ Junction: Valtorta - Piani di Bobbio",
-      "type": "walk",
-      "from": "node_39",
-      "to": "node_60",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          45.960935,
-          9.489359
-        ],
-        [
-          45.961333,
-          9.489141
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_39_node_69",
-      "name": "Walk: Junction: Skiweg Fortino ↔ Junction #70",
-      "type": "walk",
-      "from": "node_39",
-      "to": "node_69",
-      "distance": 0.03,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          45.960935,
-          9.489359
-        ],
-        [
-          45.961089,
-          9.489744
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_43_node_44",
-      "name": "Walk: Junction: Tre Signori ↔ Junction: Tre Signori",
-      "type": "walk",
-      "from": "node_43",
-      "to": "node_44",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          45.976523,
-          9.506014
-        ],
-        [
-          45.976604,
-          9.506535
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_50_node_62",
-      "name": "Walk: Junction: Piani di Bobbio - Valtorta ↔ Junction: Nube Bianca",
-      "type": "walk",
-      "from": "node_50",
-      "to": "node_62",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          45.966922,
-          9.499139
-        ],
-        [
-          45.966696,
-          9.499885
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_52_node_62",
-      "name": "Walk: Junction: Nube Bianca ↔ Junction: Nube Bianca",
-      "type": "walk",
-      "from": "node_52",
-      "to": "node_62",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          45.966384,
-          9.500318
-        ],
-        [
-          45.966696,
-          9.499885
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_60_node_69",
-      "name": "Walk: Junction: Valtorta - Piani di Bobbio ↔ Junction #70",
-      "type": "walk",
-      "from": "node_60",
-      "to": "node_69",
+      "from": "node_59",
+      "to": "node_68",
       "distance": 0.05,
       "duration": 1,
       "elevation": 0,
@@ -4842,29 +4365,8 @@
           9.489141
         ],
         [
-          45.961089,
-          9.489744
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_61_node_62",
-      "name": "Walk: Junction: Nube Bianca ↔ Junction: Nube Bianca",
-      "type": "walk",
-      "from": "node_61",
-      "to": "node_62",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          45.967196,
-          9.499993
-        ],
-        [
-          45.966696,
-          9.499885
+          45.961053,
+          9.489605
         ]
       ]
     }

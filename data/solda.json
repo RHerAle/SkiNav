@@ -2,7 +2,14 @@
   "id": "solda",
   "name": "Solda all'Ortles (Sulden)",
   "country": "Italy",
+  "countryCode": "IT",
   "flag": "🇮🇹",
+  "timezone": "Europe/Rome",
+  "season": {
+    "start": "12-01",
+    "end": "04-15",
+    "source": "Ventana genérica del 1 de diciembre al 15 de abril, sin fechas propias de la estación"
+  },
   "bounds": [
     [
       46.4826,
@@ -14,545 +21,954 @@
     ]
   ],
   "center": [
-    46.513,
-    10.5973
+    46.5134,
+    10.5976
   ],
   "stats": {
-    "slopes": "35.6 km",
+    "slopes": "34.1 km",
     "lifts": 11,
-    "elevation": "1900m - 3250m",
-    "drop": "1350m"
+    "elevation": "1807m - 3212m",
+    "drop": "1405m"
+  },
+  "sources": {
+    "osm": "2026-12-03T01:52:08Z",
+    "elevation": "Copernicus GLO-30",
+    "elevationNotice": "produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.",
+    "generated": "2026-12-03"
   },
   "nodes": [
     {
       "id": "node_0",
-      "name": "Seilbahn Sulden - Funivia Solda I (Base)",
-      "lat": 46.516134,
-      "lng": 10.596072,
-      "type": "station"
+      "name": "Junction: 1b",
+      "lat": 46.490808,
+      "lng": 10.599168,
+      "type": "intersection",
+      "ele": 2609
     },
     {
       "id": "node_1",
-      "name": "Seilbahn Sulden - Funivia Solda II (Mid-Station / Hub)",
-      "lat": 46.503389,
-      "lng": 10.597541,
-      "type": "station"
+      "name": "Junction: 1b",
+      "lat": 46.490295,
+      "lng": 10.598997,
+      "type": "intersection",
+      "ele": 2606
     },
     {
       "id": "node_2",
-      "name": "Madritsch - Madriccio (Base)",
-      "lat": 46.491057,
-      "lng": 10.599391,
-      "type": "station"
+      "name": "Junction: 1b",
+      "lat": 46.487625,
+      "lng": 10.599914,
+      "type": "intersection",
+      "ele": 2612
     },
     {
       "id": "node_3",
-      "name": "Madritsch - Madriccio (Summit / Top)",
-      "lat": 46.494366,
-      "lng": 10.619536,
-      "type": "station"
+      "name": "Junction: 1b",
+      "lat": 46.499525,
+      "lng": 10.596941,
+      "type": "intersection",
+      "ele": 2227
     },
     {
       "id": "node_4",
-      "name": "Schöntauf I - Beltovo I (Base)",
-      "lat": 46.497062,
-      "lng": 10.614624,
-      "type": "station"
+      "name": "Seilbahn Sulden - Funivia Solda II (Mid-Station / Hub)",
+      "lat": 46.503389,
+      "lng": 10.597541,
+      "type": "station",
+      "ele": 2198
     },
     {
       "id": "node_5",
-      "name": "Schöntauf I - Beltovo I (Summit / Top)",
-      "lat": 46.498861,
-      "lng": 10.625152,
-      "type": "station"
+      "name": "Junction: 1b",
+      "lat": 46.490555,
+      "lng": 10.604847,
+      "type": "intersection",
+      "ele": 2695
     },
     {
       "id": "node_6",
-      "name": "Schöntauf II - Beltovo II (Base)",
-      "lat": 46.497115,
-      "lng": 10.614065,
-      "type": "station"
+      "name": "Seilbahn Sulden - Funivia Solda I (Base)",
+      "lat": 46.516134,
+      "lng": 10.596072,
+      "type": "station",
+      "ele": 1909
     },
     {
       "id": "node_7",
-      "name": "Schöntauf II - Beltovo II (Summit / Top)",
-      "lat": 46.502964,
-      "lng": 10.623484,
-      "type": "station"
+      "name": "Madritsch - Madriccio (Base)",
+      "lat": 46.491157,
+      "lng": 10.599499,
+      "type": "station",
+      "ele": 2608
     },
     {
       "id": "node_8",
-      "name": "Langenstein - Orso (Base)",
-      "lat": 46.526075,
-      "lng": 10.585593,
-      "type": "station"
+      "name": "Madritsch - Madriccio (Summit / Top)",
+      "lat": 46.494366,
+      "lng": 10.619536,
+      "type": "station",
+      "ele": 2893
     },
     {
       "id": "node_9",
-      "name": "Langenstein - Orso (Summit / Top)",
-      "lat": 46.51927,
-      "lng": 10.576771,
-      "type": "station"
+      "name": "Schöntauf I - Beltovo I (Base)",
+      "lat": 46.497062,
+      "lng": 10.614624,
+      "type": "station",
+      "ele": 2820
     },
     {
       "id": "node_10",
-      "name": "Kanzel - Pulpito (Base)",
-      "lat": 46.524697,
-      "lng": 10.589573,
-      "type": "station"
+      "name": "Schöntauf I - Beltovo I (Summit / Top)",
+      "lat": 46.498861,
+      "lng": 10.625152,
+      "type": "station",
+      "ele": 3107
     },
     {
       "id": "node_11",
-      "name": "Kanzel - Pulpito (Summit / Top)",
-      "lat": 46.523157,
-      "lng": 10.607494,
-      "type": "station"
+      "name": "Schöntauf II - Beltovo II (Base)",
+      "lat": 46.497115,
+      "lng": 10.614065,
+      "type": "station",
+      "ele": 2820
     },
     {
       "id": "node_12",
-      "name": "Des Alpes (Base)",
-      "lat": 46.518569,
-      "lng": 10.578422,
-      "type": "station"
+      "name": "Schöntauf II - Beltovo II (Summit / Top)",
+      "lat": 46.502964,
+      "lng": 10.623484,
+      "type": "station",
+      "ele": 3212
     },
     {
       "id": "node_13",
-      "name": "Des Alpes (Summit / Top)",
-      "lat": 46.51717,
-      "lng": 10.570021,
-      "type": "station"
+      "name": "Langenstein - Orso (Base)",
+      "lat": 46.526075,
+      "lng": 10.585593,
+      "type": "station",
+      "ele": 1844
     },
     {
       "id": "node_14",
-      "name": "Cevedale (Base)",
-      "lat": 46.516687,
-      "lng": 10.595331,
-      "type": "station"
+      "name": "Langenstein - Orso (Summit / Top)",
+      "lat": 46.51927,
+      "lng": 10.576771,
+      "type": "station",
+      "ele": 2331
     },
     {
       "id": "node_15",
-      "name": "Cevedale (Summit / Top)",
-      "lat": 46.516143,
-      "lng": 10.597422,
-      "type": "station"
+      "name": "Kanzel - Pulpito (Base)",
+      "lat": 46.524697,
+      "lng": 10.589573,
+      "type": "station",
+      "ele": 1848
     },
     {
       "id": "node_16",
-      "name": "Sole (Base)",
-      "lat": 46.526439,
-      "lng": 10.591199,
-      "type": "station"
+      "name": "Kanzel - Pulpito (Summit / Top)",
+      "lat": 46.523157,
+      "lng": 10.607494,
+      "type": "station",
+      "ele": 2348
     },
     {
       "id": "node_17",
-      "name": "Sole (Summit / Top)",
-      "lat": 46.527863,
-      "lng": 10.592795,
-      "type": "station"
+      "name": "Junction: Madritsch",
+      "lat": 46.507252,
+      "lng": 10.597255,
+      "type": "intersection",
+      "ele": 2092
     },
     {
       "id": "node_18",
-      "name": "Kabinenbahn Rosim - Cabinovia Rosim (Base)",
-      "lat": 46.515895,
-      "lng": 10.595327,
-      "type": "station"
+      "name": "Junction: Madritsch",
+      "lat": 46.507437,
+      "lng": 10.594882,
+      "type": "intersection",
+      "ele": 1972
     },
     {
       "id": "node_19",
-      "name": "Kabinenbahn Rosim - Cabinovia Rosim (Summit / Top)",
-      "lat": 46.52356,
-      "lng": 10.609728,
-      "type": "station"
+      "name": "Junction #20",
+      "lat": 46.513547,
+      "lng": 10.595716,
+      "type": "intersection",
+      "ele": 1902
     },
     {
       "id": "node_20",
-      "name": "Seilbahn Sulden - Funivia Solda II (Summit / Top)",
-      "lat": 46.491064,
-      "lng": 10.598669,
-      "type": "station"
+      "name": "Junction #21",
+      "lat": 46.514488,
+      "lng": 10.595614,
+      "type": "intersection",
+      "ele": 1903
     },
     {
       "id": "node_21",
       "name": "Junction: Madritsch",
-      "lat": 46.507252,
-      "lng": 10.597255,
-      "type": "intersection"
+      "lat": 46.512987,
+      "lng": 10.59592,
+      "type": "intersection",
+      "ele": 1903
     },
     {
       "id": "node_22",
-      "name": "Junction: Madritsch",
-      "lat": 46.507437,
-      "lng": 10.594882,
-      "type": "intersection"
+      "name": "Des Alpes (Base)",
+      "lat": 46.518569,
+      "lng": 10.578422,
+      "type": "station",
+      "ele": 2287
     },
     {
       "id": "node_23",
-      "name": "Junction #24",
-      "lat": 46.513547,
-      "lng": 10.595716,
-      "type": "intersection"
+      "name": "Des Alpes (Summit / Top)",
+      "lat": 46.51717,
+      "lng": 10.570021,
+      "type": "station",
+      "ele": 2486
     },
     {
       "id": "node_24",
       "name": "Junction #25",
-      "lat": 46.514488,
-      "lng": 10.595614,
-      "type": "intersection"
+      "lat": 46.503648,
+      "lng": 10.597808,
+      "type": "intersection",
+      "ele": 2195
     },
     {
       "id": "node_25",
       "name": "Junction: Madritsch",
-      "lat": 46.512987,
-      "lng": 10.59592,
-      "type": "intersection"
+      "lat": 46.504747,
+      "lng": 10.598506,
+      "type": "intersection",
+      "ele": 2179
     },
     {
       "id": "node_26",
-      "name": "Junction #27",
-      "lat": 46.503648,
-      "lng": 10.597808,
-      "type": "intersection"
-    },
-    {
-      "id": "node_27",
-      "name": "Junction: Madritsch",
-      "lat": 46.504747,
-      "lng": 10.598506,
-      "type": "intersection"
-    },
-    {
-      "id": "node_28",
-      "name": "Junction: Eberhöfer-Schöpf-Brücke",
-      "lat": 46.499525,
-      "lng": 10.596941,
-      "type": "intersection"
-    },
-    {
-      "id": "node_29",
-      "name": "Junction: 1b",
-      "lat": 46.490371,
-      "lng": 10.599003,
-      "type": "intersection"
-    },
-    {
-      "id": "node_30",
-      "name": "Junction: 1b",
-      "lat": 46.487625,
-      "lng": 10.599914,
-      "type": "intersection"
-    },
-    {
-      "id": "node_31",
       "name": "Junction: 1",
       "lat": 46.493798,
       "lng": 10.62227,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2934
     },
     {
-      "id": "node_32",
+      "id": "node_27",
       "name": "Junction: 1a",
-      "lat": 46.490555,
-      "lng": 10.604847,
-      "type": "intersection"
+      "lat": 46.493448,
+      "lng": 10.61957,
+      "type": "intersection",
+      "ele": 2895
     },
     {
-      "id": "node_33",
-      "name": "Junction: 6",
-      "lat": 46.496827,
-      "lng": 10.598584,
-      "type": "intersection"
-    },
-    {
-      "id": "node_34",
+      "id": "node_28",
       "name": "Junction: 2",
       "lat": 46.496693,
       "lng": 10.614428,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2819
     },
     {
-      "id": "node_35",
-      "name": "Junction: 2",
-      "lat": 46.493972,
-      "lng": 10.612592,
-      "type": "intersection"
-    },
-    {
-      "id": "node_36",
+      "id": "node_29",
       "name": "Junction: 2",
       "lat": 46.492508,
       "lng": 10.611559,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2793
     },
     {
-      "id": "node_37",
+      "id": "node_30",
       "name": "Junction: 4",
       "lat": 46.499268,
       "lng": 10.621749,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 3036
     },
     {
-      "id": "node_38",
+      "id": "node_31",
       "name": "Junction: 4",
       "lat": 46.498537,
       "lng": 10.620588,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2995
     },
     {
-      "id": "node_39",
+      "id": "node_32",
       "name": "Junction: 4",
       "lat": 46.499456,
       "lng": 10.616477,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2908
     },
     {
-      "id": "node_40",
+      "id": "node_33",
       "name": "Junction: 8",
       "lat": 46.50325,
       "lng": 10.621452,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 3194
     },
     {
-      "id": "node_41",
+      "id": "node_34",
+      "name": "Kabinenbahn Rosim - Cabinovia Rosim (Summit / Top)",
+      "lat": 46.52356,
+      "lng": 10.609728,
+      "type": "station",
+      "ele": 2417
+    },
+    {
+      "id": "node_35",
       "name": "Junction: Zayabfahrt",
       "lat": 46.524613,
       "lng": 10.608839,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2396
     },
     {
-      "id": "node_42",
+      "id": "node_36",
       "name": "Junction: Zayabfahrt",
       "lat": 46.525701,
       "lng": 10.601518,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2182
+    },
+    {
+      "id": "node_37",
+      "name": "Junction: Abfahrt Kanzel",
+      "lat": 46.523439,
+      "lng": 10.606705,
+      "type": "intersection",
+      "ele": 2327
+    },
+    {
+      "id": "node_38",
+      "name": "Junction: Abfahrt Kanzel",
+      "lat": 46.524268,
+      "lng": 10.605102,
+      "type": "intersection",
+      "ele": 2285
+    },
+    {
+      "id": "node_39",
+      "name": "Junction: Abfahrt Kanzel",
+      "lat": 46.524664,
+      "lng": 10.604022,
+      "type": "intersection",
+      "ele": 2248
+    },
+    {
+      "id": "node_40",
+      "name": "Junction: Abfahrt Kanzel",
+      "lat": 46.524467,
+      "lng": 10.603547,
+      "type": "intersection",
+      "ele": 2233
+    },
+    {
+      "id": "node_41",
+      "name": "Junction: Abfahrt Kanzel",
+      "lat": 46.525998,
+      "lng": 10.60097,
+      "type": "intersection",
+      "ele": 2170
+    },
+    {
+      "id": "node_42",
+      "name": "Junction: Abfahrt Kanzel",
+      "lat": 46.526938,
+      "lng": 10.597998,
+      "type": "intersection",
+      "ele": 2070
     },
     {
       "id": "node_43",
       "name": "Junction: Abfahrt Kanzel",
-      "lat": 46.523439,
-      "lng": 10.606705,
-      "type": "intersection"
+      "lat": 46.523045,
+      "lng": 10.597978,
+      "type": "intersection",
+      "ele": 2013
     },
     {
       "id": "node_44",
       "name": "Junction: Abfahrt Kanzel",
-      "lat": 46.524268,
-      "lng": 10.605102,
-      "type": "intersection"
+      "lat": 46.525387,
+      "lng": 10.59568,
+      "type": "intersection",
+      "ele": 1969
     },
     {
       "id": "node_45",
       "name": "Junction: Abfahrt Kanzel",
-      "lat": 46.524664,
-      "lng": 10.604022,
-      "type": "intersection"
+      "lat": 46.527388,
+      "lng": 10.593382,
+      "type": "intersection",
+      "ele": 1906
     },
     {
       "id": "node_46",
-      "name": "Junction: Abfahrt Kanzel",
-      "lat": 46.524467,
-      "lng": 10.603547,
-      "type": "intersection"
-    },
-    {
-      "id": "node_47",
-      "name": "Junction: Abfahrt Kanzel",
-      "lat": 46.523045,
-      "lng": 10.597978,
-      "type": "intersection"
-    },
-    {
-      "id": "node_48",
-      "name": "Junction: Abfahrt Kanzel",
-      "lat": 46.525387,
-      "lng": 10.59568,
-      "type": "intersection"
-    },
-    {
-      "id": "node_49",
-      "name": "Junction: Abfahrt Kanzel",
-      "lat": 46.527388,
-      "lng": 10.593382,
-      "type": "intersection"
-    },
-    {
-      "id": "node_50",
       "name": "Junction: 15",
       "lat": 46.519117,
       "lng": 10.576598,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2331
     },
     {
-      "id": "node_51",
+      "id": "node_47",
       "name": "Junction: 15",
       "lat": 46.519078,
       "lng": 10.578857,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2280
     },
     {
-      "id": "node_52",
+      "id": "node_48",
       "name": "Junction: 14",
       "lat": 46.517222,
       "lng": 10.571517,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2457
     },
     {
-      "id": "node_53",
+      "id": "node_49",
       "name": "Junction: 14",
       "lat": 46.516875,
       "lng": 10.573612,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2417
     },
     {
-      "id": "node_54",
+      "id": "node_50",
       "name": "Junction: 14",
       "lat": 46.517957,
       "lng": 10.577418,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2306
+    },
+    {
+      "id": "node_51",
+      "name": "Cevedale (Base)",
+      "lat": 46.516687,
+      "lng": 10.595331,
+      "type": "station",
+      "ele": 1896
+    },
+    {
+      "id": "node_52",
+      "name": "Cevedale (Summit / Top)",
+      "lat": 46.516143,
+      "lng": 10.597422,
+      "type": "station",
+      "ele": 1916
+    },
+    {
+      "id": "node_53",
+      "name": "Sole (Base)",
+      "lat": 46.526439,
+      "lng": 10.591199,
+      "type": "station",
+      "ele": 1864
+    },
+    {
+      "id": "node_54",
+      "name": "Sole (Summit / Top)",
+      "lat": 46.527863,
+      "lng": 10.592795,
+      "type": "station",
+      "ele": 1902
     },
     {
       "id": "node_55",
-      "name": "Junction #56",
-      "lat": 46.515345,
-      "lng": 10.595315,
-      "type": "intersection"
+      "name": "Kabinenbahn Rosim - Cabinovia Rosim (Base)",
+      "lat": 46.515895,
+      "lng": 10.595327,
+      "type": "station",
+      "ele": 1902
     },
     {
       "id": "node_56",
-      "name": "Junction: 10",
-      "lat": 46.526186,
-      "lng": 10.584212,
-      "type": "intersection"
+      "name": "Junction #57",
+      "lat": 46.515345,
+      "lng": 10.595315,
+      "type": "intersection",
+      "ele": 1905
     },
     {
       "id": "node_57",
-      "name": "Junction: 15a",
-      "lat": 46.517793,
-      "lng": 10.573314,
-      "type": "intersection"
+      "name": "Junction: 10",
+      "lat": 46.526186,
+      "lng": 10.584212,
+      "type": "intersection",
+      "ele": 1853
     },
     {
       "id": "node_58",
-      "name": "Junction: 10",
-      "lat": 46.519614,
-      "lng": 10.578818,
-      "type": "intersection"
+      "name": "Junction: 15a",
+      "lat": 46.517793,
+      "lng": 10.573314,
+      "type": "intersection",
+      "ele": 2435
     },
     {
       "id": "node_59",
       "name": "Junction: 10",
-      "lat": 46.520565,
-      "lng": 10.579173,
-      "type": "intersection"
+      "lat": 46.519614,
+      "lng": 10.578818,
+      "type": "intersection",
+      "ele": 2265
     },
     {
       "id": "node_60",
-      "name": "Junction: Rosim",
-      "lat": 46.522168,
-      "lng": 10.608827,
-      "type": "intersection"
+      "name": "Junction: 10",
+      "lat": 46.520565,
+      "lng": 10.579173,
+      "type": "intersection",
+      "ele": 2218
     },
     {
       "id": "node_61",
       "name": "Junction: Rosim",
-      "lat": 46.521408,
-      "lng": 10.607559,
-      "type": "intersection"
+      "lat": 46.522168,
+      "lng": 10.608827,
+      "type": "intersection",
+      "ele": 2375
     },
     {
       "id": "node_62",
       "name": "Junction: Rosim",
-      "lat": 46.515896,
-      "lng": 10.598872,
-      "type": "intersection"
+      "lat": 46.521408,
+      "lng": 10.607559,
+      "type": "intersection",
+      "ele": 2322
     },
     {
       "id": "node_63",
-      "name": "Junction: Madritsch",
-      "lat": 46.506589,
-      "lng": 10.597995,
-      "type": "intersection"
+      "name": "Junction: Rosim",
+      "lat": 46.515896,
+      "lng": 10.598872,
+      "type": "intersection",
+      "ele": 1937
     },
     {
       "id": "node_64",
-      "name": "Junction: Skiweg Seilbahn",
-      "lat": 46.516244,
-      "lng": 10.59657,
-      "type": "intersection"
+      "name": "Junction: Rosim",
+      "lat": 46.522586,
+      "lng": 10.607544,
+      "type": "intersection",
+      "ele": 2346
     },
     {
       "id": "node_65",
-      "name": "Junction: 11 Marlet",
-      "lat": 46.524765,
-      "lng": 10.563195,
-      "type": "intersection"
+      "name": "Junction: Madritsch",
+      "lat": 46.506589,
+      "lng": 10.597995,
+      "type": "intersection",
+      "ele": 2115
     },
     {
       "id": "node_66",
-      "name": "Junction: 11 Marlet",
-      "lat": 46.536249,
-      "lng": 10.568066,
-      "type": "intersection"
+      "name": "Junction: Skiweg Seilbahn",
+      "lat": 46.516244,
+      "lng": 10.59657,
+      "type": "intersection",
+      "ele": 1908
     },
     {
       "id": "node_67",
-      "name": "Junction: 11 Marlet",
-      "lat": 46.5325,
-      "lng": 10.573259,
-      "type": "intersection"
+      "name": "Seilbahn Sulden - Funivia Solda II (Summit / Top)",
+      "lat": 46.491064,
+      "lng": 10.598669,
+      "type": "station",
+      "ele": 2602
     },
     {
       "id": "node_68",
-      "name": "Junction: Steilhang",
-      "lat": 46.524611,
-      "lng": 10.605011,
-      "type": "intersection"
+      "name": "Junction: 11 Marlet",
+      "lat": 46.524765,
+      "lng": 10.563195,
+      "type": "intersection",
+      "ele": 2179
     },
     {
       "id": "node_69",
-      "name": "Junction: Steilhang",
-      "lat": 46.524856,
-      "lng": 10.604609,
-      "type": "intersection"
+      "name": "Junction: 11 Marlet",
+      "lat": 46.536249,
+      "lng": 10.568066,
+      "type": "intersection",
+      "ele": 1807
     },
     {
       "id": "node_70",
-      "name": "Junction: Skiweg Seilbahn",
-      "lat": 46.515806,
-      "lng": 10.598368,
-      "type": "intersection"
+      "name": "Junction: 11 Marlet",
+      "lat": 46.5325,
+      "lng": 10.573259,
+      "type": "intersection",
+      "ele": 1831
     },
     {
       "id": "node_71",
-      "name": "Junction: Skiweg Seilbahn",
-      "lat": 46.516256,
-      "lng": 10.595574,
-      "type": "intersection"
+      "name": "Junction: Steilhang",
+      "lat": 46.524611,
+      "lng": 10.605011,
+      "type": "intersection",
+      "ele": 2281
     },
     {
       "id": "node_72",
-      "name": "Junction: Rosim",
-      "lat": 46.522861,
-      "lng": 10.607204,
-      "type": "intersection"
+      "name": "Junction: Steilhang",
+      "lat": 46.524856,
+      "lng": 10.604609,
+      "type": "intersection",
+      "ele": 2266
     },
     {
       "id": "node_73",
+      "name": "Junction: Skiweg Seilbahn",
+      "lat": 46.515806,
+      "lng": 10.598368,
+      "type": "intersection",
+      "ele": 1934
+    },
+    {
+      "id": "node_74",
+      "name": "Junction: Skiweg Seilbahn",
+      "lat": 46.516256,
+      "lng": 10.595574,
+      "type": "intersection",
+      "ele": 1901
+    },
+    {
+      "id": "node_75",
+      "name": "Junction: Rosim",
+      "lat": 46.522861,
+      "lng": 10.607204,
+      "type": "intersection",
+      "ele": 2342
+    },
+    {
+      "id": "node_76",
       "name": "Junction: 15a",
       "lat": 46.517144,
       "lng": 10.573395,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2425
     }
   ],
   "edges": [
     {
+      "id": "piste_220274551_2",
+      "name": "1b",
+      "type": "slope",
+      "from": "node_0",
+      "to": "node_1",
+      "distance": 0.02,
+      "duration": 1,
+      "elevation": -3,
+      "geometry": [
+        [
+          46.490531,
+          10.599013
+        ],
+        [
+          46.490334,
+          10.599029
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
+      "id": "piste_220274551_5",
+      "name": "1b",
+      "type": "slope",
+      "from": "node_1",
+      "to": "node_2",
+      "distance": 0.3,
+      "duration": 1,
+      "elevation": 6,
+      "geometry": [
+        [
+          46.490204,
+          10.599334
+        ],
+        [
+          46.490148,
+          10.599424
+        ],
+        [
+          46.49009,
+          10.599443
+        ],
+        [
+          46.490058,
+          10.599427
+        ],
+        [
+          46.489988,
+          10.599359
+        ],
+        [
+          46.489908,
+          10.599316
+        ],
+        [
+          46.489866,
+          10.599316
+        ],
+        [
+          46.489827,
+          10.599355
+        ],
+        [
+          46.489739,
+          10.599457
+        ],
+        [
+          46.489657,
+          10.599592
+        ],
+        [
+          46.489511,
+          10.599741
+        ],
+        [
+          46.48935,
+          10.599933
+        ],
+        [
+          46.489108,
+          10.600186
+        ],
+        [
+          46.488964,
+          10.600274
+        ],
+        [
+          46.488675,
+          10.600312
+        ],
+        [
+          46.488354,
+          10.600252
+        ],
+        [
+          46.48804,
+          10.600076
+        ],
+        [
+          46.487813,
+          10.599989
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
+      "id": "piste_220274551_9",
+      "name": "1b",
+      "type": "slope",
+      "from": "node_2",
+      "to": "node_3",
+      "distance": 2.03,
+      "duration": 3,
+      "elevation": -385,
+      "geometry": [
+        [
+          46.487481,
+          10.599801
+        ],
+        [
+          46.487231,
+          10.599353
+        ],
+        [
+          46.487173,
+          10.599191
+        ],
+        [
+          46.486943,
+          10.598688
+        ],
+        [
+          46.486689,
+          10.598081
+        ],
+        [
+          46.486599,
+          10.597734
+        ],
+        [
+          46.486725,
+          10.597172
+        ],
+        [
+          46.487645,
+          10.594996
+        ],
+        [
+          46.48867,
+          10.594177
+        ],
+        [
+          46.489402,
+          10.593704
+        ],
+        [
+          46.489691,
+          10.59292
+        ],
+        [
+          46.48978,
+          10.591824
+        ],
+        [
+          46.489957,
+          10.591738
+        ],
+        [
+          46.490372,
+          10.592071
+        ],
+        [
+          46.491134,
+          10.591985
+        ],
+        [
+          46.491907,
+          10.591636
+        ],
+        [
+          46.492358,
+          10.591582
+        ],
+        [
+          46.493243,
+          10.59208
+        ],
+        [
+          46.493494,
+          10.592221
+        ],
+        [
+          46.494505,
+          10.592373
+        ],
+        [
+          46.49552,
+          10.592707
+        ],
+        [
+          46.497548,
+          10.594078
+        ],
+        [
+          46.49838,
+          10.594578
+        ],
+        [
+          46.499014,
+          10.595494
+        ],
+        [
+          46.499522,
+          10.596888
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
+      "id": "piste_220274551_10",
+      "name": "1b",
+      "type": "slope",
+      "from": "node_3",
+      "to": "node_4",
+      "distance": 0.5,
+      "duration": 1,
+      "elevation": -29,
+      "geometry": [
+        [
+          46.499522,
+          10.596888
+        ],
+        [
+          46.499712,
+          10.597733
+        ],
+        [
+          46.500036,
+          10.598124
+        ],
+        [
+          46.500483,
+          10.598317
+        ],
+        [
+          46.501054,
+          10.598556
+        ],
+        [
+          46.501617,
+          10.598434
+        ],
+        [
+          46.502074,
+          10.598029
+        ],
+        [
+          46.502468,
+          10.597875
+        ],
+        [
+          46.503284,
+          10.597473
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
+      "id": "piste_244934070_0",
+      "name": "1b",
+      "type": "slope",
+      "from": "node_5",
+      "to": "node_2",
+      "distance": 0.51,
+      "duration": 1,
+      "elevation": -83,
+      "geometry": [
+        [
+          46.490552,
+          10.604884
+        ],
+        [
+          46.490199,
+          10.604511
+        ],
+        [
+          46.489638,
+          10.60391
+        ],
+        [
+          46.489121,
+          10.602644
+        ],
+        [
+          46.488323,
+          10.601056
+        ],
+        [
+          46.487571,
+          10.599912
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
       "id": "lift_10695802",
       "name": "Seilbahn Sulden - Funivia Solda I",
       "type": "lift",
-      "from": "node_0",
-      "to": "node_1",
+      "from": "node_6",
+      "to": "node_4",
       "distance": 1.4,
-      "duration": 3,
-      "elevation": 308,
+      "duration": 4,
+      "elevation": 289,
       "geometry": [
         [
           46.515983,
@@ -579,11 +995,11 @@
       "id": "lift_23740708",
       "name": "Madritsch - Madriccio",
       "type": "lift",
-      "from": "node_2",
-      "to": "node_3",
+      "from": "node_7",
+      "to": "node_8",
       "distance": 1.56,
       "duration": 6,
-      "elevation": 343,
+      "elevation": 285,
       "geometry": [
         [
           46.491012,
@@ -657,11 +1073,11 @@
       "id": "lift_23740872",
       "name": "Schöntauf I - Beltovo I",
       "type": "lift",
-      "from": "node_4",
-      "to": "node_5",
+      "from": "node_9",
+      "to": "node_10",
       "distance": 0.81,
       "duration": 3,
-      "elevation": 178,
+      "elevation": 287,
       "geometry": [
         [
           46.497093,
@@ -727,11 +1143,11 @@
       "id": "lift_23740873",
       "name": "Schöntauf II - Beltovo II",
       "type": "lift",
-      "from": "node_6",
-      "to": "node_7",
+      "from": "node_11",
+      "to": "node_12",
       "distance": 0.97,
-      "duration": 3,
-      "elevation": 213,
+      "duration": 4,
+      "elevation": 392,
       "geometry": [
         [
           46.497161,
@@ -785,11 +1201,11 @@
       "id": "lift_41762353",
       "name": "Langenstein - Orso",
       "type": "lift",
-      "from": "node_8",
-      "to": "node_9",
+      "from": "node_13",
+      "to": "node_14",
       "distance": 1.01,
       "duration": 4,
-      "elevation": 222,
+      "elevation": 487,
       "geometry": [
         [
           46.526075,
@@ -851,11 +1267,11 @@
       "id": "lift_48068313",
       "name": "Kanzel - Pulpito",
       "type": "lift",
-      "from": "node_10",
-      "to": "node_11",
+      "from": "node_15",
+      "to": "node_16",
       "distance": 1.38,
-      "duration": 3,
-      "elevation": 303,
+      "duration": 4,
+      "elevation": 500,
       "geometry": [
         [
           46.524582,
@@ -907,194 +1323,14 @@
       "operatingHours": "08:30-17:00"
     },
     {
-      "id": "lift_77383575",
-      "name": "Des Alpes",
-      "type": "lift",
-      "from": "node_12",
-      "to": "node_13",
-      "distance": 0.66,
-      "duration": 2,
-      "elevation": 145,
-      "geometry": [
-        [
-          46.518569,
-          10.578422
-        ],
-        [
-          46.518375,
-          10.577257
-        ],
-        [
-          46.518052,
-          10.575319
-        ],
-        [
-          46.51783,
-          10.573982
-        ],
-        [
-          46.517797,
-          10.573783
-        ],
-        [
-          46.517483,
-          10.571902
-        ],
-        [
-          46.51717,
-          10.570021
-        ]
-      ],
-      "subtype": "chair_lift",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_292614105",
-      "name": "Cevedale",
-      "type": "lift",
-      "from": "node_14",
-      "to": "node_15",
-      "distance": 0.18,
-      "duration": 2,
-      "elevation": 39,
-      "geometry": [
-        [
-          46.516747,
-          10.595306
-        ],
-        [
-          46.516161,
-          10.597504
-        ]
-      ],
-      "subtype": "magic_carpet",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_292614106",
-      "name": "Sole",
-      "type": "lift",
-      "from": "node_16",
-      "to": "node_17",
-      "distance": 0.22,
-      "duration": 2,
-      "elevation": 48,
-      "geometry": [
-        [
-          46.526371,
-          10.591189
-        ],
-        [
-          46.526605,
-          10.591478
-        ],
-        [
-          46.527078,
-          10.592062
-        ],
-        [
-          46.527634,
-          10.592748
-        ],
-        [
-          46.527893,
-          10.593066
-        ]
-      ],
-      "subtype": "drag_lift",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_315867648",
-      "name": "Kabinenbahn Rosim - Cabinovia Rosim",
-      "type": "lift",
-      "from": "node_18",
-      "to": "node_19",
-      "distance": 1.4,
-      "duration": 3,
-      "elevation": 308,
-      "geometry": [
-        [
-          46.515901,
-          10.595153
-        ],
-        [
-          46.516267,
-          10.595849
-        ],
-        [
-          46.517655,
-          10.59849
-        ],
-        [
-          46.518704,
-          10.600487
-        ],
-        [
-          46.519962,
-          10.602879
-        ],
-        [
-          46.520451,
-          10.60381
-        ],
-        [
-          46.521148,
-          10.605138
-        ],
-        [
-          46.522364,
-          10.607451
-        ],
-        [
-          46.523402,
-          10.609426
-        ],
-        [
-          46.52356,
-          10.609728
-        ]
-      ],
-      "subtype": "gondola",
-      "bidirectional": true,
-      "operatingHours": "08:30-17:00"
-    },
-    {
-      "id": "lift_1525574291",
-      "name": "Seilbahn Sulden - Funivia Solda II",
-      "type": "lift",
-      "from": "node_1",
-      "to": "node_20",
-      "distance": 1.37,
-      "duration": 3,
-      "elevation": 301,
-      "geometry": [
-        [
-          46.503395,
-          10.59732
-        ],
-        [
-          46.493568,
-          10.598395
-        ],
-        [
-          46.491064,
-          10.598669
-        ]
-      ],
-      "subtype": "cable_car",
-      "bidirectional": true,
-      "operatingHours": "08:30-17:00"
-    },
-    {
       "id": "piste_49898528_4",
       "name": "Madritsch",
       "type": "slope",
-      "from": "node_21",
-      "to": "node_22",
+      "from": "node_17",
+      "to": "node_18",
       "distance": 0.64,
       "duration": 1,
-      "elevation": -102,
+      "elevation": -120,
       "geometry": [
         [
           46.507135,
@@ -1253,13 +1489,13 @@
     },
     {
       "id": "piste_77383395_1",
-      "name": "Piste 77383395",
+      "name": "",
       "type": "slope",
-      "from": "node_23",
-      "to": "node_24",
+      "from": "node_19",
+      "to": "node_20",
       "distance": 0.07,
       "duration": 1,
-      "elevation": -11,
+      "elevation": 1,
       "geometry": [
         [
           46.513706,
@@ -1282,13 +1518,13 @@
     },
     {
       "id": "piste_77383415_1",
-      "name": "Piste 77383415",
+      "name": "",
       "type": "slope",
-      "from": "node_25",
-      "to": "node_23",
-      "distance": 0.05,
+      "from": "node_21",
+      "to": "node_19",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -1,
       "geometry": [
         [
           46.513123,
@@ -1302,14 +1538,56 @@
       "difficulty": "black"
     },
     {
+      "id": "lift_77383575",
+      "name": "Des Alpes",
+      "type": "lift",
+      "from": "node_22",
+      "to": "node_23",
+      "distance": 0.66,
+      "duration": 3,
+      "elevation": 199,
+      "geometry": [
+        [
+          46.518569,
+          10.578422
+        ],
+        [
+          46.518375,
+          10.577257
+        ],
+        [
+          46.518052,
+          10.575319
+        ],
+        [
+          46.51783,
+          10.573982
+        ],
+        [
+          46.517797,
+          10.573783
+        ],
+        [
+          46.517483,
+          10.571902
+        ],
+        [
+          46.51717,
+          10.570021
+        ]
+      ],
+      "subtype": "chair_lift",
+      "operatingHours": "08:45-16:45"
+    },
+    {
       "id": "piste_77383580_0",
-      "name": "Piste 77383580",
+      "name": "",
       "type": "slope",
-      "from": "node_1",
-      "to": "node_26",
-      "distance": 0.05,
+      "from": "node_4",
+      "to": "node_24",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -3,
       "geometry": [
         [
           46.503436,
@@ -1324,13 +1602,13 @@
     },
     {
       "id": "piste_77383580_1",
-      "name": "Piste 77383580",
+      "name": "",
       "type": "slope",
-      "from": "node_26",
-      "to": "node_27",
+      "from": "node_24",
+      "to": "node_25",
       "distance": 0.11,
       "duration": 1,
-      "elevation": -17,
+      "elevation": -16,
       "geometry": [
         [
           46.503648,
@@ -1364,282 +1642,14 @@
       "difficulty": "black"
     },
     {
-      "id": "piste_220274551_0",
-      "name": "1b",
-      "type": "slope",
-      "from": "node_2",
-      "to": "node_29",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": -8,
-      "geometry": [
-        [
-          46.490944,
-          10.599234
-        ],
-        [
-          46.490709,
-          10.599035
-        ]
-      ],
-      "difficulty": "red"
-    },
-    {
-      "id": "piste_220274551_5",
-      "name": "1b",
-      "type": "slope",
-      "from": "node_29",
-      "to": "node_30",
-      "distance": 0.3,
-      "duration": 1,
-      "elevation": -48,
-      "geometry": [
-        [
-          46.490204,
-          10.599334
-        ],
-        [
-          46.490148,
-          10.599424
-        ],
-        [
-          46.49009,
-          10.599443
-        ],
-        [
-          46.490058,
-          10.599427
-        ],
-        [
-          46.489988,
-          10.599359
-        ],
-        [
-          46.489908,
-          10.599316
-        ],
-        [
-          46.489866,
-          10.599316
-        ],
-        [
-          46.489827,
-          10.599355
-        ],
-        [
-          46.489739,
-          10.599457
-        ],
-        [
-          46.489657,
-          10.599592
-        ],
-        [
-          46.489511,
-          10.599741
-        ],
-        [
-          46.48935,
-          10.599933
-        ],
-        [
-          46.489108,
-          10.600186
-        ],
-        [
-          46.488964,
-          10.600274
-        ],
-        [
-          46.488675,
-          10.600312
-        ],
-        [
-          46.488354,
-          10.600252
-        ],
-        [
-          46.48804,
-          10.600076
-        ],
-        [
-          46.487813,
-          10.599989
-        ]
-      ],
-      "difficulty": "red"
-    },
-    {
-      "id": "piste_220274551_9",
-      "name": "1b",
-      "type": "slope",
-      "from": "node_30",
-      "to": "node_28",
-      "distance": 2.03,
-      "duration": 3,
-      "elevation": -324,
-      "geometry": [
-        [
-          46.487481,
-          10.599801
-        ],
-        [
-          46.487231,
-          10.599353
-        ],
-        [
-          46.487173,
-          10.599191
-        ],
-        [
-          46.486943,
-          10.598688
-        ],
-        [
-          46.486689,
-          10.598081
-        ],
-        [
-          46.486599,
-          10.597734
-        ],
-        [
-          46.486725,
-          10.597172
-        ],
-        [
-          46.487645,
-          10.594996
-        ],
-        [
-          46.48867,
-          10.594177
-        ],
-        [
-          46.489402,
-          10.593704
-        ],
-        [
-          46.489691,
-          10.59292
-        ],
-        [
-          46.48978,
-          10.591824
-        ],
-        [
-          46.489957,
-          10.591738
-        ],
-        [
-          46.490372,
-          10.592071
-        ],
-        [
-          46.491134,
-          10.591985
-        ],
-        [
-          46.491907,
-          10.591636
-        ],
-        [
-          46.492358,
-          10.591582
-        ],
-        [
-          46.493243,
-          10.59208
-        ],
-        [
-          46.493494,
-          10.592221
-        ],
-        [
-          46.494505,
-          10.592373
-        ],
-        [
-          46.49552,
-          10.592707
-        ],
-        [
-          46.497548,
-          10.594078
-        ],
-        [
-          46.49838,
-          10.594578
-        ],
-        [
-          46.499014,
-          10.595494
-        ],
-        [
-          46.499522,
-          10.596888
-        ]
-      ],
-      "difficulty": "red"
-    },
-    {
-      "id": "piste_220274551_10",
-      "name": "1b",
-      "type": "slope",
-      "from": "node_28",
-      "to": "node_1",
-      "distance": 0.5,
-      "duration": 1,
-      "elevation": -80,
-      "geometry": [
-        [
-          46.499522,
-          10.596888
-        ],
-        [
-          46.499712,
-          10.597733
-        ],
-        [
-          46.500036,
-          10.598124
-        ],
-        [
-          46.500483,
-          10.598317
-        ],
-        [
-          46.501054,
-          10.598556
-        ],
-        [
-          46.501617,
-          10.598434
-        ],
-        [
-          46.502074,
-          10.598029
-        ],
-        [
-          46.502468,
-          10.597875
-        ],
-        [
-          46.503284,
-          10.597473
-        ]
-      ],
-      "difficulty": "red"
-    },
-    {
       "id": "piste_238404879_0",
       "name": "Madritsch",
       "type": "slope",
-      "from": "node_22",
-      "to": "node_25",
+      "from": "node_18",
+      "to": "node_21",
       "distance": 0.61,
       "duration": 1,
-      "elevation": -97,
+      "elevation": -69,
       "geometry": [
         [
           46.507437,
@@ -1736,8 +1746,8 @@
       "id": "piste_244932842_2",
       "name": "1",
       "type": "slope",
-      "from": "node_7",
-      "to": "node_5",
+      "from": "node_12",
+      "to": "node_10",
       "distance": 0.66,
       "duration": 1,
       "elevation": -105,
@@ -1813,11 +1823,11 @@
       "id": "piste_244932842_5",
       "name": "1",
       "type": "slope",
-      "from": "node_5",
-      "to": "node_31",
+      "from": "node_10",
+      "to": "node_26",
       "distance": 0.88,
-      "duration": 1,
-      "elevation": -140,
+      "duration": 2,
+      "elevation": -173,
       "geometry": [
         [
           46.498789,
@@ -1886,11 +1896,11 @@
       "id": "piste_244932842_6",
       "name": "1",
       "type": "slope",
-      "from": "node_31",
-      "to": "node_3",
+      "from": "node_26",
+      "to": "node_8",
       "distance": 0.21,
       "duration": 1,
-      "elevation": -33,
+      "elevation": -41,
       "geometry": [
         [
           46.493798,
@@ -1919,11 +1929,11 @@
       "id": "piste_244932844_0",
       "name": "1a",
       "type": "slope",
-      "from": "node_31",
-      "to": "node_32",
-      "distance": 1.53,
-      "duration": 3,
-      "elevation": -244,
+      "from": "node_26",
+      "to": "node_27",
+      "distance": 0.21,
+      "duration": 1,
+      "elevation": -39,
       "geometry": [
         [
           46.493798,
@@ -1933,6 +1943,23 @@
           46.493545,
           10.620706
         ],
+        [
+          46.493448,
+          10.61957
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_244932844_1",
+      "name": "1a",
+      "type": "slope",
+      "from": "node_27",
+      "to": "node_5",
+      "distance": 1.32,
+      "duration": 3,
+      "elevation": -200,
+      "geometry": [
         [
           46.493448,
           10.61957
@@ -1993,51 +2020,14 @@
       "difficulty": "blue"
     },
     {
-      "id": "piste_244934070_0",
-      "name": "1b",
-      "type": "slope",
-      "from": "node_32",
-      "to": "node_30",
-      "distance": 0.51,
-      "duration": 1,
-      "elevation": -81,
-      "geometry": [
-        [
-          46.490552,
-          10.604884
-        ],
-        [
-          46.490199,
-          10.604511
-        ],
-        [
-          46.489638,
-          10.60391
-        ],
-        [
-          46.489121,
-          10.602644
-        ],
-        [
-          46.488323,
-          10.601056
-        ],
-        [
-          46.487571,
-          10.599912
-        ]
-      ],
-      "difficulty": "red"
-    },
-    {
       "id": "piste_244934071_3",
       "name": "6",
       "type": "slope",
-      "from": "node_29",
-      "to": "node_33",
-      "distance": 1.3,
-      "duration": 2,
-      "elevation": -208,
+      "from": "node_1",
+      "to": "node_4",
+      "distance": 2.11,
+      "duration": 4,
+      "elevation": -408,
       "geometry": [
         [
           46.490324,
@@ -2218,23 +2208,6 @@
         [
           46.496827,
           10.598584
-        ]
-      ],
-      "difficulty": "black"
-    },
-    {
-      "id": "piste_244934071_4",
-      "name": "6",
-      "type": "slope",
-      "from": "node_33",
-      "to": "node_1",
-      "distance": 0.82,
-      "duration": 1,
-      "elevation": -131,
-      "geometry": [
-        [
-          46.496827,
-          10.598584
         ],
         [
           46.497157,
@@ -2271,11 +2244,11 @@
       "id": "piste_244935277_6",
       "name": "2",
       "type": "slope",
-      "from": "node_3",
-      "to": "node_34",
+      "from": "node_8",
+      "to": "node_28",
       "distance": 0.45,
       "duration": 1,
-      "elevation": -72,
+      "elevation": -74,
       "geometry": [
         [
           46.49461,
@@ -2316,11 +2289,11 @@
       "id": "piste_244935277_9",
       "name": "2",
       "type": "slope",
-      "from": "node_34",
-      "to": "node_35",
-      "distance": 0.33,
+      "from": "node_28",
+      "to": "node_29",
+      "distance": 0.52,
       "duration": 1,
-      "elevation": -52,
+      "elevation": -26,
       "geometry": [
         [
           46.496607,
@@ -2357,23 +2330,6 @@
         [
           46.493972,
           10.612592
-        ]
-      ],
-      "difficulty": "blue"
-    },
-    {
-      "id": "piste_244935277_10",
-      "name": "2",
-      "type": "slope",
-      "from": "node_35",
-      "to": "node_36",
-      "distance": 0.19,
-      "duration": 1,
-      "elevation": -30,
-      "geometry": [
-        [
-          46.493972,
-          10.612592
         ],
         [
           46.493477,
@@ -2398,11 +2354,11 @@
       "id": "piste_244935836_1",
       "name": "3",
       "type": "slope",
-      "from": "node_5",
-      "to": "node_34",
+      "from": "node_10",
+      "to": "node_28",
       "distance": 1.04,
-      "duration": 1,
-      "elevation": -166,
+      "duration": 2,
+      "elevation": -288,
       "geometry": [
         [
           46.498547,
@@ -2515,11 +2471,11 @@
       "id": "piste_244935836_6",
       "name": "3",
       "type": "slope",
-      "from": "node_34",
-      "to": "node_4",
-      "distance": 0.05,
+      "from": "node_28",
+      "to": "node_9",
+      "distance": 0.01,
       "duration": 1,
-      "elevation": -8,
+      "elevation": 1,
       "geometry": [
         [
           46.496991,
@@ -2536,11 +2492,11 @@
       "id": "piste_244935837_1",
       "name": "4",
       "type": "slope",
-      "from": "node_5",
-      "to": "node_37",
+      "from": "node_10",
+      "to": "node_30",
       "distance": 0.32,
       "duration": 1,
-      "elevation": -51,
+      "elevation": -71,
       "geometry": [
         [
           46.499022,
@@ -2589,11 +2545,11 @@
       "id": "piste_244935837_3",
       "name": "4",
       "type": "slope",
-      "from": "node_37",
-      "to": "node_38",
+      "from": "node_30",
+      "to": "node_31",
       "distance": 0.11,
       "duration": 1,
-      "elevation": -17,
+      "elevation": -41,
       "geometry": [
         [
           46.499173,
@@ -2618,11 +2574,11 @@
       "id": "piste_244935837_5",
       "name": "4",
       "type": "slope",
-      "from": "node_38",
-      "to": "node_39",
+      "from": "node_31",
+      "to": "node_32",
       "distance": 0.34,
       "duration": 1,
-      "elevation": -54,
+      "elevation": -87,
       "geometry": [
         [
           46.498499,
@@ -2671,11 +2627,11 @@
       "id": "piste_244935837_8",
       "name": "4",
       "type": "slope",
-      "from": "node_39",
-      "to": "node_6",
+      "from": "node_32",
+      "to": "node_11",
       "distance": 0.29,
       "duration": 1,
-      "elevation": -46,
+      "elevation": -88,
       "geometry": [
         [
           46.49931,
@@ -2708,11 +2664,11 @@
       "id": "piste_244935838_2",
       "name": "8",
       "type": "slope",
-      "from": "node_7",
-      "to": "node_40",
+      "from": "node_12",
+      "to": "node_33",
       "distance": 0.14,
       "duration": 1,
-      "elevation": -22,
+      "elevation": -18,
       "geometry": [
         [
           46.503032,
@@ -2749,11 +2705,11 @@
       "id": "piste_244935838_5",
       "name": "8",
       "type": "slope",
-      "from": "node_40",
-      "to": "node_37",
+      "from": "node_33",
+      "to": "node_30",
       "distance": 0.47,
       "duration": 1,
-      "elevation": -75,
+      "elevation": -158,
       "geometry": [
         [
           46.503212,
@@ -2810,11 +2766,11 @@
       "id": "piste_244935839_0",
       "name": "7",
       "type": "slope",
-      "from": "node_40",
-      "to": "node_39",
+      "from": "node_33",
+      "to": "node_32",
       "distance": 0.91,
-      "duration": 1,
-      "elevation": -145,
+      "duration": 2,
+      "elevation": -286,
       "geometry": [
         [
           46.503261,
@@ -2907,11 +2863,11 @@
       "id": "piste_244938275_0",
       "name": "Zayabfahrt",
       "type": "slope",
-      "from": "node_19",
-      "to": "node_41",
+      "from": "node_34",
+      "to": "node_35",
       "distance": 0.14,
       "duration": 1,
-      "elevation": -22,
+      "elevation": -21,
       "geometry": [
         [
           46.52356,
@@ -2928,11 +2884,11 @@
       "id": "piste_244938275_1",
       "name": "Zayabfahrt",
       "type": "slope",
-      "from": "node_41",
-      "to": "node_42",
+      "from": "node_35",
+      "to": "node_36",
       "distance": 1.08,
       "duration": 2,
-      "elevation": -172,
+      "elevation": -214,
       "geometry": [
         [
           46.524613,
@@ -3037,11 +2993,11 @@
       "id": "piste_244938276_3",
       "name": "Abfahrt Kanzel",
       "type": "slope",
-      "from": "node_11",
-      "to": "node_43",
+      "from": "node_16",
+      "to": "node_37",
       "distance": 0.06,
       "duration": 1,
-      "elevation": -9,
+      "elevation": -21,
       "geometry": [
         [
           46.523253,
@@ -3058,11 +3014,11 @@
       "id": "piste_244938276_5",
       "name": "Abfahrt Kanzel",
       "type": "slope",
-      "from": "node_43",
-      "to": "node_44",
+      "from": "node_37",
+      "to": "node_38",
       "distance": 0.12,
       "duration": 1,
-      "elevation": -19,
+      "elevation": -42,
       "geometry": [
         [
           46.523493,
@@ -3083,11 +3039,11 @@
       "id": "piste_244938276_11",
       "name": "Abfahrt Kanzel",
       "type": "slope",
-      "from": "node_44",
-      "to": "node_45",
+      "from": "node_38",
+      "to": "node_39",
       "distance": 0.17,
       "duration": 1,
-      "elevation": -27,
+      "elevation": -37,
       "geometry": [
         [
           46.524123,
@@ -3148,11 +3104,11 @@
       "id": "piste_244938276_15",
       "name": "Abfahrt Kanzel",
       "type": "slope",
-      "from": "node_45",
-      "to": "node_46",
-      "distance": 0.05,
+      "from": "node_39",
+      "to": "node_40",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -15,
       "geometry": [
         [
           46.524564,
@@ -3169,11 +3125,11 @@
       "id": "piste_244938276_16",
       "name": "Abfahrt Kanzel",
       "type": "slope",
-      "from": "node_46",
-      "to": "node_42",
+      "from": "node_40",
+      "to": "node_36",
       "distance": 0.21,
       "duration": 1,
-      "elevation": -33,
+      "elevation": -51,
       "geometry": [
         [
           46.524418,
@@ -3214,16 +3170,33 @@
       "id": "piste_244938276_18",
       "name": "Abfahrt Kanzel",
       "type": "slope",
-      "from": "node_42",
-      "to": "node_47",
-      "distance": 1.0,
-      "duration": 2,
-      "elevation": -160,
+      "from": "node_36",
+      "to": "node_41",
+      "distance": 0.04,
+      "duration": 1,
+      "elevation": -12,
       "geometry": [
         [
           46.525779,
           10.60131
         ],
+        [
+          46.525998,
+          10.60097
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_244938276_19",
+      "name": "Abfahrt Kanzel",
+      "type": "slope",
+      "from": "node_41",
+      "to": "node_42",
+      "distance": 0.54,
+      "duration": 1,
+      "elevation": -100,
+      "geometry": [
         [
           46.525998,
           10.60097
@@ -3327,6 +3300,23 @@
         [
           46.526938,
           10.597998
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_244938276_20",
+      "name": "Abfahrt Kanzel",
+      "type": "slope",
+      "from": "node_42",
+      "to": "node_43",
+      "distance": 0.43,
+      "duration": 1,
+      "elevation": -57,
+      "geometry": [
+        [
+          46.526938,
+          10.597998
         ],
         [
           46.526758,
@@ -3368,14 +3358,14 @@
       "difficulty": "blue"
     },
     {
-      "id": "piste_244938276_22",
+      "id": "piste_244938276_24",
       "name": "Abfahrt Kanzel",
       "type": "slope",
-      "from": "node_47",
-      "to": "node_48",
+      "from": "node_43",
+      "to": "node_44",
       "distance": 0.3,
       "duration": 1,
-      "elevation": -48,
+      "elevation": -44,
       "geometry": [
         [
           46.523036,
@@ -3405,14 +3395,14 @@
       "difficulty": "blue"
     },
     {
-      "id": "piste_244938276_25",
+      "id": "piste_244938276_27",
       "name": "Abfahrt Kanzel",
       "type": "slope",
-      "from": "node_48",
-      "to": "node_49",
+      "from": "node_44",
+      "to": "node_45",
       "distance": 0.32,
       "duration": 1,
-      "elevation": -51,
+      "elevation": -63,
       "geometry": [
         [
           46.525407,
@@ -3478,14 +3468,14 @@
       "difficulty": "blue"
     },
     {
-      "id": "piste_244938276_27",
+      "id": "piste_244938276_29",
       "name": "Abfahrt Kanzel",
       "type": "slope",
-      "from": "node_49",
-      "to": "node_10",
+      "from": "node_45",
+      "to": "node_15",
       "distance": 0.41,
       "duration": 1,
-      "elevation": -65,
+      "elevation": -58,
       "geometry": [
         [
           46.527332,
@@ -3522,11 +3512,11 @@
       "id": "piste_244938279_0",
       "name": "15",
       "type": "slope",
-      "from": "node_13",
-      "to": "node_50",
+      "from": "node_23",
+      "to": "node_46",
       "distance": 0.53,
       "duration": 1,
-      "elevation": -84,
+      "elevation": -155,
       "geometry": [
         [
           46.51717,
@@ -3571,11 +3561,11 @@
       "id": "piste_244938279_4",
       "name": "15",
       "type": "slope",
-      "from": "node_50",
-      "to": "node_51",
+      "from": "node_46",
+      "to": "node_47",
       "distance": 0.14,
       "duration": 1,
-      "elevation": -22,
+      "elevation": -51,
       "geometry": [
         [
           46.519152,
@@ -3604,11 +3594,11 @@
       "id": "piste_244938280_0",
       "name": "14",
       "type": "slope",
-      "from": "node_13",
-      "to": "node_52",
+      "from": "node_23",
+      "to": "node_48",
       "distance": 0.12,
       "duration": 1,
-      "elevation": -19,
+      "elevation": -29,
       "geometry": [
         [
           46.51717,
@@ -3629,11 +3619,11 @@
       "id": "piste_244938280_1",
       "name": "14",
       "type": "slope",
-      "from": "node_52",
-      "to": "node_53",
+      "from": "node_48",
+      "to": "node_49",
       "distance": 0.16,
       "duration": 1,
-      "elevation": -25,
+      "elevation": -40,
       "geometry": [
         [
           46.517222,
@@ -3654,11 +3644,11 @@
       "id": "piste_244938280_3",
       "name": "14",
       "type": "slope",
-      "from": "node_53",
-      "to": "node_54",
+      "from": "node_49",
+      "to": "node_50",
       "distance": 0.34,
       "duration": 1,
-      "elevation": -54,
+      "elevation": -111,
       "geometry": [
         [
           46.516727,
@@ -3687,11 +3677,11 @@
       "id": "piste_244938280_4",
       "name": "14",
       "type": "slope",
-      "from": "node_54",
-      "to": "node_12",
+      "from": "node_50",
+      "to": "node_22",
       "distance": 0.1,
       "duration": 1,
-      "elevation": -16,
+      "elevation": -19,
       "geometry": [
         [
           46.517956,
@@ -3705,14 +3695,125 @@
       "difficulty": "blue"
     },
     {
+      "id": "lift_292614105",
+      "name": "Cevedale",
+      "type": "lift",
+      "from": "node_51",
+      "to": "node_52",
+      "distance": 0.18,
+      "duration": 2,
+      "elevation": 20,
+      "geometry": [
+        [
+          46.516747,
+          10.595306
+        ],
+        [
+          46.516161,
+          10.597504
+        ]
+      ],
+      "subtype": "magic_carpet",
+      "operatingHours": "08:45-16:45"
+    },
+    {
+      "id": "lift_292614106",
+      "name": "Sole",
+      "type": "lift",
+      "from": "node_53",
+      "to": "node_54",
+      "distance": 0.22,
+      "duration": 2,
+      "elevation": 38,
+      "geometry": [
+        [
+          46.526371,
+          10.591189
+        ],
+        [
+          46.526605,
+          10.591478
+        ],
+        [
+          46.527078,
+          10.592062
+        ],
+        [
+          46.527634,
+          10.592748
+        ],
+        [
+          46.527893,
+          10.593066
+        ]
+      ],
+      "subtype": "drag_lift",
+      "operatingHours": "08:45-16:45"
+    },
+    {
+      "id": "lift_315867648",
+      "name": "Kabinenbahn Rosim - Cabinovia Rosim",
+      "type": "lift",
+      "from": "node_55",
+      "to": "node_34",
+      "distance": 1.4,
+      "duration": 5,
+      "elevation": 515,
+      "geometry": [
+        [
+          46.515901,
+          10.595153
+        ],
+        [
+          46.516267,
+          10.595849
+        ],
+        [
+          46.517655,
+          10.59849
+        ],
+        [
+          46.518704,
+          10.600487
+        ],
+        [
+          46.519962,
+          10.602879
+        ],
+        [
+          46.520451,
+          10.60381
+        ],
+        [
+          46.521148,
+          10.605138
+        ],
+        [
+          46.522364,
+          10.607451
+        ],
+        [
+          46.523402,
+          10.609426
+        ],
+        [
+          46.52356,
+          10.609728
+        ]
+      ],
+      "subtype": "gondola",
+      "bidirectional": true,
+      "operatingHours": "08:30-17:00"
+    },
+    {
       "id": "piste_771943785_1",
-      "name": "Piste 771943785",
+      "name": "",
       "type": "slope",
-      "from": "node_24",
-      "to": "node_55",
+      "from": "node_20",
+      "to": "node_56",
       "distance": 0.07,
       "duration": 1,
-      "elevation": -11,
+      "elevation": 2,
       "geometry": [
         [
           46.514656,
@@ -3731,13 +3832,13 @@
     },
     {
       "id": "piste_771943785_3",
-      "name": "Piste 771943785",
+      "name": "",
       "type": "slope",
-      "from": "node_55",
-      "to": "node_18",
-      "distance": 0.05,
+      "from": "node_56",
+      "to": "node_55",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -3,
       "geometry": [
         [
           46.515432,
@@ -3752,13 +3853,13 @@
     },
     {
       "id": "piste_771943785_5",
-      "name": "Piste 771943785",
+      "name": "",
       "type": "slope",
-      "from": "node_18",
-      "to": "node_0",
-      "distance": 0.05,
+      "from": "node_55",
+      "to": "node_6",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": 7,
       "geometry": [
         [
           46.515884,
@@ -3773,13 +3874,13 @@
     },
     {
       "id": "piste_771943786_0",
-      "name": "Piste 771943786",
+      "name": "",
       "type": "slope",
-      "from": "node_56",
-      "to": "node_10",
+      "from": "node_57",
+      "to": "node_15",
       "distance": 0.47,
       "duration": 1,
-      "elevation": -75,
+      "elevation": -5,
       "geometry": [
         [
           46.526186,
@@ -3852,8 +3953,8 @@
       "id": "piste_771943787_0",
       "name": "15a",
       "type": "slope",
-      "from": "node_52",
-      "to": "node_57",
+      "from": "node_48",
+      "to": "node_58",
       "distance": 0.14,
       "duration": 1,
       "elevation": -22,
@@ -3881,11 +3982,11 @@
       "id": "piste_771943787_1",
       "name": "15a",
       "type": "slope",
-      "from": "node_57",
-      "to": "node_50",
+      "from": "node_58",
+      "to": "node_46",
       "distance": 0.27,
       "duration": 1,
-      "elevation": -43,
+      "elevation": -104,
       "geometry": [
         [
           46.51784,
@@ -3922,11 +4023,11 @@
       "id": "piste_771943789_0",
       "name": "10",
       "type": "slope",
-      "from": "node_51",
-      "to": "node_58",
+      "from": "node_47",
+      "to": "node_59",
       "distance": 0.06,
       "duration": 1,
-      "elevation": -9,
+      "elevation": -15,
       "geometry": [
         [
           46.519175,
@@ -3943,11 +4044,11 @@
       "id": "piste_771943789_1",
       "name": "10",
       "type": "slope",
-      "from": "node_58",
-      "to": "node_59",
+      "from": "node_59",
+      "to": "node_60",
       "distance": 0.1,
       "duration": 1,
-      "elevation": -16,
+      "elevation": -47,
       "geometry": [
         [
           46.519677,
@@ -3968,11 +4069,11 @@
       "id": "piste_771943789_3",
       "name": "10",
       "type": "slope",
-      "from": "node_59",
-      "to": "node_56",
+      "from": "node_60",
+      "to": "node_57",
       "distance": 1.34,
       "duration": 2,
-      "elevation": -214,
+      "elevation": -365,
       "geometry": [
         [
           46.520608,
@@ -4093,11 +4194,11 @@
       "id": "piste_771943789_4",
       "name": "10",
       "type": "slope",
-      "from": "node_56",
-      "to": "node_8",
+      "from": "node_57",
+      "to": "node_13",
       "distance": 0.11,
       "duration": 1,
-      "elevation": -17,
+      "elevation": -9,
       "geometry": [
         [
           46.526186,
@@ -4116,13 +4217,13 @@
     },
     {
       "id": "piste_771943790_0",
-      "name": "Piste 771943790",
+      "name": "",
       "type": "slope",
-      "from": "node_12",
-      "to": "node_51",
+      "from": "node_22",
+      "to": "node_47",
       "distance": 0.05,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -7,
       "geometry": [
         [
           46.518569,
@@ -4141,13 +4242,13 @@
     },
     {
       "id": "piste_771943790_3",
-      "name": "Piste 771943790",
+      "name": "",
       "type": "slope",
-      "from": "node_51",
-      "to": "node_58",
-      "distance": 0.05,
+      "from": "node_47",
+      "to": "node_59",
+      "distance": 0.04,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -15,
       "geometry": [
         [
           46.519164,
@@ -4162,13 +4263,13 @@
     },
     {
       "id": "piste_771943791_1",
-      "name": "Piste 771943791",
+      "name": "",
       "type": "slope",
-      "from": "node_50",
-      "to": "node_54",
+      "from": "node_46",
+      "to": "node_50",
       "distance": 0.17,
       "duration": 1,
-      "elevation": -27,
+      "elevation": -25,
       "geometry": [
         [
           46.51913,
@@ -4210,35 +4311,14 @@
       "difficulty": "blue"
     },
     {
-      "id": "piste_771943792_0",
-      "name": "Piste 771943792",
-      "type": "slope",
-      "from": "node_55",
-      "to": "node_18",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": -8,
-      "geometry": [
-        [
-          46.515432,
-          10.595293
-        ],
-        [
-          46.515901,
-          10.595153
-        ]
-      ],
-      "difficulty": "black"
-    },
-    {
       "id": "piste_771943794_0",
       "name": "1",
       "type": "slope",
-      "from": "node_3",
-      "to": "node_36",
-      "distance": 0.74,
+      "from": "node_8",
+      "to": "node_27",
+      "distance": 0.11,
       "duration": 1,
-      "elevation": -118,
+      "elevation": 2,
       "geometry": [
         [
           46.494164,
@@ -4256,6 +4336,23 @@
           46.49365,
           10.619832
         ],
+        [
+          46.493448,
+          10.61957
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_771943794_1",
+      "name": "1",
+      "type": "slope",
+      "from": "node_27",
+      "to": "node_29",
+      "distance": 0.63,
+      "duration": 1,
+      "elevation": -102,
+      "geometry": [
         [
           46.493448,
           10.61957
@@ -4288,14 +4385,14 @@
       "difficulty": "blue"
     },
     {
-      "id": "piste_771943794_1",
+      "id": "piste_771943794_2",
       "name": "1",
       "type": "slope",
-      "from": "node_36",
-      "to": "node_32",
+      "from": "node_29",
+      "to": "node_5",
       "distance": 0.6,
       "duration": 1,
-      "elevation": -96,
+      "elevation": -98,
       "geometry": [
         [
           46.492508,
@@ -4353,14 +4450,14 @@
       "difficulty": "blue"
     },
     {
-      "id": "piste_771943794_4",
+      "id": "piste_771943794_5",
       "name": "1",
       "type": "slope",
-      "from": "node_32",
-      "to": "node_2",
+      "from": "node_5",
+      "to": "node_7",
       "distance": 0.41,
       "duration": 1,
-      "elevation": -65,
+      "elevation": -87,
       "geometry": [
         [
           46.490538,
@@ -4402,14 +4499,35 @@
       "difficulty": "blue"
     },
     {
+      "id": "piste_771943794_7",
+      "name": "1",
+      "type": "slope",
+      "from": "node_7",
+      "to": "node_0",
+      "distance": 0.03,
+      "duration": 1,
+      "elevation": 1,
+      "geometry": [
+        [
+          46.49115,
+          10.599449
+        ],
+        [
+          46.490944,
+          10.599234
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
       "id": "piste_771943797_0",
       "name": "Rosim",
       "type": "slope",
-      "from": "node_60",
-      "to": "node_61",
+      "from": "node_61",
+      "to": "node_62",
       "distance": 0.14,
       "duration": 1,
-      "elevation": -22,
+      "elevation": -53,
       "geometry": [
         [
           46.522155,
@@ -4430,11 +4548,11 @@
       "id": "piste_771943797_1",
       "name": "Rosim",
       "type": "slope",
-      "from": "node_61",
-      "to": "node_62",
+      "from": "node_62",
+      "to": "node_63",
       "distance": 0.98,
-      "duration": 1,
-      "elevation": -156,
+      "duration": 2,
+      "elevation": -385,
       "geometry": [
         [
           46.521304,
@@ -4505,13 +4623,13 @@
     },
     {
       "id": "piste_771943798_0",
-      "name": "Piste 771943798",
+      "name": "",
       "type": "slope",
-      "from": "node_15",
-      "to": "node_14",
+      "from": "node_52",
+      "to": "node_51",
       "distance": 0.2,
       "duration": 1,
-      "elevation": -32,
+      "elevation": -20,
       "geometry": [
         [
           46.516161,
@@ -4544,11 +4662,11 @@
       "id": "piste_771943801_0",
       "name": "Rosim",
       "type": "slope",
-      "from": "node_11",
-      "to": "node_61",
-      "distance": 0.17,
+      "from": "node_16",
+      "to": "node_64",
+      "distance": 0.05,
       "duration": 1,
-      "elevation": -27,
+      "elevation": -2,
       "geometry": [
         [
           46.523073,
@@ -4558,6 +4676,23 @@
           46.522641,
           10.607529
         ],
+        [
+          46.522586,
+          10.607544
+        ]
+      ],
+      "difficulty": "black"
+    },
+    {
+      "id": "piste_771943801_1",
+      "name": "Rosim",
+      "type": "slope",
+      "from": "node_64",
+      "to": "node_62",
+      "distance": 0.11,
+      "duration": 1,
+      "elevation": -24,
+      "geometry": [
         [
           46.522586,
           10.607544
@@ -4577,11 +4712,11 @@
       "id": "piste_905546867_4",
       "name": "Madritsch",
       "type": "slope",
-      "from": "node_27",
-      "to": "node_63",
+      "from": "node_25",
+      "to": "node_65",
       "distance": 0.26,
       "duration": 1,
-      "elevation": -41,
+      "elevation": -64,
       "geometry": [
         [
           46.504792,
@@ -4638,11 +4773,11 @@
       "id": "piste_905546868_1",
       "name": "Madritsch",
       "type": "slope",
-      "from": "node_63",
-      "to": "node_21",
+      "from": "node_65",
+      "to": "node_17",
       "distance": 0.07,
       "duration": 1,
-      "elevation": -11,
+      "elevation": -23,
       "geometry": [
         [
           46.506641,
@@ -4665,13 +4800,13 @@
     },
     {
       "id": "piste_1037500998_0",
-      "name": "Piste 1037500998",
+      "name": "",
       "type": "slope",
-      "from": "node_64",
-      "to": "node_0",
-      "distance": 0.05,
+      "from": "node_66",
+      "to": "node_6",
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": 1,
       "geometry": [
         [
           46.516244,
@@ -4686,13 +4821,13 @@
     },
     {
       "id": "piste_1037500999_0",
-      "name": "Piste 1037500999",
+      "name": "",
       "type": "slope",
-      "from": "node_0",
-      "to": "node_14",
+      "from": "node_6",
+      "to": "node_51",
       "distance": 0.05,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -13,
       "geometry": [
         [
           46.516356,
@@ -4707,13 +4842,13 @@
     },
     {
       "id": "piste_1037501001_0",
-      "name": "Connection 1037501001",
+      "name": "",
       "type": "slope",
-      "from": "node_20",
-      "to": "node_2",
+      "from": "node_67",
+      "to": "node_0",
       "distance": 0.05,
       "duration": 1,
-      "elevation": -8,
+      "elevation": 7,
       "geometry": [
         [
           46.491064,
@@ -4730,11 +4865,11 @@
       "id": "piste_1055159941_0",
       "name": "11 Marlet",
       "type": "slope",
-      "from": "node_59",
-      "to": "node_65",
+      "from": "node_60",
+      "to": "node_68",
       "distance": 1.4,
       "duration": 2,
-      "elevation": -224,
+      "elevation": -39,
       "geometry": [
         [
           46.520536,
@@ -4799,11 +4934,11 @@
       "id": "piste_1055159941_1",
       "name": "11 Marlet",
       "type": "slope",
-      "from": "node_65",
-      "to": "node_66",
+      "from": "node_68",
+      "to": "node_69",
       "distance": 1.37,
       "duration": 2,
-      "elevation": -219,
+      "elevation": -372,
       "geometry": [
         [
           46.524765,
@@ -4840,11 +4975,11 @@
       "id": "piste_1055159942_0",
       "name": "11 Marlet",
       "type": "slope",
-      "from": "node_65",
-      "to": "node_67",
+      "from": "node_68",
+      "to": "node_70",
       "distance": 1.16,
-      "duration": 1,
-      "elevation": -185,
+      "duration": 2,
+      "elevation": -348,
       "geometry": [
         [
           46.524765,
@@ -4870,63 +5005,14 @@
       "difficulty": "black"
     },
     {
-      "id": "piste_1072389874_0",
-      "name": "5",
-      "type": "slope",
-      "from": "node_35",
-      "to": "node_33",
-      "distance": 1.13,
-      "duration": 1,
-      "elevation": -180,
-      "geometry": [
-        [
-          46.493972,
-          10.612592
-        ],
-        [
-          46.494411,
-          10.610788
-        ],
-        [
-          46.494778,
-          10.608177
-        ],
-        [
-          46.494874,
-          10.607491
-        ],
-        [
-          46.495252,
-          10.604449
-        ],
-        [
-          46.495762,
-          10.601682
-        ],
-        [
-          46.496265,
-          10.600597
-        ],
-        [
-          46.496546,
-          10.599197
-        ],
-        [
-          46.496827,
-          10.598584
-        ]
-      ],
-      "difficulty": "black"
-    },
-    {
       "id": "piste_1195009119_0",
       "name": "Steilhang",
       "type": "slope",
-      "from": "node_41",
-      "to": "node_44",
+      "from": "node_35",
+      "to": "node_38",
       "distance": 0.3,
       "duration": 1,
-      "elevation": -48,
+      "elevation": -111,
       "geometry": [
         [
           46.524613,
@@ -4975,11 +5061,11 @@
       "id": "piste_1195009119_1",
       "name": "Steilhang",
       "type": "slope",
-      "from": "node_44",
-      "to": "node_68",
-      "distance": 0.05,
+      "from": "node_38",
+      "to": "node_71",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -4,
       "geometry": [
         [
           46.524459,
@@ -4996,11 +5082,11 @@
       "id": "piste_1195009119_2",
       "name": "Steilhang",
       "type": "slope",
-      "from": "node_68",
-      "to": "node_69",
-      "distance": 0.05,
+      "from": "node_71",
+      "to": "node_72",
+      "distance": 0.04,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -15,
       "geometry": [
         [
           46.524611,
@@ -5017,11 +5103,11 @@
       "id": "piste_1195009119_3",
       "name": "Steilhang",
       "type": "slope",
-      "from": "node_69",
-      "to": "node_42",
+      "from": "node_72",
+      "to": "node_36",
       "distance": 0.25,
       "duration": 1,
-      "elevation": -40,
+      "elevation": -84,
       "geometry": [
         [
           46.524856,
@@ -5054,16 +5140,33 @@
       "id": "piste_1195009119_4",
       "name": "Steilhang",
       "type": "slope",
-      "from": "node_42",
-      "to": "node_48",
-      "distance": 0.61,
+      "from": "node_36",
+      "to": "node_41",
+      "distance": 0.05,
       "duration": 1,
-      "elevation": -97,
+      "elevation": -12,
       "geometry": [
         [
           46.525742,
           10.601571
         ],
+        [
+          46.525998,
+          10.60097
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
+      "id": "piste_1195009119_5",
+      "name": "Steilhang",
+      "type": "slope",
+      "from": "node_41",
+      "to": "node_42",
+      "distance": 0.27,
+      "duration": 1,
+      "elevation": -100,
+      "geometry": [
         [
           46.525998,
           10.60097
@@ -5092,6 +5195,23 @@
           46.526983,
           10.598996
         ],
+        [
+          46.526938,
+          10.597998
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
+      "id": "piste_1195009119_6",
+      "name": "Steilhang",
+      "type": "slope",
+      "from": "node_42",
+      "to": "node_44",
+      "distance": 0.29,
+      "duration": 1,
+      "elevation": -101,
+      "geometry": [
         [
           46.526938,
           10.597998
@@ -5147,11 +5267,11 @@
       "id": "piste_1195009120_1",
       "name": "Skiweg Seilbahn",
       "type": "slope",
-      "from": "node_47",
-      "to": "node_62",
+      "from": "node_43",
+      "to": "node_63",
       "distance": 0.79,
-      "duration": 1,
-      "elevation": -126,
+      "duration": 2,
+      "elevation": -76,
       "geometry": [
         [
           46.522892,
@@ -5208,11 +5328,11 @@
       "id": "piste_1195009120_4",
       "name": "Skiweg Seilbahn",
       "type": "slope",
-      "from": "node_62",
-      "to": "node_70",
-      "distance": 0.05,
+      "from": "node_63",
+      "to": "node_73",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -3,
       "geometry": [
         [
           46.51581,
@@ -5229,11 +5349,11 @@
       "id": "piste_1195009120_5",
       "name": "Skiweg Seilbahn",
       "type": "slope",
-      "from": "node_70",
-      "to": "node_15",
+      "from": "node_73",
+      "to": "node_52",
       "distance": 0.08,
       "duration": 1,
-      "elevation": -12,
+      "elevation": -18,
       "geometry": [
         [
           46.515806,
@@ -5258,8 +5378,8 @@
       "id": "piste_1195009120_7",
       "name": "Skiweg Seilbahn",
       "type": "slope",
-      "from": "node_15",
-      "to": "node_64",
+      "from": "node_52",
+      "to": "node_66",
       "distance": 0.05,
       "duration": 1,
       "elevation": -8,
@@ -5279,11 +5399,11 @@
       "id": "piste_1195009120_8",
       "name": "Skiweg Seilbahn",
       "type": "slope",
-      "from": "node_64",
-      "to": "node_0",
+      "from": "node_66",
+      "to": "node_6",
       "distance": 0.05,
       "duration": 1,
-      "elevation": -8,
+      "elevation": 1,
       "geometry": [
         [
           46.516244,
@@ -5300,9 +5420,9 @@
       "id": "piste_1195009120_9",
       "name": "Skiweg Seilbahn",
       "type": "slope",
-      "from": "node_0",
-      "to": "node_71",
-      "distance": 0.05,
+      "from": "node_6",
+      "to": "node_74",
+      "distance": 0.03,
       "duration": 1,
       "elevation": -8,
       "geometry": [
@@ -5321,11 +5441,11 @@
       "id": "piste_1195009120_10",
       "name": "Skiweg Seilbahn",
       "type": "slope",
-      "from": "node_71",
-      "to": "node_18",
-      "distance": 0.05,
+      "from": "node_74",
+      "to": "node_55",
+      "distance": 0.04,
       "duration": 1,
-      "elevation": -8,
+      "elevation": 1,
       "geometry": [
         [
           46.516256,
@@ -5342,11 +5462,11 @@
       "id": "piste_1195009121_0",
       "name": "Rosim",
       "type": "slope",
-      "from": "node_19",
-      "to": "node_60",
+      "from": "node_34",
+      "to": "node_61",
       "distance": 0.18,
       "duration": 1,
-      "elevation": -28,
+      "elevation": -42,
       "geometry": [
         [
           46.52356,
@@ -5371,11 +5491,11 @@
       "id": "piste_1195009121_2",
       "name": "Rosim",
       "type": "slope",
-      "from": "node_60",
-      "to": "node_72",
-      "distance": 0.14,
+      "from": "node_61",
+      "to": "node_64",
+      "distance": 0.1,
       "duration": 1,
-      "elevation": -22,
+      "elevation": -29,
       "geometry": [
         [
           46.522188,
@@ -5396,6 +5516,23 @@
         [
           46.522586,
           10.607544
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
+      "id": "piste_1195009121_3",
+      "name": "Rosim",
+      "type": "slope",
+      "from": "node_64",
+      "to": "node_75",
+      "distance": 0.04,
+      "duration": 1,
+      "elevation": -4,
+      "geometry": [
+        [
+          46.522586,
+          10.607544
         ],
         [
           46.522861,
@@ -5405,14 +5542,14 @@
       "difficulty": "red"
     },
     {
-      "id": "piste_1195009121_3",
+      "id": "piste_1195009121_4",
       "name": "Rosim",
       "type": "slope",
-      "from": "node_72",
-      "to": "node_43",
+      "from": "node_75",
+      "to": "node_37",
       "distance": 0.07,
       "duration": 1,
-      "elevation": -11,
+      "elevation": -15,
       "geometry": [
         [
           46.522861,
@@ -5433,11 +5570,11 @@
       "id": "piste_1206808927_2",
       "name": "9",
       "type": "slope",
-      "from": "node_5",
-      "to": "node_38",
+      "from": "node_10",
+      "to": "node_31",
       "distance": 0.32,
       "duration": 1,
-      "elevation": -51,
+      "elevation": -112,
       "geometry": [
         [
           46.498942,
@@ -5468,13 +5605,13 @@
     },
     {
       "id": "piste_1206808929_0",
-      "name": "Piste 1206808929",
+      "name": "",
       "type": "slope",
-      "from": "node_6",
-      "to": "node_34",
+      "from": "node_11",
+      "to": "node_28",
       "distance": 0.07,
       "duration": 1,
-      "elevation": -11,
+      "elevation": -1,
       "geometry": [
         [
           46.497077,
@@ -5491,11 +5628,11 @@
       "id": "piste_1353504469_0",
       "name": "Abfahrt Kanzel",
       "type": "slope",
-      "from": "node_69",
-      "to": "node_45",
-      "distance": 0.05,
+      "from": "node_72",
+      "to": "node_39",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -18,
       "geometry": [
         [
           46.524856,
@@ -5512,11 +5649,11 @@
       "id": "piste_1353505591_4",
       "name": "15a",
       "type": "slope",
-      "from": "node_57",
-      "to": "node_73",
+      "from": "node_58",
+      "to": "node_76",
       "distance": 0.06,
       "duration": 1,
-      "elevation": -9,
+      "elevation": -10,
       "geometry": [
         [
           46.517676,
@@ -5545,9 +5682,9 @@
       "id": "piste_1353505591_5",
       "name": "15a",
       "type": "slope",
-      "from": "node_73",
-      "to": "node_53",
-      "distance": 0.05,
+      "from": "node_76",
+      "to": "node_49",
+      "distance": 0.02,
       "duration": 1,
       "elevation": -8,
       "geometry": [
@@ -5564,13 +5701,13 @@
     },
     {
       "id": "piste_1435603368_1",
-      "name": "Piste 1435603368",
+      "name": "",
       "type": "slope",
-      "from": "node_17",
-      "to": "node_16",
+      "from": "node_54",
+      "to": "node_53",
       "distance": 0.21,
       "duration": 1,
-      "elevation": -33,
+      "elevation": -38,
       "geometry": [
         [
           46.527843,
@@ -5597,13 +5734,13 @@
     },
     {
       "id": "piste_1435603369_0",
-      "name": "Piste 1435603369",
+      "name": "",
       "type": "slope",
-      "from": "node_17",
-      "to": "node_49",
+      "from": "node_54",
+      "to": "node_45",
       "distance": 0.08,
       "duration": 1,
-      "elevation": -12,
+      "elevation": 4,
       "geometry": [
         [
           46.527843,
@@ -5617,35 +5754,41 @@
       "difficulty": "blue"
     },
     {
-      "id": "walk_node_0_node_14",
-      "name": "Walk: Seilbahn Sulden - Funivia Solda I (Base) ↔ Cevedale (Base)",
-      "type": "walk",
-      "from": "node_0",
-      "to": "node_14",
-      "distance": 0.08,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
+      "id": "lift_1525574291",
+      "name": "Seilbahn Sulden - Funivia Solda II",
+      "type": "lift",
+      "from": "node_4",
+      "to": "node_67",
+      "distance": 1.37,
+      "duration": 4,
+      "elevation": 404,
       "geometry": [
         [
-          46.516134,
-          10.596072
+          46.503395,
+          10.59732
         ],
         [
-          46.516687,
-          10.595331
+          46.493568,
+          10.598395
+        ],
+        [
+          46.491064,
+          10.598669
         ]
-      ]
+      ],
+      "subtype": "cable_car",
+      "bidirectional": true,
+      "operatingHours": "08:30-17:00"
     },
     {
-      "id": "walk_node_0_node_15",
+      "id": "walk_node_6_node_52",
       "name": "Walk: Seilbahn Sulden - Funivia Solda I (Base) ↔ Cevedale (Summit / Top)",
       "type": "walk",
-      "from": "node_0",
-      "to": "node_15",
+      "from": "node_6",
+      "to": "node_52",
       "distance": 0.1,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 7,
       "bidirectional": true,
       "geometry": [
         [
@@ -5659,103 +5802,19 @@
       ]
     },
     {
-      "id": "walk_node_0_node_18",
-      "name": "Walk: Seilbahn Sulden - Funivia Solda I (Base) ↔ Kabinenbahn Rosim - Cabinovia Rosim (Base)",
-      "type": "walk",
-      "from": "node_0",
-      "to": "node_18",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.516134,
-          10.596072
-        ],
-        [
-          46.515895,
-          10.595327
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_0_node_64",
-      "name": "Walk: Seilbahn Sulden - Funivia Solda I (Base) ↔ Junction: Skiweg Seilbahn",
-      "type": "walk",
-      "from": "node_0",
-      "to": "node_64",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.516134,
-          10.596072
-        ],
-        [
-          46.516244,
-          10.59657
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_0_node_71",
-      "name": "Walk: Seilbahn Sulden - Funivia Solda I (Base) ↔ Junction: Skiweg Seilbahn",
-      "type": "walk",
-      "from": "node_0",
-      "to": "node_71",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.516134,
-          10.596072
-        ],
-        [
-          46.516256,
-          10.595574
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_1_node_26",
-      "name": "Walk: Seilbahn Sulden - Funivia Solda II (Mid-Station / Hub) ↔ Junction #27",
-      "type": "walk",
-      "from": "node_1",
-      "to": "node_26",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.503389,
-          10.597541
-        ],
-        [
-          46.503648,
-          10.597808
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_2_node_20",
+      "id": "walk_node_7_node_67",
       "name": "Walk: Madritsch - Madriccio (Base) ↔ Seilbahn Sulden - Funivia Solda II (Summit / Top)",
       "type": "walk",
-      "from": "node_2",
-      "to": "node_20",
+      "from": "node_7",
+      "to": "node_67",
       "distance": 0.06,
       "duration": 1,
-      "elevation": 0,
+      "elevation": -6,
       "bidirectional": true,
       "geometry": [
         [
-          46.491057,
-          10.599391
+          46.491157,
+          10.599499
         ],
         [
           46.491064,
@@ -5764,11 +5823,11 @@
       ]
     },
     {
-      "id": "walk_node_4_node_6",
+      "id": "walk_node_9_node_11",
       "name": "Walk: Schöntauf I - Beltovo I (Base) ↔ Schöntauf II - Beltovo II (Base)",
       "type": "walk",
-      "from": "node_4",
-      "to": "node_6",
+      "from": "node_9",
+      "to": "node_11",
       "distance": 0.04,
       "duration": 1,
       "elevation": 0,
@@ -5785,53 +5844,11 @@
       ]
     },
     {
-      "id": "walk_node_4_node_34",
-      "name": "Walk: Schöntauf I - Beltovo I (Base) ↔ Junction: 2",
-      "type": "walk",
-      "from": "node_4",
-      "to": "node_34",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.497062,
-          10.614624
-        ],
-        [
-          46.496693,
-          10.614428
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_6_node_34",
-      "name": "Walk: Schöntauf II - Beltovo II (Base) ↔ Junction: 2",
-      "type": "walk",
-      "from": "node_6",
-      "to": "node_34",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.497115,
-          10.614065
-        ],
-        [
-          46.496693,
-          10.614428
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_9_node_50",
+      "id": "walk_node_14_node_46",
       "name": "Walk: Langenstein - Orso (Summit / Top) ↔ Junction: 15",
       "type": "walk",
-      "from": "node_9",
-      "to": "node_50",
+      "from": "node_14",
+      "to": "node_46",
       "distance": 0.02,
       "duration": 1,
       "elevation": 0,
@@ -5848,35 +5865,14 @@
       ]
     },
     {
-      "id": "walk_node_11_node_43",
-      "name": "Walk: Kanzel - Pulpito (Summit / Top) ↔ Junction: Abfahrt Kanzel",
-      "type": "walk",
-      "from": "node_11",
-      "to": "node_43",
-      "distance": 0.07,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.523157,
-          10.607494
-        ],
-        [
-          46.523439,
-          10.606705
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_11_node_72",
+      "id": "walk_node_16_node_75",
       "name": "Walk: Kanzel - Pulpito (Summit / Top) ↔ Junction: Rosim",
       "type": "walk",
-      "from": "node_11",
-      "to": "node_72",
+      "from": "node_16",
+      "to": "node_75",
       "distance": 0.04,
       "duration": 1,
-      "elevation": 0,
+      "elevation": -6,
       "bidirectional": true,
       "geometry": [
         [
@@ -5890,35 +5886,14 @@
       ]
     },
     {
-      "id": "walk_node_12_node_51",
-      "name": "Walk: Des Alpes (Base) ↔ Junction: 15",
-      "type": "walk",
-      "from": "node_12",
-      "to": "node_51",
-      "distance": 0.07,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.518569,
-          10.578422
-        ],
-        [
-          46.519078,
-          10.578857
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_14_node_18",
+      "id": "walk_node_51_node_55",
       "name": "Walk: Cevedale (Base) ↔ Kabinenbahn Rosim - Cabinovia Rosim (Base)",
       "type": "walk",
-      "from": "node_14",
-      "to": "node_18",
+      "from": "node_51",
+      "to": "node_55",
       "distance": 0.09,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 6,
       "bidirectional": true,
       "geometry": [
         [
@@ -5932,14 +5907,14 @@
       ]
     },
     {
-      "id": "walk_node_14_node_71",
+      "id": "walk_node_51_node_74",
       "name": "Walk: Cevedale (Base) ↔ Junction: Skiweg Seilbahn",
       "type": "walk",
-      "from": "node_14",
-      "to": "node_71",
+      "from": "node_51",
+      "to": "node_74",
       "distance": 0.05,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 5,
       "bidirectional": true,
       "geometry": [
         [
@@ -5949,279 +5924,6 @@
         [
           46.516256,
           10.595574
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_15_node_64",
-      "name": "Walk: Cevedale (Summit / Top) ↔ Junction: Skiweg Seilbahn",
-      "type": "walk",
-      "from": "node_15",
-      "to": "node_64",
-      "distance": 0.07,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.516143,
-          10.597422
-        ],
-        [
-          46.516244,
-          10.59657
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_17_node_49",
-      "name": "Walk: Sole (Summit / Top) ↔ Junction: Abfahrt Kanzel",
-      "type": "walk",
-      "from": "node_17",
-      "to": "node_49",
-      "distance": 0.07,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.527863,
-          10.592795
-        ],
-        [
-          46.527388,
-          10.593382
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_18_node_55",
-      "name": "Walk: Kabinenbahn Rosim - Cabinovia Rosim (Base) ↔ Junction #56",
-      "type": "walk",
-      "from": "node_18",
-      "to": "node_55",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.515895,
-          10.595327
-        ],
-        [
-          46.515345,
-          10.595315
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_18_node_71",
-      "name": "Walk: Kabinenbahn Rosim - Cabinovia Rosim (Base) ↔ Junction: Skiweg Seilbahn",
-      "type": "walk",
-      "from": "node_18",
-      "to": "node_71",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.515895,
-          10.595327
-        ],
-        [
-          46.516256,
-          10.595574
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_23_node_25",
-      "name": "Walk: Junction #24 ↔ Junction: Madritsch",
-      "type": "walk",
-      "from": "node_23",
-      "to": "node_25",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.513547,
-          10.595716
-        ],
-        [
-          46.512987,
-          10.59592
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_44_node_68",
-      "name": "Walk: Junction: Abfahrt Kanzel ↔ Junction: Steilhang",
-      "type": "walk",
-      "from": "node_44",
-      "to": "node_68",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.524268,
-          10.605102
-        ],
-        [
-          46.524611,
-          10.605011
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_45_node_46",
-      "name": "Walk: Junction: Abfahrt Kanzel ↔ Junction: Abfahrt Kanzel",
-      "type": "walk",
-      "from": "node_45",
-      "to": "node_46",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.524664,
-          10.604022
-        ],
-        [
-          46.524467,
-          10.603547
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_45_node_69",
-      "name": "Walk: Junction: Abfahrt Kanzel ↔ Junction: Steilhang",
-      "type": "walk",
-      "from": "node_45",
-      "to": "node_69",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.524664,
-          10.604022
-        ],
-        [
-          46.524856,
-          10.604609
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_51_node_58",
-      "name": "Walk: Junction: 15 ↔ Junction: 10",
-      "type": "walk",
-      "from": "node_51",
-      "to": "node_58",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.519078,
-          10.578857
-        ],
-        [
-          46.519614,
-          10.578818
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_53_node_73",
-      "name": "Walk: Junction: 14 ↔ Junction: 15a",
-      "type": "walk",
-      "from": "node_53",
-      "to": "node_73",
-      "distance": 0.03,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.516875,
-          10.573612
-        ],
-        [
-          46.517144,
-          10.573395
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_62_node_70",
-      "name": "Walk: Junction: Rosim ↔ Junction: Skiweg Seilbahn",
-      "type": "walk",
-      "from": "node_62",
-      "to": "node_70",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.515896,
-          10.598872
-        ],
-        [
-          46.515806,
-          10.598368
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_68_node_69",
-      "name": "Walk: Junction: Steilhang ↔ Junction: Steilhang",
-      "type": "walk",
-      "from": "node_68",
-      "to": "node_69",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.524611,
-          10.605011
-        ],
-        [
-          46.524856,
-          10.604609
-        ]
-      ]
-    },
-    {
-      "id": "walk_connect_node_10_node_8",
-      "name": "Walk: Kanzel - Pulpito (Base) ↔ Langenstein - Orso (Base)",
-      "type": "walk",
-      "from": "node_10",
-      "to": "node_8",
-      "distance": 0.34,
-      "duration": 4,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.524697,
-          10.589573
-        ],
-        [
-          46.526075,
-          10.585593
         ]
       ]
     }

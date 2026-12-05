@@ -2,7 +2,14 @@
   "id": "santaines",
   "name": "Punto de Nieve Santa Inés",
   "country": "Spain",
+  "countryCode": "ES",
   "flag": "🇪🇸",
+  "timezone": "Europe/Madrid",
+  "season": {
+    "start": "12-01",
+    "end": "04-15",
+    "source": "Ventana genérica del 1 de diciembre al 15 de abril, sin fechas propias de la estación"
+  },
   "bounds": [
     [
       42.0324,
@@ -18,10 +25,16 @@
     -2.7836
   ],
   "stats": {
-    "slopes": "1.0 km",
+    "slopes": "0.9 km",
     "lifts": 2,
-    "elevation": "1753m - 1832m",
-    "drop": "79m"
+    "elevation": "1754m - 1835m",
+    "drop": "81m"
+  },
+  "sources": {
+    "osm": "2026-12-03T02:28:35Z",
+    "elevation": "Copernicus GLO-30",
+    "elevationNotice": "produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.",
+    "generated": "2026-12-03"
   },
   "nodes": [
     {
@@ -29,35 +42,40 @@
       "name": "Alpino (Base)",
       "lat": 42.038269,
       "lng": -2.784251,
-      "type": "station"
+      "type": "station",
+      "ele": 1755
     },
     {
       "id": "node_1",
       "name": "Alpino (Summit / Top)",
       "lat": 42.037448,
       "lng": -2.778968,
-      "type": "station"
+      "type": "station",
+      "ele": 1835
     },
     {
       "id": "node_2",
       "name": "Debutantes (Base)",
       "lat": 42.038381,
       "lng": -2.785165,
-      "type": "station"
+      "type": "station",
+      "ele": 1754
     },
     {
       "id": "node_3",
       "name": "Debutantes (Summit / Top)",
       "lat": 42.038692,
       "lng": -2.78589,
-      "type": "station"
+      "type": "station",
+      "ele": 1762
     },
     {
       "id": "node_4",
       "name": "Junction: Pista Técnica",
       "lat": 42.038355,
       "lng": -2.783791,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1758
     }
   ],
   "edges": [
@@ -68,8 +86,8 @@
       "from": "node_0",
       "to": "node_1",
       "distance": 0.46,
-      "duration": 2,
-      "elevation": 101,
+      "duration": 4,
+      "elevation": 80,
       "geometry": [
         [
           42.038211,
@@ -84,28 +102,6 @@
       "operatingHours": "08:45-16:45"
     },
     {
-      "id": "lift_259270183",
-      "name": "Debutantes",
-      "type": "lift",
-      "from": "node_2",
-      "to": "node_3",
-      "distance": 0.08,
-      "duration": 2,
-      "elevation": 17,
-      "geometry": [
-        [
-          42.038309,
-          -2.785165
-        ],
-        [
-          42.038676,
-          -2.785999
-        ]
-      ],
-      "subtype": "rope_tow",
-      "operatingHours": "08:45-16:45"
-    },
-    {
       "id": "piste_148769813_0",
       "name": "Pista Alpino",
       "type": "slope",
@@ -113,7 +109,7 @@
       "to": "node_0",
       "distance": 0.44,
       "duration": 1,
-      "elevation": -70,
+      "elevation": -80,
       "geometry": [
         [
           42.037347,
@@ -143,6 +139,28 @@
       "difficulty": "blue"
     },
     {
+      "id": "lift_259270183",
+      "name": "Debutantes",
+      "type": "lift",
+      "from": "node_2",
+      "to": "node_3",
+      "distance": 0.08,
+      "duration": 1,
+      "elevation": 8,
+      "geometry": [
+        [
+          42.038309,
+          -2.785165
+        ],
+        [
+          42.038676,
+          -2.785999
+        ]
+      ],
+      "subtype": "rope_tow",
+      "operatingHours": "08:45-16:45"
+    },
+    {
       "id": "piste_817488615_1",
       "name": "Pista Técnica",
       "type": "slope",
@@ -150,7 +168,7 @@
       "to": "node_4",
       "distance": 0.43,
       "duration": 1,
-      "elevation": -68,
+      "elevation": -77,
       "geometry": [
         [
           42.037613,
@@ -225,9 +243,9 @@
       "type": "slope",
       "from": "node_4",
       "to": "node_0",
-      "distance": 0.05,
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -3,
       "geometry": [
         [
           42.038355,
@@ -273,7 +291,7 @@
       "to": "node_2",
       "distance": 0.08,
       "duration": 1,
-      "elevation": 0,
+      "elevation": -1,
       "bidirectional": true,
       "geometry": [
         [
@@ -283,48 +301,6 @@
         [
           42.038381,
           -2.785165
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_0_node_4",
-      "name": "Walk: Alpino (Base) ↔ Junction: Pista Técnica",
-      "type": "walk",
-      "from": "node_0",
-      "to": "node_4",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.038269,
-          -2.784251
-        ],
-        [
-          42.038355,
-          -2.783791
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_2_node_3",
-      "name": "Walk: Debutantes (Base) ↔ Debutantes (Summit / Top)",
-      "type": "walk",
-      "from": "node_2",
-      "to": "node_3",
-      "distance": 0.07,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.038381,
-          -2.785165
-        ],
-        [
-          42.038692,
-          -2.78589
         ]
       ]
     }

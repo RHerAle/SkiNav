@@ -2,11 +2,18 @@
   "id": "gitschberg",
   "name": "Gitschberg Jochtal",
   "country": "Italy",
+  "countryCode": "IT",
   "flag": "🇮🇹",
+  "timezone": "Europe/Rome",
+  "season": {
+    "start": "12-01",
+    "end": "04-15",
+    "source": "Ventana genérica del 1 de diciembre al 15 de abril, sin fechas propias de la estación"
+  },
   "bounds": [
     [
       46.8055,
-      11.6174
+      11.5868
     ],
     [
       46.8642,
@@ -14,14 +21,20 @@
     ]
   ],
   "center": [
-    46.8383,
-    11.6705
+    46.8394,
+    11.6438
   ],
   "stats": {
-    "slopes": "17.2 km",
-    "lifts": 10,
-    "elevation": "1307m - 2510m",
-    "drop": "1203m"
+    "slopes": "30.3 km",
+    "lifts": 14,
+    "elevation": "1305m - 2494m",
+    "drop": "1189m"
+  },
+  "sources": {
+    "osm": "2026-12-03T01:52:08Z",
+    "elevation": "Copernicus GLO-30",
+    "elevationNotice": "produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.",
+    "generated": "2026-12-03"
   },
   "nodes": [
     {
@@ -29,308 +42,608 @@
       "name": "Bergbahn (Base)",
       "lat": 46.821531,
       "lng": 11.66531,
-      "type": "station"
+      "type": "station",
+      "ele": 1392
     },
     {
       "id": "node_1",
       "name": "Nesselbahn (Mid-Station / Hub)",
       "lat": 46.835444,
       "lng": 11.669985,
-      "type": "station"
+      "type": "station",
+      "ele": 1631
     },
     {
       "id": "node_2",
       "name": "Ski Express I (Base)",
       "lat": 46.835259,
       "lng": 11.683736,
-      "type": "station"
+      "type": "station",
+      "ele": 1701
     },
     {
       "id": "node_3",
       "name": "Ski Express II (Mid-Station / Hub)",
       "lat": 46.844341,
       "lng": 11.685047,
-      "type": "station"
+      "type": "station",
+      "ele": 2048
     },
     {
       "id": "node_4",
-      "name": "Gitschberg - Monte Cuzzo (Base)",
-      "lat": 46.852278,
-      "lng": 11.68584,
-      "type": "station"
+      "name": "Jochtalbahn (Base)",
+      "lat": 46.850436,
+      "lng": 11.621085,
+      "type": "station",
+      "ele": 1373
     },
     {
       "id": "node_5",
-      "name": "Gitschberg - Monte Cuzzo (Summit / Top)",
-      "lat": 46.859189,
-      "lng": 11.687121,
-      "type": "station"
+      "name": "Jochtalbahn (Summit / Top)",
+      "lat": 46.843854,
+      "lng": 11.600944,
+      "type": "station",
+      "ele": 2005
     },
     {
       "id": "node_6",
-      "name": "Pobist (Base)",
-      "lat": 46.810503,
-      "lng": 11.656358,
-      "type": "station"
+      "name": "Gitschberg - Monte Cuzzo (Base)",
+      "lat": 46.852278,
+      "lng": 11.68584,
+      "type": "station",
+      "ele": 2202
     },
     {
       "id": "node_7",
-      "name": "Pobist (Summit / Top)",
-      "lat": 46.814068,
-      "lng": 11.659206,
-      "type": "station"
+      "name": "Gitschberg - Monte Cuzzo (Summit / Top)",
+      "lat": 46.859189,
+      "lng": 11.687121,
+      "type": "station",
+      "ele": 2494
     },
     {
       "id": "node_8",
-      "name": "Brunner (Base)",
-      "lat": 46.816469,
-      "lng": 11.664029,
-      "type": "station"
+      "name": "Steinermandl (Base)",
+      "lat": 46.837898,
+      "lng": 11.606487,
+      "type": "station",
+      "ele": 1817
     },
     {
       "id": "node_9",
-      "name": "Brunner (Summit / Top)",
-      "lat": 46.81939,
-      "lng": 11.659675,
-      "type": "station"
+      "name": "Steinermandl (Summit / Top)",
+      "lat": 46.833558,
+      "lng": 11.599347,
+      "type": "station",
+      "ele": 2113
     },
     {
       "id": "node_10",
-      "name": "Schilling (Base)",
-      "lat": 46.850576,
-      "lng": 11.622398,
-      "type": "station"
+      "name": "Hinterberg (Base)",
+      "lat": 46.838161,
+      "lng": 11.606264,
+      "type": "station",
+      "ele": 1817
     },
     {
       "id": "node_11",
-      "name": "Schilling (Summit / Top)",
-      "lat": 46.842281,
-      "lng": 11.646037,
-      "type": "station"
+      "name": "Hinterberg (Summit / Top)",
+      "lat": 46.842058,
+      "lng": 11.593462,
+      "type": "station",
+      "ele": 2084
     },
     {
       "id": "node_12",
-      "name": "Gaisjoch (Base)",
-      "lat": 46.835177,
-      "lng": 11.669388,
-      "type": "station"
+      "name": "Tasa (Base)",
+      "lat": 46.835599,
+      "lng": 11.630296,
+      "type": "station",
+      "ele": 1305
     },
     {
       "id": "node_13",
-      "name": "Mitterwiese (Base)",
-      "lat": 46.848529,
-      "lng": 11.678222,
-      "type": "station"
+      "name": "Tasa (Summit / Top)",
+      "lat": 46.846117,
+      "lng": 11.630673,
+      "type": "station",
+      "ele": 1459
     },
     {
       "id": "node_14",
-      "name": "Mitterwiese (Summit / Top)",
-      "lat": 46.856257,
-      "lng": 11.676392,
-      "type": "station"
-    },
-    {
-      "id": "node_15",
-      "name": "Nesselbahn (Summit / Top)",
-      "lat": 46.846376,
-      "lng": 11.684062,
-      "type": "station"
-    },
-    {
-      "id": "node_16",
       "name": "Ski Express II (Summit / Top)",
       "lat": 46.851383,
       "lng": 11.685814,
-      "type": "station"
+      "type": "station",
+      "ele": 2213
+    },
+    {
+      "id": "node_15",
+      "name": "Junction: Brunner",
+      "lat": 46.819002,
+      "lng": 11.660463,
+      "type": "intersection",
+      "ele": 1479
+    },
+    {
+      "id": "node_16",
+      "name": "Brunner (Base)",
+      "lat": 46.816469,
+      "lng": 11.664029,
+      "type": "station",
+      "ele": 1405
     },
     {
       "id": "node_17",
-      "name": "Junction: 28",
-      "lat": 46.819002,
-      "lng": 11.660463,
-      "type": "intersection"
+      "name": "Pobist (Base)",
+      "lat": 46.810503,
+      "lng": 11.656358,
+      "type": "station",
+      "ele": 1368
     },
     {
       "id": "node_18",
-      "name": "Junction: Family Slope",
-      "lat": 46.835294,
-      "lng": 11.669299,
-      "type": "intersection"
+      "name": "Pobist (Summit / Top)",
+      "lat": 46.814068,
+      "lng": 11.659206,
+      "type": "station",
+      "ele": 1427
     },
     {
       "id": "node_19",
       "name": "Junction: Family Slope",
-      "lat": 46.824458,
-      "lng": 11.662473,
-      "type": "intersection"
+      "lat": 46.835294,
+      "lng": 11.669299,
+      "type": "intersection",
+      "ele": 1626
     },
     {
       "id": "node_20",
       "name": "Junction: Family Slope",
-      "lat": 46.822201,
-      "lng": 11.663381,
-      "type": "intersection"
+      "lat": 46.824458,
+      "lng": 11.662473,
+      "type": "intersection",
+      "ele": 1470
     },
     {
       "id": "node_21",
-      "name": "Junction: 26",
-      "lat": 46.851943,
-      "lng": 11.680167,
-      "type": "intersection"
+      "name": "Junction: Family Slope",
+      "lat": 46.822201,
+      "lng": 11.663381,
+      "type": "intersection",
+      "ele": 1426
     },
     {
       "id": "node_22",
-      "name": "Junction: 27",
-      "lat": 46.813699,
-      "lng": 11.6589,
-      "type": "intersection"
+      "name": "Junction: Kanonenrohr",
+      "lat": 46.851943,
+      "lng": 11.680167,
+      "type": "intersection",
+      "ele": 2037
     },
     {
       "id": "node_23",
-      "name": "Junction: Gitsch",
-      "lat": 46.853105,
-      "lng": 11.687038,
-      "type": "intersection"
+      "name": "Junction: Pobist",
+      "lat": 46.813699,
+      "lng": 11.6589,
+      "type": "intersection",
+      "ele": 1423
     },
     {
       "id": "node_24",
       "name": "Junction: Gitsch",
-      "lat": 46.852467,
-      "lng": 11.686237,
-      "type": "intersection"
+      "lat": 46.853105,
+      "lng": 11.687038,
+      "type": "intersection",
+      "ele": 2230
     },
     {
       "id": "node_25",
-      "name": "Junction: 24",
-      "lat": 46.843576,
-      "lng": 11.683944,
-      "type": "intersection"
+      "name": "Junction: Gitsch",
+      "lat": 46.852467,
+      "lng": 11.686237,
+      "type": "intersection",
+      "ele": 2206
     },
     {
       "id": "node_26",
-      "name": "Junction: 24",
-      "lat": 46.845659,
-      "lng": 11.679605,
-      "type": "intersection"
+      "name": "Junction: Nesselwiese",
+      "lat": 46.843576,
+      "lng": 11.683944,
+      "type": "intersection",
+      "ele": 2044
     },
     {
       "id": "node_27",
       "name": "Junction: Nesselwiese",
-      "lat": 46.847887,
-      "lng": 11.684981,
-      "type": "intersection"
+      "lat": 46.845659,
+      "lng": 11.679605,
+      "type": "intersection",
+      "ele": 1972
     },
     {
       "id": "node_28",
       "name": "Junction: Nesselwiese",
-      "lat": 46.846496,
-      "lng": 11.682486,
-      "type": "intersection"
+      "lat": 46.847887,
+      "lng": 11.684981,
+      "type": "intersection",
+      "ele": 2138
     },
     {
       "id": "node_29",
       "name": "Junction: Nesselwiese",
-      "lat": 46.844974,
-      "lng": 11.67851,
-      "type": "intersection"
+      "lat": 46.846496,
+      "lng": 11.682486,
+      "type": "intersection",
+      "ele": 2077
     },
     {
       "id": "node_30",
-      "name": "Junction: Schwandt",
-      "lat": 46.845229,
-      "lng": 11.641585,
-      "type": "intersection"
+      "name": "Junction: Nesselwiese",
+      "lat": 46.844974,
+      "lng": 11.67851,
+      "type": "intersection",
+      "ele": 1927
     },
     {
       "id": "node_31",
-      "name": "Junction: Schwandt",
-      "lat": 46.845665,
-      "lng": 11.63486,
-      "type": "intersection"
+      "name": "Junction: Jochtal Talabfahrt",
+      "lat": 46.843735,
+      "lng": 11.601623,
+      "type": "intersection",
+      "ele": 2000
     },
     {
       "id": "node_32",
-      "name": "Junction: Breiteben",
-      "lat": 46.846316,
-      "lng": 11.685202,
-      "type": "intersection"
+      "name": "Junction: Jochtal Talabfahrt",
+      "lat": 46.847695,
+      "lng": 11.605557,
+      "type": "intersection",
+      "ele": 1760
     },
     {
       "id": "node_33",
-      "name": "Junction: Breiteben",
-      "lat": 46.844875,
-      "lng": 11.685574,
-      "type": "intersection"
+      "name": "Manovia Restaurant (Base)",
+      "lat": 46.843719,
+      "lng": 11.598092,
+      "type": "station",
+      "ele": 1990
     },
     {
       "id": "node_34",
-      "name": "Junction: 28",
-      "lat": 46.814449,
-      "lng": 11.660444,
-      "type": "intersection"
+      "name": "Manovia Restaurant (Summit / Top)",
+      "lat": 46.843902,
+      "lng": 11.60041,
+      "type": "station",
+      "ele": 2004
     },
     {
       "id": "node_35",
-      "name": "Junction: Segerwiese",
-      "lat": 46.839666,
-      "lng": 11.686493,
-      "type": "intersection"
+      "name": "Junction: Hinterberg",
+      "lat": 46.842021,
+      "lng": 11.594972,
+      "type": "intersection",
+      "ele": 2052
     },
     {
       "id": "node_36",
-      "name": "Junction: Segerwiese",
-      "lat": 46.83757,
-      "lng": 11.685964,
-      "type": "intersection"
+      "name": "Junction: Hinterberg",
+      "lat": 46.842292,
+      "lng": 11.595252,
+      "type": "intersection",
+      "ele": 2043
     },
     {
       "id": "node_37",
-      "name": "Junction: Wastl Huber",
-      "lat": 46.842398,
-      "lng": 11.683152,
-      "type": "intersection"
+      "name": "Junction: Hinterberg",
+      "lat": 46.843592,
+      "lng": 11.597542,
+      "type": "intersection",
+      "ele": 1991
     },
     {
       "id": "node_38",
-      "name": "Junction: 28",
-      "lat": 46.814278,
-      "lng": 11.65967,
-      "type": "intersection"
+      "name": "Junction: Hinterberg",
+      "lat": 46.841554,
+      "lng": 11.601163,
+      "type": "intersection",
+      "ele": 1919
     },
     {
       "id": "node_39",
-      "name": "Junction: Schwandt",
-      "lat": 46.84294,
-      "lng": 11.645058,
-      "type": "intersection"
+      "name": "Junction: Hinterberg",
+      "lat": 46.839716,
+      "lng": 11.603737,
+      "type": "intersection",
+      "ele": 1866
     },
     {
       "id": "node_40",
-      "name": "Junction: 21",
-      "lat": 46.850133,
-      "lng": 11.679824,
-      "type": "intersection"
+      "name": "Junction: Hinterberg",
+      "lat": 46.839064,
+      "lng": 11.60426,
+      "type": "intersection",
+      "ele": 1853
     },
     {
       "id": "node_41",
-      "name": "Junction: Gaisraste",
-      "lat": 46.84251,
-      "lng": 11.683697,
-      "type": "intersection"
+      "name": "Junction: Schwandt",
+      "lat": 46.845229,
+      "lng": 11.641585,
+      "type": "intersection",
+      "ele": 1622
     },
     {
       "id": "node_42",
-      "name": "Junction: Gaisraste",
-      "lat": 46.835566,
-      "lng": 11.670481,
-      "type": "intersection"
+      "name": "Junction: Schwandt",
+      "lat": 46.845695,
+      "lng": 11.634961,
+      "type": "intersection",
+      "ele": 1515
     },
     {
       "id": "node_43",
+      "name": "Junction: Sonnenhang",
+      "lat": 46.838432,
+      "lng": 11.597703,
+      "type": "intersection",
+      "ele": 1936
+    },
+    {
+      "id": "node_44",
+      "name": "Junction: Sonnenhang",
+      "lat": 46.838607,
+      "lng": 11.602992,
+      "type": "intersection",
+      "ele": 1856
+    },
+    {
+      "id": "node_45",
+      "name": "Junction: Seepiste",
+      "lat": 46.840913,
+      "lng": 11.591754,
+      "type": "intersection",
+      "ele": 2054
+    },
+    {
+      "id": "node_46",
+      "name": "Junction: Seepiste",
+      "lat": 46.838349,
+      "lng": 11.593719,
+      "type": "intersection",
+      "ele": 1982
+    },
+    {
+      "id": "node_47",
+      "name": "Junction: Seepiste",
+      "lat": 46.838223,
+      "lng": 11.595455,
+      "type": "intersection",
+      "ele": 1966
+    },
+    {
+      "id": "node_48",
+      "name": "Junction: Seepiste",
+      "lat": 46.838308,
+      "lng": 11.596735,
+      "type": "intersection",
+      "ele": 1952
+    },
+    {
+      "id": "node_49",
+      "name": "Junction: Seepiste",
+      "lat": 46.838917,
+      "lng": 11.602501,
+      "type": "intersection",
+      "ele": 1867
+    },
+    {
+      "id": "node_50",
+      "name": "Junction: Seepiste",
+      "lat": 46.83854,
+      "lng": 11.603806,
+      "type": "intersection",
+      "ele": 1848
+    },
+    {
+      "id": "node_51",
+      "name": "Junction: Mitterling",
+      "lat": 46.847626,
+      "lng": 11.603871,
+      "type": "intersection",
+      "ele": 1776
+    },
+    {
+      "id": "node_52",
+      "name": "Brunner (Summit / Top)",
+      "lat": 46.81939,
+      "lng": 11.659675,
+      "type": "station",
+      "ele": 1498
+    },
+    {
+      "id": "node_53",
+      "name": "Schilling (Base)",
+      "lat": 46.850498,
+      "lng": 11.622412,
+      "type": "station",
+      "ele": 1373
+    },
+    {
+      "id": "node_54",
+      "name": "Schilling (Summit / Top)",
+      "lat": 46.842281,
+      "lng": 11.646037,
+      "type": "station",
+      "ele": 1810
+    },
+    {
+      "id": "node_55",
+      "name": "Gaisjoch (Base)",
+      "lat": 46.835177,
+      "lng": 11.669388,
+      "type": "station",
+      "ele": 1629
+    },
+    {
+      "id": "node_56",
+      "name": "Junction: Schilling",
+      "lat": 46.845896,
+      "lng": 11.635376,
+      "type": "intersection",
+      "ele": 1522
+    },
+    {
+      "id": "node_57",
+      "name": "Junction: Schilling",
+      "lat": 46.846548,
+      "lng": 11.63085,
+      "type": "intersection",
+      "ele": 1460
+    },
+    {
+      "id": "node_58",
+      "name": "Junction: Breiteben",
+      "lat": 46.846316,
+      "lng": 11.685202,
+      "type": "intersection",
+      "ele": 2090
+    },
+    {
+      "id": "node_59",
+      "name": "Junction: Breiteben",
+      "lat": 46.844875,
+      "lng": 11.685574,
+      "type": "intersection",
+      "ele": 2050
+    },
+    {
+      "id": "node_60",
+      "name": "Junction: Connection Slope Brunner Huber",
+      "lat": 46.821289,
+      "lng": 11.662608,
+      "type": "intersection",
+      "ele": 1440
+    },
+    {
+      "id": "node_61",
+      "name": "Junction: Connection Slope Brunner Huber",
+      "lat": 46.814449,
+      "lng": 11.660444,
+      "type": "intersection",
+      "ele": 1424
+    },
+    {
+      "id": "node_62",
+      "name": "Junction: Steinermandl",
+      "lat": 46.83449,
+      "lng": 11.596696,
+      "type": "intersection",
+      "ele": 2085
+    },
+    {
+      "id": "node_63",
+      "name": "Junction: Segerwiese",
+      "lat": 46.839666,
+      "lng": 11.686493,
+      "type": "intersection",
+      "ele": 1836
+    },
+    {
+      "id": "node_64",
+      "name": "Junction: Segerwiese",
+      "lat": 46.83757,
+      "lng": 11.685964,
+      "type": "intersection",
+      "ele": 1757
+    },
+    {
+      "id": "node_65",
+      "name": "Junction: Wastl Huber",
+      "lat": 46.842398,
+      "lng": 11.683152,
+      "type": "intersection",
+      "ele": 1995
+    },
+    {
+      "id": "node_66",
+      "name": "Junction: Connection Slope Brunner Huber",
+      "lat": 46.814278,
+      "lng": 11.65967,
+      "type": "intersection",
+      "ele": 1429
+    },
+    {
+      "id": "node_67",
+      "name": "Junction: Schwandt",
+      "lat": 46.84294,
+      "lng": 11.645058,
+      "type": "intersection",
+      "ele": 1777
+    },
+    {
+      "id": "node_68",
+      "name": "Nesselbahn (Summit / Top)",
+      "lat": 46.846376,
+      "lng": 11.684062,
+      "type": "station",
+      "ele": 2108
+    },
+    {
+      "id": "node_69",
+      "name": "Junction: Mitterwiese",
+      "lat": 46.850133,
+      "lng": 11.679824,
+      "type": "intersection",
+      "ele": 1995
+    },
+    {
+      "id": "node_70",
+      "name": "Junction: Mitterwiese",
+      "lat": 46.856195,
+      "lng": 11.676489,
+      "type": "intersection",
+      "ele": 2166
+    },
+    {
+      "id": "node_71",
+      "name": "Junction: Gaisraste",
+      "lat": 46.84251,
+      "lng": 11.683697,
+      "type": "intersection",
+      "ele": 2005
+    },
+    {
+      "id": "node_72",
+      "name": "Junction: Gaisraste",
+      "lat": 46.835566,
+      "lng": 11.670481,
+      "type": "intersection",
+      "ele": 1629
+    },
+    {
+      "id": "node_73",
       "name": "Junction: Schwandt",
       "lat": 46.842146,
       "lng": 11.6453,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1806
+    },
+    {
+      "id": "node_74",
+      "name": "Junction #75",
+      "lat": 46.850423,
+      "lng": 11.621396,
+      "type": "intersection",
+      "ele": 1373
+    },
+    {
+      "id": "node_75",
+      "name": "Junction: 21",
+      "lat": 46.848529,
+      "lng": 11.678222,
+      "type": "intersection",
+      "ele": 1933
     }
   ],
   "edges": [
@@ -342,7 +655,7 @@
       "to": "node_1",
       "distance": 1.58,
       "duration": 4,
-      "elevation": 347,
+      "elevation": 239,
       "geometry": [
         [
           46.821531,
@@ -400,8 +713,8 @@
       "from": "node_2",
       "to": "node_3",
       "distance": 1.02,
-      "duration": 2,
-      "elevation": 224,
+      "duration": 3,
+      "elevation": 347,
       "geometry": [
         [
           46.835245,
@@ -445,14 +758,97 @@
       "operatingHours": "08:30-17:00"
     },
     {
-      "id": "lift_86850666",
-      "name": "Gitschberg - Monte Cuzzo",
+      "id": "lift_41383347",
+      "name": "Jochtalbahn",
       "type": "lift",
       "from": "node_4",
       "to": "node_5",
+      "distance": 1.7,
+      "duration": 5,
+      "elevation": 632,
+      "geometry": [
+        [
+          46.850557,
+          11.621047
+        ],
+        [
+          46.850331,
+          11.620358
+        ],
+        [
+          46.850105,
+          11.61967
+        ],
+        [
+          46.849527,
+          11.617906
+        ],
+        [
+          46.849141,
+          11.616729
+        ],
+        [
+          46.848596,
+          11.615068
+        ],
+        [
+          46.848354,
+          11.61433
+        ],
+        [
+          46.847761,
+          11.612521
+        ],
+        [
+          46.847257,
+          11.610982
+        ],
+        [
+          46.846564,
+          11.608871
+        ],
+        [
+          46.846193,
+          11.607739
+        ],
+        [
+          46.845788,
+          11.606503
+        ],
+        [
+          46.845305,
+          11.60503
+        ],
+        [
+          46.844725,
+          11.603262
+        ],
+        [
+          46.844361,
+          11.602152
+        ],
+        [
+          46.844105,
+          11.601372
+        ],
+        [
+          46.843955,
+          11.600913
+        ]
+      ],
+      "subtype": "gondola",
+      "bidirectional": true,
+      "operatingHours": "08:30-17:00"
+    },
+    {
+      "id": "lift_86850666",
+      "name": "Gitschberg - Monte Cuzzo",
+      "type": "lift",
+      "from": "node_6",
+      "to": "node_7",
       "distance": 0.76,
       "duration": 3,
-      "elevation": 167,
+      "elevation": 292,
       "geometry": [
         [
           46.852404,
@@ -495,352 +891,156 @@
       "operatingHours": "08:45-16:45"
     },
     {
-      "id": "lift_101713916",
-      "name": "Pobist",
-      "type": "lift",
-      "from": "node_6",
-      "to": "node_7",
-      "distance": 0.46,
-      "duration": 2,
-      "elevation": 101,
-      "geometry": [
-        [
-          46.810449,
-          11.656205
-        ],
-        [
-          46.813699,
-          11.6589
-        ],
-        [
-          46.814068,
-          11.659206
-        ]
-      ],
-      "subtype": "platter",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_141213516",
-      "name": "Brunner",
+      "id": "lift_97901946",
+      "name": "Steinermandl",
       "type": "lift",
       "from": "node_8",
       "to": "node_9",
-      "distance": 0.46,
-      "duration": 2,
-      "elevation": 101,
+      "distance": 0.71,
+      "duration": 3,
+      "elevation": 296,
       "geometry": [
         [
-          46.816493,
-          11.664066
+          46.837802,
+          11.606529
         ],
         [
-          46.816603,
-          11.6639
+          46.837699,
+          11.606359
         ],
         [
-          46.817113,
-          11.663126
+          46.837503,
+          11.606037
         ],
         [
-          46.81835,
-          11.661252
+          46.836901,
+          11.605044
         ],
         [
-          46.81898,
-          11.660296
+          46.83626,
+          11.603988
         ],
         [
-          46.81939,
-          11.659675
+          46.835589,
+          11.602882
+        ],
+        [
+          46.834868,
+          11.601694
+        ],
+        [
+          46.834372,
+          11.600876
+        ],
+        [
+          46.833981,
+          11.600231
+        ],
+        [
+          46.833714,
+          11.599792
+        ],
+        [
+          46.833537,
+          11.5995
         ]
       ],
-      "subtype": "platter",
+      "subtype": "chair_lift",
       "operatingHours": "08:45-16:45"
     },
     {
-      "id": "lift_142073282",
-      "name": "Schilling",
+      "id": "lift_97901949",
+      "name": "Hinterberg",
       "type": "lift",
       "from": "node_10",
       "to": "node_11",
-      "distance": 2.01,
-      "duration": 5,
-      "elevation": 442,
+      "distance": 1.08,
+      "duration": 4,
+      "elevation": 267,
       "geometry": [
         [
-          46.850576,
-          11.622398
+          46.838288,
+          11.606364
         ],
         [
-          46.850279,
-          11.623256
+          46.838579,
+          11.605433
         ],
         [
-          46.849586,
-          11.625256
+          46.838825,
+          11.604646
         ],
         [
-          46.848788,
-          11.627559
+          46.839246,
+          11.603302
         ],
         [
-          46.847982,
-          11.629883
+          46.839692,
+          11.601876
         ],
         [
-          46.847699,
-          11.6307
+          46.840008,
+          11.600866
         ],
         [
-          46.846669,
-          11.633673
+          46.840479,
+          11.599362
         ],
         [
-          46.846265,
-          11.634839
+          46.841032,
+          11.597596
         ],
         [
-          46.846039,
-          11.635491
+          46.841539,
+          11.595975
         ],
         [
-          46.845824,
-          11.63611
+          46.842105,
+          11.594167
         ],
         [
-          46.844025,
-          11.641303
+          46.842216,
+          11.593814
         ],
         [
-          46.843123,
-          11.643906
-        ],
-        [
-          46.842461,
-          11.645815
-        ],
-        [
-          46.842402,
-          11.645986
+          46.842326,
+          11.59346
         ]
       ],
-      "subtype": "gondola",
-      "bidirectional": true,
-      "operatingHours": "08:30-17:00"
+      "subtype": "chair_lift",
+      "operatingHours": "08:45-16:45"
     },
     {
-      "id": "lift_142074616",
-      "name": "Gaisjoch",
+      "id": "lift_98042933",
+      "name": "Tasa",
       "type": "lift",
       "from": "node_12",
-      "to": "node_11",
-      "distance": 1.93,
+      "to": "node_13",
+      "distance": 1.16,
       "duration": 5,
-      "elevation": 424,
+      "elevation": 154,
       "geometry": [
         [
-          46.834927,
-          11.669231
+          46.835511,
+          11.630371
         ],
         [
-          46.835072,
-          11.668782
-        ],
-        [
-          46.836387,
-          11.664694
-        ],
-        [
-          46.837543,
-          11.6611
-        ],
-        [
-          46.838121,
-          11.659303
-        ],
-        [
-          46.839355,
-          11.655466
-        ],
-        [
-          46.841405,
-          11.649095
-        ],
-        [
-          46.842299,
-          11.646313
-        ]
-      ],
-      "subtype": "gondola",
-      "bidirectional": true,
-      "operatingHours": "08:30-17:00"
-    },
-    {
-      "id": "lift_142074857",
-      "name": "Mitterwiese",
-      "type": "lift",
-      "from": "node_13",
-      "to": "node_14",
-      "distance": 0.97,
-      "duration": 3,
-      "elevation": 213,
-      "geometry": [
-        [
-          46.848529,
-          11.678222
-        ],
-        [
-          46.848777,
-          11.678328
-        ],
-        [
-          46.851968,
-          11.679686
-        ],
-        [
-          46.856189,
-          11.676297
-        ],
-        [
-          46.856443,
-          11.6761
+          46.845983,
+          11.630696
         ]
       ],
       "subtype": "platter",
       "operatingHours": "08:45-16:45"
     },
     {
-      "id": "lift_325840089",
-      "name": "Nesselbahn",
-      "type": "lift",
-      "from": "node_1",
-      "to": "node_15",
-      "distance": 1.63,
-      "duration": 4,
-      "elevation": 358,
-      "geometry": [
-        [
-          46.835397,
-          11.669807
-        ],
-        [
-          46.835455,
-          11.669859
-        ],
-        [
-          46.835753,
-          11.670248
-        ],
-        [
-          46.836323,
-          11.670994
-        ],
-        [
-          46.836877,
-          11.671717
-        ],
-        [
-          46.837807,
-          11.672933
-        ],
-        [
-          46.838609,
-          11.673982
-        ],
-        [
-          46.839327,
-          11.67492
-        ],
-        [
-          46.840215,
-          11.676081
-        ],
-        [
-          46.841254,
-          11.677439
-        ],
-        [
-          46.842713,
-          11.679347
-        ],
-        [
-          46.844155,
-          11.681232
-        ],
-        [
-          46.845488,
-          11.682995
-        ],
-        [
-          46.845977,
-          11.683637
-        ],
-        [
-          46.846013,
-          11.683687
-        ],
-        [
-          46.846291,
-          11.684065
-        ]
-      ],
-      "subtype": "gondola",
-      "bidirectional": true,
-      "operatingHours": "08:30-17:00"
-    },
-    {
-      "id": "lift_1549430847",
-      "name": "Ski Express II",
-      "type": "lift",
-      "from": "node_3",
-      "to": "node_16",
-      "distance": 0.78,
-      "duration": 2,
-      "elevation": 171,
-      "geometry": [
-        [
-          46.844394,
-          11.68509
-        ],
-        [
-          46.845354,
-          11.685211
-        ],
-        [
-          46.847146,
-          11.685437
-        ],
-        [
-          46.848692,
-          11.685631
-        ],
-        [
-          46.85046,
-          11.685854
-        ],
-        [
-          46.851072,
-          11.685931
-        ],
-        [
-          46.851411,
-          11.685974
-        ]
-      ],
-      "subtype": "gondola",
-      "bidirectional": true,
-      "operatingHours": "08:30-17:00"
-    },
-    {
       "id": "piste_101713913_0",
-      "name": "Piste 101713913",
+      "name": "",
       "type": "slope",
-      "from": "node_16",
-      "to": "node_4",
+      "from": "node_14",
+      "to": "node_6",
       "distance": 0.09,
       "duration": 1,
-      "elevation": -14,
+      "elevation": -11,
       "geometry": [
         [
           46.851411,
@@ -855,13 +1055,13 @@
     },
     {
       "id": "piste_101713915_5",
-      "name": "28",
+      "name": "Brunner",
       "type": "slope",
-      "from": "node_17",
-      "to": "node_8",
+      "from": "node_15",
+      "to": "node_16",
       "distance": 0.39,
       "duration": 1,
-      "elevation": -62,
+      "elevation": -74,
       "geometry": [
         [
           46.819035,
@@ -915,14 +1115,40 @@
       "difficulty": "blue"
     },
     {
+      "id": "lift_101713916",
+      "name": "Pobist",
+      "type": "lift",
+      "from": "node_17",
+      "to": "node_18",
+      "distance": 0.46,
+      "duration": 2,
+      "elevation": 59,
+      "geometry": [
+        [
+          46.810449,
+          11.656205
+        ],
+        [
+          46.813699,
+          11.6589
+        ],
+        [
+          46.814068,
+          11.659206
+        ]
+      ],
+      "subtype": "platter",
+      "operatingHours": "08:45-16:45"
+    },
+    {
       "id": "piste_101713918_2",
       "name": "Family Slope",
       "type": "slope",
       "from": "node_1",
-      "to": "node_18",
-      "distance": 0.05,
+      "to": "node_19",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -5,
       "geometry": [
         [
           46.835397,
@@ -939,11 +1165,11 @@
       "id": "piste_101713918_5",
       "name": "Family Slope",
       "type": "slope",
-      "from": "node_18",
-      "to": "node_19",
+      "from": "node_19",
+      "to": "node_20",
       "distance": 1.72,
-      "duration": 3,
-      "elevation": -275,
+      "duration": 4,
+      "elevation": -156,
       "geometry": [
         [
           46.835281,
@@ -1192,11 +1418,11 @@
       "id": "piste_101713918_6",
       "name": "Family Slope",
       "type": "slope",
-      "from": "node_19",
-      "to": "node_20",
+      "from": "node_20",
+      "to": "node_21",
       "distance": 0.24,
       "duration": 1,
-      "elevation": -38,
+      "elevation": -44,
       "geometry": [
         [
           46.824458,
@@ -1237,11 +1463,11 @@
       "id": "piste_101713918_9",
       "name": "Family Slope",
       "type": "slope",
-      "from": "node_20",
+      "from": "node_21",
       "to": "node_0",
       "distance": 0.15,
       "duration": 1,
-      "elevation": -24,
+      "elevation": -34,
       "geometry": [
         [
           46.822017,
@@ -1272,13 +1498,13 @@
     },
     {
       "id": "piste_101713924_2",
-      "name": "26",
+      "name": "Kanonenrohr",
       "type": "slope",
-      "from": "node_4",
-      "to": "node_21",
+      "from": "node_6",
+      "to": "node_22",
       "distance": 0.45,
       "duration": 1,
-      "elevation": -72,
+      "elevation": -165,
       "geometry": [
         [
           46.852281,
@@ -1325,13 +1551,13 @@
     },
     {
       "id": "piste_101713926_0",
-      "name": "27",
+      "name": "Pobist",
       "type": "slope",
-      "from": "node_22",
-      "to": "node_6",
+      "from": "node_23",
+      "to": "node_17",
       "distance": 0.41,
       "duration": 1,
-      "elevation": -65,
+      "elevation": -55,
       "geometry": [
         [
           46.813699,
@@ -1380,11 +1606,11 @@
       "id": "piste_101713927_1",
       "name": "Gitsch",
       "type": "slope",
-      "from": "node_5",
-      "to": "node_23",
+      "from": "node_7",
+      "to": "node_24",
       "distance": 0.7,
       "duration": 1,
-      "elevation": -112,
+      "elevation": -264,
       "geometry": [
         [
           46.859162,
@@ -1445,11 +1671,11 @@
       "id": "piste_101713927_2",
       "name": "Gitsch",
       "type": "slope",
-      "from": "node_23",
-      "to": "node_24",
+      "from": "node_24",
+      "to": "node_25",
       "distance": 0.09,
       "duration": 1,
-      "elevation": -14,
+      "elevation": -24,
       "geometry": [
         [
           46.853105,
@@ -1470,11 +1696,11 @@
       "id": "piste_101713927_3",
       "name": "Gitsch",
       "type": "slope",
-      "from": "node_24",
-      "to": "node_4",
-      "distance": 0.05,
+      "from": "node_25",
+      "to": "node_6",
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -4,
       "geometry": [
         [
           46.852467,
@@ -1489,13 +1715,13 @@
     },
     {
       "id": "piste_101713947_1",
-      "name": "24",
+      "name": "Nesselwiese",
       "type": "slope",
-      "from": "node_25",
-      "to": "node_26",
+      "from": "node_26",
+      "to": "node_27",
       "distance": 0.42,
       "duration": 1,
-      "elevation": -67,
+      "elevation": -72,
       "geometry": [
         [
           46.843561,
@@ -1542,13 +1768,13 @@
     },
     {
       "id": "piste_101713957_0",
-      "name": "Piste 101713957",
+      "name": "",
       "type": "slope",
-      "from": "node_23",
-      "to": "node_16",
+      "from": "node_24",
+      "to": "node_14",
       "distance": 0.21,
       "duration": 1,
-      "elevation": -33,
+      "elevation": -17,
       "geometry": [
         [
           46.853105,
@@ -1577,11 +1803,11 @@
       "id": "piste_101713959_0",
       "name": "Nesselwiese",
       "type": "slope",
-      "from": "node_27",
-      "to": "node_28",
+      "from": "node_28",
+      "to": "node_29",
       "distance": 0.25,
       "duration": 1,
-      "elevation": -40,
+      "elevation": -61,
       "geometry": [
         [
           46.847887,
@@ -1606,11 +1832,11 @@
       "id": "piste_101713959_1",
       "name": "Nesselwiese",
       "type": "slope",
-      "from": "node_28",
-      "to": "node_26",
+      "from": "node_29",
+      "to": "node_27",
       "distance": 0.24,
       "duration": 1,
-      "elevation": -38,
+      "elevation": -105,
       "geometry": [
         [
           46.846496,
@@ -1639,11 +1865,11 @@
       "id": "piste_101713959_2",
       "name": "Nesselwiese",
       "type": "slope",
-      "from": "node_26",
-      "to": "node_29",
+      "from": "node_27",
+      "to": "node_30",
       "distance": 0.12,
       "duration": 1,
-      "elevation": -19,
+      "elevation": -45,
       "geometry": [
         [
           46.845659,
@@ -1664,11 +1890,11 @@
       "id": "piste_101713959_4",
       "name": "Nesselwiese",
       "type": "slope",
-      "from": "node_29",
+      "from": "node_30",
       "to": "node_1",
       "distance": 1.26,
       "duration": 2,
-      "elevation": -201,
+      "elevation": -296,
       "geometry": [
         [
           46.844835,
@@ -1758,14 +1984,602 @@
       "difficulty": "red"
     },
     {
+      "id": "piste_101787475_3",
+      "name": "Jochtal Talabfahrt",
+      "type": "slope",
+      "from": "node_5",
+      "to": "node_31",
+      "distance": 0.03,
+      "duration": 1,
+      "elevation": -5,
+      "geometry": [
+        [
+          46.843779,
+          11.601244
+        ],
+        [
+          46.843735,
+          11.601623
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
+      "id": "piste_101787475_4",
+      "name": "Jochtal Talabfahrt",
+      "type": "slope",
+      "from": "node_31",
+      "to": "node_32",
+      "distance": 0.98,
+      "duration": 2,
+      "elevation": -240,
+      "geometry": [
+        [
+          46.843735,
+          11.601623
+        ],
+        [
+          46.843446,
+          11.602084
+        ],
+        [
+          46.843172,
+          11.602887
+        ],
+        [
+          46.842995,
+          11.603789
+        ],
+        [
+          46.84293,
+          11.604484
+        ],
+        [
+          46.842988,
+          11.605095
+        ],
+        [
+          46.843103,
+          11.605716
+        ],
+        [
+          46.843286,
+          11.606102
+        ],
+        [
+          46.843647,
+          11.606681
+        ],
+        [
+          46.844074,
+          11.607197
+        ],
+        [
+          46.844341,
+          11.607534
+        ],
+        [
+          46.844498,
+          11.607666
+        ],
+        [
+          46.844633,
+          11.607666
+        ],
+        [
+          46.844788,
+          11.607568
+        ],
+        [
+          46.844966,
+          11.607232
+        ],
+        [
+          46.845358,
+          11.606055
+        ],
+        [
+          46.84548,
+          11.605806
+        ],
+        [
+          46.845631,
+          11.605655
+        ],
+        [
+          46.845861,
+          11.605516
+        ],
+        [
+          46.846157,
+          11.605517
+        ],
+        [
+          46.846496,
+          11.605644
+        ],
+        [
+          46.846729,
+          11.605691
+        ],
+        [
+          46.846945,
+          11.60571
+        ],
+        [
+          46.847296,
+          11.605589
+        ],
+        [
+          46.847586,
+          11.605488
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
+      "id": "piste_101787475_7",
+      "name": "Jochtal Talabfahrt",
+      "type": "slope",
+      "from": "node_32",
+      "to": "node_4",
+      "distance": 1.63,
+      "duration": 3,
+      "elevation": -387,
+      "geometry": [
+        [
+          46.847772,
+          11.605633
+        ],
+        [
+          46.847844,
+          11.606184
+        ],
+        [
+          46.847963,
+          11.606608
+        ],
+        [
+          46.848159,
+          11.607056
+        ],
+        [
+          46.848267,
+          11.607389
+        ],
+        [
+          46.848384,
+          11.607807
+        ],
+        [
+          46.848487,
+          11.60807
+        ],
+        [
+          46.848675,
+          11.609042
+        ],
+        [
+          46.848821,
+          11.60964
+        ],
+        [
+          46.848879,
+          11.609875
+        ],
+        [
+          46.84903,
+          11.610482
+        ],
+        [
+          46.849106,
+          11.611179
+        ],
+        [
+          46.849141,
+          11.611578
+        ],
+        [
+          46.849179,
+          11.612201
+        ],
+        [
+          46.849211,
+          11.612602
+        ],
+        [
+          46.849266,
+          11.612776
+        ],
+        [
+          46.849399,
+          11.612862
+        ],
+        [
+          46.849531,
+          11.612878
+        ],
+        [
+          46.849789,
+          11.612804
+        ],
+        [
+          46.850234,
+          11.612577
+        ],
+        [
+          46.850597,
+          11.612449
+        ],
+        [
+          46.850738,
+          11.612407
+        ],
+        [
+          46.850957,
+          11.612315
+        ],
+        [
+          46.85114,
+          11.612266
+        ],
+        [
+          46.851212,
+          11.612353
+        ],
+        [
+          46.851201,
+          11.612492
+        ],
+        [
+          46.851135,
+          11.612929
+        ],
+        [
+          46.850873,
+          11.613928
+        ],
+        [
+          46.850634,
+          11.614712
+        ],
+        [
+          46.85052,
+          11.61507
+        ],
+        [
+          46.850467,
+          11.615329
+        ],
+        [
+          46.85033,
+          11.615566
+        ],
+        [
+          46.850144,
+          11.615689
+        ],
+        [
+          46.849983,
+          11.615829
+        ],
+        [
+          46.84989,
+          11.616015
+        ],
+        [
+          46.849859,
+          11.61629
+        ],
+        [
+          46.849874,
+          11.616637
+        ],
+        [
+          46.850058,
+          11.616915
+        ],
+        [
+          46.850393,
+          11.617069
+        ],
+        [
+          46.850847,
+          11.617234
+        ],
+        [
+          46.851062,
+          11.617395
+        ],
+        [
+          46.851021,
+          11.617928
+        ],
+        [
+          46.85069,
+          11.618287
+        ],
+        [
+          46.850359,
+          11.618574
+        ],
+        [
+          46.850232,
+          11.618978
+        ],
+        [
+          46.850196,
+          11.619319
+        ],
+        [
+          46.850156,
+          11.619603
+        ],
+        [
+          46.850172,
+          11.619796
+        ],
+        [
+          46.850209,
+          11.620079
+        ],
+        [
+          46.850314,
+          11.620807
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
+      "id": "lift_101787476",
+      "name": "Manovia Restaurant",
+      "type": "lift",
+      "from": "node_33",
+      "to": "node_34",
+      "distance": 0.17,
+      "duration": 2,
+      "elevation": 14,
+      "geometry": [
+        [
+          46.843749,
+          11.597995
+        ],
+        [
+          46.843993,
+          11.600259
+        ]
+      ],
+      "subtype": "rope_tow",
+      "operatingHours": "08:45-16:45"
+    },
+    {
+      "id": "piste_101787477_4",
+      "name": "Hinterberg",
+      "type": "slope",
+      "from": "node_11",
+      "to": "node_35",
+      "distance": 0.1,
+      "duration": 1,
+      "elevation": -32,
+      "geometry": [
+        [
+          46.841946,
+          11.593607
+        ],
+        [
+          46.841846,
+          11.593822
+        ],
+        [
+          46.841817,
+          11.594012
+        ],
+        [
+          46.841844,
+          11.594374
+        ],
+        [
+          46.841967,
+          11.594864
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
+      "id": "piste_101787477_6",
+      "name": "Hinterberg",
+      "type": "slope",
+      "from": "node_35",
+      "to": "node_36",
+      "distance": 0.03,
+      "duration": 1,
+      "elevation": -9,
+      "geometry": [
+        [
+          46.842056,
+          11.595044
+        ],
+        [
+          46.842292,
+          11.595252
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
+      "id": "piste_101787477_7",
+      "name": "Hinterberg",
+      "type": "slope",
+      "from": "node_36",
+      "to": "node_37",
+      "distance": 0.25,
+      "duration": 1,
+      "elevation": -52,
+      "geometry": [
+        [
+          46.842292,
+          11.595252
+        ],
+        [
+          46.84258,
+          11.595353
+        ],
+        [
+          46.842894,
+          11.595436
+        ],
+        [
+          46.843226,
+          11.595595
+        ],
+        [
+          46.843547,
+          11.595899
+        ],
+        [
+          46.84368,
+          11.596261
+        ],
+        [
+          46.843697,
+          11.596764
+        ],
+        [
+          46.843669,
+          11.597178
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
+      "id": "piste_101787477_12",
+      "name": "Hinterberg",
+      "type": "slope",
+      "from": "node_37",
+      "to": "node_38",
+      "distance": 0.32,
+      "duration": 1,
+      "elevation": -72,
+      "geometry": [
+        [
+          46.843484,
+          11.597861
+        ],
+        [
+          46.842784,
+          11.599198
+        ],
+        [
+          46.842119,
+          11.600351
+        ],
+        [
+          46.841706,
+          11.601108
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
+      "id": "piste_101787477_14",
+      "name": "Hinterberg",
+      "type": "slope",
+      "from": "node_38",
+      "to": "node_39",
+      "distance": 0.28,
+      "duration": 1,
+      "elevation": -53,
+      "geometry": [
+        [
+          46.841602,
+          11.601232
+        ],
+        [
+          46.841156,
+          11.601746
+        ],
+        [
+          46.840809,
+          11.602147
+        ],
+        [
+          46.840122,
+          11.60301
+        ],
+        [
+          46.839716,
+          11.603737
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
+      "id": "piste_101787477_15",
+      "name": "Hinterberg",
+      "type": "slope",
+      "from": "node_39",
+      "to": "node_40",
+      "distance": 0.07,
+      "duration": 1,
+      "elevation": -13,
+      "geometry": [
+        [
+          46.839716,
+          11.603737
+        ],
+        [
+          46.839162,
+          11.604265
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
+      "id": "piste_101787477_16",
+      "name": "Hinterberg",
+      "type": "slope",
+      "from": "node_40",
+      "to": "node_10",
+      "distance": 0.17,
+      "duration": 1,
+      "elevation": -36,
+      "geometry": [
+        [
+          46.839162,
+          11.604265
+        ],
+        [
+          46.838702,
+          11.60484
+        ],
+        [
+          46.838558,
+          11.605085
+        ],
+        [
+          46.838401,
+          11.605467
+        ],
+        [
+          46.838318,
+          11.605639
+        ],
+        [
+          46.838153,
+          11.605944
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
       "id": "piste_101787479_0",
       "name": "Schwandt",
       "type": "slope",
-      "from": "node_30",
-      "to": "node_31",
+      "from": "node_41",
+      "to": "node_42",
       "distance": 0.51,
       "duration": 1,
-      "elevation": -81,
+      "elevation": -107,
       "geometry": [
         [
           46.845148,
@@ -1811,14 +2625,839 @@
       "difficulty": "red"
     },
     {
+      "id": "piste_101787481_1",
+      "name": "Tasa",
+      "type": "slope",
+      "from": "node_13",
+      "to": "node_12",
+      "distance": 1.19,
+      "duration": 3,
+      "elevation": -154,
+      "geometry": [
+        [
+          46.846206,
+          11.630657
+        ],
+        [
+          46.845746,
+          11.630166
+        ],
+        [
+          46.845485,
+          11.630069
+        ],
+        [
+          46.845158,
+          11.630087
+        ],
+        [
+          46.844847,
+          11.630069
+        ],
+        [
+          46.844586,
+          11.629984
+        ],
+        [
+          46.843945,
+          11.63002
+        ],
+        [
+          46.843481,
+          11.630166
+        ],
+        [
+          46.842868,
+          11.630093
+        ],
+        [
+          46.842027,
+          11.630159
+        ],
+        [
+          46.841315,
+          11.630244
+        ],
+        [
+          46.841087,
+          11.630184
+        ],
+        [
+          46.840371,
+          11.630232
+        ],
+        [
+          46.840036,
+          11.630232
+        ],
+        [
+          46.839402,
+          11.629929
+        ],
+        [
+          46.838781,
+          11.629972
+        ],
+        [
+          46.838441,
+          11.630147
+        ],
+        [
+          46.83816,
+          11.630123
+        ],
+        [
+          46.837215,
+          11.630105
+        ],
+        [
+          46.836855,
+          11.630141
+        ],
+        [
+          46.836056,
+          11.630135
+        ],
+        [
+          46.835687,
+          11.63022
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_101787484_1",
+      "name": "Sonnenhang",
+      "type": "slope",
+      "from": "node_11",
+      "to": "node_43",
+      "distance": 0.52,
+      "duration": 1,
+      "elevation": -148,
+      "geometry": [
+        [
+          46.841803,
+          11.593571
+        ],
+        [
+          46.841563,
+          11.593667
+        ],
+        [
+          46.841404,
+          11.59373
+        ],
+        [
+          46.840728,
+          11.594109
+        ],
+        [
+          46.840218,
+          11.594438
+        ],
+        [
+          46.839657,
+          11.594947
+        ],
+        [
+          46.839163,
+          11.595536
+        ],
+        [
+          46.838847,
+          11.596129
+        ],
+        [
+          46.838581,
+          11.597049
+        ],
+        [
+          46.838432,
+          11.597703
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
+      "id": "piste_101787484_2",
+      "name": "Sonnenhang",
+      "type": "slope",
+      "from": "node_43",
+      "to": "node_44",
+      "distance": 0.4,
+      "duration": 1,
+      "elevation": -80,
+      "geometry": [
+        [
+          46.838432,
+          11.597703
+        ],
+        [
+          46.83838,
+          11.59897
+        ],
+        [
+          46.838372,
+          11.599792
+        ],
+        [
+          46.838486,
+          11.601019
+        ],
+        [
+          46.838616,
+          11.601953
+        ],
+        [
+          46.838607,
+          11.602992
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
+      "id": "piste_101787485_1",
+      "name": "Seepiste",
+      "type": "slope",
+      "from": "node_11",
+      "to": "node_45",
+      "distance": 0.17,
+      "duration": 1,
+      "elevation": -30,
+      "geometry": [
+        [
+          46.841924,
+          11.593228
+        ],
+        [
+          46.841787,
+          11.59294
+        ],
+        [
+          46.841659,
+          11.592432
+        ],
+        [
+          46.841577,
+          11.59218
+        ],
+        [
+          46.841494,
+          11.592044
+        ],
+        [
+          46.841272,
+          11.591909
+        ],
+        [
+          46.840913,
+          11.591754
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_101787485_2",
+      "name": "Seepiste",
+      "type": "slope",
+      "from": "node_45",
+      "to": "node_46",
+      "distance": 0.4,
+      "duration": 1,
+      "elevation": -72,
+      "geometry": [
+        [
+          46.840913,
+          11.591754
+        ],
+        [
+          46.840594,
+          11.591747
+        ],
+        [
+          46.8402,
+          11.591767
+        ],
+        [
+          46.839623,
+          11.591449
+        ],
+        [
+          46.839385,
+          11.591395
+        ],
+        [
+          46.839182,
+          11.591445
+        ],
+        [
+          46.83901,
+          11.591695
+        ],
+        [
+          46.838887,
+          11.59225
+        ],
+        [
+          46.838349,
+          11.593719
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_101787485_3",
+      "name": "Seepiste",
+      "type": "slope",
+      "from": "node_46",
+      "to": "node_47",
+      "distance": 0.12,
+      "duration": 1,
+      "elevation": -16,
+      "geometry": [
+        [
+          46.838349,
+          11.593719
+        ],
+        [
+          46.83828,
+          11.594359
+        ],
+        [
+          46.838223,
+          11.595227
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_101787485_5",
+      "name": "Seepiste",
+      "type": "slope",
+      "from": "node_47",
+      "to": "node_48",
+      "distance": 0.09,
+      "duration": 1,
+      "elevation": -14,
+      "geometry": [
+        [
+          46.838222,
+          11.595607
+        ],
+        [
+          46.838308,
+          11.596735
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_101787485_6",
+      "name": "Seepiste",
+      "type": "slope",
+      "from": "node_48",
+      "to": "node_43",
+      "distance": 0.07,
+      "duration": 1,
+      "elevation": -16,
+      "geometry": [
+        [
+          46.838308,
+          11.596735
+        ],
+        [
+          46.838432,
+          11.597703
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_101787485_7",
+      "name": "Seepiste",
+      "type": "slope",
+      "from": "node_43",
+      "to": "node_49",
+      "distance": 0.39,
+      "duration": 1,
+      "elevation": -69,
+      "geometry": [
+        [
+          46.838432,
+          11.597703
+        ],
+        [
+          46.838947,
+          11.599424
+        ],
+        [
+          46.839213,
+          11.600358
+        ],
+        [
+          46.839241,
+          11.600831
+        ],
+        [
+          46.839199,
+          11.601471
+        ],
+        [
+          46.839095,
+          11.601816
+        ],
+        [
+          46.83881,
+          11.602504
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_101787485_8",
+      "name": "Seepiste",
+      "type": "slope",
+      "from": "node_49",
+      "to": "node_44",
+      "distance": 0.04,
+      "duration": 1,
+      "elevation": -11,
+      "geometry": [
+        [
+          46.83881,
+          11.602504
+        ],
+        [
+          46.838607,
+          11.602992
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_101787485_9",
+      "name": "Seepiste",
+      "type": "slope",
+      "from": "node_44",
+      "to": "node_50",
+      "distance": 0.07,
+      "duration": 1,
+      "elevation": -8,
+      "geometry": [
+        [
+          46.838607,
+          11.602992
+        ],
+        [
+          46.838412,
+          11.60382
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_101787485_10",
+      "name": "Seepiste",
+      "type": "slope",
+      "from": "node_50",
+      "to": "node_10",
+      "distance": 0.16,
+      "duration": 1,
+      "elevation": -31,
+      "geometry": [
+        [
+          46.838412,
+          11.60382
+        ],
+        [
+          46.838316,
+          11.604584
+        ],
+        [
+          46.838185,
+          11.605462
+        ],
+        [
+          46.838153,
+          11.605944
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_101787485_12",
+      "name": "Seepiste",
+      "type": "slope",
+      "from": "node_10",
+      "to": "node_8",
+      "distance": 0.02,
+      "duration": 1,
+      "elevation": 0,
+      "geometry": [
+        [
+          46.838055,
+          11.606166
+        ],
+        [
+          46.837986,
+          11.606364
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_101787486_0",
+      "name": "Mitterling",
+      "type": "slope",
+      "from": "node_31",
+      "to": "node_51",
+      "distance": 0.46,
+      "duration": 1,
+      "elevation": -224,
+      "geometry": [
+        [
+          46.843735,
+          11.601623
+        ],
+        [
+          46.84424,
+          11.602161
+        ],
+        [
+          46.84478,
+          11.602667
+        ],
+        [
+          46.845461,
+          11.60316
+        ],
+        [
+          46.846065,
+          11.603545
+        ],
+        [
+          46.846407,
+          11.603583
+        ],
+        [
+          46.846872,
+          11.603462
+        ],
+        [
+          46.847307,
+          11.603477
+        ],
+        [
+          46.847512,
+          11.603588
+        ]
+      ],
+      "difficulty": "black"
+    },
+    {
+      "id": "lift_141213516",
+      "name": "Brunner",
+      "type": "lift",
+      "from": "node_16",
+      "to": "node_52",
+      "distance": 0.46,
+      "duration": 3,
+      "elevation": 93,
+      "geometry": [
+        [
+          46.816493,
+          11.664066
+        ],
+        [
+          46.816603,
+          11.6639
+        ],
+        [
+          46.817113,
+          11.663126
+        ],
+        [
+          46.81835,
+          11.661252
+        ],
+        [
+          46.81898,
+          11.660296
+        ],
+        [
+          46.81939,
+          11.659675
+        ]
+      ],
+      "subtype": "platter",
+      "operatingHours": "08:45-16:45"
+    },
+    {
+      "id": "lift_142073282",
+      "name": "Schilling",
+      "type": "lift",
+      "from": "node_53",
+      "to": "node_54",
+      "distance": 2.01,
+      "duration": 5,
+      "elevation": 437,
+      "geometry": [
+        [
+          46.850576,
+          11.622398
+        ],
+        [
+          46.850279,
+          11.623256
+        ],
+        [
+          46.849586,
+          11.625256
+        ],
+        [
+          46.848788,
+          11.627559
+        ],
+        [
+          46.847982,
+          11.629883
+        ],
+        [
+          46.847699,
+          11.6307
+        ],
+        [
+          46.846669,
+          11.633673
+        ],
+        [
+          46.846265,
+          11.634839
+        ],
+        [
+          46.846039,
+          11.635491
+        ],
+        [
+          46.845824,
+          11.63611
+        ],
+        [
+          46.844025,
+          11.641303
+        ],
+        [
+          46.843123,
+          11.643906
+        ],
+        [
+          46.842461,
+          11.645815
+        ],
+        [
+          46.842402,
+          11.645986
+        ]
+      ],
+      "subtype": "gondola",
+      "bidirectional": true,
+      "operatingHours": "08:30-17:00"
+    },
+    {
+      "id": "lift_142074616",
+      "name": "Gaisjoch",
+      "type": "lift",
+      "from": "node_55",
+      "to": "node_54",
+      "distance": 1.93,
+      "duration": 5,
+      "elevation": 181,
+      "geometry": [
+        [
+          46.834927,
+          11.669231
+        ],
+        [
+          46.835072,
+          11.668782
+        ],
+        [
+          46.836387,
+          11.664694
+        ],
+        [
+          46.837543,
+          11.6611
+        ],
+        [
+          46.838121,
+          11.659303
+        ],
+        [
+          46.839355,
+          11.655466
+        ],
+        [
+          46.841405,
+          11.649095
+        ],
+        [
+          46.842299,
+          11.646313
+        ]
+      ],
+      "subtype": "gondola",
+      "bidirectional": true,
+      "operatingHours": "08:30-17:00"
+    },
+    {
+      "id": "piste_142074618_1",
+      "name": "Schilling",
+      "type": "slope",
+      "from": "node_56",
+      "to": "node_42",
+      "distance": 0.02,
+      "duration": 1,
+      "elevation": -7,
+      "geometry": [
+        [
+          46.845825,
+          11.635318
+        ],
+        [
+          46.84574,
+          11.635113
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_142074618_3",
+      "name": "Schilling",
+      "type": "slope",
+      "from": "node_42",
+      "to": "node_57",
+      "distance": 0.32,
+      "duration": 1,
+      "elevation": -55,
+      "geometry": [
+        [
+          46.845665,
+          11.63486
+        ],
+        [
+          46.845672,
+          11.63425
+        ],
+        [
+          46.845868,
+          11.633681
+        ],
+        [
+          46.846007,
+          11.633006
+        ],
+        [
+          46.846141,
+          11.632222
+        ],
+        [
+          46.846334,
+          11.631579
+        ],
+        [
+          46.846547,
+          11.63085
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_142074618_4",
+      "name": "Schilling",
+      "type": "slope",
+      "from": "node_57",
+      "to": "node_53",
+      "distance": 0.79,
+      "duration": 2,
+      "elevation": -87,
+      "geometry": [
+        [
+          46.846547,
+          11.63085
+        ],
+        [
+          46.846762,
+          11.630056
+        ],
+        [
+          46.847032,
+          11.629122
+        ],
+        [
+          46.847271,
+          11.628411
+        ],
+        [
+          46.847669,
+          11.627041
+        ],
+        [
+          46.848012,
+          11.626288
+        ],
+        [
+          46.848432,
+          11.625517
+        ],
+        [
+          46.848796,
+          11.624934
+        ],
+        [
+          46.849071,
+          11.624616
+        ],
+        [
+          46.849344,
+          11.624245
+        ],
+        [
+          46.84952,
+          11.623926
+        ],
+        [
+          46.849667,
+          11.623361
+        ],
+        [
+          46.849779,
+          11.622999
+        ],
+        [
+          46.849889,
+          11.62275
+        ],
+        [
+          46.850137,
+          11.622514
+        ],
+        [
+          46.850419,
+          11.622425
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
       "id": "piste_152034006_2",
       "name": "Breiteben",
       "type": "slope",
-      "from": "node_16",
-      "to": "node_27",
+      "from": "node_14",
+      "to": "node_28",
       "distance": 0.38,
       "duration": 1,
-      "elevation": -60,
+      "elevation": -75,
       "geometry": [
         [
           46.851302,
@@ -1851,11 +3490,11 @@
       "id": "piste_152034006_3",
       "name": "Breiteben",
       "type": "slope",
-      "from": "node_27",
-      "to": "node_32",
+      "from": "node_28",
+      "to": "node_58",
       "distance": 0.18,
       "duration": 1,
-      "elevation": -28,
+      "elevation": -48,
       "geometry": [
         [
           46.847887,
@@ -1876,11 +3515,11 @@
       "id": "piste_152034006_4",
       "name": "Breiteben",
       "type": "slope",
-      "from": "node_32",
-      "to": "node_33",
+      "from": "node_58",
+      "to": "node_59",
       "distance": 0.16,
       "duration": 1,
-      "elevation": -25,
+      "elevation": -40,
       "geometry": [
         [
           46.846279,
@@ -1905,11 +3544,11 @@
       "id": "piste_152034006_5",
       "name": "Breiteben",
       "type": "slope",
-      "from": "node_33",
+      "from": "node_59",
       "to": "node_3",
       "distance": 0.07,
       "duration": 1,
-      "elevation": -11,
+      "elevation": -2,
       "geometry": [
         [
           46.844875,
@@ -1928,13 +3567,13 @@
     },
     {
       "id": "piste_152034007_0",
-      "name": "29",
+      "name": "Connection Slope Brunner Huber",
       "type": "slope",
-      "from": "node_19",
-      "to": "node_8",
-      "distance": 0.91,
+      "from": "node_20",
+      "to": "node_60",
+      "distance": 0.36,
       "duration": 1,
-      "elevation": -145,
+      "elevation": -30,
       "geometry": [
         [
           46.824458,
@@ -1956,6 +3595,23 @@
           46.821649,
           11.662458
         ],
+        [
+          46.821289,
+          11.662608
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_152034007_1",
+      "name": "Connection Slope Brunner Huber",
+      "type": "slope",
+      "from": "node_60",
+      "to": "node_16",
+      "distance": 0.56,
+      "duration": 1,
+      "elevation": -35,
+      "geometry": [
         [
           46.821289,
           11.662608
@@ -1989,13 +3645,13 @@
     },
     {
       "id": "piste_152034008_1",
-      "name": "28",
+      "name": "Connection Slope Brunner Huber",
       "type": "slope",
-      "from": "node_17",
-      "to": "node_34",
+      "from": "node_15",
+      "to": "node_61",
       "distance": 0.53,
       "duration": 1,
-      "elevation": -84,
+      "elevation": -55,
       "geometry": [
         [
           46.818783,
@@ -2061,14 +3717,113 @@
       "difficulty": "blue"
     },
     {
+      "id": "piste_152034009_0",
+      "name": "Steinermandl",
+      "type": "slope",
+      "from": "node_62",
+      "to": "node_48",
+      "distance": 0.44,
+      "duration": 1,
+      "elevation": -133,
+      "geometry": [
+        [
+          46.83449,
+          11.596696
+        ],
+        [
+          46.834945,
+          11.596443
+        ],
+        [
+          46.835759,
+          11.596284
+        ],
+        [
+          46.836824,
+          11.596262
+        ],
+        [
+          46.837761,
+          11.596292
+        ],
+        [
+          46.838084,
+          11.59639
+        ],
+        [
+          46.838308,
+          11.596735
+        ]
+      ],
+      "difficulty": "black"
+    },
+    {
+      "id": "piste_152034010_0",
+      "name": "Restaurant",
+      "type": "slope",
+      "from": "node_34",
+      "to": "node_33",
+      "distance": 0.15,
+      "duration": 1,
+      "elevation": -14,
+      "geometry": [
+        [
+          46.843848,
+          11.600305
+        ],
+        [
+          46.843649,
+          11.598367
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_152034011_1",
+      "name": "",
+      "type": "slope",
+      "from": "node_40",
+      "to": "node_50",
+      "distance": 0.05,
+      "duration": 1,
+      "elevation": -5,
+      "geometry": [
+        [
+          46.838916,
+          11.604253
+        ],
+        [
+          46.838856,
+          11.604245
+        ],
+        [
+          46.838789,
+          11.604204
+        ],
+        [
+          46.838744,
+          11.604123
+        ],
+        [
+          46.838704,
+          11.603957
+        ],
+        [
+          46.838652,
+          11.603822
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
       "id": "piste_152034012_0",
       "name": "Segerwiese",
       "type": "slope",
-      "from": "node_33",
-      "to": "node_35",
+      "from": "node_59",
+      "to": "node_63",
       "distance": 0.6,
       "duration": 1,
-      "elevation": -96,
+      "elevation": -214,
       "geometry": [
         [
           46.844875,
@@ -2131,17 +3886,17 @@
           11.686473
         ]
       ],
-      "difficulty": "black"
+      "difficulty": "red"
     },
     {
       "id": "piste_152034012_3",
       "name": "Segerwiese",
       "type": "slope",
-      "from": "node_35",
-      "to": "node_36",
+      "from": "node_63",
+      "to": "node_64",
       "distance": 0.22,
       "duration": 1,
-      "elevation": -35,
+      "elevation": -79,
       "geometry": [
         [
           46.839486,
@@ -2164,17 +3919,17 @@
           11.685964
         ]
       ],
-      "difficulty": "black"
+      "difficulty": "red"
     },
     {
       "id": "piste_152034012_4",
       "name": "Segerwiese",
       "type": "slope",
-      "from": "node_36",
+      "from": "node_64",
       "to": "node_2",
       "distance": 0.31,
       "duration": 1,
-      "elevation": -49,
+      "elevation": -56,
       "geometry": [
         [
           46.83757,
@@ -2209,17 +3964,17 @@
           11.683647
         ]
       ],
-      "difficulty": "black"
+      "difficulty": "red"
     },
     {
       "id": "piste_152034014_0",
-      "name": "28",
+      "name": "Connection Slope Brunner Huber",
       "type": "slope",
-      "from": "node_17",
-      "to": "node_20",
-      "distance": 0.41,
+      "from": "node_15",
+      "to": "node_60",
+      "distance": 0.29,
       "duration": 1,
-      "elevation": -65,
+      "elevation": -39,
       "geometry": [
         [
           46.819035,
@@ -2233,6 +3988,23 @@
           46.821034,
           11.662295
         ],
+        [
+          46.821289,
+          11.662608
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_152034014_1",
+      "name": "Connection Slope Brunner Huber",
+      "type": "slope",
+      "from": "node_60",
+      "to": "node_21",
+      "distance": 0.12,
+      "duration": 1,
+      "elevation": -14,
+      "geometry": [
         [
           46.821289,
           11.662608
@@ -2252,11 +4024,11 @@
       "id": "piste_152034015_1",
       "name": "Wastl Huber",
       "type": "slope",
-      "from": "node_37",
+      "from": "node_65",
       "to": "node_2",
       "distance": 0.82,
       "duration": 1,
-      "elevation": -131,
+      "elevation": -294,
       "geometry": [
         [
           46.842266,
@@ -2355,13 +4127,13 @@
     },
     {
       "id": "piste_152034016_0",
-      "name": "28",
+      "name": "Connection Slope Brunner Huber",
       "type": "slope",
-      "from": "node_38",
-      "to": "node_34",
+      "from": "node_66",
+      "to": "node_61",
       "distance": 0.06,
       "duration": 1,
-      "elevation": -9,
+      "elevation": -5,
       "geometry": [
         [
           46.814278,
@@ -2376,13 +4148,13 @@
     },
     {
       "id": "piste_152034016_1",
-      "name": "28",
+      "name": "Connection Slope Brunner Huber",
       "type": "slope",
-      "from": "node_34",
-      "to": "node_8",
+      "from": "node_61",
+      "to": "node_16",
       "distance": 0.35,
       "duration": 1,
-      "elevation": -56,
+      "elevation": -19,
       "geometry": [
         [
           46.814449,
@@ -2399,11 +4171,11 @@
       "id": "piste_245206102_2",
       "name": "Schwandt",
       "type": "slope",
-      "from": "node_39",
-      "to": "node_30",
+      "from": "node_67",
+      "to": "node_41",
       "distance": 0.57,
       "duration": 1,
-      "elevation": -91,
+      "elevation": -155,
       "geometry": [
         [
           46.843006,
@@ -2513,14 +4285,114 @@
       "difficulty": "red"
     },
     {
-      "id": "piste_642554159_0",
-      "name": "21",
+      "id": "lift_325840089",
+      "name": "Nesselbahn",
+      "type": "lift",
+      "from": "node_1",
+      "to": "node_68",
+      "distance": 1.63,
+      "duration": 4,
+      "elevation": 477,
+      "geometry": [
+        [
+          46.835397,
+          11.669807
+        ],
+        [
+          46.835455,
+          11.669859
+        ],
+        [
+          46.835753,
+          11.670248
+        ],
+        [
+          46.836323,
+          11.670994
+        ],
+        [
+          46.836877,
+          11.671717
+        ],
+        [
+          46.837807,
+          11.672933
+        ],
+        [
+          46.838609,
+          11.673982
+        ],
+        [
+          46.839327,
+          11.67492
+        ],
+        [
+          46.840215,
+          11.676081
+        ],
+        [
+          46.841254,
+          11.677439
+        ],
+        [
+          46.842713,
+          11.679347
+        ],
+        [
+          46.844155,
+          11.681232
+        ],
+        [
+          46.845488,
+          11.682995
+        ],
+        [
+          46.845977,
+          11.683637
+        ],
+        [
+          46.846013,
+          11.683687
+        ],
+        [
+          46.846291,
+          11.684065
+        ]
+      ],
+      "subtype": "gondola",
+      "bidirectional": true,
+      "operatingHours": "08:30-17:00"
+    },
+    {
+      "id": "piste_567920635_0",
+      "name": "1",
       "type": "slope",
-      "from": "node_40",
-      "to": "node_29",
+      "from": "node_13",
+      "to": "node_57",
+      "distance": 0.04,
+      "duration": 1,
+      "elevation": 1,
+      "geometry": [
+        [
+          46.846206,
+          11.630657
+        ],
+        [
+          46.846547,
+          11.63085
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_642554159_0",
+      "name": "Mitterwiese",
+      "type": "slope",
+      "from": "node_69",
+      "to": "node_30",
       "distance": 0.58,
       "duration": 1,
-      "elevation": -92,
+      "elevation": -68,
       "geometry": [
         [
           46.850164,
@@ -2603,13 +4475,13 @@
     },
     {
       "id": "piste_642554161_1",
-      "name": "21",
+      "name": "Mitterwiese",
       "type": "slope",
-      "from": "node_14",
-      "to": "node_21",
+      "from": "node_70",
+      "to": "node_22",
       "distance": 0.56,
       "duration": 1,
-      "elevation": -89,
+      "elevation": -129,
       "geometry": [
         [
           46.856198,
@@ -2711,14 +4583,100 @@
       "difficulty": "blue"
     },
     {
-      "id": "piste_774597932_0",
-      "name": "Piste 774597932",
+      "id": "piste_674403594_1",
+      "name": "Jöchl",
       "type": "slope",
-      "from": "node_28",
-      "to": "node_15",
+      "from": "node_33",
+      "to": "node_51",
+      "distance": 0.73,
+      "duration": 1,
+      "elevation": -214,
+      "geometry": [
+        [
+          46.843828,
+          11.597987
+        ],
+        [
+          46.844047,
+          11.598129
+        ],
+        [
+          46.84542,
+          11.598378
+        ],
+        [
+          46.845954,
+          11.598569
+        ],
+        [
+          46.846374,
+          11.598844
+        ],
+        [
+          46.846775,
+          11.599177
+        ],
+        [
+          46.847048,
+          11.599529
+        ],
+        [
+          46.847187,
+          11.599885
+        ],
+        [
+          46.84726,
+          11.600339
+        ],
+        [
+          46.847441,
+          11.602033
+        ],
+        [
+          46.847513,
+          11.603001
+        ],
+        [
+          46.847661,
+          11.603913
+        ]
+      ],
+      "difficulty": "black"
+    },
+    {
+      "id": "piste_674403594_3",
+      "name": "Jöchl",
+      "type": "slope",
+      "from": "node_51",
+      "to": "node_32",
+      "distance": 0.12,
+      "duration": 1,
+      "elevation": -16,
+      "geometry": [
+        [
+          46.847689,
+          11.60409
+        ],
+        [
+          46.847715,
+          11.604657
+        ],
+        [
+          46.847772,
+          11.605633
+        ]
+      ],
+      "difficulty": "black"
+    },
+    {
+      "id": "piste_774597932_0",
+      "name": "",
+      "type": "slope",
+      "from": "node_29",
+      "to": "node_68",
       "distance": 0.09,
       "duration": 1,
-      "elevation": -14,
+      "elevation": 31,
       "geometry": [
         [
           46.846496,
@@ -2737,13 +4695,13 @@
     },
     {
       "id": "piste_774597932_3",
-      "name": "Piste 774597932",
+      "name": "",
       "type": "slope",
-      "from": "node_15",
-      "to": "node_32",
+      "from": "node_68",
+      "to": "node_58",
       "distance": 0.07,
       "duration": 1,
-      "elevation": -11,
+      "elevation": -18,
       "geometry": [
         [
           46.846455,
@@ -2769,10 +4727,10 @@
       "name": "Gaisraste",
       "type": "slope",
       "from": "node_3",
-      "to": "node_41",
+      "to": "node_71",
       "distance": 0.23,
       "duration": 1,
-      "elevation": -36,
+      "elevation": -43,
       "geometry": [
         [
           46.844233,
@@ -2809,11 +4767,11 @@
       "id": "piste_849532245_2",
       "name": "Gaisraste",
       "type": "slope",
-      "from": "node_41",
-      "to": "node_37",
-      "distance": 0.05,
+      "from": "node_71",
+      "to": "node_65",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -10,
       "geometry": [
         [
           46.84251,
@@ -2830,11 +4788,11 @@
       "id": "piste_849532245_4",
       "name": "Gaisraste",
       "type": "slope",
-      "from": "node_37",
-      "to": "node_42",
+      "from": "node_65",
+      "to": "node_72",
       "distance": 1.48,
-      "duration": 2,
-      "elevation": -236,
+      "duration": 3,
+      "elevation": -366,
       "geometry": [
         [
           46.842457,
@@ -3067,11 +5025,11 @@
       "id": "piste_849532245_5",
       "name": "Gaisraste",
       "type": "slope",
-      "from": "node_42",
+      "from": "node_72",
       "to": "node_1",
-      "distance": 0.05,
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": 2,
       "geometry": [
         [
           46.835566,
@@ -3086,13 +5044,13 @@
     },
     {
       "id": "piste_849532246_1",
-      "name": "Piste 849532246",
+      "name": "",
       "type": "slope",
-      "from": "node_35",
-      "to": "node_36",
+      "from": "node_63",
+      "to": "node_64",
       "distance": 0.56,
       "duration": 1,
-      "elevation": -89,
+      "elevation": -79,
       "geometry": [
         [
           46.83965,
@@ -3155,13 +5113,13 @@
     },
     {
       "id": "piste_849532248_3",
-      "name": "Piste 849532248",
+      "name": "",
       "type": "slope",
-      "from": "node_11",
-      "to": "node_43",
-      "distance": 0.05,
+      "from": "node_54",
+      "to": "node_73",
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -4,
       "geometry": [
         [
           46.842149,
@@ -3178,11 +5136,11 @@
       "id": "piste_865987301_2",
       "name": "Schwandt",
       "type": "slope",
-      "from": "node_43",
-      "to": "node_39",
+      "from": "node_73",
+      "to": "node_67",
       "distance": 0.08,
       "duration": 1,
-      "elevation": -12,
+      "elevation": -29,
       "geometry": [
         [
           46.842203,
@@ -3204,35 +5162,577 @@
       "difficulty": "red"
     },
     {
-      "id": "piste_1425074221_2",
-      "name": "Piste 1425074221",
+      "id": "piste_874580167_0",
+      "name": "Trainingspiste",
       "type": "slope",
-      "from": "node_1",
-      "to": "node_12",
-      "distance": 0.05,
+      "from": "node_35",
+      "to": "node_39",
+      "distance": 0.75,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -186,
       "geometry": [
         [
-          46.835397,
-          11.669807
+          46.842056,
+          11.595044
         ],
         [
-          46.835297,
-          11.669623
+          46.842187,
+          11.595536
+        ],
+        [
+          46.842227,
+          11.596139
+        ],
+        [
+          46.842231,
+          11.596607
+        ],
+        [
+          46.842216,
+          11.597495
+        ],
+        [
+          46.842144,
+          11.598198
+        ],
+        [
+          46.841646,
+          11.599471
+        ],
+        [
+          46.841094,
+          11.600744
+        ],
+        [
+          46.840954,
+          11.600997
+        ],
+        [
+          46.840708,
+          11.601295
+        ],
+        [
+          46.840506,
+          11.6015
+        ],
+        [
+          46.840247,
+          11.602024
+        ],
+        [
+          46.839945,
+          11.602846
+        ],
+        [
+          46.839716,
+          11.603737
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
+      "id": "piste_874580169_0",
+      "name": "14",
+      "type": "slope",
+      "from": "node_5",
+      "to": "node_34",
+      "distance": 0.02,
+      "duration": 1,
+      "elevation": -1,
+      "geometry": [
+        [
+          46.843955,
+          11.600913
+        ],
+        [
+          46.843891,
+          11.600718
         ]
       ],
       "difficulty": "blue"
     },
     {
+      "id": "piste_874580170_0",
+      "name": "8",
+      "type": "slope",
+      "from": "node_37",
+      "to": "node_33",
+      "distance": 0.04,
+      "duration": 1,
+      "elevation": -1,
+      "geometry": [
+        [
+          46.843621,
+          11.597494
+        ],
+        [
+          46.843749,
+          11.597995
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
+      "id": "piste_874580171_1",
+      "name": "Panorama",
+      "type": "slope",
+      "from": "node_9",
+      "to": "node_62",
+      "distance": 0.22,
+      "duration": 1,
+      "elevation": -28,
+      "geometry": [
+        [
+          46.83358,
+          11.599195
+        ],
+        [
+          46.834142,
+          11.597862
+        ],
+        [
+          46.83449,
+          11.596696
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_874580171_2",
+      "name": "Panorama",
+      "type": "slope",
+      "from": "node_62",
+      "to": "node_46",
+      "distance": 0.85,
+      "duration": 2,
+      "elevation": -103,
+      "geometry": [
+        [
+          46.83449,
+          11.596696
+        ],
+        [
+          46.834888,
+          11.595312
+        ],
+        [
+          46.834983,
+          11.594618
+        ],
+        [
+          46.835015,
+          11.593978
+        ],
+        [
+          46.835251,
+          11.592851
+        ],
+        [
+          46.835586,
+          11.592038
+        ],
+        [
+          46.835847,
+          11.591603
+        ],
+        [
+          46.836197,
+          11.591284
+        ],
+        [
+          46.836525,
+          11.591078
+        ],
+        [
+          46.836816,
+          11.591044
+        ],
+        [
+          46.837029,
+          11.591065
+        ],
+        [
+          46.837468,
+          11.591365
+        ],
+        [
+          46.837953,
+          11.591597
+        ],
+        [
+          46.838173,
+          11.591851
+        ],
+        [
+          46.8383,
+          11.592258
+        ],
+        [
+          46.838326,
+          11.592818
+        ],
+        [
+          46.838352,
+          11.593196
+        ],
+        [
+          46.838349,
+          11.593719
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_874580172_0",
+      "name": "Gimmy Fun Ride",
+      "type": "slope",
+      "from": "node_45",
+      "to": "node_47",
+      "distance": 0.43,
+      "duration": 1,
+      "elevation": -88,
+      "geometry": [
+        [
+          46.840913,
+          11.591754
+        ],
+        [
+          46.840285,
+          11.592167
+        ],
+        [
+          46.839987,
+          11.592386
+        ],
+        [
+          46.839877,
+          11.592636
+        ],
+        [
+          46.839719,
+          11.593117
+        ],
+        [
+          46.839617,
+          11.593544
+        ],
+        [
+          46.839486,
+          11.593831
+        ],
+        [
+          46.839214,
+          11.594282
+        ],
+        [
+          46.838795,
+          11.594801
+        ],
+        [
+          46.838521,
+          11.595227
+        ],
+        [
+          46.838222,
+          11.595607
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_1103514108_2",
+      "name": "",
+      "type": "slope",
+      "from": "node_38",
+      "to": "node_49",
+      "distance": 0.39,
+      "duration": 1,
+      "elevation": -52,
+      "geometry": [
+        [
+          46.841393,
+          11.601125
+        ],
+        [
+          46.841313,
+          11.601132
+        ],
+        [
+          46.841227,
+          11.601142
+        ],
+        [
+          46.8411,
+          11.601157
+        ],
+        [
+          46.841013,
+          11.601161
+        ],
+        [
+          46.84088,
+          11.601162
+        ],
+        [
+          46.84068,
+          11.601162
+        ],
+        [
+          46.840633,
+          11.601171
+        ],
+        [
+          46.84058,
+          11.601198
+        ],
+        [
+          46.840502,
+          11.601266
+        ],
+        [
+          46.840426,
+          11.60136
+        ],
+        [
+          46.840339,
+          11.601518
+        ],
+        [
+          46.840272,
+          11.601639
+        ],
+        [
+          46.840191,
+          11.601708
+        ],
+        [
+          46.840117,
+          11.601758
+        ],
+        [
+          46.840044,
+          11.601766
+        ],
+        [
+          46.839979,
+          11.601766
+        ],
+        [
+          46.839894,
+          11.601781
+        ],
+        [
+          46.839851,
+          11.601812
+        ],
+        [
+          46.839803,
+          11.601871
+        ],
+        [
+          46.839758,
+          11.601936
+        ],
+        [
+          46.83969,
+          11.601988
+        ],
+        [
+          46.83963,
+          11.601989
+        ],
+        [
+          46.83959,
+          11.601963
+        ],
+        [
+          46.839558,
+          11.601893
+        ],
+        [
+          46.839521,
+          11.601726
+        ],
+        [
+          46.839503,
+          11.601678
+        ],
+        [
+          46.839478,
+          11.601652
+        ],
+        [
+          46.839442,
+          11.601655
+        ],
+        [
+          46.83941,
+          11.601674
+        ],
+        [
+          46.839398,
+          11.601721
+        ],
+        [
+          46.839392,
+          11.601779
+        ],
+        [
+          46.839407,
+          11.60187
+        ],
+        [
+          46.839415,
+          11.601966
+        ],
+        [
+          46.839412,
+          11.602087
+        ],
+        [
+          46.839403,
+          11.602199
+        ],
+        [
+          46.839397,
+          11.602321
+        ],
+        [
+          46.839397,
+          11.602499
+        ],
+        [
+          46.839393,
+          11.602619
+        ],
+        [
+          46.83939,
+          11.602659
+        ],
+        [
+          46.839374,
+          11.602749
+        ],
+        [
+          46.839319,
+          11.60283
+        ],
+        [
+          46.83926,
+          11.602851
+        ],
+        [
+          46.839197,
+          11.602817
+        ],
+        [
+          46.839153,
+          11.602692
+        ],
+        [
+          46.839104,
+          11.602608
+        ],
+        [
+          46.839049,
+          11.60254
+        ]
+      ]
+    },
+    {
+      "id": "piste_1425074219_1",
+      "name": "",
+      "type": "slope",
+      "from": "node_4",
+      "to": "node_74",
+      "distance": 0.02,
+      "duration": 1,
+      "elevation": 0,
+      "geometry": [
+        [
+          46.850341,
+          11.621303
+        ],
+        [
+          46.85019,
+          11.621535
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
+      "id": "piste_1425074221_2",
+      "name": "",
+      "type": "slope",
+      "from": "node_55",
+      "to": "node_1",
+      "distance": 0.02,
+      "duration": 1,
+      "elevation": 2,
+      "geometry": [
+        [
+          46.835297,
+          11.669623
+        ],
+        [
+          46.835397,
+          11.669807
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "lift_1549430847",
+      "name": "Ski Express II",
+      "type": "lift",
+      "from": "node_3",
+      "to": "node_14",
+      "distance": 0.78,
+      "duration": 2,
+      "elevation": 165,
+      "geometry": [
+        [
+          46.844394,
+          11.68509
+        ],
+        [
+          46.845354,
+          11.685211
+        ],
+        [
+          46.847146,
+          11.685437
+        ],
+        [
+          46.848692,
+          11.685631
+        ],
+        [
+          46.85046,
+          11.685854
+        ],
+        [
+          46.851072,
+          11.685931
+        ],
+        [
+          46.851411,
+          11.685974
+        ]
+      ],
+      "subtype": "gondola",
+      "bidirectional": true,
+      "operatingHours": "08:30-17:00"
+    },
+    {
       "id": "piste_1549568823_1",
       "name": "21",
       "type": "slope",
-      "from": "node_40",
-      "to": "node_13",
+      "from": "node_69",
+      "to": "node_75",
       "distance": 0.2,
       "duration": 1,
-      "elevation": -32,
+      "elevation": -62,
       "geometry": [
         [
           46.849934,
@@ -3265,11 +5765,11 @@
       "id": "piste_1549568824_1",
       "name": "21",
       "type": "slope",
-      "from": "node_21",
-      "to": "node_40",
+      "from": "node_22",
+      "to": "node_69",
       "distance": 0.17,
       "duration": 1,
-      "elevation": -27,
+      "elevation": -42,
       "geometry": [
         [
           46.851788,
@@ -3299,119 +5799,35 @@
       "difficulty": "blue"
     },
     {
-      "id": "walk_node_1_node_12",
-      "name": "Walk: Nesselbahn (Mid-Station / Hub) ↔ Gaisjoch (Base)",
-      "type": "walk",
-      "from": "node_1",
-      "to": "node_12",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.835444,
-          11.669985
-        ],
-        [
-          46.835177,
-          11.669388
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_1_node_18",
-      "name": "Walk: Nesselbahn (Mid-Station / Hub) ↔ Junction: Family Slope",
-      "type": "walk",
-      "from": "node_1",
-      "to": "node_18",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.835444,
-          11.669985
-        ],
-        [
-          46.835294,
-          11.669299
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_1_node_42",
-      "name": "Walk: Nesselbahn (Mid-Station / Hub) ↔ Junction: Gaisraste",
-      "type": "walk",
-      "from": "node_1",
-      "to": "node_42",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.835444,
-          11.669985
-        ],
-        [
-          46.835566,
-          11.670481
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_4_node_16",
-      "name": "Walk: Gitschberg - Monte Cuzzo (Base) ↔ Ski Express II (Summit / Top)",
+      "id": "walk_node_4_node_53",
+      "name": "Walk: Jochtalbahn (Base) ↔ Schilling (Base)",
       "type": "walk",
       "from": "node_4",
-      "to": "node_16",
+      "to": "node_53",
       "distance": 0.1,
       "duration": 1,
       "elevation": 0,
       "bidirectional": true,
       "geometry": [
         [
-          46.852278,
-          11.68584
+          46.850436,
+          11.621085
         ],
         [
-          46.851383,
-          11.685814
+          46.850498,
+          11.622412
         ]
       ]
     },
     {
-      "id": "walk_node_4_node_24",
-      "name": "Walk: Gitschberg - Monte Cuzzo (Base) ↔ Junction: Gitsch",
+      "id": "walk_node_18_node_23",
+      "name": "Walk: Pobist (Summit / Top) ↔ Junction: Pobist",
       "type": "walk",
-      "from": "node_4",
-      "to": "node_24",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.852278,
-          11.68584
-        ],
-        [
-          46.852467,
-          11.686237
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_7_node_22",
-      "name": "Walk: Pobist (Summit / Top) ↔ Junction: 27",
-      "type": "walk",
-      "from": "node_7",
-      "to": "node_22",
+      "from": "node_18",
+      "to": "node_23",
       "distance": 0.05,
       "duration": 1,
-      "elevation": 0,
+      "elevation": -4,
       "bidirectional": true,
       "geometry": [
         [
@@ -3425,14 +5841,14 @@
       ]
     },
     {
-      "id": "walk_node_7_node_38",
-      "name": "Walk: Pobist (Summit / Top) ↔ Junction: 28",
+      "id": "walk_node_18_node_66",
+      "name": "Walk: Pobist (Summit / Top) ↔ Junction: Connection Slope Brunner Huber",
       "type": "walk",
-      "from": "node_7",
-      "to": "node_38",
+      "from": "node_18",
+      "to": "node_66",
       "distance": 0.04,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 2,
       "bidirectional": true,
       "geometry": [
         [
@@ -3446,107 +5862,23 @@
       ]
     },
     {
-      "id": "walk_node_11_node_43",
-      "name": "Walk: Schilling (Summit / Top) ↔ Junction: Schwandt",
+      "id": "walk_node_19_node_55",
+      "name": "Walk: Junction: Family Slope ↔ Gaisjoch (Base)",
       "type": "walk",
-      "from": "node_11",
-      "to": "node_43",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.842281,
-          11.646037
-        ],
-        [
-          46.842146,
-          11.6453
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_12_node_18",
-      "name": "Walk: Gaisjoch (Base) ↔ Junction: Family Slope",
-      "type": "walk",
-      "from": "node_12",
-      "to": "node_18",
+      "from": "node_19",
+      "to": "node_55",
       "distance": 0.01,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 3,
       "bidirectional": true,
       "geometry": [
-        [
-          46.835177,
-          11.669388
-        ],
         [
           46.835294,
           11.669299
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_34_node_38",
-      "name": "Walk: Junction: 28 ↔ Junction: 28",
-      "type": "walk",
-      "from": "node_34",
-      "to": "node_38",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.814449,
-          11.660444
         ],
         [
-          46.814278,
-          11.65967
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_37_node_41",
-      "name": "Walk: Junction: Wastl Huber ↔ Junction: Gaisraste",
-      "type": "walk",
-      "from": "node_37",
-      "to": "node_41",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.842398,
-          11.683152
-        ],
-        [
-          46.84251,
-          11.683697
-        ]
-      ]
-    },
-    {
-      "id": "summit_access_node_9_node_17",
-      "name": "Piste Access: Brunner (Summit / Top) ➔ Junction: 28",
-      "type": "slope",
-      "difficulty": "blue",
-      "from": "node_9",
-      "to": "node_17",
-      "distance": 0.07,
-      "duration": 1,
-      "elevation": -20,
-      "geometry": [
-        [
-          46.81939,
-          11.659675
-        ],
-        [
-          46.819002,
-          11.660463
+          46.835177,
+          11.669388
         ]
       ]
     }

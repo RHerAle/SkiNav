@@ -4,16 +4,16 @@
     "name": "Campiglio Dolomiti di Brenta",
     "country": "Italy",
     "flag": "🇮🇹",
-    "center": [46.2279, 10.8216],
+    "center": [46.2344, 10.8253],
     "bounds": [
       [46.1585, 10.7607],
-      [46.2933, 10.9073]
+      [46.3068, 10.9075]
     ],
     "stats": {
-      "slopes": "88.5 km",
-      "lifts": 39,
-      "elevation": "850m - 2504m",
-      "drop": "1654m"
+      "slopes": "100.5 km",
+      "lifts": 41,
+      "elevation": "793m - 2510m",
+      "drop": "1717m"
     },
     "liftGroups": [
       {
@@ -23,57 +23,34 @@
       },
       {
         "hours": "08:45-16:45",
-        "exposed": 2,
-        "total": 26
+        "exposed": 6,
+        "total": 28
       }
     ],
-    "slopeCount": 114
+    "slopeCount": 132,
+    "countryCode": "IT",
+    "timezone": "Europe/Rome",
+    "season": {
+      "start": "12-01",
+      "end": "04-15",
+      "source": "Ventana genérica del 1 de diciembre al 15 de abril, sin fechas propias de la estación"
+    }
   },
   {
     "id": "baqueira",
     "name": "Baqueira Beret",
     "country": "Spain",
     "flag": "🇪🇸",
-    "center": [42.699, 0.9688],
+    "center": [42.6986, 0.9683],
     "bounds": [
       [42.6439, 0.9291],
       [42.7434, 1.008]
     ],
     "stats": {
-      "slopes": "152.3 km",
-      "lifts": 33,
-      "elevation": "1500m - 2610m",
-      "drop": "1110m"
-    },
-    "liftGroups": [
-      {
-        "hours": "08:30-17:00",
-        "exposed": 1,
-        "total": 1
-      },
-      {
-        "hours": "08:45-16:45",
-        "exposed": 8,
-        "total": 32
-      }
-    ],
-    "slopeCount": 155
-  },
-  {
-    "id": "sierranevada",
-    "name": "Sierra Nevada",
-    "country": "Spain",
-    "flag": "🇪🇸",
-    "center": [37.0723, -3.3878],
-    "bounds": [
-      [37.0447, -3.4136],
-      [37.1012, -3.3635]
-    ],
-    "stats": {
-      "slopes": "104.4 km",
-      "lifts": 20,
-      "elevation": "2100m - 3300m",
-      "drop": "1200m"
+      "slopes": "136.1 km",
+      "lifts": 34,
+      "elevation": "1479m - 2597m",
+      "drop": "1118m"
     },
     "liftGroups": [
       {
@@ -83,52 +60,103 @@
       },
       {
         "hours": "08:45-16:45",
-        "exposed": 3,
-        "total": 18
+        "exposed": 13,
+        "total": 32
       }
     ],
-    "slopeCount": 130
+    "slopeCount": 135,
+    "countryCode": "ES",
+    "timezone": "Europe/Madrid",
+    "season": {
+      "start": "12-01",
+      "end": "04-15",
+      "source": "Ventana genérica del 1 de diciembre al 15 de abril, sin fechas propias de la estación"
+    }
+  },
+  {
+    "id": "sierranevada",
+    "name": "Sierra Nevada",
+    "country": "Spain",
+    "flag": "🇪🇸",
+    "center": [37.0723, -3.3874],
+    "bounds": [
+      [37.0447, -3.4136],
+      [37.1012, -3.3635]
+    ],
+    "stats": {
+      "slopes": "104.1 km",
+      "lifts": 21,
+      "elevation": "2140m - 3300m",
+      "drop": "1160m"
+    },
+    "liftGroups": [
+      {
+        "hours": "08:30-17:00",
+        "exposed": 2,
+        "total": 2
+      },
+      {
+        "hours": "08:45-16:45",
+        "exposed": 4,
+        "total": 19
+      }
+    ],
+    "slopeCount": 130,
+    "countryCode": "ES",
+    "timezone": "Europe/Madrid",
+    "season": {
+      "start": "12-01",
+      "end": "04-15",
+      "source": "Ventana genérica del 1 de diciembre al 15 de abril, sin fechas propias de la estación"
+    }
   },
   {
     "id": "formigal",
     "name": "Formigal-Panticosa",
     "country": "Spain",
     "flag": "🇪🇸",
-    "center": [42.7694, -0.4031],
+    "center": [42.7701, -0.4041],
     "bounds": [
       [42.7461, -0.4447],
       [42.8044, -0.3645]
     ],
     "stats": {
-      "slopes": "128.2 km",
-      "lifts": 23,
-      "elevation": "1500m - 2250m",
-      "drop": "750m"
+      "slopes": "95.7 km",
+      "lifts": 24,
+      "elevation": "1500m - 2259m",
+      "drop": "759m"
     },
     "liftGroups": [
       {
         "hours": "08:45-16:45",
-        "exposed": 4,
-        "total": 23
+        "exposed": 5,
+        "total": 24
       }
     ],
-    "slopeCount": 108
+    "slopeCount": 93,
+    "countryCode": "ES",
+    "timezone": "Europe/Madrid",
+    "season": {
+      "start": "12-01",
+      "end": "04-15",
+      "source": "Ventana genérica del 1 de diciembre al 15 de abril, sin fechas propias de la estación"
+    }
   },
   {
     "id": "cerler",
     "name": "Cerler",
     "country": "Spain",
     "flag": "🇪🇸",
-    "center": [42.5605, 0.5553],
+    "center": [42.5603, 0.557],
     "bounds": [
-      [42.5381, 0.5209],
-      [42.608, 0.6113]
+      [42.5382, 0.521],
+      [42.6079, 0.6114]
     ],
     "stats": {
-      "slopes": "126.5 km",
-      "lifts": 19,
-      "elevation": "1500m - 2630m",
-      "drop": "1130m"
+      "slopes": "58.6 km",
+      "lifts": 21,
+      "elevation": "1128m - 2619m",
+      "drop": "1491m"
     },
     "liftGroups": [
       {
@@ -138,101 +166,124 @@
       },
       {
         "hours": "08:45-16:45",
-        "exposed": 3,
-        "total": 18
+        "exposed": 6,
+        "total": 20
       }
     ],
-    "slopeCount": 124
+    "slopeCount": 85,
+    "countryCode": "ES",
+    "timezone": "Europe/Madrid",
+    "season": {
+      "start": "12-01",
+      "end": "04-15",
+      "source": "Ventana genérica del 1 de diciembre al 15 de abril, sin fechas propias de la estación"
+    }
   },
   {
     "id": "candanchu",
     "name": "Candanchú",
     "country": "Spain",
     "flag": "🇪🇸",
-    "center": [42.7881, -0.5283],
+    "center": [42.7793, -0.5409],
     "bounds": [
-      [42.7635, -0.5615],
-      [42.8196, -0.485]
+      [42.7635, -0.5614],
+      [42.7946, -0.5233]
     ],
     "stats": {
-      "slopes": "44.9 km",
-      "lifts": 37,
-      "elevation": "1530m - 2400m",
-      "drop": "870m"
+      "slopes": "25.3 km",
+      "lifts": 24,
+      "elevation": "1517m - 2237m",
+      "drop": "720m"
     },
     "liftGroups": [
       {
-        "hours": "08:30-17:00",
-        "exposed": 1,
-        "total": 1
-      },
-      {
         "hours": "08:45-16:45",
-        "exposed": 1,
-        "total": 36
+        "exposed": 4,
+        "total": 24
       }
     ],
-    "slopeCount": 87
+    "slopeCount": 57,
+    "countryCode": "ES",
+    "timezone": "Europe/Madrid",
+    "season": {
+      "start": "12-01",
+      "end": "04-15",
+      "source": "Ventana genérica del 1 de diciembre al 15 de abril, sin fechas propias de la estación"
+    }
   },
   {
     "id": "alpe",
     "name": "Alpe d'Huez",
     "country": "France",
     "flag": "🇫🇷",
-    "center": [45.0981, 6.0821],
+    "center": [45.1054, 6.0835],
     "bounds": [
       [45.0428, 6.0263],
-      [45.1442, 6.1388]
+      [45.1741, 6.1375]
     ],
     "stats": {
-      "slopes": "182.3 km",
-      "lifts": 61,
-      "elevation": "1100m - 3330m",
-      "drop": "2230m"
+      "slopes": "158.5 km",
+      "lifts": 73,
+      "elevation": "725m - 3295m",
+      "drop": "2570m"
     },
     "liftGroups": [
       {
         "hours": "08:30-17:00",
-        "exposed": 16,
-        "total": 16
+        "exposed": 21,
+        "total": 21
       },
       {
         "hours": "08:45-16:45",
-        "exposed": 7,
-        "total": 45
+        "exposed": 10,
+        "total": 52
       }
     ],
-    "slopeCount": 204
+    "slopeCount": 193,
+    "countryCode": "FR",
+    "timezone": "Europe/Paris",
+    "season": {
+      "start": "12-01",
+      "end": "04-15",
+      "source": "Ventana genérica del 1 de diciembre al 15 de abril, sin fechas propias de la estación"
+    }
   },
   {
     "id": "les3vallees",
     "name": "Les 3 Vallées",
     "country": "France",
     "flag": "🇫🇷",
-    "center": [45.3903, 6.6031],
+    "center": [45.3535, 6.5862],
     "bounds": [
-      [45.3091, 6.5166],
-      [45.4555, 6.6716]
+      [45.2027, 6.4995],
+      [45.4555, 6.6717]
     ],
     "stats": {
-      "slopes": "638.2 km",
-      "lifts": 102,
-      "elevation": "1300m - 3230m",
-      "drop": "1930m"
+      "slopes": "479.4 km",
+      "lifts": 161,
+      "elevation": "617m - 3217m",
+      "drop": "2600m"
     },
     "liftGroups": [
       {
         "hours": "08:30-17:00",
-        "exposed": 23,
-        "total": 23
+        "exposed": 42,
+        "total": 42
       },
       {
         "hours": "08:45-16:45",
-        "exposed": 10,
-        "total": 79
+        "exposed": 40,
+        "total": 119
       }
     ],
-    "slopeCount": 732
+    "slopeCount": 685,
+    "countryCode": "FR",
+    "timezone": "Europe/Paris",
+    "season": {
+      "start": "12-01",
+      "end": "04-15",
+      "source": "Ventana genérica del 1 de diciembre al 15 de abril, sin fechas propias de la estación"
+    }
   },
   {
     "id": "alpine",
@@ -269,41 +320,48 @@
     "name": "Alto Campoo",
     "country": "Spain",
     "flag": "🇪🇸",
-    "center": [43.0385, -4.3896],
+    "center": [43.0385, -4.3895],
     "bounds": [
       [43.0235, -4.4077],
       [43.05, -4.369]
     ],
     "stats": {
-      "slopes": "19.7 km",
+      "slopes": "18.5 km",
       "lifts": 11,
-      "elevation": "1650m - 2125m",
-      "drop": "475m"
+      "elevation": "1642m - 2118m",
+      "drop": "476m"
     },
     "liftGroups": [
       {
         "hours": "08:45-16:45",
-        "exposed": 1,
+        "exposed": 0,
         "total": 11
       }
     ],
-    "slopeCount": 27
+    "slopeCount": 25,
+    "countryCode": "ES",
+    "timezone": "Europe/Madrid",
+    "season": {
+      "start": "12-01",
+      "end": "04-15",
+      "source": "Ventana genérica del 1 de diciembre al 15 de abril, sin fechas propias de la estación"
+    }
   },
   {
     "id": "javalambre",
     "name": "Aramón Javalambre",
     "country": "Spain",
     "flag": "🇪🇸",
-    "center": [40.1105, -1.0253],
+    "center": [40.1105, -1.0247],
     "bounds": [
       [40.0999, -1.0393],
       [40.1199, -1.0121]
     ],
     "stats": {
-      "slopes": "8.7 km",
+      "slopes": "8.0 km",
       "lifts": 9,
-      "elevation": "1650m - 2000m",
-      "drop": "350m"
+      "elevation": "1674m - 2002m",
+      "drop": "328m"
     },
     "liftGroups": [
       {
@@ -312,87 +370,110 @@
         "total": 9
       }
     ],
-    "slopeCount": 17
+    "slopeCount": 16,
+    "countryCode": "ES",
+    "timezone": "Europe/Madrid",
+    "season": {
+      "start": "12-01",
+      "end": "04-15",
+      "source": "Ventana genérica del 1 de diciembre al 15 de abril, sin fechas propias de la estación"
+    }
   },
   {
     "id": "valdelinares",
     "name": "Aramón Valdelinares",
     "country": "Spain",
     "flag": "🇪🇸",
-    "center": [40.3826, -0.6318],
+    "center": [40.3828, -0.6312],
     "bounds": [
       [40.3731, -0.642],
       [40.3942, -0.6215]
     ],
     "stats": {
-      "slopes": "9.2 km",
-      "lifts": 12,
-      "elevation": "1700m - 2024m",
-      "drop": "324m"
+      "slopes": "8.1 km",
+      "lifts": 11,
+      "elevation": "1736m - 1980m",
+      "drop": "244m"
     },
     "liftGroups": [
       {
         "hours": "08:45-16:45",
         "exposed": 0,
-        "total": 12
+        "total": 11
       }
     ],
-    "slopeCount": 16
+    "slopeCount": 16,
+    "countryCode": "ES",
+    "timezone": "Europe/Madrid",
+    "season": {
+      "start": "12-01",
+      "end": "04-15",
+      "source": "Ventana genérica del 1 de diciembre al 15 de abril, sin fechas propias de la estación"
+    }
   },
   {
     "id": "astun",
     "name": "Astún",
     "country": "Spain",
     "flag": "🇪🇸",
-    "center": [42.8052, -0.4981],
+    "center": [42.805, -0.4981],
     "bounds": [
-      [42.7815, -0.5382],
+      [42.7889, -0.5184],
       [42.8194, -0.4784]
     ],
     "stats": {
-      "slopes": "30.9 km",
+      "slopes": "32.1 km",
       "lifts": 17,
-      "elevation": "1700m - 2300m",
-      "drop": "600m"
+      "elevation": "1660m - 2271m",
+      "drop": "611m"
     },
     "liftGroups": [
       {
-        "hours": "08:30-17:00",
-        "exposed": 1,
-        "total": 1
-      },
-      {
         "hours": "08:45-16:45",
-        "exposed": 1,
-        "total": 16
+        "exposed": 2,
+        "total": 17
       }
     ],
-    "slopeCount": 53
+    "slopeCount": 59,
+    "countryCode": "ES",
+    "timezone": "Europe/Madrid",
+    "season": {
+      "start": "12-01",
+      "end": "04-15",
+      "source": "Ventana genérica del 1 de diciembre al 15 de abril, sin fechas propias de la estación"
+    }
   },
   {
     "id": "boitaull",
     "name": "Boí Taüll",
     "country": "Spain",
     "flag": "🇪🇸",
-    "center": [42.4719, 0.8748],
+    "center": [42.4719, 0.8746],
     "bounds": [
       [42.4546, 0.8555],
       [42.4884, 0.896]
     ],
     "stats": {
-      "slopes": "33.9 km",
+      "slopes": "33.2 km",
       "lifts": 9,
-      "elevation": "2035m - 2751m",
-      "drop": "716m"
+      "elevation": "2039m - 2744m",
+      "drop": "705m"
     },
     "liftGroups": [
       {
         "hours": "08:45-16:45",
-        "exposed": 1,
+        "exposed": 2,
         "total": 9
       }
     ],
-    "slopeCount": 41
+    "slopeCount": 41,
+    "countryCode": "ES",
+    "timezone": "Europe/Madrid",
+    "season": {
+      "start": "12-01",
+      "end": "04-15",
+      "source": "Ventana genérica del 1 de diciembre al 15 de abril, sin fechas propias de la estación"
+    }
   },
   {
     "id": "manzaneda",
@@ -405,10 +486,10 @@
       [42.2781, -7.2879]
     ],
     "stats": {
-      "slopes": "12.2 km",
+      "slopes": "12.0 km",
       "lifts": 6,
-      "elevation": "1500m - 1778m",
-      "drop": "278m"
+      "elevation": "1505m - 1761m",
+      "drop": "256m"
     },
     "liftGroups": [
       {
@@ -417,48 +498,62 @@
         "total": 6
       }
     ],
-    "slopeCount": 28
+    "slopeCount": 28,
+    "countryCode": "ES",
+    "timezone": "Europe/Madrid",
+    "season": {
+      "start": "12-01",
+      "end": "04-15",
+      "source": "Ventana genérica del 1 de diciembre al 15 de abril, sin fechas propias de la estación"
+    }
   },
   {
     "id": "espot",
     "name": "Espot Esquí",
     "country": "Spain",
     "flag": "🇪🇸",
-    "center": [42.5497, 1.0806],
+    "center": [42.5496, 1.0803],
     "bounds": [
       [42.5332, 1.0632],
       [42.5685, 1.0988]
     ],
     "stats": {
-      "slopes": "19.4 km",
+      "slopes": "19.2 km",
       "lifts": 6,
-      "elevation": "1500m - 2500m",
-      "drop": "1000m"
+      "elevation": "1512m - 2286m",
+      "drop": "774m"
     },
     "liftGroups": [
       {
         "hours": "08:45-16:45",
-        "exposed": 1,
+        "exposed": 2,
         "total": 6
       }
     ],
-    "slopeCount": 22
+    "slopeCount": 22,
+    "countryCode": "ES",
+    "timezone": "Europe/Madrid",
+    "season": {
+      "start": "12-01",
+      "end": "04-15",
+      "source": "Ventana genérica del 1 de diciembre al 15 de abril, sin fechas propias de la estación"
+    }
   },
   {
     "id": "fuentesdeinvierno",
     "name": "Fuentes de Invierno",
     "country": "Spain",
     "flag": "🇪🇸",
-    "center": [43.0545, -5.3993],
+    "center": [43.0542, -5.3993],
     "bounds": [
       [43.0444, -5.4116],
-      [43.0678, -5.3885]
+      [43.0672, -5.3885]
     ],
     "stats": {
-      "slopes": "10.2 km",
+      "slopes": "8.5 km",
       "lifts": 5,
-      "elevation": "1487m - 1950m",
-      "drop": "463m"
+      "elevation": "1493m - 1948m",
+      "drop": "455m"
     },
     "liftGroups": [
       {
@@ -467,23 +562,30 @@
         "total": 5
       }
     ],
-    "slopeCount": 17
+    "slopeCount": 16,
+    "countryCode": "ES",
+    "timezone": "Europe/Madrid",
+    "season": {
+      "start": "12-01",
+      "end": "04-15",
+      "source": "Ventana genérica del 1 de diciembre al 15 de abril, sin fechas propias de la estación"
+    }
   },
   {
     "id": "lamolina",
     "name": "La Molina",
     "country": "Spain",
     "flag": "🇪🇸",
-    "center": [42.3317, 1.9235],
+    "center": [42.3311, 1.9189],
     "bounds": [
-      [42.3046, 1.8885],
+      [42.3046, 1.8832],
       [42.3558, 1.9661]
     ],
     "stats": {
-      "slopes": "91.4 km",
-      "lifts": 33,
-      "elevation": "1700m - 2445m",
-      "drop": "745m"
+      "slopes": "89.4 km",
+      "lifts": 31,
+      "elevation": "1615m - 2519m",
+      "drop": "904m"
     },
     "liftGroups": [
       {
@@ -493,57 +595,66 @@
       },
       {
         "hours": "08:45-16:45",
-        "exposed": 3,
-        "total": 31
+        "exposed": 6,
+        "total": 29
       }
     ],
-    "slopeCount": 121
+    "slopeCount": 131,
+    "countryCode": "ES",
+    "timezone": "Europe/Madrid",
+    "season": {
+      "start": "12-01",
+      "end": "04-15",
+      "source": "Ventana genérica del 1 de diciembre al 15 de abril, sin fechas propias de la estación"
+    }
   },
   {
     "id": "lapinilla",
     "name": "La Pinilla",
     "country": "Spain",
     "flag": "🇪🇸",
-    "center": [41.1928, -3.4753],
+    "center": [41.1933, -3.4752],
     "bounds": [
-      [41.1803, -3.4861],
+      [41.1808, -3.4861],
       [41.2101, -3.4672]
     ],
     "stats": {
-      "slopes": "11.2 km",
-      "lifts": 13,
-      "elevation": "1500m - 2050m",
-      "drop": "550m"
+      "slopes": "10.8 km",
+      "lifts": 12,
+      "elevation": "1484m - 2037m",
+      "drop": "553m"
     },
     "liftGroups": [
-      {
-        "hours": "08:30-17:00",
-        "exposed": 1,
-        "total": 1
-      },
       {
         "hours": "08:45-16:45",
         "exposed": 0,
         "total": 12
       }
     ],
-    "slopeCount": 26
+    "slopeCount": 25,
+    "countryCode": "ES",
+    "timezone": "Europe/Madrid",
+    "season": {
+      "start": "12-01",
+      "end": "04-15",
+      "source": "Ventana genérica del 1 de diciembre al 15 de abril, sin fechas propias de la estación"
+    }
   },
   {
     "id": "lunada",
     "name": "Lunada",
     "country": "Spain",
     "flag": "🇪🇸",
-    "center": [43.1649, -3.6582],
+    "center": [43.164, -3.6584],
     "bounds": [
-      [43.1566, -3.669],
-      [43.1725, -3.646]
+      [43.1567, -3.669],
+      [43.1709, -3.646]
     ],
     "stats": {
-      "slopes": "6.1 km",
+      "slopes": "2.1 km",
       "lifts": 5,
-      "elevation": "1280m - 1445m",
-      "drop": "165m"
+      "elevation": "1238m - 1461m",
+      "drop": "223m"
     },
     "liftGroups": [
       {
@@ -552,23 +663,30 @@
         "total": 5
       }
     ],
-    "slopeCount": 16
+    "slopeCount": 7,
+    "countryCode": "ES",
+    "timezone": "Europe/Madrid",
+    "season": {
+      "start": "12-01",
+      "end": "04-15",
+      "source": "Ventana genérica del 1 de diciembre al 15 de abril, sin fechas propias de la estación"
+    }
   },
   {
     "id": "masella",
     "name": "Masella",
     "country": "Spain",
     "flag": "🇪🇸",
-    "center": [42.335, 1.9027],
+    "center": [42.3347, 1.9039],
     "bounds": [
-      [42.3084, 1.8822],
-      [42.3558, 1.94]
+      [42.3085, 1.8822],
+      [42.3558, 1.946]
     ],
     "stats": {
-      "slopes": "68.4 km",
+      "slopes": "62.2 km",
       "lifts": 23,
-      "elevation": "1600m - 2535m",
-      "drop": "935m"
+      "elevation": "1615m - 2519m",
+      "drop": "904m"
     },
     "liftGroups": [
       {
@@ -578,11 +696,18 @@
       },
       {
         "hours": "08:45-16:45",
-        "exposed": 3,
+        "exposed": 5,
         "total": 21
       }
     ],
-    "slopeCount": 100
+    "slopeCount": 98,
+    "countryCode": "ES",
+    "timezone": "Europe/Madrid",
+    "season": {
+      "start": "12-01",
+      "end": "04-15",
+      "source": "Ventana genérica del 1 de diciembre al 15 de abril, sin fechas propias de la estación"
+    }
   },
   {
     "id": "panticosa",
@@ -591,14 +716,14 @@
     "flag": "🇪🇸",
     "center": [42.7019, -0.2713],
     "bounds": [
-      [42.6855, -0.2862],
+      [42.6855, -0.2861],
       [42.7267, -0.2556]
     ],
     "stats": {
-      "slopes": "18.3 km",
+      "slopes": "18.1 km",
       "lifts": 15,
-      "elevation": "1145m - 2220m",
-      "drop": "1075m"
+      "elevation": "1147m - 2200m",
+      "drop": "1053m"
     },
     "liftGroups": [
       {
@@ -612,57 +737,78 @@
         "total": 14
       }
     ],
-    "slopeCount": 31
+    "slopeCount": 31,
+    "countryCode": "ES",
+    "timezone": "Europe/Madrid",
+    "season": {
+      "start": "12-01",
+      "end": "04-15",
+      "source": "Ventana genérica del 1 de diciembre al 15 de abril, sin fechas propias de la estación"
+    }
   },
   {
     "id": "portaine",
     "name": "Port Ainé",
     "country": "Spain",
     "flag": "🇪🇸",
-    "center": [42.4181, 1.2121],
+    "center": [42.4179, 1.2121],
     "bounds": [
       [42.4044, 1.1952],
       [42.4398, 1.2263]
     ],
     "stats": {
-      "slopes": "20.5 km",
+      "slopes": "20.2 km",
       "lifts": 8,
-      "elevation": "1650m - 2440m",
-      "drop": "790m"
+      "elevation": "1682m - 2425m",
+      "drop": "743m"
     },
     "liftGroups": [
       {
         "hours": "08:45-16:45",
-        "exposed": 2,
+        "exposed": 3,
         "total": 8
       }
     ],
-    "slopeCount": 36
+    "slopeCount": 36,
+    "countryCode": "ES",
+    "timezone": "Europe/Madrid",
+    "season": {
+      "start": "12-01",
+      "end": "04-15",
+      "source": "Ventana genérica del 1 de diciembre al 15 de abril, sin fechas propias de la estación"
+    }
   },
   {
     "id": "portdelcomte",
     "name": "Port del Comte",
     "country": "Spain",
     "flag": "🇪🇸",
-    "center": [42.1712, 1.5501],
+    "center": [42.168, 1.553],
     "bounds": [
-      [42.1552, 1.5266],
-      [42.205, 1.5686]
+      [42.1552, 1.5281],
+      [42.1828, 1.5686]
     ],
     "stats": {
-      "slopes": "30.5 km",
-      "lifts": 19,
-      "elevation": "1700m - 2400m",
-      "drop": "700m"
+      "slopes": "25.2 km",
+      "lifts": 13,
+      "elevation": "1744m - 2123m",
+      "drop": "379m"
     },
     "liftGroups": [
       {
         "hours": "08:45-16:45",
-        "exposed": 0,
-        "total": 19
+        "exposed": 1,
+        "total": 13
       }
     ],
-    "slopeCount": 41
+    "slopeCount": 33,
+    "countryCode": "ES",
+    "timezone": "Europe/Madrid",
+    "season": {
+      "start": "12-01",
+      "end": "04-15",
+      "source": "Ventana genérica del 1 de diciembre al 15 de abril, sin fechas propias de la estación"
+    }
   },
   {
     "id": "navacerrada",
@@ -675,10 +821,10 @@
       [40.7956, -3.985]
     ],
     "stats": {
-      "slopes": "2.9 km",
+      "slopes": "0.7 km",
       "lifts": 6,
-      "elevation": "1700m - 2177m",
-      "drop": "477m"
+      "elevation": "1710m - 2172m",
+      "drop": "462m"
     },
     "liftGroups": [
       {
@@ -687,7 +833,14 @@
         "total": 6
       }
     ],
-    "slopeCount": 6
+    "slopeCount": 2,
+    "countryCode": "ES",
+    "timezone": "Europe/Madrid",
+    "season": {
+      "start": "12-01",
+      "end": "04-15",
+      "source": "Ventana genérica del 1 de diciembre al 15 de abril, sin fechas propias de la estación"
+    }
   },
   {
     "id": "santaines",
@@ -700,10 +853,10 @@
       [42.0437, -2.774]
     ],
     "stats": {
-      "slopes": "1.0 km",
+      "slopes": "0.9 km",
       "lifts": 2,
-      "elevation": "1753m - 1832m",
-      "drop": "79m"
+      "elevation": "1754m - 1835m",
+      "drop": "81m"
     },
     "liftGroups": [
       {
@@ -712,23 +865,30 @@
         "total": 2
       }
     ],
-    "slopeCount": 3
+    "slopeCount": 3,
+    "countryCode": "ES",
+    "timezone": "Europe/Madrid",
+    "season": {
+      "start": "12-01",
+      "end": "04-15",
+      "source": "Ventana genérica del 1 de diciembre al 15 de abril, sin fechas propias de la estación"
+    }
   },
   {
     "id": "sanisidro",
     "name": "San Isidro",
     "country": "Spain",
     "flag": "🇪🇸",
-    "center": [43.0461, -5.3912],
+    "center": [43.0451, -5.3914],
     "bounds": [
       [43.0286, -5.4152],
       [43.0701, -5.3728]
     ],
     "stats": {
-      "slopes": "23.5 km",
+      "slopes": "23.1 km",
       "lifts": 14,
-      "elevation": "1500m - 2100m",
-      "drop": "600m"
+      "elevation": "1500m - 2019m",
+      "drop": "519m"
     },
     "liftGroups": [
       {
@@ -737,7 +897,14 @@
         "total": 14
       }
     ],
-    "slopeCount": 38
+    "slopeCount": 38,
+    "countryCode": "ES",
+    "timezone": "Europe/Madrid",
+    "season": {
+      "start": "12-01",
+      "end": "04-15",
+      "source": "Ventana genérica del 1 de diciembre al 15 de abril, sin fechas propias de la estación"
+    }
   },
   {
     "id": "lacovatilla",
@@ -750,10 +917,10 @@
       [40.3598, -5.6792]
     ],
     "stats": {
-      "slopes": "14.2 km",
+      "slopes": "13.8 km",
       "lifts": 4,
-      "elevation": "1990m - 2368m",
-      "drop": "378m"
+      "elevation": "1969m - 2351m",
+      "drop": "382m"
     },
     "liftGroups": [
       {
@@ -762,7 +929,14 @@
         "total": 4
       }
     ],
-    "slopeCount": 21
+    "slopeCount": 21,
+    "countryCode": "ES",
+    "timezone": "Europe/Madrid",
+    "season": {
+      "start": "12-01",
+      "end": "04-15",
+      "source": "Ventana genérica del 1 de diciembre al 15 de abril, sin fechas propias de la estación"
+    }
   },
   {
     "id": "tavascan",
@@ -772,13 +946,13 @@
     "center": [42.6719, 1.2135],
     "bounds": [
       [42.6612, 1.2027],
-      [42.6828, 1.2244]
+      [42.6827, 1.2243]
     ],
     "stats": {
-      "slopes": "3.8 km",
+      "slopes": "3.6 km",
       "lifts": 3,
-      "elevation": "1750m - 2250m",
-      "drop": "500m"
+      "elevation": "1711m - 2198m",
+      "drop": "487m"
     },
     "liftGroups": [
       {
@@ -787,23 +961,30 @@
         "total": 3
       }
     ],
-    "slopeCount": 9
+    "slopeCount": 9,
+    "countryCode": "ES",
+    "timezone": "Europe/Madrid",
+    "season": {
+      "start": "12-01",
+      "end": "04-15",
+      "source": "Ventana genérica del 1 de diciembre al 15 de abril, sin fechas propias de la estación"
+    }
   },
   {
     "id": "valdesqui",
     "name": "Valdesquí",
     "country": "Spain",
     "flag": "🇪🇸",
-    "center": [40.798, -3.9725],
+    "center": [40.7983, -3.9716],
     "bounds": [
       [40.7836, -3.9842],
       [40.8097, -3.9583]
     ],
     "stats": {
-      "slopes": "36.0 km",
+      "slopes": "18.9 km",
       "lifts": 15,
-      "elevation": "1860m - 2280m",
-      "drop": "420m"
+      "elevation": "1871m - 2261m",
+      "drop": "390m"
     },
     "liftGroups": [
       {
@@ -812,23 +993,30 @@
         "total": 15
       }
     ],
-    "slopeCount": 48
+    "slopeCount": 29,
+    "countryCode": "ES",
+    "timezone": "Europe/Madrid",
+    "season": {
+      "start": "12-01",
+      "end": "04-15",
+      "source": "Ventana genérica del 1 de diciembre al 15 de abril, sin fechas propias de la estación"
+    }
   },
   {
     "id": "valdezcaray",
     "name": "Valdezcaray",
     "country": "Spain",
     "flag": "🇪🇸",
-    "center": [42.2523, -2.9688],
+    "center": [42.2521, -2.9689],
     "bounds": [
       [42.2388, -2.9831],
       [42.2618, -2.9545]
     ],
     "stats": {
-      "slopes": "15.7 km",
+      "slopes": "14.9 km",
       "lifts": 9,
-      "elevation": "1530m - 2125m",
-      "drop": "595m"
+      "elevation": "1546m - 2132m",
+      "drop": "586m"
     },
     "liftGroups": [
       {
@@ -837,53 +1025,62 @@
         "total": 9
       }
     ],
-    "slopeCount": 31
+    "slopeCount": 30,
+    "countryCode": "ES",
+    "timezone": "Europe/Madrid",
+    "season": {
+      "start": "12-01",
+      "end": "04-15",
+      "source": "Ventana genérica del 1 de diciembre al 15 de abril, sin fechas propias de la estación"
+    }
   },
   {
     "id": "valgrande",
     "name": "Valgrande-Pajares",
     "country": "Spain",
     "flag": "🇪🇸",
-    "center": [42.9719, -5.7805],
+    "center": [42.9718, -5.7804],
     "bounds": [
-      [42.9622, -5.7938],
+      [42.9622, -5.7937],
       [42.9837, -5.7678]
     ],
     "stats": {
-      "slopes": "15.3 km",
-      "lifts": 6,
-      "elevation": "1450m - 1890m",
-      "drop": "440m"
+      "slopes": "14.7 km",
+      "lifts": 5,
+      "elevation": "1452m - 1843m",
+      "drop": "391m"
     },
     "liftGroups": [
-      {
-        "hours": "08:30-17:00",
-        "exposed": 1,
-        "total": 1
-      },
       {
         "hours": "08:45-16:45",
         "exposed": 0,
         "total": 5
       }
     ],
-    "slopeCount": 35
+    "slopeCount": 34,
+    "countryCode": "ES",
+    "timezone": "Europe/Madrid",
+    "season": {
+      "start": "12-01",
+      "end": "04-15",
+      "source": "Ventana genérica del 1 de diciembre al 15 de abril, sin fechas propias de la estación"
+    }
   },
   {
     "id": "valldenuria",
     "name": "Vall de Núria",
     "country": "Spain",
     "flag": "🇪🇸",
-    "center": [42.3964, 2.157],
+    "center": [42.3965, 2.1571],
     "bounds": [
       [42.3873, 2.1431],
       [42.4052, 2.1682]
     ],
     "stats": {
-      "slopes": "5.9 km",
+      "slopes": "5.6 km",
       "lifts": 7,
-      "elevation": "1964m - 2252m",
-      "drop": "288m"
+      "elevation": "1964m - 2253m",
+      "drop": "289m"
     },
     "liftGroups": [
       {
@@ -897,23 +1094,30 @@
         "total": 6
       }
     ],
-    "slopeCount": 18
+    "slopeCount": 17,
+    "countryCode": "ES",
+    "timezone": "Europe/Madrid",
+    "season": {
+      "start": "12-01",
+      "end": "04-15",
+      "source": "Ventana genérica del 1 de diciembre al 15 de abril, sin fechas propias de la estación"
+    }
   },
   {
     "id": "leitariegos",
     "name": "Valle Laciana - Leitariegos",
     "country": "Spain",
     "flag": "🇪🇸",
-    "center": [42.9895, -6.4163],
+    "center": [42.9894, -6.4162],
     "bounds": [
-      [42.9802, -6.426],
+      [42.9802, -6.4257],
       [42.9987, -6.4068]
     ],
     "stats": {
-      "slopes": "6.1 km",
+      "slopes": "6.0 km",
       "lifts": 6,
-      "elevation": "1513m - 1800m",
-      "drop": "287m"
+      "elevation": "1513m - 1790m",
+      "drop": "277m"
     },
     "liftGroups": [
       {
@@ -922,48 +1126,62 @@
         "total": 6
       }
     ],
-    "slopeCount": 13
+    "slopeCount": 13,
+    "countryCode": "ES",
+    "timezone": "Europe/Madrid",
+    "season": {
+      "start": "12-01",
+      "end": "04-15",
+      "source": "Ventana genérica del 1 de diciembre al 15 de abril, sin fechas propias de la estación"
+    }
   },
   {
     "id": "vallter2000",
     "name": "Vallter 2000",
     "country": "Spain",
     "flag": "🇪🇸",
-    "center": [42.4255, 2.2568],
+    "center": [42.4256, 2.2566],
     "bounds": [
       [42.4144, 2.239],
-      [42.438, 2.2719]
+      [42.438, 2.2717]
     ],
     "stats": {
-      "slopes": "13.1 km",
-      "lifts": 10,
-      "elevation": "1910m - 2535m",
-      "drop": "625m"
+      "slopes": "12.7 km",
+      "lifts": 9,
+      "elevation": "2009m - 2494m",
+      "drop": "485m"
     },
     "liftGroups": [
       {
         "hours": "08:45-16:45",
         "exposed": 0,
-        "total": 10
+        "total": 9
       }
     ],
-    "slopeCount": 21
+    "slopeCount": 20,
+    "countryCode": "ES",
+    "timezone": "Europe/Madrid",
+    "season": {
+      "start": "12-01",
+      "end": "04-15",
+      "source": "Ventana genérica del 1 de diciembre al 15 de abril, sin fechas propias de la estación"
+    }
   },
   {
     "id": "trecime",
     "name": "3 Zinnen Dolomites (Sexten)",
     "country": "Italy",
     "flag": "🇮🇹",
-    "center": [46.7027, 12.35],
+    "center": [46.6886, 12.3677],
     "bounds": [
-      [46.6491, 12.2703],
-      [46.7374, 12.4242]
+      [46.5981, 12.2703],
+      [46.7374, 12.4848]
     ],
     "stats": {
-      "slopes": "129.9 km",
-      "lifts": 23,
-      "elevation": "1130m - 2200m",
-      "drop": "1070m"
+      "slopes": "74.9 km",
+      "lifts": 27,
+      "elevation": "1135m - 2221m",
+      "drop": "1086m"
     },
     "liftGroups": [
       {
@@ -973,27 +1191,34 @@
       },
       {
         "hours": "08:45-16:45",
-        "exposed": 0,
-        "total": 16
+        "exposed": 2,
+        "total": 20
       }
     ],
-    "slopeCount": 166
+    "slopeCount": 110,
+    "countryCode": "IT",
+    "timezone": "Europe/Rome",
+    "season": {
+      "start": "12-01",
+      "end": "04-15",
+      "source": "Ventana genérica del 1 de diciembre al 15 de abril, sin fechas propias de la estación"
+    }
   },
   {
     "id": "abetone",
     "name": "Abetone - Val di Luce",
     "country": "Italy",
     "flag": "🇮🇹",
-    "center": [44.1318, 10.648],
+    "center": [44.1334, 10.6467],
     "bounds": [
-      [44.1041, 10.6192],
+      [44.1128, 10.6192],
       [44.1583, 10.6891]
     ],
     "stats": {
-      "slopes": "49.7 km",
-      "lifts": 18,
-      "elevation": "1240m - 1892m",
-      "drop": "652m"
+      "slopes": "36.8 km",
+      "lifts": 17,
+      "elevation": "1244m - 1888m",
+      "drop": "644m"
     },
     "liftGroups": [
       {
@@ -1003,27 +1228,34 @@
       },
       {
         "hours": "08:45-16:45",
-        "exposed": 2,
-        "total": 17
+        "exposed": 4,
+        "total": 16
       }
     ],
-    "slopeCount": 65
+    "slopeCount": 50,
+    "countryCode": "IT",
+    "timezone": "Europe/Rome",
+    "season": {
+      "start": "12-01",
+      "end": "04-15",
+      "source": "Ventana genérica del 1 de diciembre al 15 de abril, sin fechas propias de la estación"
+    }
   },
   {
     "id": "folgaria",
     "name": "Alpe Cimbra (Folgaria - Lavarone)",
     "country": "Italy",
     "flag": "🇮🇹",
-    "center": [45.8875, 11.2085],
+    "center": [45.8877, 11.2073],
     "bounds": [
-      [45.8691, 11.1527],
+      [45.8691, 11.1524],
       [45.9231, 11.2686]
     ],
     "stats": {
-      "slopes": "46.9 km",
+      "slopes": "43.7 km",
       "lifts": 31,
-      "elevation": "1166m - 1850m",
-      "drop": "684m"
+      "elevation": "1176m - 1818m",
+      "drop": "642m"
     },
     "liftGroups": [
       {
@@ -1033,27 +1265,34 @@
       },
       {
         "hours": "08:45-16:45",
-        "exposed": 2,
+        "exposed": 0,
         "total": 30
       }
     ],
-    "slopeCount": 79
+    "slopeCount": 72,
+    "countryCode": "IT",
+    "timezone": "Europe/Rome",
+    "season": {
+      "start": "12-01",
+      "end": "04-15",
+      "source": "Ventana genérica del 1 de diciembre al 15 de abril, sin fechas propias de la estación"
+    }
   },
   {
     "id": "alpelusia",
     "name": "Alpe Lusia - San Pellegrino",
     "country": "Italy",
     "flag": "🇮🇹",
-    "center": [46.3684, 11.8066],
+    "center": [46.3686, 11.8062],
     "bounds": [
       [46.3322, 11.7762],
       [46.404, 11.8644]
     ],
     "stats": {
-      "slopes": "68.4 km",
+      "slopes": "50.2 km",
       "lifts": 16,
-      "elevation": "1370m - 2513m",
-      "drop": "1143m"
+      "elevation": "1216m - 2515m",
+      "drop": "1299m"
     },
     "liftGroups": [
       {
@@ -1063,57 +1302,71 @@
       },
       {
         "hours": "08:45-16:45",
-        "exposed": 1,
+        "exposed": 3,
         "total": 14
       }
     ],
-    "slopeCount": 62
+    "slopeCount": 51,
+    "countryCode": "IT",
+    "timezone": "Europe/Rome",
+    "season": {
+      "start": "12-01",
+      "end": "04-15",
+      "source": "Ventana genérica del 1 de diciembre al 15 de abril, sin fechas propias de la estación"
+    }
   },
   {
     "id": "altabadia",
     "name": "Alta Badia",
     "country": "Italy",
     "flag": "🇮🇹",
-    "center": [46.5542, 11.8872],
+    "center": [46.5559, 11.8893],
     "bounds": [
-      [46.4999, 11.8028],
-      [46.6177, 11.9655]
+      [46.493, 11.7999],
+      [46.6196, 11.9655]
     ],
     "stats": {
-      "slopes": "146.6 km",
-      "lifts": 54,
-      "elevation": "1324m - 2778m",
-      "drop": "1454m"
+      "slopes": "108.5 km",
+      "lifts": 59,
+      "elevation": "1341m - 2521m",
+      "drop": "1180m"
     },
     "liftGroups": [
       {
         "hours": "08:30-17:00",
-        "exposed": 10,
-        "total": 10
+        "exposed": 11,
+        "total": 11
       },
       {
         "hours": "08:45-16:45",
-        "exposed": 2,
-        "total": 44
+        "exposed": 3,
+        "total": 48
       }
     ],
-    "slopeCount": 163
+    "slopeCount": 160,
+    "countryCode": "IT",
+    "timezone": "Europe/Rome",
+    "season": {
+      "start": "12-01",
+      "end": "04-15",
+      "source": "Ventana genérica del 1 de diciembre al 15 de abril, sin fechas propias de la estación"
+    }
   },
   {
     "id": "roccaraso",
     "name": "Alto Sangro - Roccaraso",
     "country": "Italy",
     "flag": "🇮🇹",
-    "center": [41.8306, 14.0226],
+    "center": [41.8306, 14.0227],
     "bounds": [
       [41.805, 13.9876],
       [41.8591, 14.0569]
     ],
     "stats": {
-      "slopes": "63.8 km",
+      "slopes": "63.3 km",
       "lifts": 28,
-      "elevation": "1390m - 2141m",
-      "drop": "751m"
+      "elevation": "1292m - 2137m",
+      "drop": "845m"
     },
     "liftGroups": [
       {
@@ -1123,147 +1376,34 @@
       },
       {
         "hours": "08:45-16:45",
-        "exposed": 0,
+        "exposed": 3,
         "total": 22
       }
     ],
-    "slopeCount": 96
+    "slopeCount": 97,
+    "countryCode": "IT",
+    "timezone": "Europe/Rome",
+    "season": {
+      "start": "12-01",
+      "end": "04-15",
+      "source": "Ventana genérica del 1 de diciembre al 15 de abril, sin fechas propias de la estación"
+    }
   },
   {
     "id": "aprica",
     "name": "Aprica",
     "country": "Italy",
     "flag": "🇮🇹",
-    "center": [46.1469, 10.155],
+    "center": [46.1411, 10.1584],
     "bounds": [
-      [46.1332, 10.1366],
-      [46.1597, 10.172]
+      [46.1191, 10.1332],
+      [46.1604, 10.1841]
     ],
     "stats": {
-      "slopes": "13.7 km",
-      "lifts": 7,
-      "elevation": "1180m - 2300m",
-      "drop": "1120m"
-    },
-    "liftGroups": [
-      {
-        "hours": "08:30-17:00",
-        "exposed": 1,
-        "total": 1
-      },
-      {
-        "hours": "08:45-16:45",
-        "exposed": 0,
-        "total": 6
-      }
-    ],
-    "slopeCount": 24
-  },
-  {
-    "id": "arabba",
-    "name": "Arabba - Marmolada",
-    "country": "Italy",
-    "flag": "🇮🇹",
-    "center": [46.4781, 11.8715],
-    "bounds": [
-      [46.4226, 11.81],
-      [46.5178, 11.9158]
-    ],
-    "stats": {
-      "slopes": "57.0 km",
-      "lifts": 21,
-      "elevation": "1446m - 3269m",
-      "drop": "1823m"
-    },
-    "liftGroups": [
-      {
-        "hours": "08:30-17:00",
-        "exposed": 6,
-        "total": 6
-      },
-      {
-        "hours": "08:45-16:45",
-        "exposed": 1,
-        "total": 15
-      }
-    ],
-    "slopeCount": 48
-  },
-  {
-    "id": "bardonecchia",
-    "name": "Bardonecchia",
-    "country": "Italy",
-    "flag": "🇮🇹",
-    "center": [45.0607, 6.7053],
-    "bounds": [
-      [45.0289, 6.6771],
-      [45.0944, 6.7592]
-    ],
-    "stats": {
-      "slopes": "52.8 km",
-      "lifts": 19,
-      "elevation": "1312m - 2800m",
-      "drop": "1488m"
-    },
-    "liftGroups": [
-      {
-        "hours": "08:30-17:00",
-        "exposed": 1,
-        "total": 1
-      },
-      {
-        "hours": "08:45-16:45",
-        "exposed": 0,
-        "total": 18
-      }
-    ],
-    "slopeCount": 66
-  },
-  {
-    "id": "belpiano",
-    "name": "Belpiano - Passo Resia (Schöneben)",
-    "country": "Italy",
-    "flag": "🇮🇹",
-    "center": [46.793, 10.4971],
-    "bounds": [
-      [46.7563, 10.4711],
-      [46.8267, 10.5369]
-    ],
-    "stats": {
-      "slopes": "26.5 km",
+      "slopes": "34.1 km",
       "lifts": 14,
-      "elevation": "1460m - 2390m",
-      "drop": "930m"
-    },
-    "liftGroups": [
-      {
-        "hours": "08:30-17:00",
-        "exposed": 4,
-        "total": 4
-      },
-      {
-        "hours": "08:45-16:45",
-        "exposed": 0,
-        "total": 10
-      }
-    ],
-    "slopeCount": 36
-  },
-  {
-    "id": "bormio",
-    "name": "Bormio",
-    "country": "Italy",
-    "flag": "🇮🇹",
-    "center": [46.4412, 10.3973],
-    "bounds": [
-      [46.4158, 10.3676],
-      [46.4686, 10.4179]
-    ],
-    "stats": {
-      "slopes": "72.2 km",
-      "lifts": 14,
-      "elevation": "1225m - 3012m",
-      "drop": "1787m"
+      "elevation": "1157m - 2254m",
+      "drop": "1097m"
     },
     "liftGroups": [
       {
@@ -1277,53 +1417,30 @@
         "total": 12
       }
     ],
-    "slopeCount": 60
+    "slopeCount": 40,
+    "countryCode": "IT",
+    "timezone": "Europe/Rome",
+    "season": {
+      "start": "12-01",
+      "end": "04-15",
+      "source": "Ventana genérica del 1 de diciembre al 15 de abril, sin fechas propias de la estación"
+    }
   },
   {
-    "id": "cervinia",
-    "name": "Breuil-Cervinia Valtournenche",
+    "id": "arabba",
+    "name": "Arabba - Marmolada",
     "country": "Italy",
     "flag": "🇮🇹",
-    "center": [45.9313, 7.6732],
+    "center": [46.4797, 11.8657],
     "bounds": [
-      [45.8793, 7.619],
-      [45.993, 7.74]
+      [46.4225, 11.8049],
+      [46.5251, 11.9158]
     ],
     "stats": {
-      "slopes": "196.5 km",
-      "lifts": 35,
-      "elevation": "1524m - 3883m",
-      "drop": "2359m"
-    },
-    "liftGroups": [
-      {
-        "hours": "08:30-17:00",
-        "exposed": 7,
-        "total": 7
-      },
-      {
-        "hours": "08:45-16:45",
-        "exposed": 5,
-        "total": 28
-      }
-    ],
-    "slopeCount": 166
-  },
-  {
-    "id": "carezza",
-    "name": "Carezza Dolomites",
-    "country": "Italy",
-    "flag": "🇮🇹",
-    "center": [46.4234, 11.5968],
-    "bounds": [
-      [46.3908, 11.5408],
-      [46.4758, 11.6195]
-    ],
-    "stats": {
-      "slopes": "24.2 km",
-      "lifts": 13,
-      "elevation": "1182m - 2337m",
-      "drop": "1155m"
+      "slopes": "50.6 km",
+      "lifts": 19,
+      "elevation": "1452m - 3205m",
+      "drop": "1753m"
     },
     "liftGroups": [
       {
@@ -1334,26 +1451,33 @@
       {
         "hours": "08:45-16:45",
         "exposed": 2,
-        "total": 7
+        "total": 13
       }
     ],
-    "slopeCount": 40
+    "slopeCount": 52,
+    "countryCode": "IT",
+    "timezone": "Europe/Rome",
+    "season": {
+      "start": "12-01",
+      "end": "04-15",
+      "source": "Ventana genérica del 1 de diciembre al 15 de abril, sin fechas propias de la estación"
+    }
   },
   {
-    "id": "chiesa",
-    "name": "Chiesa in Valmalenco (Alpe Palù)",
+    "id": "bardonecchia",
+    "name": "Bardonecchia",
     "country": "Italy",
     "flag": "🇮🇹",
-    "center": [46.2934, 9.8742],
+    "center": [45.0649, 6.714],
     "bounds": [
-      [46.2684, 9.8358],
-      [46.3133, 9.9043]
+      [45.0289, 6.677],
+      [45.0958, 6.7716]
     ],
     "stats": {
-      "slopes": "49.8 km",
-      "lifts": 9,
-      "elevation": "1000m - 2336m",
-      "drop": "1336m"
+      "slopes": "51.9 km",
+      "lifts": 20,
+      "elevation": "1275m - 2707m",
+      "drop": "1432m"
     },
     "liftGroups": [
       {
@@ -1363,477 +1487,34 @@
       },
       {
         "hours": "08:45-16:45",
-        "exposed": 1,
-        "total": 8
-      }
-    ],
-    "slopeCount": 67
-  },
-  {
-    "id": "cortina",
-    "name": "Cortina d'Ampezzo",
-    "country": "Italy",
-    "flag": "🇮🇹",
-    "center": [46.5333, 12.1043],
-    "bounds": [
-      [46.4829, 12.0038],
-      [46.5735, 12.1954]
-    ],
-    "stats": {
-      "slopes": "90.0 km",
-      "lifts": 28,
-      "elevation": "1224m - 2930m",
-      "drop": "1706m"
-    },
-    "liftGroups": [
-      {
-        "hours": "08:30-17:00",
-        "exposed": 8,
-        "total": 8
-      },
-      {
-        "hours": "08:45-16:45",
-        "exposed": 2,
-        "total": 20
-      }
-    ],
-    "slopeCount": 111
-  },
-  {
-    "id": "courmayeur",
-    "name": "Courmayeur Mont Blanc",
-    "country": "Italy",
-    "flag": "🇮🇹",
-    "center": [45.7924, 6.9346],
-    "bounds": [
-      [45.7657, 6.884],
-      [45.8187, 6.9756]
-    ],
-    "stats": {
-      "slopes": "91.1 km",
-      "lifts": 22,
-      "elevation": "1210m - 2755m",
-      "drop": "1545m"
-    },
-    "liftGroups": [
-      {
-        "hours": "08:30-17:00",
-        "exposed": 7,
-        "total": 7
-      },
-      {
-        "hours": "08:45-16:45",
-        "exposed": 0,
-        "total": 15
-      }
-    ],
-    "slopeCount": 165
-  },
-  {
-    "id": "folgarida",
-    "name": "Folgarida - Marilleva",
-    "country": "Italy",
-    "flag": "🇮🇹",
-    "center": [46.288, 10.8324],
-    "bounds": [
-      [46.248, 10.8034],
-      [46.3242, 10.8719]
-    ],
-    "stats": {
-      "slopes": "42.9 km",
-      "lifts": 26,
-      "elevation": "1300m - 2180m",
-      "drop": "880m"
-    },
-    "liftGroups": [
-      {
-        "hours": "08:30-17:00",
-        "exposed": 7,
-        "total": 7
-      },
-      {
-        "hours": "08:45-16:45",
-        "exposed": 0,
+        "exposed": 9,
         "total": 19
       }
     ],
-    "slopeCount": 75
+    "slopeCount": 69,
+    "countryCode": "IT",
+    "timezone": "Europe/Rome",
+    "season": {
+      "start": "12-01",
+      "end": "04-15",
+      "source": "Ventana genérica del 1 de diciembre al 15 de abril, sin fechas propias de la estación"
+    }
   },
   {
-    "id": "foppolo",
-    "name": "Foppolo - Carona (Brembo Ski)",
+    "id": "belpiano",
+    "name": "Belpiano - Passo Resia (Schöneben)",
     "country": "Italy",
     "flag": "🇮🇹",
-    "center": [46.0393, 9.7816],
+    "center": [46.7925, 10.4985],
     "bounds": [
-      [46.0117, 9.7461],
-      [46.0571, 9.809]
+      [46.7564, 10.4711],
+      [46.8267, 10.5369]
     ],
     "stats": {
-      "slopes": "46.0 km",
-      "lifts": 12,
-      "elevation": "1500m - 2163m",
-      "drop": "663m"
-    },
-    "liftGroups": [
-      {
-        "hours": "08:30-17:00",
-        "exposed": 1,
-        "total": 1
-      },
-      {
-        "hours": "08:45-16:45",
-        "exposed": 1,
-        "total": 11
-      }
-    ],
-    "slopeCount": 45
-  },
-  {
-    "id": "gitschberg",
-    "name": "Gitschberg Jochtal",
-    "country": "Italy",
-    "flag": "🇮🇹",
-    "center": [46.8383, 11.6705],
-    "bounds": [
-      [46.8055, 11.6174],
-      [46.8642, 11.6921]
-    ],
-    "stats": {
-      "slopes": "17.2 km",
-      "lifts": 10,
-      "elevation": "1307m - 2510m",
-      "drop": "1203m"
-    },
-    "liftGroups": [
-      {
-        "hours": "08:30-17:00",
-        "exposed": 6,
-        "total": 6
-      },
-      {
-        "hours": "08:45-16:45",
-        "exposed": 0,
-        "total": 4
-      }
-    ],
-    "slopeCount": 21
-  },
-  {
-    "id": "kronplatz",
-    "name": "Kronplatz - Plan de Corones",
-    "country": "Italy",
-    "flag": "🇮🇹",
-    "center": [46.734, 11.9584],
-    "bounds": [
-      [46.6867, 11.8879],
-      [46.7952, 12.0156]
-    ],
-    "stats": {
-      "slopes": "88.2 km",
-      "lifts": 25,
-      "elevation": "935m - 2275m",
-      "drop": "1340m"
-    },
-    "liftGroups": [
-      {
-        "hours": "08:30-17:00",
-        "exposed": 21,
-        "total": 21
-      },
-      {
-        "hours": "08:45-16:45",
-        "exposed": 0,
-        "total": 4
-      }
-    ],
-    "slopeCount": 88
-  },
-  {
-    "id": "lathuile",
-    "name": "La Thuile (Espace San Bernardo)",
-    "country": "Italy",
-    "flag": "🇮🇹",
-    "center": [45.6943, 6.9241],
-    "bounds": [
-      [45.6566, 6.8715],
-      [45.7174, 6.9578]
-    ],
-    "stats": {
-      "slopes": "147.2 km",
-      "lifts": 18,
-      "elevation": "1440m - 2800m",
-      "drop": "1360m"
-    },
-    "liftGroups": [
-      {
-        "hours": "08:30-17:00",
-        "exposed": 1,
-        "total": 1
-      },
-      {
-        "hours": "08:45-16:45",
-        "exposed": 2,
-        "total": 17
-      }
-    ],
-    "slopeCount": 183
-  },
-  {
-    "id": "limone",
-    "name": "Limone Piemonte (Riserva Bianca)",
-    "country": "Italy",
-    "flag": "🇮🇹",
-    "center": [44.1708, 7.5777],
-    "bounds": [
-      [44.147, 7.5449],
-      [44.2033, 7.6088]
-    ],
-    "stats": {
-      "slopes": "40.5 km",
-      "lifts": 17,
-      "elevation": "1050m - 2050m",
-      "drop": "1000m"
-    },
-    "liftGroups": [
-      {
-        "hours": "08:30-17:00",
-        "exposed": 1,
-        "total": 1
-      },
-      {
-        "hours": "08:45-16:45",
-        "exposed": 2,
-        "total": 16
-      }
-    ],
-    "slopeCount": 53
-  },
-  {
-    "id": "livigno",
-    "name": "Livigno",
-    "country": "Italy",
-    "flag": "🇮🇹",
-    "center": [46.5278, 10.1313],
-    "bounds": [
-      [46.5052, 10.0677],
-      [46.5532, 10.1783]
-    ],
-    "stats": {
-      "slopes": "125.0 km",
-      "lifts": 31,
-      "elevation": "1816m - 2798m",
-      "drop": "982m"
-    },
-    "liftGroups": [
-      {
-        "hours": "08:30-17:00",
-        "exposed": 6,
-        "total": 6
-      },
-      {
-        "hours": "08:45-16:45",
-        "exposed": 0,
-        "total": 25
-      }
-    ],
-    "slopeCount": 142
-  },
-  {
-    "id": "madesimo",
-    "name": "Madesimo Valchiavenna",
-    "country": "Italy",
-    "flag": "🇮🇹",
-    "center": [46.4263, 9.373],
-    "bounds": [
-      [46.4093, 9.3498],
-      [46.4464, 9.4213]
-    ],
-    "stats": {
-      "slopes": "34.7 km",
-      "lifts": 12,
-      "elevation": "1550m - 2948m",
-      "drop": "1398m"
-    },
-    "liftGroups": [
-      {
-        "hours": "08:30-17:00",
-        "exposed": 2,
-        "total": 2
-      },
-      {
-        "hours": "08:45-16:45",
-        "exposed": 0,
-        "total": 10
-      }
-    ],
-    "slopeCount": 63
-  },
-  {
-    "id": "mondole",
-    "name": "Mondolè Ski (Prato Nevoso - Artesina)",
-    "country": "Italy",
-    "flag": "🇮🇹",
-    "center": [44.25, 7.7755],
-    "bounds": [
-      [44.2225, 7.7302],
-      [44.2893, 7.8198]
-    ],
-    "stats": {
-      "slopes": "72.2 km",
-      "lifts": 24,
-      "elevation": "1300m - 2085m",
-      "drop": "785m"
-    },
-    "liftGroups": [
-      {
-        "hours": "08:30-17:00",
-        "exposed": 1,
-        "total": 1
-      },
-      {
-        "hours": "08:45-16:45",
-        "exposed": 1,
-        "total": 23
-      }
-    ],
-    "slopeCount": 93
-  },
-  {
-    "id": "cimone",
-    "name": "Monte Cimone",
-    "country": "Italy",
-    "flag": "🇮🇹",
-    "center": [44.2077, 10.7127],
-    "bounds": [
-      [44.1881, 10.6825],
-      [44.2476, 10.7373]
-    ],
-    "stats": {
-      "slopes": "49.0 km",
-      "lifts": 21,
-      "elevation": "900m - 2165m",
-      "drop": "1265m"
-    },
-    "liftGroups": [
-      {
-        "hours": "08:30-17:00",
-        "exposed": 1,
-        "total": 1
-      },
-      {
-        "hours": "08:45-16:45",
-        "exposed": 1,
-        "total": 20
-      }
-    ],
-    "slopeCount": 52
-  },
-  {
-    "id": "zoncolan",
-    "name": "Monte Zoncolan",
-    "country": "Italy",
-    "flag": "🇮🇹",
-    "center": [46.5063, 12.9371],
-    "bounds": [
-      [46.4855, 12.9116],
-      [46.5265, 12.9572]
-    ],
-    "stats": {
-      "slopes": "23.7 km",
-      "lifts": 17,
-      "elevation": "950m - 1970m",
-      "drop": "1020m"
-    },
-    "liftGroups": [
-      {
-        "hours": "08:30-17:00",
-        "exposed": 1,
-        "total": 1
-      },
-      {
-        "hours": "08:45-16:45",
-        "exposed": 0,
-        "total": 16
-      }
-    ],
-    "slopeCount": 52
-  },
-  {
-    "id": "monterosa",
-    "name": "Monterosa Ski",
-    "country": "Italy",
-    "flag": "🇮🇹",
-    "center": [45.8554, 7.8123],
-    "bounds": [
-      [45.8237, 7.7262],
-      [45.8955, 7.9408]
-    ],
-    "stats": {
-      "slopes": "66.5 km",
-      "lifts": 26,
-      "elevation": "1212m - 3275m",
-      "drop": "2063m"
-    },
-    "liftGroups": [
-      {
-        "hours": "08:30-17:00",
-        "exposed": 8,
-        "total": 8
-      },
-      {
-        "hours": "08:45-16:45",
-        "exposed": 2,
-        "total": 18
-      }
-    ],
-    "slopeCount": 68
-  },
-  {
-    "id": "ovindoli",
-    "name": "Ovindoli & Campo Felice",
-    "country": "Italy",
-    "flag": "🇮🇹",
-    "center": [42.1443, 13.4803],
-    "bounds": [
-      [42.1323, 13.4577],
-      [42.1549, 13.5013]
-    ],
-    "stats": {
-      "slopes": "15.4 km",
-      "lifts": 12,
-      "elevation": "1400m - 2220m",
-      "drop": "820m"
-    },
-    "liftGroups": [
-      {
-        "hours": "08:30-17:00",
-        "exposed": 1,
-        "total": 1
-      },
-      {
-        "hours": "08:45-16:45",
-        "exposed": 1,
-        "total": 11
-      }
-    ],
-    "slopeCount": 33
-  },
-  {
-    "id": "paganella",
-    "name": "Paganella Ski (Andalo)",
-    "country": "Italy",
-    "flag": "🇮🇹",
-    "center": [46.1508, 11.0219],
-    "bounds": [
-      [46.1321, 10.9913],
-      [46.1803, 11.0578]
-    ],
-    "stats": {
-      "slopes": "33.1 km",
+      "slopes": "25.4 km",
       "lifts": 14,
-      "elevation": "1030m - 2125m",
-      "drop": "1095m"
+      "elevation": "1461m - 2381m",
+      "drop": "920m"
     },
     "liftGroups": [
       {
@@ -1847,7 +1528,749 @@
         "total": 10
       }
     ],
-    "slopeCount": 52
+    "slopeCount": 35,
+    "countryCode": "IT",
+    "timezone": "Europe/Rome",
+    "season": {
+      "start": "12-01",
+      "end": "04-15",
+      "source": "Ventana genérica del 1 de diciembre al 15 de abril, sin fechas propias de la estación"
+    }
+  },
+  {
+    "id": "bormio",
+    "name": "Bormio",
+    "country": "Italy",
+    "flag": "🇮🇹",
+    "center": [46.441, 10.3971],
+    "bounds": [
+      [46.4157, 10.3676],
+      [46.4686, 10.4178]
+    ],
+    "stats": {
+      "slopes": "27.9 km",
+      "lifts": 14,
+      "elevation": "1202m - 3011m",
+      "drop": "1809m"
+    },
+    "liftGroups": [
+      {
+        "hours": "08:30-17:00",
+        "exposed": 2,
+        "total": 2
+      },
+      {
+        "hours": "08:45-16:45",
+        "exposed": 3,
+        "total": 12
+      }
+    ],
+    "slopeCount": 55,
+    "countryCode": "IT",
+    "timezone": "Europe/Rome",
+    "season": {
+      "start": "12-01",
+      "end": "04-15",
+      "source": "Ventana genérica del 1 de diciembre al 15 de abril, sin fechas propias de la estación"
+    }
+  },
+  {
+    "id": "cervinia",
+    "name": "Breuil-Cervinia Valtournenche",
+    "country": "Italy",
+    "flag": "🇮🇹",
+    "center": [45.9361, 7.6803],
+    "bounds": [
+      [45.8793, 7.619],
+      [46.0062, 7.74]
+    ],
+    "stats": {
+      "slopes": "118.5 km",
+      "lifts": 39,
+      "elevation": "1560m - 3891m",
+      "drop": "2331m"
+    },
+    "liftGroups": [
+      {
+        "hours": "08:30-17:00",
+        "exposed": 11,
+        "total": 11
+      },
+      {
+        "hours": "08:45-16:45",
+        "exposed": 7,
+        "total": 28
+      }
+    ],
+    "slopeCount": 137,
+    "countryCode": "IT",
+    "timezone": "Europe/Rome",
+    "season": {
+      "start": "12-01",
+      "end": "04-15",
+      "source": "Ventana genérica del 1 de diciembre al 15 de abril, sin fechas propias de la estación"
+    }
+  },
+  {
+    "id": "carezza",
+    "name": "Carezza Dolomites",
+    "country": "Italy",
+    "flag": "🇮🇹",
+    "center": [46.4245, 11.5962],
+    "bounds": [
+      [46.3908, 11.5409],
+      [46.4758, 11.6195]
+    ],
+    "stats": {
+      "slopes": "23.6 km",
+      "lifts": 13,
+      "elevation": "1128m - 2316m",
+      "drop": "1188m"
+    },
+    "liftGroups": [
+      {
+        "hours": "08:30-17:00",
+        "exposed": 6,
+        "total": 6
+      },
+      {
+        "hours": "08:45-16:45",
+        "exposed": 2,
+        "total": 7
+      }
+    ],
+    "slopeCount": 39,
+    "countryCode": "IT",
+    "timezone": "Europe/Rome",
+    "season": {
+      "start": "12-01",
+      "end": "04-15",
+      "source": "Ventana genérica del 1 de diciembre al 15 de abril, sin fechas propias de la estación"
+    }
+  },
+  {
+    "id": "chiesa",
+    "name": "Chiesa in Valmalenco (Alpe Palù)",
+    "country": "Italy",
+    "flag": "🇮🇹",
+    "center": [46.2939, 9.8724],
+    "bounds": [
+      [46.2684, 9.8359],
+      [46.3133, 9.9044]
+    ],
+    "stats": {
+      "slopes": "10.4 km",
+      "lifts": 9,
+      "elevation": "986m - 2350m",
+      "drop": "1364m"
+    },
+    "liftGroups": [
+      {
+        "hours": "08:30-17:00",
+        "exposed": 1,
+        "total": 1
+      },
+      {
+        "hours": "08:45-16:45",
+        "exposed": 2,
+        "total": 8
+      }
+    ],
+    "slopeCount": 38,
+    "countryCode": "IT",
+    "timezone": "Europe/Rome",
+    "season": {
+      "start": "12-01",
+      "end": "04-15",
+      "source": "Ventana genérica del 1 de diciembre al 15 de abril, sin fechas propias de la estación"
+    }
+  },
+  {
+    "id": "cortina",
+    "name": "Cortina d'Ampezzo",
+    "country": "Italy",
+    "flag": "🇮🇹",
+    "center": [46.5333, 12.1027],
+    "bounds": [
+      [46.4829, 11.9635],
+      [46.5731, 12.1954]
+    ],
+    "stats": {
+      "slopes": "81.6 km",
+      "lifts": 29,
+      "elevation": "1208m - 3110m",
+      "drop": "1902m"
+    },
+    "liftGroups": [
+      {
+        "hours": "08:30-17:00",
+        "exposed": 9,
+        "total": 9
+      },
+      {
+        "hours": "08:45-16:45",
+        "exposed": 5,
+        "total": 20
+      }
+    ],
+    "slopeCount": 98,
+    "countryCode": "IT",
+    "timezone": "Europe/Rome",
+    "season": {
+      "start": "12-01",
+      "end": "04-15",
+      "source": "Ventana genérica del 1 de diciembre al 15 de abril, sin fechas propias de la estación"
+    }
+  },
+  {
+    "id": "courmayeur",
+    "name": "Courmayeur Mont Blanc",
+    "country": "Italy",
+    "flag": "🇮🇹",
+    "center": [45.792, 6.9347],
+    "bounds": [
+      [45.7657, 6.9063],
+      [45.8187, 6.9756]
+    ],
+    "stats": {
+      "slopes": "37.2 km",
+      "lifts": 22,
+      "elevation": "1207m - 2741m",
+      "drop": "1534m"
+    },
+    "liftGroups": [
+      {
+        "hours": "08:30-17:00",
+        "exposed": 7,
+        "total": 7
+      },
+      {
+        "hours": "08:45-16:45",
+        "exposed": 4,
+        "total": 15
+      }
+    ],
+    "slopeCount": 61,
+    "countryCode": "IT",
+    "timezone": "Europe/Rome",
+    "season": {
+      "start": "12-01",
+      "end": "04-15",
+      "source": "Ventana genérica del 1 de diciembre al 15 de abril, sin fechas propias de la estación"
+    }
+  },
+  {
+    "id": "folgarida",
+    "name": "Folgarida - Marilleva",
+    "country": "Italy",
+    "flag": "🇮🇹",
+    "center": [46.2861, 10.832],
+    "bounds": [
+      [46.2457, 10.8034],
+      [46.3242, 10.8719]
+    ],
+    "stats": {
+      "slopes": "44.3 km",
+      "lifts": 27,
+      "elevation": "814m - 2167m",
+      "drop": "1353m"
+    },
+    "liftGroups": [
+      {
+        "hours": "08:30-17:00",
+        "exposed": 7,
+        "total": 7
+      },
+      {
+        "hours": "08:45-16:45",
+        "exposed": 4,
+        "total": 20
+      }
+    ],
+    "slopeCount": 76,
+    "countryCode": "IT",
+    "timezone": "Europe/Rome",
+    "season": {
+      "start": "12-01",
+      "end": "04-15",
+      "source": "Ventana genérica del 1 de diciembre al 15 de abril, sin fechas propias de la estación"
+    }
+  },
+  {
+    "id": "foppolo",
+    "name": "Foppolo - Carona (Brembo Ski)",
+    "country": "Italy",
+    "flag": "🇮🇹",
+    "center": [46.0391, 9.7808],
+    "bounds": [
+      [46.0117, 9.7461],
+      [46.051, 9.809]
+    ],
+    "stats": {
+      "slopes": "15.3 km",
+      "lifts": 10,
+      "elevation": "1129m - 2152m",
+      "drop": "1023m"
+    },
+    "liftGroups": [
+      {
+        "hours": "08:30-17:00",
+        "exposed": 1,
+        "total": 1
+      },
+      {
+        "hours": "08:45-16:45",
+        "exposed": 3,
+        "total": 9
+      }
+    ],
+    "slopeCount": 22,
+    "countryCode": "IT",
+    "timezone": "Europe/Rome",
+    "season": {
+      "start": "12-01",
+      "end": "04-15",
+      "source": "Ventana genérica del 1 de diciembre al 15 de abril, sin fechas propias de la estación"
+    }
+  },
+  {
+    "id": "gitschberg",
+    "name": "Gitschberg Jochtal",
+    "country": "Italy",
+    "flag": "🇮🇹",
+    "center": [46.8394, 11.6438],
+    "bounds": [
+      [46.8055, 11.5868],
+      [46.8642, 11.6921]
+    ],
+    "stats": {
+      "slopes": "30.3 km",
+      "lifts": 14,
+      "elevation": "1305m - 2494m",
+      "drop": "1189m"
+    },
+    "liftGroups": [
+      {
+        "hours": "08:30-17:00",
+        "exposed": 7,
+        "total": 7
+      },
+      {
+        "hours": "08:45-16:45",
+        "exposed": 0,
+        "total": 7
+      }
+    ],
+    "slopeCount": 39,
+    "countryCode": "IT",
+    "timezone": "Europe/Rome",
+    "season": {
+      "start": "12-01",
+      "end": "04-15",
+      "source": "Ventana genérica del 1 de diciembre al 15 de abril, sin fechas propias de la estación"
+    }
+  },
+  {
+    "id": "kronplatz",
+    "name": "Kronplatz - Plan de Corones",
+    "country": "Italy",
+    "flag": "🇮🇹",
+    "center": [46.7357, 11.9594],
+    "bounds": [
+      [46.6868, 11.8879],
+      [46.7952, 12.0156]
+    ],
+    "stats": {
+      "slopes": "75.7 km",
+      "lifts": 26,
+      "elevation": "923m - 2272m",
+      "drop": "1349m"
+    },
+    "liftGroups": [
+      {
+        "hours": "08:30-17:00",
+        "exposed": 21,
+        "total": 21
+      },
+      {
+        "hours": "08:45-16:45",
+        "exposed": 1,
+        "total": 5
+      }
+    ],
+    "slopeCount": 89,
+    "countryCode": "IT",
+    "timezone": "Europe/Rome",
+    "season": {
+      "start": "12-01",
+      "end": "04-15",
+      "source": "Ventana genérica del 1 de diciembre al 15 de abril, sin fechas propias de la estación"
+    }
+  },
+  {
+    "id": "lathuile",
+    "name": "La Thuile (Espace San Bernardo)",
+    "country": "Italy",
+    "flag": "🇮🇹",
+    "center": [45.6952, 6.9256],
+    "bounds": [
+      [45.6566, 6.8716],
+      [45.7174, 6.9578]
+    ],
+    "stats": {
+      "slopes": "77.3 km",
+      "lifts": 19,
+      "elevation": "1469m - 2609m",
+      "drop": "1140m"
+    },
+    "liftGroups": [
+      {
+        "hours": "08:30-17:00",
+        "exposed": 3,
+        "total": 3
+      },
+      {
+        "hours": "08:45-16:45",
+        "exposed": 3,
+        "total": 16
+      }
+    ],
+    "slopeCount": 85,
+    "countryCode": "IT",
+    "timezone": "Europe/Rome",
+    "season": {
+      "start": "12-01",
+      "end": "04-15",
+      "source": "Ventana genérica del 1 de diciembre al 15 de abril, sin fechas propias de la estación"
+    }
+  },
+  {
+    "id": "limone",
+    "name": "Limone Piemonte (Riserva Bianca)",
+    "country": "Italy",
+    "flag": "🇮🇹",
+    "center": [44.1707, 7.5776],
+    "bounds": [
+      [44.147, 7.5449],
+      [44.2033, 7.6088]
+    ],
+    "stats": {
+      "slopes": "39.9 km",
+      "lifts": 17,
+      "elevation": "1053m - 2053m",
+      "drop": "1000m"
+    },
+    "liftGroups": [
+      {
+        "hours": "08:30-17:00",
+        "exposed": 1,
+        "total": 1
+      },
+      {
+        "hours": "08:45-16:45",
+        "exposed": 6,
+        "total": 16
+      }
+    ],
+    "slopeCount": 53,
+    "countryCode": "IT",
+    "timezone": "Europe/Rome",
+    "season": {
+      "start": "12-01",
+      "end": "04-15",
+      "source": "Ventana genérica del 1 de diciembre al 15 de abril, sin fechas propias de la estación"
+    }
+  },
+  {
+    "id": "livigno",
+    "name": "Livigno",
+    "country": "Italy",
+    "flag": "🇮🇹",
+    "center": [46.5285, 10.1274],
+    "bounds": [
+      [46.5038, 10.0676],
+      [46.5532, 10.1783]
+    ],
+    "stats": {
+      "slopes": "74.1 km",
+      "lifts": 31,
+      "elevation": "1812m - 2790m",
+      "drop": "978m"
+    },
+    "liftGroups": [
+      {
+        "hours": "08:30-17:00",
+        "exposed": 6,
+        "total": 6
+      },
+      {
+        "hours": "08:45-16:45",
+        "exposed": 5,
+        "total": 25
+      }
+    ],
+    "slopeCount": 118,
+    "countryCode": "IT",
+    "timezone": "Europe/Rome",
+    "season": {
+      "start": "12-01",
+      "end": "04-15",
+      "source": "Ventana genérica del 1 de diciembre al 15 de abril, sin fechas propias de la estación"
+    }
+  },
+  {
+    "id": "madesimo",
+    "name": "Madesimo Valchiavenna",
+    "country": "Italy",
+    "flag": "🇮🇹",
+    "center": [46.4273, 9.3692],
+    "bounds": [
+      [46.411, 9.3498],
+      [46.4464, 9.3904]
+    ],
+    "stats": {
+      "slopes": "25.5 km",
+      "lifts": 10,
+      "elevation": "1539m - 2235m",
+      "drop": "696m"
+    },
+    "liftGroups": [
+      {
+        "hours": "08:30-17:00",
+        "exposed": 1,
+        "total": 1
+      },
+      {
+        "hours": "08:45-16:45",
+        "exposed": 2,
+        "total": 9
+      }
+    ],
+    "slopeCount": 52,
+    "countryCode": "IT",
+    "timezone": "Europe/Rome",
+    "season": {
+      "start": "12-01",
+      "end": "04-15",
+      "source": "Ventana genérica del 1 de diciembre al 15 de abril, sin fechas propias de la estación"
+    }
+  },
+  {
+    "id": "mondole",
+    "name": "Mondolè Ski (Prato Nevoso - Artesina)",
+    "country": "Italy",
+    "flag": "🇮🇹",
+    "center": [44.2495, 7.7733],
+    "bounds": [
+      [44.2225, 7.7279],
+      [44.2895, 7.8198]
+    ],
+    "stats": {
+      "slopes": "71.4 km",
+      "lifts": 26,
+      "elevation": "787m - 2089m",
+      "drop": "1302m"
+    },
+    "liftGroups": [
+      {
+        "hours": "08:30-17:00",
+        "exposed": 1,
+        "total": 1
+      },
+      {
+        "hours": "08:45-16:45",
+        "exposed": 7,
+        "total": 25
+      }
+    ],
+    "slopeCount": 97,
+    "countryCode": "IT",
+    "timezone": "Europe/Rome",
+    "season": {
+      "start": "12-01",
+      "end": "04-15",
+      "source": "Ventana genérica del 1 de diciembre al 15 de abril, sin fechas propias de la estación"
+    }
+  },
+  {
+    "id": "cimone",
+    "name": "Monte Cimone",
+    "country": "Italy",
+    "flag": "🇮🇹",
+    "center": [44.2068, 10.7126],
+    "bounds": [
+      [44.188, 10.6825],
+      [44.2337, 10.7373]
+    ],
+    "stats": {
+      "slopes": "30.1 km",
+      "lifts": 15,
+      "elevation": "1303m - 1971m",
+      "drop": "668m"
+    },
+    "liftGroups": [
+      {
+        "hours": "08:45-16:45",
+        "exposed": 2,
+        "total": 15
+      }
+    ],
+    "slopeCount": 44,
+    "countryCode": "IT",
+    "timezone": "Europe/Rome",
+    "season": {
+      "start": "12-01",
+      "end": "04-15",
+      "source": "Ventana genérica del 1 de diciembre al 15 de abril, sin fechas propias de la estación"
+    }
+  },
+  {
+    "id": "zoncolan",
+    "name": "Monte Zoncolan",
+    "country": "Italy",
+    "flag": "🇮🇹",
+    "center": [46.5058, 12.9369],
+    "bounds": [
+      [46.4855, 12.9116],
+      [46.5265, 12.9572]
+    ],
+    "stats": {
+      "slopes": "22.5 km",
+      "lifts": 16,
+      "elevation": "890m - 1964m",
+      "drop": "1074m"
+    },
+    "liftGroups": [
+      {
+        "hours": "08:30-17:00",
+        "exposed": 1,
+        "total": 1
+      },
+      {
+        "hours": "08:45-16:45",
+        "exposed": 1,
+        "total": 15
+      }
+    ],
+    "slopeCount": 50,
+    "countryCode": "IT",
+    "timezone": "Europe/Rome",
+    "season": {
+      "start": "12-01",
+      "end": "04-15",
+      "source": "Ventana genérica del 1 de diciembre al 15 de abril, sin fechas propias de la estación"
+    }
+  },
+  {
+    "id": "monterosa",
+    "name": "Monterosa Ski",
+    "country": "Italy",
+    "flag": "🇮🇹",
+    "center": [45.8557, 7.813],
+    "bounds": [
+      [45.8237, 7.7264],
+      [45.8955, 7.9408]
+    ],
+    "stats": {
+      "slopes": "65.3 km",
+      "lifts": 26,
+      "elevation": "1203m - 3254m",
+      "drop": "2051m"
+    },
+    "liftGroups": [
+      {
+        "hours": "08:30-17:00",
+        "exposed": 8,
+        "total": 8
+      },
+      {
+        "hours": "08:45-16:45",
+        "exposed": 7,
+        "total": 18
+      }
+    ],
+    "slopeCount": 64,
+    "countryCode": "IT",
+    "timezone": "Europe/Rome",
+    "season": {
+      "start": "12-01",
+      "end": "04-15",
+      "source": "Ventana genérica del 1 de diciembre al 15 de abril, sin fechas propias de la estación"
+    }
+  },
+  {
+    "id": "ovindoli",
+    "name": "Ovindoli & Campo Felice",
+    "country": "Italy",
+    "flag": "🇮🇹",
+    "center": [42.1439, 13.4807],
+    "bounds": [
+      [42.1323, 13.4577],
+      [42.1549, 13.5013]
+    ],
+    "stats": {
+      "slopes": "14.9 km",
+      "lifts": 12,
+      "elevation": "1425m - 2060m",
+      "drop": "635m"
+    },
+    "liftGroups": [
+      {
+        "hours": "08:30-17:00",
+        "exposed": 1,
+        "total": 1
+      },
+      {
+        "hours": "08:45-16:45",
+        "exposed": 1,
+        "total": 11
+      }
+    ],
+    "slopeCount": 34,
+    "countryCode": "IT",
+    "timezone": "Europe/Rome",
+    "season": {
+      "start": "12-01",
+      "end": "04-15",
+      "source": "Ventana genérica del 1 de diciembre al 15 de abril, sin fechas propias de la estación"
+    }
+  },
+  {
+    "id": "paganella",
+    "name": "Paganella Ski (Andalo)",
+    "country": "Italy",
+    "flag": "🇮🇹",
+    "center": [46.1511, 11.0204],
+    "bounds": [
+      [46.1321, 10.9906],
+      [46.1803, 11.0578]
+    ],
+    "stats": {
+      "slopes": "32.9 km",
+      "lifts": 16,
+      "elevation": "1026m - 2124m",
+      "drop": "1098m"
+    },
+    "liftGroups": [
+      {
+        "hours": "08:30-17:00",
+        "exposed": 4,
+        "total": 4
+      },
+      {
+        "hours": "08:45-16:45",
+        "exposed": 4,
+        "total": 12
+      }
+    ],
+    "slopeCount": 54,
+    "countryCode": "IT",
+    "timezone": "Europe/Rome",
+    "season": {
+      "start": "12-01",
+      "end": "04-15",
+      "source": "Ventana genérica del 1 de diciembre al 15 de abril, sin fechas propias de la estación"
+    }
   },
   {
     "id": "pianidibobbio",
@@ -1860,10 +2283,10 @@
       [45.9841, 9.5169]
     ],
     "stats": {
-      "slopes": "17.0 km",
+      "slopes": "16.3 km",
       "lifts": 12,
-      "elevation": "1340m - 1950m",
-      "drop": "610m"
+      "elevation": "811m - 1859m",
+      "drop": "1048m"
     },
     "liftGroups": [
       {
@@ -1873,27 +2296,34 @@
       },
       {
         "hours": "08:45-16:45",
-        "exposed": 0,
+        "exposed": 1,
         "total": 11
       }
     ],
-    "slopeCount": 33
+    "slopeCount": 32,
+    "countryCode": "IT",
+    "timezone": "Europe/Rome",
+    "season": {
+      "start": "12-01",
+      "end": "04-15",
+      "source": "Ventana genérica del 1 de diciembre al 15 de abril, sin fechas propias de la estación"
+    }
   },
   {
     "id": "pila",
     "name": "Pila",
     "country": "Italy",
     "flag": "🇮🇹",
-    "center": [45.671, 7.3083],
+    "center": [45.6709, 7.3083],
     "bounds": [
-      [45.6486, 7.2824],
+      [45.6487, 7.2824],
       [45.7369, 7.3311]
     ],
     "stats": {
-      "slopes": "55.0 km",
+      "slopes": "50.6 km",
       "lifts": 16,
-      "elevation": "1540m - 2750m",
-      "drop": "1210m"
+      "elevation": "571m - 2720m",
+      "drop": "2149m"
     },
     "liftGroups": [
       {
@@ -1903,27 +2333,34 @@
       },
       {
         "hours": "08:45-16:45",
-        "exposed": 2,
+        "exposed": 4,
         "total": 9
       }
     ],
-    "slopeCount": 61
+    "slopeCount": 57,
+    "countryCode": "IT",
+    "timezone": "Europe/Rome",
+    "season": {
+      "start": "12-01",
+      "end": "04-15",
+      "source": "Ventana genérica del 1 de diciembre al 15 de abril, sin fechas propias de la estación"
+    }
   },
   {
     "id": "plose",
     "name": "Plose (Bressanone)",
     "country": "Italy",
     "flag": "🇮🇹",
-    "center": [46.6882, 11.7252],
+    "center": [46.6889, 11.7235],
     "bounds": [
-      [46.671, 11.6779],
-      [46.7035, 11.7523]
+      [46.671, 11.6754],
+      [46.7054, 11.7523]
     ],
     "stats": {
-      "slopes": "25.0 km",
-      "lifts": 7,
-      "elevation": "1067m - 2505m",
-      "drop": "1438m"
+      "slopes": "22.1 km",
+      "lifts": 8,
+      "elevation": "1037m - 2502m",
+      "drop": "1465m"
     },
     "liftGroups": [
       {
@@ -1933,27 +2370,34 @@
       },
       {
         "hours": "08:45-16:45",
-        "exposed": 0,
-        "total": 4
+        "exposed": 1,
+        "total": 5
       }
     ],
-    "slopeCount": 36
+    "slopeCount": 37,
+    "countryCode": "IT",
+    "timezone": "Europe/Rome",
+    "season": {
+      "start": "12-01",
+      "end": "04-15",
+      "source": "Ventana genérica del 1 de diciembre al 15 de abril, sin fechas propias de la estación"
+    }
   },
   {
     "id": "pontedilegno",
     "name": "Pontedilegno-Tonale",
     "country": "Italy",
     "flag": "🇮🇹",
-    "center": [46.256, 10.5539],
+    "center": [46.2552, 10.5512],
     "bounds": [
       [46.2151, 10.4678],
       [46.2967, 10.5956]
     ],
     "stats": {
-      "slopes": "55.1 km",
-      "lifts": 31,
-      "elevation": "1121m - 3016m",
-      "drop": "1895m"
+      "slopes": "53.7 km",
+      "lifts": 28,
+      "elevation": "1121m - 2993m",
+      "drop": "1872m"
     },
     "liftGroups": [
       {
@@ -1963,11 +2407,18 @@
       },
       {
         "hours": "08:45-16:45",
-        "exposed": 2,
-        "total": 24
+        "exposed": 6,
+        "total": 21
       }
     ],
-    "slopeCount": 80
+    "slopeCount": 76,
+    "countryCode": "IT",
+    "timezone": "Europe/Rome",
+    "season": {
+      "start": "12-01",
+      "end": "04-15",
+      "source": "Ventana genérica del 1 de diciembre al 15 de abril, sin fechas propias de la estación"
+    }
   },
   {
     "id": "racines",
@@ -1980,10 +2431,10 @@
       [46.8694, 11.3272]
     ],
     "stats": {
-      "slopes": "23.7 km",
-      "lifts": 11,
-      "elevation": "1300m - 2150m",
-      "drop": "850m"
+      "slopes": "23.6 km",
+      "lifts": 12,
+      "elevation": "1294m - 2140m",
+      "drop": "846m"
     },
     "liftGroups": [
       {
@@ -1994,26 +2445,33 @@
       {
         "hours": "08:45-16:45",
         "exposed": 1,
-        "total": 10
+        "total": 11
       }
     ],
-    "slopeCount": 28
+    "slopeCount": 28,
+    "countryCode": "IT",
+    "timezone": "Europe/Rome",
+    "season": {
+      "start": "12-01",
+      "end": "04-15",
+      "source": "Ventana genérica del 1 de diciembre al 15 de abril, sin fechas propias de la estación"
+    }
   },
   {
     "id": "sandomenico",
     "name": "San Domenico di Varzo",
     "country": "Italy",
     "flag": "🇮🇹",
-    "center": [46.2631, 8.2056],
+    "center": [46.2637, 8.2062],
     "bounds": [
       [46.2445, 8.1832],
-      [46.2771, 8.2265]
+      [46.2771, 8.2266]
     ],
     "stats": {
-      "slopes": "19.9 km",
-      "lifts": 7,
-      "elevation": "1420m - 2550m",
-      "drop": "1130m"
+      "slopes": "18.5 km",
+      "lifts": 6,
+      "elevation": "1370m - 2487m",
+      "drop": "1117m"
     },
     "liftGroups": [
       {
@@ -2024,26 +2482,33 @@
       {
         "hours": "08:45-16:45",
         "exposed": 1,
-        "total": 6
+        "total": 5
       }
     ],
-    "slopeCount": 35
+    "slopeCount": 32,
+    "countryCode": "IT",
+    "timezone": "Europe/Rome",
+    "season": {
+      "start": "12-01",
+      "end": "04-15",
+      "source": "Ventana genérica del 1 de diciembre al 15 de abril, sin fechas propias de la estación"
+    }
   },
   {
     "id": "sanmartino",
     "name": "San Martino di Castrozza - Passo Rolle",
     "country": "Italy",
     "flag": "🇮🇹",
-    "center": [46.2689, 11.7801],
+    "center": [46.2696, 11.7806],
     "bounds": [
-      [46.2296, 11.75],
+      [46.2297, 11.7495],
       [46.3077, 11.8379]
     ],
     "stats": {
-      "slopes": "51.0 km",
+      "slopes": "41.4 km",
       "lifts": 19,
-      "elevation": "1404m - 2357m",
-      "drop": "953m"
+      "elevation": "1409m - 2614m",
+      "drop": "1205m"
     },
     "liftGroups": [
       {
@@ -2053,27 +2518,34 @@
       },
       {
         "hours": "08:45-16:45",
-        "exposed": 0,
+        "exposed": 2,
         "total": 14
       }
     ],
-    "slopeCount": 55
+    "slopeCount": 52,
+    "countryCode": "IT",
+    "timezone": "Europe/Rome",
+    "season": {
+      "start": "12-01",
+      "end": "04-15",
+      "source": "Ventana genérica del 1 de diciembre al 15 de abril, sin fechas propias de la estación"
+    }
   },
   {
     "id": "santacaterina",
     "name": "Santa Caterina Valfurva",
     "country": "Italy",
     "flag": "🇮🇹",
-    "center": [46.4028, 10.4852],
+    "center": [46.3991, 10.4843],
     "bounds": [
-      [46.3822, 10.4718],
+      [46.3761, 10.4593],
       [46.4211, 10.5022]
     ],
     "stats": {
-      "slopes": "34.9 km",
-      "lifts": 6,
-      "elevation": "1738m - 2880m",
-      "drop": "1142m"
+      "slopes": "21.9 km",
+      "lifts": 8,
+      "elevation": "1723m - 2878m",
+      "drop": "1155m"
     },
     "liftGroups": [
       {
@@ -2083,27 +2555,34 @@
       },
       {
         "hours": "08:45-16:45",
-        "exposed": 0,
-        "total": 4
+        "exposed": 1,
+        "total": 6
       }
     ],
-    "slopeCount": 25
+    "slopeCount": 37,
+    "countryCode": "IT",
+    "timezone": "Europe/Rome",
+    "season": {
+      "start": "12-01",
+      "end": "04-15",
+      "source": "Ventana genérica del 1 de diciembre al 15 de abril, sin fechas propias de la estación"
+    }
   },
   {
     "id": "obereggen",
     "name": "Ski Center Latemar (Obereggen-Pampeago)",
     "country": "Italy",
     "flag": "🇮🇹",
-    "center": [46.3504, 11.547],
+    "center": [46.3518, 11.5456],
     "bounds": [
       [46.3227, 11.5155],
       [46.3895, 11.607]
     ],
     "stats": {
-      "slopes": "85.5 km",
+      "slopes": "37.5 km",
       "lifts": 20,
-      "elevation": "1540m - 2388m",
-      "drop": "848m"
+      "elevation": "1056m - 2421m",
+      "drop": "1365m"
     },
     "liftGroups": [
       {
@@ -2113,26 +2592,33 @@
       },
       {
         "hours": "08:45-16:45",
-        "exposed": 3,
+        "exposed": 7,
         "total": 17
       }
     ],
-    "slopeCount": 113
+    "slopeCount": 71,
+    "countryCode": "IT",
+    "timezone": "Europe/Rome",
+    "season": {
+      "start": "12-01",
+      "end": "04-15",
+      "source": "Ventana genérica del 1 de diciembre al 15 de abril, sin fechas propias de la estación"
+    }
   },
   {
     "id": "civetta",
     "name": "Ski Civetta (Alleghe - Val di Zoldo)",
     "country": "Italy",
     "flag": "🇮🇹",
-    "center": [46.4045, 12.0712],
+    "center": [46.4028, 12.0724],
     "bounds": [
-      [46.3638, 12.0182],
+      [46.363, 12.0182],
       [46.4412, 12.1198]
     ],
     "stats": {
-      "slopes": "57.9 km",
-      "lifts": 26,
-      "elevation": "1000m - 2100m",
+      "slopes": "50.8 km",
+      "lifts": 27,
+      "elevation": "979m - 2079m",
       "drop": "1100m"
     },
     "liftGroups": [
@@ -2143,27 +2629,34 @@
       },
       {
         "hours": "08:45-16:45",
-        "exposed": 0,
-        "total": 23
+        "exposed": 2,
+        "total": 24
       }
     ],
-    "slopeCount": 69
+    "slopeCount": 62,
+    "countryCode": "IT",
+    "timezone": "Europe/Rome",
+    "season": {
+      "start": "12-01",
+      "end": "04-15",
+      "source": "Ventana genérica del 1 de diciembre al 15 de abril, sin fechas propias de la estación"
+    }
   },
   {
     "id": "solda",
     "name": "Solda all'Ortles (Sulden)",
     "country": "Italy",
     "flag": "🇮🇹",
-    "center": [46.513, 10.5973],
+    "center": [46.5134, 10.5976],
     "bounds": [
       [46.4826, 10.5582],
       [46.5412, 10.6302]
     ],
     "stats": {
-      "slopes": "35.6 km",
+      "slopes": "34.1 km",
       "lifts": 11,
-      "elevation": "1900m - 3250m",
-      "drop": "1350m"
+      "elevation": "1807m - 3212m",
+      "drop": "1405m"
     },
     "liftGroups": [
       {
@@ -2173,27 +2666,34 @@
       },
       {
         "hours": "08:45-16:45",
-        "exposed": 0,
+        "exposed": 2,
         "total": 7
       }
     ],
-    "slopeCount": 37
+    "slopeCount": 35,
+    "countryCode": "IT",
+    "timezone": "Europe/Rome",
+    "season": {
+      "start": "12-01",
+      "end": "04-15",
+      "source": "Ventana genérica del 1 de diciembre al 15 de abril, sin fechas propias de la estación"
+    }
   },
   {
     "id": "speikboden",
     "name": "Speikboden & Klausberg (Valle Aurina)",
     "country": "Italy",
     "flag": "🇮🇹",
-    "center": [46.982, 11.9852],
+    "center": [46.9827, 11.9844],
     "bounds": [
       [46.9589, 11.967],
       [46.9989, 12.0115]
     ],
     "stats": {
-      "slopes": "24.9 km",
+      "slopes": "23.9 km",
       "lifts": 9,
-      "elevation": "950m - 2510m",
-      "drop": "1560m"
+      "elevation": "1036m - 2477m",
+      "drop": "1441m"
     },
     "liftGroups": [
       {
@@ -2207,23 +2707,30 @@
         "total": 5
       }
     ],
-    "slopeCount": 33
+    "slopeCount": 31,
+    "countryCode": "IT",
+    "timezone": "Europe/Rome",
+    "season": {
+      "start": "12-01",
+      "end": "04-15",
+      "source": "Ventana genérica del 1 de diciembre al 15 de abril, sin fechas propias de la estación"
+    }
   },
   {
     "id": "tarvisio",
     "name": "Tarvisio - Monte Lussari",
     "country": "Italy",
     "flag": "🇮🇹",
-    "center": [46.4963, 13.5522],
+    "center": [46.4962, 13.552],
     "bounds": [
       [46.471, 13.5156],
       [46.5116, 13.584]
     ],
     "stats": {
-      "slopes": "24.0 km",
-      "lifts": 17,
-      "elevation": "754m - 1760m",
-      "drop": "1006m"
+      "slopes": "21.7 km",
+      "lifts": 16,
+      "elevation": "748m - 1773m",
+      "drop": "1025m"
     },
     "liftGroups": [
       {
@@ -2234,26 +2741,33 @@
       {
         "hours": "08:45-16:45",
         "exposed": 1,
-        "total": 16
+        "total": 15
       }
     ],
-    "slopeCount": 63
+    "slopeCount": 59,
+    "countryCode": "IT",
+    "timezone": "Europe/Rome",
+    "season": {
+      "start": "12-01",
+      "end": "04-15",
+      "source": "Ventana genérica del 1 de diciembre al 15 de abril, sin fechas propias de la estación"
+    }
   },
   {
     "id": "valgardena",
     "name": "Val Gardena - Alpe di Siusi",
     "country": "Italy",
     "flag": "🇮🇹",
-    "center": [46.5444, 11.7181],
+    "center": [46.5433, 11.7185],
     "bounds": [
-      [46.4864, 11.5587],
-      [46.6055, 11.8127]
+      [46.4863, 11.5587],
+      [46.6055, 11.832]
     ],
     "stats": {
-      "slopes": "239.6 km",
-      "lifts": 83,
-      "elevation": "1236m - 2518m",
-      "drop": "1282m"
+      "slopes": "169.7 km",
+      "lifts": 86,
+      "elevation": "1010m - 2508m",
+      "drop": "1498m"
     },
     "liftGroups": [
       {
@@ -2264,26 +2778,33 @@
       {
         "hours": "08:45-16:45",
         "exposed": 4,
-        "total": 70
+        "total": 73
       }
     ],
-    "slopeCount": 302
+    "slopeCount": 246,
+    "countryCode": "IT",
+    "timezone": "Europe/Rome",
+    "season": {
+      "start": "12-01",
+      "end": "04-15",
+      "source": "Ventana genérica del 1 de diciembre al 15 de abril, sin fechas propias de la estación"
+    }
   },
   {
     "id": "valsenales",
     "name": "Val Senales (Schnalstal)",
     "country": "Italy",
     "flag": "🇮🇹",
-    "center": [46.7739, 10.7884],
+    "center": [46.7743, 10.7888],
     "bounds": [
       [46.7476, 10.7588],
-      [46.797, 10.8142]
+      [46.7971, 10.8142]
     ],
     "stats": {
-      "slopes": "32.3 km",
-      "lifts": 12,
-      "elevation": "2011m - 3212m",
-      "drop": "1201m"
+      "slopes": "31.0 km",
+      "lifts": 11,
+      "elevation": "2004m - 3198m",
+      "drop": "1194m"
     },
     "liftGroups": [
       {
@@ -2294,56 +2815,70 @@
       {
         "hours": "08:45-16:45",
         "exposed": 2,
-        "total": 10
+        "total": 9
       }
     ],
-    "slopeCount": 44
+    "slopeCount": 44,
+    "countryCode": "IT",
+    "timezone": "Europe/Rome",
+    "season": {
+      "start": "12-01",
+      "end": "04-15",
+      "source": "Ventana genérica del 1 de diciembre al 15 de abril, sin fechas propias de la estación"
+    }
   },
   {
     "id": "valdifassa",
     "name": "Val di Fassa (Belvedere - Col Rodella)",
     "country": "Italy",
     "flag": "🇮🇹",
-    "center": [46.469, 11.7768],
+    "center": [46.4706, 11.7756],
     "bounds": [
       [46.4149, 11.6931],
-      [46.508, 11.8493]
+      [46.509, 11.8493]
     ],
     "stats": {
-      "slopes": "89.2 km",
+      "slopes": "53.0 km",
       "lifts": 27,
-      "elevation": "1320m - 2485m",
-      "drop": "1165m"
+      "elevation": "1344m - 2436m",
+      "drop": "1092m"
     },
     "liftGroups": [
       {
         "hours": "08:30-17:00",
-        "exposed": 11,
-        "total": 11
+        "exposed": 12,
+        "total": 12
       },
       {
         "hours": "08:45-16:45",
-        "exposed": 1,
-        "total": 16
+        "exposed": 0,
+        "total": 15
       }
     ],
-    "slopeCount": 81
+    "slopeCount": 70,
+    "countryCode": "IT",
+    "timezone": "Europe/Rome",
+    "season": {
+      "start": "12-01",
+      "end": "04-15",
+      "source": "Ventana genérica del 1 de diciembre al 15 de abril, sin fechas propias de la estación"
+    }
   },
   {
     "id": "vialattea",
     "name": "Via Lattea (Sestriere - Sauze d'Oulx)",
     "country": "Italy",
     "flag": "🇮🇹",
-    "center": [44.9612, 6.8248],
+    "center": [44.9604, 6.823],
     "bounds": [
-      [44.8977, 6.7039],
-      [45.0349, 6.9266]
+      [44.8891, 6.7036],
+      [45.0349, 6.9264]
     ],
     "stats": {
-      "slopes": "479.9 km",
-      "lifts": 80,
-      "elevation": "1350m - 2823m",
-      "drop": "1473m"
+      "slopes": "238.3 km",
+      "lifts": 82,
+      "elevation": "1361m - 2786m",
+      "drop": "1425m"
     },
     "liftGroups": [
       {
@@ -2353,10 +2888,54 @@
       },
       {
         "hours": "08:45-16:45",
-        "exposed": 10,
-        "total": 72
+        "exposed": 14,
+        "total": 74
       }
     ],
-    "slopeCount": 709
+    "slopeCount": 396,
+    "countryCode": "IT",
+    "timezone": "Europe/Rome",
+    "season": {
+      "start": "12-01",
+      "end": "04-15",
+      "source": "Ventana genérica del 1 de diciembre al 15 de abril, sin fechas propias de la estación"
+    }
+  },
+  {
+    "id": "beidahu",
+    "name": "Beidahu",
+    "country": "China",
+    "flag": "🇨🇳",
+    "center": [43.411, 126.6145],
+    "bounds": [
+      [43.3945, 126.5759],
+      [43.4288, 126.6598]
+    ],
+    "stats": {
+      "slopes": "59.6 km",
+      "lifts": 16,
+      "elevation": "506m - 1398m",
+      "drop": "892m"
+    },
+    "liftGroups": [
+      {
+        "hours": "08:30-17:00",
+        "exposed": 8,
+        "total": 8
+      },
+      {
+        "hours": "08:45-16:45",
+        "exposed": 2,
+        "total": 8
+      }
+    ],
+    "slopeCount": 72,
+    "countryCode": "CN",
+    "timezone": "Asia/Shanghai",
+    "season": {
+      "start": "11-13",
+      "end": "04-15",
+      "source": "Apertura de la temporada 2026-2027 el 13 de noviembre, según CCTV (http://news.cctv.com/2026/11/14/ARTICOJjWzFt4CdYSK7NueBY261114.shtml); cierre genérico"
+    }
   }
 ]

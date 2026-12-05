@@ -2,7 +2,14 @@
   "id": "sandomenico",
   "name": "San Domenico di Varzo",
   "country": "Italy",
+  "countryCode": "IT",
   "flag": "🇮🇹",
+  "timezone": "Europe/Rome",
+  "season": {
+    "start": "12-01",
+    "end": "04-15",
+    "source": "Ventana genérica del 1 de diciembre al 15 de abril, sin fechas propias de la estación"
+  },
   "bounds": [
     [
       46.2445,
@@ -10,18 +17,24 @@
     ],
     [
       46.2771,
-      8.2265
+      8.2266
     ]
   ],
   "center": [
-    46.2631,
-    8.2056
+    46.2637,
+    8.2062
   ],
   "stats": {
-    "slopes": "19.9 km",
-    "lifts": 7,
-    "elevation": "1420m - 2550m",
-    "drop": "1130m"
+    "slopes": "18.5 km",
+    "lifts": 6,
+    "elevation": "1370m - 2487m",
+    "drop": "1117m"
+  },
+  "sources": {
+    "osm": "2026-12-03T01:52:59Z",
+    "elevation": "Copernicus GLO-30",
+    "elevationNotice": "produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.",
+    "generated": "2026-12-03"
   },
   "nodes": [
     {
@@ -29,420 +42,488 @@
       "name": "CF4 Ciamporino (Base)",
       "lat": 46.260747,
       "lng": 8.192721,
-      "type": "station"
+      "type": "station",
+      "ele": 1904
     },
     {
       "id": "node_1",
       "name": "CF4 Ciamporino (Summit / Top)",
       "lat": 46.266466,
       "lng": 8.206482,
-      "type": "station"
+      "type": "station",
+      "ele": 2139
     },
     {
       "id": "node_2",
       "name": "Tappeto 1 (Base)",
       "lat": 46.260377,
       "lng": 8.195329,
-      "type": "station"
+      "type": "station",
+      "ele": 1935
     },
     {
       "id": "node_3",
       "name": "Tappeto 2 (Mid-Station / Hub)",
       "lat": 46.260973,
       "lng": 8.196534,
-      "type": "station"
+      "type": "station",
+      "ele": 1949
     },
     {
       "id": "node_4",
       "name": "CD4 Ciamporino - Dosso (Base)",
-      "lat": 46.260615,
-      "lng": 8.194674,
-      "type": "station"
+      "lat": 46.260617,
+      "lng": 8.194686,
+      "type": "station",
+      "ele": 1935
     },
     {
       "id": "node_5",
       "name": "CD4 Ciamporino - Dosso (Summit / Top)",
-      "lat": 46.262782,
-      "lng": 8.218057,
-      "type": "station"
+      "lat": 46.262742,
+      "lng": 8.218101,
+      "type": "station",
+      "ele": 2475
     },
     {
       "id": "node_6",
-      "name": "SBK6 Bondolero (Base)",
-      "lat": 46.272094,
-      "lng": 8.216744,
-      "type": "station"
-    },
-    {
-      "id": "node_7",
-      "name": "SBK6 Bondolero (Summit / Top)",
-      "lat": 46.26325,
-      "lng": 8.221549,
-      "type": "station"
-    },
-    {
-      "id": "node_8",
       "name": "Funivia San Domenico - Ciamporino (Base)",
       "lat": 46.249459,
       "lng": 8.188191,
-      "type": "station"
+      "type": "station",
+      "ele": 1370
+    },
+    {
+      "id": "node_7",
+      "name": "Funivia San Domenico - Ciamporino (Summit / Top)",
+      "lat": 46.260369,
+      "lng": 8.194029,
+      "type": "station",
+      "ele": 1930
+    },
+    {
+      "id": "node_8",
+      "name": "Junction: Casa Rossa",
+      "lat": 46.257653,
+      "lng": 8.190624,
+      "type": "intersection",
+      "ele": 1741
     },
     {
       "id": "node_9",
-      "name": "Funivia San Domenico - Ciamporino (Summit / Top)",
-      "lat": 46.260417,
-      "lng": 8.194199,
-      "type": "station"
-    },
-    {
-      "id": "node_10",
-      "name": "Tappeto 2 (Summit / Top)",
-      "lat": 46.261656,
-      "lng": 8.197366,
-      "type": "station"
-    },
-    {
-      "id": "node_11",
-      "name": "Seggiovia San Domenico - Casa Rossa (Base)",
-      "lat": 46.257605,
-      "lng": 8.190834,
-      "type": "station"
-    },
-    {
-      "id": "node_12",
-      "name": "Seggiovia San Domenico - Casa Rossa (Summit / Top)",
-      "lat": 46.250633,
-      "lng": 8.191105,
-      "type": "station"
-    },
-    {
-      "id": "node_13",
       "name": "Junction: Casa Rossa",
       "lat": 46.252638,
       "lng": 8.188611,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1503
     },
     {
-      "id": "node_14",
+      "id": "node_10",
       "name": "Junction: Casa Rossa",
       "lat": 46.252375,
       "lng": 8.188422,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1487
     },
     {
-      "id": "node_15",
+      "id": "node_11",
       "name": "Junction: Casa Rossa",
       "lat": 46.251049,
       "lng": 8.19052,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1422
     },
     {
-      "id": "node_16",
+      "id": "node_12",
+      "name": "Junction: Bondolero 2",
+      "lat": 46.26325,
+      "lng": 8.221561,
+      "type": "intersection",
+      "ele": 2487
+    },
+    {
+      "id": "node_13",
       "name": "Junction: Bondolero 2",
       "lat": 46.263722,
       "lng": 8.220578,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2469
     },
     {
-      "id": "node_17",
+      "id": "node_14",
       "name": "Junction: Bondolero 2",
       "lat": 46.269101,
       "lng": 8.218037,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2275
     },
     {
-      "id": "node_18",
+      "id": "node_15",
       "name": "Junction: Bondolero 2",
-      "lat": 46.269826,
-      "lng": 8.218871,
-      "type": "intersection"
+      "lat": 46.269873,
+      "lng": 8.218941,
+      "type": "intersection",
+      "ele": 2258
     },
     {
-      "id": "node_19",
+      "id": "node_16",
       "name": "Junction: Snow Park",
       "lat": 46.268001,
       "lng": 8.204865,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2112
     },
     {
-      "id": "node_20",
+      "id": "node_17",
       "name": "Junction: Snow Park",
       "lat": 46.262685,
       "lng": 8.196606,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1977
     },
     {
-      "id": "node_21",
+      "id": "node_18",
       "name": "Junction: Salarioli",
       "lat": 46.267573,
       "lng": 8.205939,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2122
     },
     {
-      "id": "node_22",
+      "id": "node_19",
       "name": "Junction: Salarioli",
       "lat": 46.262021,
       "lng": 8.196188,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1967
     },
     {
-      "id": "node_23",
+      "id": "node_20",
       "name": "Junction: Campo Scuola",
       "lat": 46.266182,
       "lng": 8.202894,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2062
     },
     {
-      "id": "node_24",
+      "id": "node_21",
       "name": "Junction: Campo Scuola",
       "lat": 46.263472,
       "lng": 8.198579,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2003
+    },
+    {
+      "id": "node_22",
+      "name": "Junction: Sella",
+      "lat": 46.263899,
+      "lng": 8.21961,
+      "type": "intersection",
+      "ele": 2454
+    },
+    {
+      "id": "node_23",
+      "name": "Junction: Sella",
+      "lat": 46.264147,
+      "lng": 8.219417,
+      "type": "intersection",
+      "ele": 2447
+    },
+    {
+      "id": "node_24",
+      "name": "Junction: Sella",
+      "lat": 46.265288,
+      "lng": 8.21862,
+      "type": "intersection",
+      "ele": 2399
     },
     {
       "id": "node_25",
       "name": "Junction: Sella",
-      "lat": 46.263899,
-      "lng": 8.21961,
-      "type": "intersection"
+      "lat": 46.26529,
+      "lng": 8.217712,
+      "type": "intersection",
+      "ele": 2382
     },
     {
       "id": "node_26",
       "name": "Junction: Sella",
-      "lat": 46.264147,
-      "lng": 8.219417,
-      "type": "intersection"
+      "lat": 46.26572,
+      "lng": 8.217038,
+      "type": "intersection",
+      "ele": 2363
     },
     {
       "id": "node_27",
       "name": "Junction: Sella",
-      "lat": 46.265288,
-      "lng": 8.21862,
-      "type": "intersection"
+      "lat": 46.266207,
+      "lng": 8.21352,
+      "type": "intersection",
+      "ele": 2302
     },
     {
       "id": "node_28",
       "name": "Junction: Sella",
-      "lat": 46.26529,
-      "lng": 8.217712,
-      "type": "intersection"
+      "lat": 46.26702,
+      "lng": 8.213442,
+      "type": "intersection",
+      "ele": 2287
     },
     {
       "id": "node_29",
       "name": "Junction: Sella",
-      "lat": 46.26572,
-      "lng": 8.217038,
-      "type": "intersection"
+      "lat": 46.266431,
+      "lng": 8.208056,
+      "type": "intersection",
+      "ele": 2155
     },
     {
       "id": "node_30",
       "name": "Junction: Sella",
-      "lat": 46.266207,
-      "lng": 8.21352,
-      "type": "intersection"
+      "lat": 46.266239,
+      "lng": 8.207119,
+      "type": "intersection",
+      "ele": 2144
     },
     {
       "id": "node_31",
       "name": "Junction: Sella",
-      "lat": 46.26702,
-      "lng": 8.213442,
-      "type": "intersection"
+      "lat": 46.266576,
+      "lng": 8.203973,
+      "type": "intersection",
+      "ele": 2085
     },
     {
       "id": "node_32",
-      "name": "Junction: Sella",
-      "lat": 46.266431,
-      "lng": 8.208056,
-      "type": "intersection"
-    },
-    {
-      "id": "node_33",
-      "name": "Junction: Sella",
-      "lat": 46.266239,
-      "lng": 8.207119,
-      "type": "intersection"
-    },
-    {
-      "id": "node_34",
-      "name": "Junction: Sella",
-      "lat": 46.266576,
-      "lng": 8.203973,
-      "type": "intersection"
-    },
-    {
-      "id": "node_35",
       "name": "Junction: Ciamporino",
       "lat": 46.256847,
       "lng": 8.196355,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1877
     },
     {
-      "id": "node_36",
+      "id": "node_33",
       "name": "Junction: Diei Bis",
       "lat": 46.264915,
       "lng": 8.215263,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2358
+    },
+    {
+      "id": "node_34",
+      "name": "Junction: Variante Bondolero",
+      "lat": 46.26889,
+      "lng": 8.21552,
+      "type": "intersection",
+      "ele": 2251
+    },
+    {
+      "id": "node_35",
+      "name": "Junction: Variante Bondolero",
+      "lat": 46.269194,
+      "lng": 8.215572,
+      "type": "intersection",
+      "ele": 2247
+    },
+    {
+      "id": "node_36",
+      "name": "Junction: Variante Bondolero",
+      "lat": 46.269784,
+      "lng": 8.216306,
+      "type": "intersection",
+      "ele": 2234
     },
     {
       "id": "node_37",
       "name": "Junction: Variante Bondolero",
-      "lat": 46.26889,
-      "lng": 8.21552,
-      "type": "intersection"
+      "lat": 46.270642,
+      "lng": 8.217056,
+      "type": "intersection",
+      "ele": 2218
     },
     {
       "id": "node_38",
       "name": "Junction: Variante Bondolero",
-      "lat": 46.269194,
-      "lng": 8.215572,
-      "type": "intersection"
+      "lat": 46.270995,
+      "lng": 8.216636,
+      "type": "intersection",
+      "ele": 2212
     },
     {
       "id": "node_39",
       "name": "Junction: Variante Bondolero",
-      "lat": 46.269784,
-      "lng": 8.216306,
-      "type": "intersection"
+      "lat": 46.271458,
+      "lng": 8.21691,
+      "type": "intersection",
+      "ele": 2204
     },
     {
       "id": "node_40",
-      "name": "Junction: Variante Bondolero",
-      "lat": 46.270642,
-      "lng": 8.217056,
-      "type": "intersection"
-    },
-    {
-      "id": "node_41",
-      "name": "Junction: Variante Bondolero",
-      "lat": 46.270995,
-      "lng": 8.216636,
-      "type": "intersection"
-    },
-    {
-      "id": "node_42",
-      "name": "Junction: Variante Bondolero",
-      "lat": 46.271458,
-      "lng": 8.21691,
-      "type": "intersection"
-    },
-    {
-      "id": "node_43",
       "name": "Junction: Intermedia",
       "lat": 46.263369,
       "lng": 8.203053,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2013
     },
     {
-      "id": "node_44",
-      "name": "Junction: Intermedia",
-      "lat": 46.257487,
-      "lng": 8.191175,
-      "type": "intersection"
+      "id": "node_41",
+      "name": "Seggiovia San Domenico - Casa Rossa (Summit / Top)",
+      "lat": 46.257546,
+      "lng": 8.19105,
+      "type": "station",
+      "ele": 1751
     },
     {
-      "id": "node_45",
+      "id": "node_42",
       "name": "Junction: Valletta",
       "lat": 46.265057,
       "lng": 8.209785,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2239
     },
     {
-      "id": "node_46",
+      "id": "node_43",
+      "name": "Tappeto 2 (Summit / Top)",
+      "lat": 46.261656,
+      "lng": 8.197366,
+      "type": "station",
+      "ele": 1965
+    },
+    {
+      "id": "node_44",
       "name": "Junction: La Rossa",
       "lat": 46.266191,
       "lng": 8.20758,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2150
+    },
+    {
+      "id": "node_45",
+      "name": "Junction: Campo scuola",
+      "lat": 46.262889,
+      "lng": 8.199461,
+      "type": "intersection",
+      "ele": 1989
+    },
+    {
+      "id": "node_46",
+      "name": "Junction: Campo scuola",
+      "lat": 46.262632,
+      "lng": 8.197394,
+      "type": "intersection",
+      "ele": 1977
     },
     {
       "id": "node_47",
       "name": "Junction: Campo scuola",
-      "lat": 46.262889,
-      "lng": 8.199461,
-      "type": "intersection"
+      "lat": 46.262069,
+      "lng": 8.197142,
+      "type": "intersection",
+      "ele": 1967
     },
     {
       "id": "node_48",
-      "name": "Junction: Campo scuola",
-      "lat": 46.262632,
-      "lng": 8.197394,
-      "type": "intersection"
-    },
-    {
-      "id": "node_49",
-      "name": "Junction: Campo scuola",
-      "lat": 46.262069,
-      "lng": 8.197142,
-      "type": "intersection"
-    },
-    {
-      "id": "node_50",
       "name": "Junction: Campo Scuola",
       "lat": 46.260609,
       "lng": 8.193283,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1916
+    },
+    {
+      "id": "node_49",
+      "name": "Junction: Campo Scuola",
+      "lat": 46.260789,
+      "lng": 8.194003,
+      "type": "intersection",
+      "ele": 1930
+    },
+    {
+      "id": "node_50",
+      "name": "Junction: Diei",
+      "lat": 46.263586,
+      "lng": 8.218438,
+      "type": "intersection",
+      "ele": 2457
     },
     {
       "id": "node_51",
-      "name": "Junction: Campo Scuola",
-      "lat": 46.260756,
-      "lng": 8.194125,
-      "type": "intersection"
+      "name": "Junction: La Rossa",
+      "lat": 46.262392,
+      "lng": 8.198265,
+      "type": "intersection",
+      "ele": 1978
     },
     {
       "id": "node_52",
       "name": "Junction: Diei",
-      "lat": 46.263586,
-      "lng": 8.218438,
-      "type": "intersection"
+      "lat": 46.265575,
+      "lng": 8.213211,
+      "type": "intersection",
+      "ele": 2315
     },
     {
       "id": "node_53",
-      "name": "Junction: La Rossa",
-      "lat": 46.262392,
-      "lng": 8.198265,
-      "type": "intersection"
+      "name": "Junction #54",
+      "lat": 46.26469,
+      "lng": 8.210158,
+      "type": "intersection",
+      "ele": 2249
     },
     {
       "id": "node_54",
-      "name": "Junction: Diei",
-      "lat": 46.265575,
-      "lng": 8.213211,
-      "type": "intersection"
+      "name": "Junction: Bondolero 2",
+      "lat": 46.270263,
+      "lng": 8.219325,
+      "type": "intersection",
+      "ele": 2246
     },
     {
       "id": "node_55",
-      "name": "Junction #56",
-      "lat": 46.26469,
-      "lng": 8.210158,
-      "type": "intersection"
+      "name": "Junction: Bondolero 2",
+      "lat": 46.270934,
+      "lng": 8.21912,
+      "type": "intersection",
+      "ele": 2232
     },
     {
       "id": "node_56",
-      "name": "Junction #57",
-      "lat": 46.260387,
-      "lng": 8.194933,
-      "type": "intersection"
+      "name": "Junction: Bondolero 2",
+      "lat": 46.271439,
+      "lng": 8.218245,
+      "type": "intersection",
+      "ele": 2213
     },
     {
       "id": "node_57",
-      "name": "Junction #58",
-      "lat": 46.263068,
-      "lng": 8.218299,
-      "type": "intersection"
+      "name": "Junction: Bondolero 2",
+      "lat": 46.271403,
+      "lng": 8.21747,
+      "type": "intersection",
+      "ele": 2208
     },
     {
       "id": "node_58",
-      "name": "Junction #59",
-      "lat": 46.262469,
-      "lng": 8.217994,
-      "type": "intersection"
+      "name": "Junction: Bondolero 2",
+      "lat": 46.272096,
+      "lng": 8.216733,
+      "type": "intersection",
+      "ele": 2199
     },
     {
       "id": "node_59",
       "name": "Junction #60",
       "lat": 46.250098,
       "lng": 8.188359,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1381
+    },
+    {
+      "id": "node_60",
+      "name": "Seggiovia San Domenico - Casa Rossa (Base)",
+      "lat": 46.250633,
+      "lng": 8.191105,
+      "type": "station",
+      "ele": 1420
     }
   ],
   "edges": [
@@ -453,8 +534,8 @@
       "from": "node_0",
       "to": "node_1",
       "distance": 1.22,
-      "duration": 4,
-      "elevation": 268,
+      "duration": 9,
+      "elevation": 235,
       "geometry": [
         [
           46.260792,
@@ -524,7 +605,7 @@
       "to": "node_3",
       "distance": 0.1,
       "duration": 2,
-      "elevation": 22,
+      "elevation": 14,
       "geometry": [
         [
           46.260479,
@@ -546,7 +627,7 @@
       "to": "node_5",
       "distance": 1.89,
       "duration": 7,
-      "elevation": 415,
+      "elevation": 540,
       "geometry": [
         [
           46.26069,
@@ -641,68 +722,14 @@
       "operatingHours": "08:45-16:45"
     },
     {
-      "id": "lift_299978771",
-      "name": "SBK6 Bondolero",
-      "type": "lift",
-      "from": "node_6",
-      "to": "node_7",
-      "distance": 1.04,
-      "duration": 4,
-      "elevation": 228,
-      "geometry": [
-        [
-          46.272059,
-          8.216907
-        ],
-        [
-          46.271822,
-          8.217038
-        ],
-        [
-          46.271203,
-          8.217383
-        ],
-        [
-          46.270213,
-          8.217933
-        ],
-        [
-          46.269038,
-          8.218564
-        ],
-        [
-          46.268067,
-          8.219064
-        ],
-        [
-          46.266978,
-          8.219605
-        ],
-        [
-          46.264929,
-          8.220622
-        ],
-        [
-          46.264791,
-          8.22069
-        ],
-        [
-          46.26325,
-          8.22143
-        ]
-      ],
-      "subtype": "chair_lift",
-      "operatingHours": "08:45-16:45"
-    },
-    {
       "id": "lift_299978772",
       "name": "Funivia San Domenico - Ciamporino",
       "type": "lift",
-      "from": "node_8",
-      "to": "node_9",
+      "from": "node_6",
+      "to": "node_7",
       "distance": 1.34,
-      "duration": 3,
-      "elevation": 294,
+      "duration": 4,
+      "elevation": 560,
       "geometry": [
         [
           46.249459,
@@ -726,94 +753,14 @@
       "operatingHours": "08:30-17:00"
     },
     {
-      "id": "lift_912728655",
-      "name": "Tappeto 2",
-      "type": "lift",
-      "from": "node_3",
-      "to": "node_10",
-      "distance": 0.09,
-      "duration": 2,
-      "elevation": 19,
-      "geometry": [
-        [
-          46.261078,
-          8.196608
-        ],
-        [
-          46.261734,
-          8.19732
-        ]
-      ],
-      "subtype": "magic_carpet",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_1548786194",
-      "name": "Seggiovia San Domenico - Casa Rossa",
-      "type": "lift",
-      "from": "node_11",
-      "to": "node_12",
-      "distance": 0.75,
-      "duration": 3,
-      "elevation": 165,
-      "geometry": [
-        [
-          46.257357,
-          8.190992
-        ],
-        [
-          46.256775,
-          8.190998
-        ],
-        [
-          46.256054,
-          8.191013
-        ],
-        [
-          46.255124,
-          8.191032
-        ],
-        [
-          46.253753,
-          8.191061
-        ],
-        [
-          46.253535,
-          8.191066
-        ],
-        [
-          46.252849,
-          8.19108
-        ],
-        [
-          46.251806,
-          8.191102
-        ],
-        [
-          46.250837,
-          8.191108
-        ],
-        [
-          46.250722,
-          8.191106
-        ],
-        [
-          46.250633,
-          8.191105
-        ]
-      ],
-      "subtype": "chair_lift",
-      "operatingHours": "08:45-16:45"
-    },
-    {
       "id": "piste_299978774_2",
       "name": "Casa Rossa",
       "type": "slope",
-      "from": "node_11",
-      "to": "node_13",
+      "from": "node_8",
+      "to": "node_9",
       "distance": 0.63,
       "duration": 1,
-      "elevation": -100,
+      "elevation": -238,
       "geometry": [
         [
           46.257594,
@@ -898,11 +845,11 @@
       "id": "piste_299978774_4",
       "name": "Casa Rossa",
       "type": "slope",
-      "from": "node_13",
-      "to": "node_14",
-      "distance": 0.05,
+      "from": "node_9",
+      "to": "node_10",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -16,
       "geometry": [
         [
           46.252549,
@@ -919,11 +866,11 @@
       "id": "piste_299978774_5",
       "name": "Casa Rossa",
       "type": "slope",
-      "from": "node_14",
-      "to": "node_15",
+      "from": "node_10",
+      "to": "node_11",
       "distance": 0.26,
       "duration": 1,
-      "elevation": -41,
+      "elevation": -65,
       "geometry": [
         [
           46.252303,
@@ -984,11 +931,11 @@
       "id": "piste_455719687_0",
       "name": "Bondolero 2",
       "type": "slope",
-      "from": "node_7",
-      "to": "node_16",
+      "from": "node_12",
+      "to": "node_13",
       "distance": 0.07,
       "duration": 1,
-      "elevation": -11,
+      "elevation": -18,
       "geometry": [
         [
           46.26325,
@@ -1005,11 +952,11 @@
       "id": "piste_455719687_1",
       "name": "Bondolero 2",
       "type": "slope",
-      "from": "node_16",
-      "to": "node_17",
+      "from": "node_13",
+      "to": "node_14",
       "distance": 0.65,
       "duration": 1,
-      "elevation": -104,
+      "elevation": -194,
       "geometry": [
         [
           46.263736,
@@ -1070,8 +1017,8 @@
       "id": "piste_455719687_2",
       "name": "Bondolero 2",
       "type": "slope",
-      "from": "node_17",
-      "to": "node_18",
+      "from": "node_14",
+      "to": "node_15",
       "distance": 0.11,
       "duration": 1,
       "elevation": -17,
@@ -1095,11 +1042,11 @@
       "id": "piste_455720382_3",
       "name": "Bondolero 1",
       "type": "slope",
-      "from": "node_7",
-      "to": "node_18",
+      "from": "node_12",
+      "to": "node_15",
       "distance": 0.86,
       "duration": 1,
-      "elevation": -137,
+      "elevation": -229,
       "geometry": [
         [
           46.263305,
@@ -1184,11 +1131,11 @@
       "id": "piste_455723709_0",
       "name": "Snow Park",
       "type": "slope",
-      "from": "node_19",
-      "to": "node_20",
+      "from": "node_16",
+      "to": "node_17",
       "distance": 0.98,
       "duration": 2,
-      "elevation": -156,
+      "elevation": -135,
       "geometry": [
         [
           46.268001,
@@ -1245,11 +1192,11 @@
       "id": "piste_455723710_0",
       "name": "Salarioli",
       "type": "slope",
-      "from": "node_21",
-      "to": "node_19",
+      "from": "node_18",
+      "to": "node_16",
       "distance": 0.1,
       "duration": 1,
-      "elevation": -16,
+      "elevation": -10,
       "geometry": [
         [
           46.267573,
@@ -1270,11 +1217,11 @@
       "id": "piste_455723710_1",
       "name": "Salarioli",
       "type": "slope",
-      "from": "node_19",
-      "to": "node_20",
+      "from": "node_16",
+      "to": "node_17",
       "distance": 0.89,
-      "duration": 1,
-      "elevation": -142,
+      "duration": 2,
+      "elevation": -135,
       "geometry": [
         [
           46.268001,
@@ -1315,11 +1262,11 @@
       "id": "piste_455723710_3",
       "name": "Salarioli",
       "type": "slope",
-      "from": "node_20",
-      "to": "node_22",
+      "from": "node_17",
+      "to": "node_19",
       "distance": 0.08,
       "duration": 1,
-      "elevation": -12,
+      "elevation": -10,
       "geometry": [
         [
           46.262637,
@@ -1341,10 +1288,10 @@
       "name": "Campo Scuola",
       "type": "slope",
       "from": "node_1",
-      "to": "node_21",
+      "to": "node_18",
       "distance": 0.13,
       "duration": 1,
-      "elevation": -20,
+      "elevation": -17,
       "geometry": [
         [
           46.266561,
@@ -1369,11 +1316,11 @@
       "id": "piste_455723713_1",
       "name": "Campo Scuola",
       "type": "slope",
-      "from": "node_21",
-      "to": "node_23",
+      "from": "node_18",
+      "to": "node_20",
       "distance": 0.31,
       "duration": 1,
-      "elevation": -49,
+      "elevation": -60,
       "geometry": [
         [
           46.267573,
@@ -1406,11 +1353,11 @@
       "id": "piste_455723713_3",
       "name": "Campo Scuola",
       "type": "slope",
-      "from": "node_23",
-      "to": "node_24",
+      "from": "node_20",
+      "to": "node_21",
       "distance": 0.43,
       "duration": 1,
-      "elevation": -68,
+      "elevation": -59,
       "geometry": [
         [
           46.266088,
@@ -1439,11 +1386,11 @@
       "id": "piste_455724568_0",
       "name": "Sella",
       "type": "slope",
-      "from": "node_7",
-      "to": "node_16",
+      "from": "node_12",
+      "to": "node_13",
       "distance": 0.09,
       "duration": 1,
-      "elevation": -14,
+      "elevation": -18,
       "geometry": [
         [
           46.26325,
@@ -1460,11 +1407,11 @@
       "id": "piste_455724568_1",
       "name": "Sella",
       "type": "slope",
-      "from": "node_16",
-      "to": "node_25",
+      "from": "node_13",
+      "to": "node_22",
       "distance": 0.06,
       "duration": 1,
-      "elevation": -9,
+      "elevation": -15,
       "geometry": [
         [
           46.263713,
@@ -1481,11 +1428,11 @@
       "id": "piste_455724568_2",
       "name": "Sella",
       "type": "slope",
-      "from": "node_25",
-      "to": "node_26",
-      "distance": 0.05,
+      "from": "node_22",
+      "to": "node_23",
+      "distance": 0.04,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -7,
       "geometry": [
         [
           46.263848,
@@ -1502,11 +1449,11 @@
       "id": "piste_455724568_3",
       "name": "Sella",
       "type": "slope",
-      "from": "node_26",
-      "to": "node_27",
+      "from": "node_23",
+      "to": "node_24",
       "distance": 0.14,
       "duration": 1,
-      "elevation": -22,
+      "elevation": -48,
       "geometry": [
         [
           46.264147,
@@ -1531,11 +1478,11 @@
       "id": "piste_455724568_4",
       "name": "Sella",
       "type": "slope",
-      "from": "node_27",
-      "to": "node_28",
+      "from": "node_24",
+      "to": "node_25",
       "distance": 0.06,
       "duration": 1,
-      "elevation": -9,
+      "elevation": -17,
       "geometry": [
         [
           46.265258,
@@ -1552,11 +1499,11 @@
       "id": "piste_455724568_5",
       "name": "Sella",
       "type": "slope",
-      "from": "node_28",
-      "to": "node_29",
+      "from": "node_25",
+      "to": "node_26",
       "distance": 0.07,
       "duration": 1,
-      "elevation": -11,
+      "elevation": -19,
       "geometry": [
         [
           46.265285,
@@ -1573,11 +1520,11 @@
       "id": "piste_455724568_7",
       "name": "Sella",
       "type": "slope",
-      "from": "node_29",
-      "to": "node_30",
+      "from": "node_26",
+      "to": "node_27",
       "distance": 0.27,
       "duration": 1,
-      "elevation": -43,
+      "elevation": -61,
       "geometry": [
         [
           46.265746,
@@ -1614,11 +1561,11 @@
       "id": "piste_455724568_10",
       "name": "Sella",
       "type": "slope",
-      "from": "node_30",
-      "to": "node_31",
+      "from": "node_27",
+      "to": "node_28",
       "distance": 0.07,
       "duration": 1,
-      "elevation": -11,
+      "elevation": -15,
       "geometry": [
         [
           46.266351,
@@ -1643,11 +1590,11 @@
       "id": "piste_455724568_12",
       "name": "Sella",
       "type": "slope",
-      "from": "node_31",
-      "to": "node_32",
+      "from": "node_28",
+      "to": "node_29",
       "distance": 0.4,
       "duration": 1,
-      "elevation": -64,
+      "elevation": -132,
       "geometry": [
         [
           46.267078,
@@ -1680,11 +1627,11 @@
       "id": "piste_455724568_15",
       "name": "Sella",
       "type": "slope",
-      "from": "node_32",
-      "to": "node_33",
+      "from": "node_29",
+      "to": "node_30",
       "distance": 0.05,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -11,
       "geometry": [
         [
           46.266434,
@@ -1701,11 +1648,11 @@
       "id": "piste_455724568_16",
       "name": "Sella",
       "type": "slope",
-      "from": "node_33",
+      "from": "node_30",
       "to": "node_1",
       "distance": 0.06,
       "duration": 1,
-      "elevation": -9,
+      "elevation": -5,
       "geometry": [
         [
           46.266497,
@@ -1723,10 +1670,10 @@
       "name": "Sella",
       "type": "slope",
       "from": "node_1",
-      "to": "node_34",
+      "to": "node_31",
       "distance": 0.2,
       "duration": 1,
-      "elevation": -32,
+      "elevation": -54,
       "geometry": [
         [
           46.266561,
@@ -1755,11 +1702,11 @@
       "id": "piste_455724568_20",
       "name": "Sella",
       "type": "slope",
-      "from": "node_34",
-      "to": "node_23",
+      "from": "node_31",
+      "to": "node_20",
       "distance": 0.06,
       "duration": 1,
-      "elevation": -9,
+      "elevation": -23,
       "geometry": [
         [
           46.266472,
@@ -1778,9 +1725,9 @@
       "type": "slope",
       "from": "node_4",
       "to": "node_2",
-      "distance": 0.05,
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": 0,
       "geometry": [
         [
           46.260399,
@@ -1798,10 +1745,10 @@
       "name": "Ciamporino",
       "type": "slope",
       "from": "node_2",
-      "to": "node_35",
+      "to": "node_32",
       "distance": 0.59,
       "duration": 1,
-      "elevation": -94,
+      "elevation": -58,
       "geometry": [
         [
           46.260282,
@@ -1879,10 +1826,10 @@
       "name": "Diei Bis",
       "type": "slope",
       "from": "node_5",
-      "to": "node_36",
+      "to": "node_33",
       "distance": 0.43,
       "duration": 1,
-      "elevation": -68,
+      "elevation": -117,
       "geometry": [
         [
           46.262804,
@@ -1935,11 +1882,11 @@
       "id": "piste_465409555_0",
       "name": "Variante Bondolero",
       "type": "slope",
-      "from": "node_31",
-      "to": "node_37",
+      "from": "node_28",
+      "to": "node_34",
       "distance": 0.26,
       "duration": 1,
-      "elevation": -41,
+      "elevation": -36,
       "geometry": [
         [
           46.267078,
@@ -1964,11 +1911,11 @@
       "id": "piste_465409555_1",
       "name": "Variante Bondolero",
       "type": "slope",
-      "from": "node_37",
-      "to": "node_38",
-      "distance": 0.05,
+      "from": "node_34",
+      "to": "node_35",
+      "distance": 0.04,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -4,
       "geometry": [
         [
           46.26887,
@@ -1985,11 +1932,11 @@
       "id": "piste_465409555_2",
       "name": "Variante Bondolero",
       "type": "slope",
-      "from": "node_38",
-      "to": "node_39",
+      "from": "node_35",
+      "to": "node_36",
       "distance": 0.08,
       "duration": 1,
-      "elevation": -12,
+      "elevation": -13,
       "geometry": [
         [
           46.269096,
@@ -2010,11 +1957,11 @@
       "id": "piste_465409555_7",
       "name": "Variante Bondolero",
       "type": "slope",
-      "from": "node_39",
-      "to": "node_40",
+      "from": "node_36",
+      "to": "node_37",
       "distance": 0.09,
       "duration": 1,
-      "elevation": -14,
+      "elevation": -16,
       "geometry": [
         [
           46.269923,
@@ -2035,11 +1982,11 @@
       "id": "piste_465409555_9",
       "name": "Variante Bondolero",
       "type": "slope",
-      "from": "node_40",
-      "to": "node_41",
-      "distance": 0.05,
+      "from": "node_37",
+      "to": "node_38",
+      "distance": 0.04,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -6,
       "geometry": [
         [
           46.270691,
@@ -2056,11 +2003,11 @@
       "id": "piste_465409555_12",
       "name": "Variante Bondolero",
       "type": "slope",
-      "from": "node_41",
-      "to": "node_42",
+      "from": "node_38",
+      "to": "node_39",
       "distance": 0.06,
       "duration": 1,
-      "elevation": -9,
+      "elevation": -8,
       "geometry": [
         [
           46.27104,
@@ -2077,11 +2024,11 @@
       "id": "piste_465409556_0",
       "name": "Intermedia",
       "type": "slope",
-      "from": "node_43",
-      "to": "node_35",
+      "from": "node_40",
+      "to": "node_32",
       "distance": 1.02,
-      "duration": 1,
-      "elevation": -163,
+      "duration": 2,
+      "elevation": -136,
       "geometry": [
         [
           46.263351,
@@ -2158,11 +2105,11 @@
       "id": "piste_465409556_3",
       "name": "Intermedia",
       "type": "slope",
-      "from": "node_35",
-      "to": "node_44",
+      "from": "node_32",
+      "to": "node_41",
       "distance": 0.46,
       "duration": 1,
-      "elevation": -73,
+      "elevation": -126,
       "geometry": [
         [
           46.256667,
@@ -2236,35 +2183,14 @@
       "difficulty": "red"
     },
     {
-      "id": "piste_465409556_4",
-      "name": "Intermedia",
-      "type": "slope",
-      "from": "node_44",
-      "to": "node_11",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": -8,
-      "geometry": [
-        [
-          46.257487,
-          8.191175
-        ],
-        [
-          46.257565,
-          8.191079
-        ]
-      ],
-      "difficulty": "red"
-    },
-    {
       "id": "piste_563392613_0",
       "name": "Valletta",
       "type": "slope",
-      "from": "node_45",
-      "to": "node_43",
+      "from": "node_42",
+      "to": "node_40",
       "distance": 0.57,
       "duration": 1,
-      "elevation": -91,
+      "elevation": -226,
       "geometry": [
         [
           46.265027,
@@ -2317,11 +2243,11 @@
       "id": "piste_872330619_0",
       "name": "Valletta Bis",
       "type": "slope",
-      "from": "node_45",
-      "to": "node_43",
+      "from": "node_42",
+      "to": "node_40",
       "distance": 0.55,
       "duration": 1,
-      "elevation": -88,
+      "elevation": -226,
       "geometry": [
         [
           46.265075,
@@ -2366,11 +2292,11 @@
       "id": "piste_872330620_4",
       "name": "Tappeto 2",
       "type": "slope",
-      "from": "node_10",
+      "from": "node_43",
       "to": "node_3",
       "distance": 0.08,
       "duration": 1,
-      "elevation": -12,
+      "elevation": -16,
       "geometry": [
         [
           46.261559,
@@ -2395,7 +2321,7 @@
       "to": "node_2",
       "distance": 0.06,
       "duration": 1,
-      "elevation": -9,
+      "elevation": -14,
       "geometry": [
         [
           46.260765,
@@ -2420,11 +2346,11 @@
       "id": "piste_872339125_2",
       "name": "La Rossa",
       "type": "slope",
-      "from": "node_45",
-      "to": "node_46",
+      "from": "node_42",
+      "to": "node_44",
       "distance": 0.2,
       "duration": 1,
-      "elevation": -32,
+      "elevation": -89,
       "geometry": [
         [
           46.265282,
@@ -2453,11 +2379,11 @@
       "id": "piste_872339125_3",
       "name": "La Rossa",
       "type": "slope",
-      "from": "node_46",
-      "to": "node_33",
-      "distance": 0.05,
+      "from": "node_44",
+      "to": "node_30",
+      "distance": 0.01,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -6,
       "geometry": [
         [
           46.266191,
@@ -2474,11 +2400,11 @@
       "id": "piste_904117156_0",
       "name": "Bondolero 2 (muro)",
       "type": "slope",
-      "from": "node_17",
-      "to": "node_40",
+      "from": "node_14",
+      "to": "node_37",
       "distance": 0.19,
       "duration": 1,
-      "elevation": -30,
+      "elevation": -57,
       "geometry": [
         [
           46.269101,
@@ -2499,11 +2425,11 @@
       "id": "piste_904117157_0",
       "name": "Campo scuola",
       "type": "slope",
-      "from": "node_24",
-      "to": "node_47",
+      "from": "node_21",
+      "to": "node_45",
       "distance": 0.08,
       "duration": 1,
-      "elevation": -12,
+      "elevation": -14,
       "geometry": [
         [
           46.263472,
@@ -2524,11 +2450,11 @@
       "id": "piste_904117158_0",
       "name": "Campo scuola",
       "type": "slope",
-      "from": "node_48",
-      "to": "node_49",
+      "from": "node_46",
+      "to": "node_47",
       "distance": 0.06,
       "duration": 1,
-      "elevation": -9,
+      "elevation": -10,
       "geometry": [
         [
           46.262632,
@@ -2543,39 +2469,43 @@
     },
     {
       "id": "piste_904117159_0",
-      "name": "Piste 904117159",
+      "name": "",
       "type": "slope",
-      "from": "node_9",
-      "to": "node_4",
+      "from": "node_4",
+      "to": "node_7",
       "distance": 0.07,
       "duration": 1,
-      "elevation": -11,
+      "elevation": -5,
       "geometry": [
         [
-          46.260313,
-          8.194129
+          46.260399,
+          8.194904
         ],
         [
           46.260177,
           8.194539
         ],
         [
-          46.260399,
-          8.194904
+          46.260313,
+          8.194129
         ]
       ],
       "difficulty": "blue"
     },
     {
-      "id": "piste_904117159_3",
-      "name": "Piste 904117159",
+      "id": "piste_904117159_2",
+      "name": "",
       "type": "slope",
-      "from": "node_9",
-      "to": "node_50",
-      "distance": 0.05,
+      "from": "node_7",
+      "to": "node_48",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -14,
       "geometry": [
+        [
+          46.260377,
+          8.193845
+        ],
         [
           46.260428,
           8.193651
@@ -2591,11 +2521,11 @@
       "id": "piste_904117161_0",
       "name": "Dosso",
       "type": "slope",
-      "from": "node_7",
+      "from": "node_12",
       "to": "node_5",
       "distance": 0.25,
       "duration": 1,
-      "elevation": -40,
+      "elevation": -12,
       "geometry": [
         [
           46.26325,
@@ -2622,13 +2552,13 @@
     },
     {
       "id": "piste_904117162_1",
-      "name": "Piste 904117162",
+      "name": "",
       "type": "slope",
-      "from": "node_52",
-      "to": "node_25",
+      "from": "node_50",
+      "to": "node_22",
       "distance": 0.09,
       "duration": 1,
-      "elevation": -14,
+      "elevation": -3,
       "geometry": [
         [
           46.263632,
@@ -2647,13 +2577,13 @@
     },
     {
       "id": "piste_904117163_0",
-      "name": "Piste 904117163",
+      "name": "",
       "type": "slope",
-      "from": "node_16",
-      "to": "node_52",
+      "from": "node_13",
+      "to": "node_50",
       "distance": 0.16,
       "duration": 1,
-      "elevation": -25,
+      "elevation": -12,
       "geometry": [
         [
           46.263713,
@@ -2676,13 +2606,13 @@
     },
     {
       "id": "piste_907312317_1",
-      "name": "Piste 907312317",
+      "name": "",
       "type": "slope",
-      "from": "node_53",
-      "to": "node_10",
+      "from": "node_51",
+      "to": "node_43",
       "distance": 0.09,
       "duration": 1,
-      "elevation": -14,
+      "elevation": -13,
       "geometry": [
         [
           46.262251,
@@ -2699,11 +2629,11 @@
       "id": "piste_911974884_0",
       "name": "Bondolero 3 bis",
       "type": "slope",
-      "from": "node_29",
-      "to": "node_37",
+      "from": "node_26",
+      "to": "node_34",
       "distance": 0.38,
       "duration": 1,
-      "elevation": -60,
+      "elevation": -112,
       "geometry": [
         [
           46.265703,
@@ -2752,11 +2682,11 @@
       "id": "piste_911974885_1",
       "name": "Bondolero 3",
       "type": "slope",
-      "from": "node_27",
-      "to": "node_39",
+      "from": "node_24",
+      "to": "node_36",
       "distance": 0.56,
       "duration": 1,
-      "elevation": -89,
+      "elevation": -165,
       "geometry": [
         [
           46.265333,
@@ -2813,11 +2743,11 @@
       "id": "piste_911974889_1",
       "name": "Sella",
       "type": "slope",
-      "from": "node_28",
-      "to": "node_30",
+      "from": "node_25",
+      "to": "node_27",
       "distance": 0.34,
       "duration": 1,
-      "elevation": -54,
+      "elevation": -80,
       "geometry": [
         [
           46.265297,
@@ -2870,11 +2800,11 @@
       "id": "piste_912393384_0",
       "name": "Campo Scuola",
       "type": "slope",
-      "from": "node_48",
-      "to": "node_22",
+      "from": "node_46",
+      "to": "node_19",
       "distance": 0.11,
       "duration": 1,
-      "elevation": -17,
+      "elevation": -10,
       "geometry": [
         [
           46.262632,
@@ -2891,11 +2821,11 @@
       "id": "piste_912393384_1",
       "name": "Campo Scuola",
       "type": "slope",
-      "from": "node_22",
-      "to": "node_51",
+      "from": "node_19",
+      "to": "node_49",
       "distance": 0.23,
       "duration": 1,
-      "elevation": -36,
+      "elevation": -37,
       "geometry": [
         [
           46.262021,
@@ -2920,11 +2850,11 @@
       "id": "piste_912393384_2",
       "name": "Campo Scuola",
       "type": "slope",
-      "from": "node_51",
-      "to": "node_50",
-      "distance": 0.05,
+      "from": "node_49",
+      "to": "node_48",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -14,
       "geometry": [
         [
           46.26088,
@@ -2941,11 +2871,11 @@
       "id": "piste_912393384_4",
       "name": "Campo Scuola",
       "type": "slope",
-      "from": "node_50",
+      "from": "node_48",
       "to": "node_0",
-      "distance": 0.05,
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -12,
       "geometry": [
         [
           46.260607,
@@ -2962,11 +2892,11 @@
       "id": "piste_912393385_0",
       "name": "Campo Scuola",
       "type": "slope",
-      "from": "node_24",
-      "to": "node_48",
+      "from": "node_21",
+      "to": "node_46",
       "distance": 0.13,
       "duration": 1,
-      "elevation": -20,
+      "elevation": -26,
       "geometry": [
         [
           46.263472,
@@ -2991,11 +2921,11 @@
       "id": "piste_912393389_1",
       "name": "Diei",
       "type": "slope",
-      "from": "node_52",
-      "to": "node_36",
+      "from": "node_50",
+      "to": "node_33",
       "distance": 0.29,
       "duration": 1,
-      "elevation": -46,
+      "elevation": -99,
       "geometry": [
         [
           46.263804,
@@ -3028,11 +2958,11 @@
       "id": "piste_912393390_0",
       "name": "Diei",
       "type": "slope",
-      "from": "node_36",
-      "to": "node_54",
+      "from": "node_33",
+      "to": "node_52",
       "distance": 0.18,
       "duration": 1,
-      "elevation": -28,
+      "elevation": -43,
       "geometry": [
         [
           46.264915,
@@ -3061,11 +2991,11 @@
       "id": "piste_912393390_1",
       "name": "Diei",
       "type": "slope",
-      "from": "node_54",
-      "to": "node_45",
+      "from": "node_52",
+      "to": "node_42",
       "distance": 0.29,
       "duration": 1,
-      "elevation": -46,
+      "elevation": -76,
       "geometry": [
         [
           46.265575,
@@ -3108,13 +3038,13 @@
     },
     {
       "id": "piste_912393391_3",
-      "name": "Piste 912393391",
+      "name": "",
       "type": "slope",
-      "from": "node_55",
-      "to": "node_45",
-      "distance": 0.05,
+      "from": "node_53",
+      "to": "node_42",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -10,
       "geometry": [
         [
           46.264785,
@@ -3131,11 +3061,11 @@
       "id": "piste_912393392_0",
       "name": "Sella",
       "type": "slope",
-      "from": "node_30",
-      "to": "node_54",
+      "from": "node_27",
+      "to": "node_52",
       "distance": 0.08,
       "duration": 1,
-      "elevation": -12,
+      "elevation": 13,
       "geometry": [
         [
           46.266213,
@@ -3150,13 +3080,13 @@
     },
     {
       "id": "piste_912393397_1",
-      "name": "Piste 912393397",
+      "name": "",
       "type": "slope",
-      "from": "node_51",
+      "from": "node_49",
       "to": "node_4",
-      "distance": 0.05,
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": 5,
       "geometry": [
         [
           46.260709,
@@ -3171,13 +3101,13 @@
     },
     {
       "id": "piste_912393398_0",
-      "name": "Piste 912393398",
+      "name": "",
       "type": "slope",
-      "from": "node_33",
+      "from": "node_30",
       "to": "node_1",
       "distance": 0.05,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -5,
       "geometry": [
         [
           46.266349,
@@ -3194,11 +3124,11 @@
       "id": "piste_912393400_1",
       "name": "La Rossa",
       "type": "slope",
-      "from": "node_47",
-      "to": "node_53",
+      "from": "node_45",
+      "to": "node_51",
       "distance": 0.08,
       "duration": 1,
-      "elevation": -12,
+      "elevation": -11,
       "geometry": [
         [
           46.262811,
@@ -3219,11 +3149,11 @@
       "id": "piste_912393400_3",
       "name": "La Rossa",
       "type": "slope",
-      "from": "node_53",
-      "to": "node_49",
+      "from": "node_51",
+      "to": "node_47",
       "distance": 0.08,
       "duration": 1,
-      "elevation": -12,
+      "elevation": -11,
       "geometry": [
         [
           46.262396,
@@ -3244,11 +3174,11 @@
       "id": "piste_912393400_5",
       "name": "La Rossa",
       "type": "slope",
-      "from": "node_49",
+      "from": "node_47",
       "to": "node_4",
       "distance": 0.22,
       "duration": 1,
-      "elevation": -35,
+      "elevation": -32,
       "geometry": [
         [
           46.262056,
@@ -3282,10 +3212,10 @@
       "name": "La Rossa",
       "type": "slope",
       "from": "node_4",
-      "to": "node_51",
-      "distance": 0.05,
+      "to": "node_49",
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -5,
       "geometry": [
         [
           46.26083,
@@ -3300,13 +3230,13 @@
     },
     {
       "id": "piste_912393402_0",
-      "name": "Piste 912393402",
+      "name": "",
       "type": "slope",
-      "from": "node_32",
-      "to": "node_33",
+      "from": "node_29",
+      "to": "node_30",
       "distance": 0.05,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -11,
       "geometry": [
         [
           46.266431,
@@ -3324,10 +3254,10 @@
       "name": "Sella",
       "type": "slope",
       "from": "node_5",
-      "to": "node_52",
+      "to": "node_50",
       "distance": 0.07,
       "duration": 1,
-      "elevation": -11,
+      "elevation": -18,
       "geometry": [
         [
           46.262804,
@@ -3348,11 +3278,11 @@
       "id": "piste_912393424_0",
       "name": "Intermedia",
       "type": "slope",
-      "from": "node_34",
-      "to": "node_43",
+      "from": "node_31",
+      "to": "node_40",
       "distance": 0.39,
       "duration": 1,
-      "elevation": -62,
+      "elevation": -72,
       "geometry": [
         [
           46.266591,
@@ -3401,11 +3331,11 @@
       "id": "piste_912393426_0",
       "name": "Valletta",
       "type": "slope",
-      "from": "node_43",
-      "to": "node_47",
+      "from": "node_40",
+      "to": "node_45",
       "distance": 0.28,
       "duration": 1,
-      "elevation": -44,
+      "elevation": -24,
       "geometry": [
         [
           46.263351,
@@ -3427,144 +3357,37 @@
       "difficulty": "black"
     },
     {
-      "id": "piste_912728659_2",
-      "name": "Piste 912728659",
-      "type": "slope",
-      "from": "node_9",
-      "to": "node_56",
-      "distance": 0.07,
-      "duration": 1,
-      "elevation": -11,
+      "id": "lift_912728655",
+      "name": "Tappeto 2",
+      "type": "lift",
+      "from": "node_3",
+      "to": "node_43",
+      "distance": 0.09,
+      "duration": 2,
+      "elevation": 16,
       "geometry": [
         [
-          46.260279,
-          8.19419
+          46.261078,
+          8.196608
         ],
         [
-          46.260178,
-          8.194343
-        ],
-        [
-          46.260159,
-          8.194333
-        ],
-        [
-          46.260131,
-          8.194375
-        ],
-        [
-          46.260045,
-          8.194505
-        ],
-        [
-          46.259971,
-          8.194655
-        ],
-        [
-          46.260136,
-          8.194759
+          46.261734,
+          8.19732
         ]
       ],
-      "difficulty": "blue"
+      "subtype": "magic_carpet",
+      "operatingHours": "08:45-16:45"
     },
     {
-      "id": "piste_912728659_13",
-      "name": "Piste 912728659",
-      "type": "slope",
-      "from": "node_56",
-      "to": "node_4",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": -8,
-      "geometry": [
-        [
-          46.260658,
-          8.194737
-        ],
-        [
-          46.260595,
-          8.194536
-        ]
-      ],
-      "difficulty": "blue"
-    },
-    {
-      "id": "piste_912728659_14",
-      "name": "Piste 912728659",
-      "type": "slope",
-      "from": "node_4",
-      "to": "node_51",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": -8,
-      "geometry": [
-        [
-          46.260595,
-          8.194536
-        ],
-        [
-          46.260716,
-          8.194432
-        ]
-      ],
-      "difficulty": "blue"
-    },
-    {
-      "id": "piste_912728659_17",
-      "name": "Piste 912728659",
-      "type": "slope",
-      "from": "node_51",
-      "to": "node_9",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": -8,
-      "geometry": [
-        [
-          46.260745,
-          8.194198
-        ],
-        [
-          46.26063,
-          8.194029
-        ]
-      ],
-      "difficulty": "blue"
-    },
-    {
-      "id": "piste_912728659_24",
-      "name": "Piste 912728659",
-      "type": "slope",
-      "from": "node_56",
-      "to": "node_9",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": -8,
-      "geometry": [
-        [
-          46.260405,
-          8.194745
-        ],
-        [
-          46.260338,
-          8.194544
-        ]
-      ],
-      "difficulty": "blue"
-    },
-    {
-      "id": "piste_912728680_1",
+      "id": "piste_912728680_2",
       "name": "Bondolero 2",
       "type": "slope",
-      "from": "node_18",
-      "to": "node_42",
-      "distance": 0.31,
+      "from": "node_15",
+      "to": "node_54",
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -49,
+      "elevation": -12,
       "geometry": [
-        [
-          46.269912,
-          8.218935
-        ],
         [
           46.270014,
           8.219153
@@ -3572,7 +3395,20 @@
         [
           46.270165,
           8.219311
-        ],
+        ]
+      ],
+      "difficulty": "black"
+    },
+    {
+      "id": "piste_912728680_4",
+      "name": "Bondolero 2",
+      "type": "slope",
+      "from": "node_54",
+      "to": "node_55",
+      "distance": 0.07,
+      "duration": 1,
+      "elevation": -14,
+      "geometry": [
         [
           46.270361,
           8.219339
@@ -3580,7 +3416,41 @@
         [
           46.270934,
           8.21912
+        ]
+      ],
+      "difficulty": "black"
+    },
+    {
+      "id": "piste_912728680_5",
+      "name": "Bondolero 2",
+      "type": "slope",
+      "from": "node_55",
+      "to": "node_56",
+      "distance": 0.09,
+      "duration": 1,
+      "elevation": -19,
+      "geometry": [
+        [
+          46.270934,
+          8.21912
         ],
+        [
+          46.271439,
+          8.218245
+        ]
+      ],
+      "difficulty": "black"
+    },
+    {
+      "id": "piste_912728680_6",
+      "name": "Bondolero 2",
+      "type": "slope",
+      "from": "node_56",
+      "to": "node_57",
+      "distance": 0.04,
+      "duration": 1,
+      "elevation": -5,
+      "geometry": [
         [
           46.271439,
           8.218245
@@ -3588,7 +3458,20 @@
         [
           46.27141,
           8.217676
-        ],
+        ]
+      ],
+      "difficulty": "black"
+    },
+    {
+      "id": "piste_912728680_8",
+      "name": "Bondolero 2",
+      "type": "slope",
+      "from": "node_57",
+      "to": "node_39",
+      "distance": 0.02,
+      "duration": 1,
+      "elevation": -4,
+      "geometry": [
         [
           46.271396,
           8.217265
@@ -3601,14 +3484,14 @@
       "difficulty": "black"
     },
     {
-      "id": "piste_912728680_3",
+      "id": "piste_912728680_10",
       "name": "Bondolero 2",
       "type": "slope",
-      "from": "node_42",
-      "to": "node_6",
+      "from": "node_39",
+      "to": "node_58",
       "distance": 0.05,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -5,
       "geometry": [
         [
           46.271565,
@@ -3622,19 +3505,15 @@
       "difficulty": "black"
     },
     {
-      "id": "piste_912728681_1",
+      "id": "piste_912728681_2",
       "name": "Bondolero 1",
       "type": "slope",
-      "from": "node_18",
-      "to": "node_42",
-      "distance": 0.31,
+      "from": "node_15",
+      "to": "node_54",
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -49,
+      "elevation": -12,
       "geometry": [
-        [
-          46.269912,
-          8.218935
-        ],
         [
           46.270014,
           8.219153
@@ -3642,7 +3521,20 @@
         [
           46.270165,
           8.219311
-        ],
+        ]
+      ],
+      "difficulty": "black"
+    },
+    {
+      "id": "piste_912728681_4",
+      "name": "Bondolero 1",
+      "type": "slope",
+      "from": "node_54",
+      "to": "node_55",
+      "distance": 0.07,
+      "duration": 1,
+      "elevation": -14,
+      "geometry": [
         [
           46.270361,
           8.219339
@@ -3650,7 +3542,41 @@
         [
           46.270934,
           8.21912
+        ]
+      ],
+      "difficulty": "black"
+    },
+    {
+      "id": "piste_912728681_5",
+      "name": "Bondolero 1",
+      "type": "slope",
+      "from": "node_55",
+      "to": "node_56",
+      "distance": 0.09,
+      "duration": 1,
+      "elevation": -19,
+      "geometry": [
+        [
+          46.270934,
+          8.21912
         ],
+        [
+          46.271439,
+          8.218245
+        ]
+      ],
+      "difficulty": "black"
+    },
+    {
+      "id": "piste_912728681_6",
+      "name": "Bondolero 1",
+      "type": "slope",
+      "from": "node_56",
+      "to": "node_57",
+      "distance": 0.04,
+      "duration": 1,
+      "elevation": -5,
+      "geometry": [
         [
           46.271439,
           8.218245
@@ -3658,7 +3584,20 @@
         [
           46.27141,
           8.217676
-        ],
+        ]
+      ],
+      "difficulty": "black"
+    },
+    {
+      "id": "piste_912728681_8",
+      "name": "Bondolero 1",
+      "type": "slope",
+      "from": "node_57",
+      "to": "node_39",
+      "distance": 0.02,
+      "duration": 1,
+      "elevation": -4,
+      "geometry": [
         [
           46.271396,
           8.217265
@@ -3671,14 +3610,14 @@
       "difficulty": "black"
     },
     {
-      "id": "piste_912728681_3",
+      "id": "piste_912728681_10",
       "name": "Bondolero 1",
       "type": "slope",
-      "from": "node_42",
-      "to": "node_6",
+      "from": "node_39",
+      "to": "node_58",
       "distance": 0.05,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -5,
       "geometry": [
         [
           46.271565,
@@ -3695,11 +3634,11 @@
       "id": "piste_915416518_0",
       "name": "Varinte Bondolero 2",
       "type": "slope",
-      "from": "node_37",
-      "to": "node_38",
+      "from": "node_34",
+      "to": "node_35",
       "distance": 0.05,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -4,
       "geometry": [
         [
           46.26887,
@@ -3716,11 +3655,11 @@
       "id": "piste_915416518_1",
       "name": "Varinte Bondolero 2",
       "type": "slope",
-      "from": "node_38",
-      "to": "node_41",
+      "from": "node_35",
+      "to": "node_38",
       "distance": 0.21,
       "duration": 1,
-      "elevation": -33,
+      "elevation": -35,
       "geometry": [
         [
           46.269293,
@@ -3750,109 +3689,14 @@
       "difficulty": "blue"
     },
     {
-      "id": "piste_915416519_2",
-      "name": "Piste 915416519",
-      "type": "slope",
-      "from": "node_5",
-      "to": "node_57",
-      "distance": 0.1,
-      "duration": 1,
-      "elevation": -16,
-      "geometry": [
-        [
-          46.262873,
-          8.217697
-        ],
-        [
-          46.26293,
-          8.217654
-        ],
-        [
-          46.2632,
-          8.217863
-        ],
-        [
-          46.26322,
-          8.218006
-        ],
-        [
-          46.263296,
-          8.218049
-        ],
-        [
-          46.26322,
-          8.218299
-        ],
-        [
-          46.263068,
-          8.218299
-        ]
-      ],
-      "difficulty": "red"
-    },
-    {
-      "id": "piste_915416519_3",
-      "name": "Piste 915416519",
-      "type": "slope",
-      "from": "node_57",
-      "to": "node_5",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": -8,
-      "geometry": [
-        [
-          46.263068,
-          8.218299
-        ],
-        [
-          46.263015,
-          8.218282
-        ]
-      ],
-      "difficulty": "red"
-    },
-    {
-      "id": "piste_915416519_4",
-      "name": "Piste 915416519",
-      "type": "slope",
-      "from": "node_5",
-      "to": "node_58",
-      "distance": 0.12,
-      "duration": 1,
-      "elevation": -19,
-      "geometry": [
-        [
-          46.263015,
-          8.218282
-        ],
-        [
-          46.262985,
-          8.218573
-        ],
-        [
-          46.262764,
-          8.218739
-        ],
-        [
-          46.262686,
-          8.218773
-        ],
-        [
-          46.262395,
-          8.218039
-        ]
-      ],
-      "difficulty": "red"
-    },
-    {
       "id": "piste_1088818447_1",
       "name": "La Rossa",
       "type": "slope",
       "from": "node_1",
-      "to": "node_33",
-      "distance": 0.05,
+      "to": "node_30",
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": 5,
       "geometry": [
         [
           46.266387,
@@ -3869,11 +3713,11 @@
       "id": "piste_1088818448_2",
       "name": "La Rossa",
       "type": "slope",
-      "from": "node_33",
-      "to": "node_47",
+      "from": "node_30",
+      "to": "node_45",
       "distance": 0.68,
       "duration": 1,
-      "elevation": -108,
+      "elevation": -155,
       "geometry": [
         [
           46.266059,
@@ -3944,13 +3788,13 @@
     },
     {
       "id": "piste_1492121058_3",
-      "name": "Piste 1492121058",
+      "name": "",
       "type": "slope",
-      "from": "node_14",
+      "from": "node_10",
       "to": "node_59",
       "distance": 0.32,
       "duration": 1,
-      "elevation": -51,
+      "elevation": -106,
       "geometry": [
         [
           46.252323,
@@ -4116,325 +3960,110 @@
       "difficulty": "red"
     },
     {
-      "id": "walk_node_0_node_9",
+      "id": "lift_1548786194",
+      "name": "Seggiovia San Domenico - Casa Rossa",
+      "type": "lift",
+      "from": "node_60",
+      "to": "node_41",
+      "distance": 0.75,
+      "duration": 6,
+      "elevation": 331,
+      "geometry": [
+        [
+          46.250633,
+          8.191105
+        ],
+        [
+          46.250722,
+          8.191106
+        ],
+        [
+          46.250837,
+          8.191108
+        ],
+        [
+          46.251806,
+          8.191102
+        ],
+        [
+          46.252849,
+          8.19108
+        ],
+        [
+          46.253535,
+          8.191066
+        ],
+        [
+          46.253753,
+          8.191061
+        ],
+        [
+          46.255124,
+          8.191032
+        ],
+        [
+          46.256054,
+          8.191013
+        ],
+        [
+          46.256775,
+          8.190998
+        ],
+        [
+          46.257357,
+          8.190992
+        ]
+      ],
+      "subtype": "chair_lift",
+      "operatingHours": "08:45-16:45"
+    },
+    {
+      "id": "walk_node_0_node_7",
       "name": "Walk: CF4 Ciamporino (Base) ↔ Funivia San Domenico - Ciamporino (Summit / Top)",
       "type": "walk",
       "from": "node_0",
-      "to": "node_9",
-      "distance": 0.12,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.260747,
-          8.192721
-        ],
-        [
-          46.260417,
-          8.194199
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_0_node_50",
-      "name": "Walk: CF4 Ciamporino (Base) ↔ Junction: Campo Scuola",
-      "type": "walk",
-      "from": "node_0",
-      "to": "node_50",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.260747,
-          8.192721
-        ],
-        [
-          46.260609,
-          8.193283
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_1_node_33",
-      "name": "Walk: CF4 Ciamporino (Summit / Top) ↔ Junction: Sella",
-      "type": "walk",
-      "from": "node_1",
-      "to": "node_33",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.266466,
-          8.206482
-        ],
-        [
-          46.266239,
-          8.207119
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_2_node_3",
-      "name": "Walk: Tappeto 1 (Base) ↔ Tappeto 2 (Mid-Station / Hub)",
-      "type": "walk",
-      "from": "node_2",
-      "to": "node_3",
+      "to": "node_7",
       "distance": 0.11,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 26,
       "bidirectional": true,
       "geometry": [
         [
-          46.260377,
-          8.195329
+          46.260747,
+          8.192721
         ],
         [
-          46.260973,
-          8.196534
+          46.260369,
+          8.194029
         ]
       ]
     },
     {
-      "id": "walk_node_2_node_4",
-      "name": "Walk: Tappeto 1 (Base) ↔ CD4 Ciamporino - Dosso (Base)",
-      "type": "walk",
-      "from": "node_2",
-      "to": "node_4",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.260377,
-          8.195329
-        ],
-        [
-          46.260615,
-          8.194674
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_2_node_9",
+      "id": "walk_node_2_node_7",
       "name": "Walk: Tappeto 1 (Base) ↔ Funivia San Domenico - Ciamporino (Summit / Top)",
       "type": "walk",
       "from": "node_2",
-      "to": "node_9",
-      "distance": 0.09,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.260377,
-          8.195329
-        ],
-        [
-          46.260417,
-          8.194199
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_2_node_56",
-      "name": "Walk: Tappeto 1 (Base) ↔ Junction #57",
-      "type": "walk",
-      "from": "node_2",
-      "to": "node_56",
-      "distance": 0.03,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.260377,
-          8.195329
-        ],
-        [
-          46.260387,
-          8.194933
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_3_node_10",
-      "name": "Walk: Tappeto 2 (Mid-Station / Hub) ↔ Tappeto 2 (Summit / Top)",
-      "type": "walk",
-      "from": "node_3",
-      "to": "node_10",
+      "to": "node_7",
       "distance": 0.1,
       "duration": 1,
-      "elevation": 0,
+      "elevation": -5,
       "bidirectional": true,
       "geometry": [
         [
-          46.260973,
-          8.196534
+          46.260377,
+          8.195329
         ],
         [
-          46.261656,
-          8.197366
+          46.260369,
+          8.194029
         ]
       ]
     },
     {
-      "id": "walk_node_4_node_9",
-      "name": "Walk: CD4 Ciamporino - Dosso (Base) ↔ Funivia San Domenico - Ciamporino (Summit / Top)",
-      "type": "walk",
-      "from": "node_4",
-      "to": "node_9",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.260615,
-          8.194674
-        ],
-        [
-          46.260417,
-          8.194199
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_4_node_51",
-      "name": "Walk: CD4 Ciamporino - Dosso (Base) ↔ Junction: Campo Scuola",
-      "type": "walk",
-      "from": "node_4",
-      "to": "node_51",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.260615,
-          8.194674
-        ],
-        [
-          46.260756,
-          8.194125
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_4_node_56",
-      "name": "Walk: CD4 Ciamporino - Dosso (Base) ↔ Junction #57",
-      "type": "walk",
-      "from": "node_4",
-      "to": "node_56",
-      "distance": 0.03,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.260615,
-          8.194674
-        ],
-        [
-          46.260387,
-          8.194933
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_5_node_57",
-      "name": "Walk: CD4 Ciamporino - Dosso (Summit / Top) ↔ Junction #58",
-      "type": "walk",
-      "from": "node_5",
-      "to": "node_57",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.262782,
-          8.218057
-        ],
-        [
-          46.263068,
-          8.218299
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_5_node_58",
-      "name": "Walk: CD4 Ciamporino - Dosso (Summit / Top) ↔ Junction #59",
-      "type": "walk",
-      "from": "node_5",
-      "to": "node_58",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.262782,
-          8.218057
-        ],
-        [
-          46.262469,
-          8.217994
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_9_node_51",
+      "id": "walk_node_7_node_49",
       "name": "Walk: Funivia San Domenico - Ciamporino (Summit / Top) ↔ Junction: Campo Scuola",
       "type": "walk",
-      "from": "node_9",
-      "to": "node_51",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.260417,
-          8.194199
-        ],
-        [
-          46.260756,
-          8.194125
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_9_node_56",
-      "name": "Walk: Funivia San Domenico - Ciamporino (Summit / Top) ↔ Junction #57",
-      "type": "walk",
-      "from": "node_9",
-      "to": "node_56",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.260417,
-          8.194199
-        ],
-        [
-          46.260387,
-          8.194933
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_10_node_49",
-      "name": "Walk: Tappeto 2 (Summit / Top) ↔ Junction: Campo scuola",
-      "type": "walk",
-      "from": "node_10",
+      "from": "node_7",
       "to": "node_49",
       "distance": 0.05,
       "duration": 1,
@@ -4442,84 +4071,63 @@
       "bidirectional": true,
       "geometry": [
         [
-          46.261656,
-          8.197366
+          46.260369,
+          8.194029
         ],
         [
-          46.262069,
-          8.197142
+          46.260789,
+          8.194003
         ]
       ]
     },
     {
-      "id": "walk_node_11_node_44",
-      "name": "Walk: Seggiovia San Domenico - Casa Rossa (Base) ↔ Junction: Intermedia",
+      "id": "walk_node_8_node_41",
+      "name": "Walk: Junction: Casa Rossa ↔ Seggiovia San Domenico - Casa Rossa (Summit / Top)",
       "type": "walk",
-      "from": "node_11",
-      "to": "node_44",
+      "from": "node_8",
+      "to": "node_41",
       "distance": 0.03,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 10,
       "bidirectional": true,
       "geometry": [
         [
-          46.257605,
-          8.190834
+          46.257653,
+          8.190624
         ],
         [
-          46.257487,
-          8.191175
+          46.257546,
+          8.19105
         ]
       ]
     },
     {
-      "id": "walk_node_12_node_15",
-      "name": "Walk: Seggiovia San Domenico - Casa Rossa (Summit / Top) ↔ Junction: Casa Rossa",
+      "id": "walk_node_11_node_60",
+      "name": "Walk: Junction: Casa Rossa ↔ Seggiovia San Domenico - Casa Rossa (Base)",
       "type": "walk",
-      "from": "node_12",
-      "to": "node_15",
+      "from": "node_11",
+      "to": "node_60",
       "distance": 0.06,
       "duration": 1,
-      "elevation": 0,
+      "elevation": -2,
       "bidirectional": true,
       "geometry": [
-        [
-          46.250633,
-          8.191105
-        ],
         [
           46.251049,
           8.19052
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_13_node_14",
-      "name": "Walk: Junction: Casa Rossa ↔ Junction: Casa Rossa",
-      "type": "walk",
-      "from": "node_13",
-      "to": "node_14",
-      "distance": 0.03,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.252638,
-          8.188611
         ],
         [
-          46.252375,
-          8.188422
+          46.250633,
+          8.191105
         ]
       ]
     },
     {
-      "id": "walk_node_20_node_48",
+      "id": "walk_node_17_node_46",
       "name": "Walk: Junction: Snow Park ↔ Junction: Campo scuola",
       "type": "walk",
-      "from": "node_20",
-      "to": "node_48",
+      "from": "node_17",
+      "to": "node_46",
       "distance": 0.06,
       "duration": 1,
       "elevation": 0,
@@ -4536,56 +4144,14 @@
       ]
     },
     {
-      "id": "walk_node_25_node_26",
-      "name": "Walk: Junction: Sella ↔ Junction: Sella",
-      "type": "walk",
-      "from": "node_25",
-      "to": "node_26",
-      "distance": 0.03,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.263899,
-          8.21961
-        ],
-        [
-          46.264147,
-          8.219417
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_27_node_28",
-      "name": "Walk: Junction: Sella ↔ Junction: Sella",
-      "type": "walk",
-      "from": "node_27",
-      "to": "node_28",
-      "distance": 0.07,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.265288,
-          8.21862
-        ],
-        [
-          46.26529,
-          8.217712
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_32_node_46",
+      "id": "walk_node_29_node_44",
       "name": "Walk: Junction: Sella ↔ Junction: La Rossa",
       "type": "walk",
-      "from": "node_32",
-      "to": "node_46",
+      "from": "node_29",
+      "to": "node_44",
       "distance": 0.05,
       "duration": 1,
-      "elevation": 0,
+      "elevation": -5,
       "bidirectional": true,
       "geometry": [
         [
@@ -4599,212 +4165,23 @@
       ]
     },
     {
-      "id": "walk_node_33_node_46",
-      "name": "Walk: Junction: Sella ↔ Junction: La Rossa",
+      "id": "walk_node_43_node_47",
+      "name": "Walk: Tappeto 2 (Summit / Top) ↔ Junction: Campo scuola",
       "type": "walk",
-      "from": "node_33",
-      "to": "node_46",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.266239,
-          8.207119
-        ],
-        [
-          46.266191,
-          8.20758
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_37_node_38",
-      "name": "Walk: Junction: Variante Bondolero ↔ Junction: Variante Bondolero",
-      "type": "walk",
-      "from": "node_37",
-      "to": "node_38",
-      "distance": 0.03,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.26889,
-          8.21552
-        ],
-        [
-          46.269194,
-          8.215572
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_40_node_41",
-      "name": "Walk: Junction: Variante Bondolero ↔ Junction: Variante Bondolero",
-      "type": "walk",
-      "from": "node_40",
-      "to": "node_41",
+      "from": "node_43",
+      "to": "node_47",
       "distance": 0.05,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 2,
       "bidirectional": true,
       "geometry": [
         [
-          46.270642,
-          8.217056
-        ],
-        [
-          46.270995,
-          8.216636
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_41_node_42",
-      "name": "Walk: Junction: Variante Bondolero ↔ Junction: Variante Bondolero",
-      "type": "walk",
-      "from": "node_41",
-      "to": "node_42",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.270995,
-          8.216636
-        ],
-        [
-          46.271458,
-          8.21691
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_45_node_55",
-      "name": "Walk: Junction: Valletta ↔ Junction #56",
-      "type": "walk",
-      "from": "node_45",
-      "to": "node_55",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.265057,
-          8.209785
-        ],
-        [
-          46.26469,
-          8.210158
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_48_node_49",
-      "name": "Walk: Junction: Campo scuola ↔ Junction: Campo scuola",
-      "type": "walk",
-      "from": "node_48",
-      "to": "node_49",
-      "distance": 0.07,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.262632,
-          8.197394
+          46.261656,
+          8.197366
         ],
         [
           46.262069,
           8.197142
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_50_node_51",
-      "name": "Walk: Junction: Campo Scuola ↔ Junction: Campo Scuola",
-      "type": "walk",
-      "from": "node_50",
-      "to": "node_51",
-      "distance": 0.07,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.260609,
-          8.193283
-        ],
-        [
-          46.260756,
-          8.194125
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_52_node_57",
-      "name": "Walk: Junction: Diei ↔ Junction #58",
-      "type": "walk",
-      "from": "node_52",
-      "to": "node_57",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.263586,
-          8.218438
-        ],
-        [
-          46.263068,
-          8.218299
-        ]
-      ]
-    },
-    {
-      "id": "slope_return_node_11_node_0",
-      "name": "Skiway: Seggiovia San Domenico - Casa Rossa (Base) ➔ CF4 Ciamporino (Base)",
-      "type": "slope",
-      "difficulty": "blue",
-      "from": "node_11",
-      "to": "node_0",
-      "distance": 0.38,
-      "duration": 1,
-      "elevation": -15,
-      "geometry": [
-        [
-          46.257605,
-          8.190834
-        ],
-        [
-          46.260747,
-          8.192721
-        ]
-      ]
-    },
-    {
-      "id": "walk_return_node_12_node_8",
-      "name": "Walk: Seggiovia San Domenico - Casa Rossa (Summit / Top) ↔ Funivia San Domenico - Ciamporino (Base)",
-      "type": "walk",
-      "from": "node_12",
-      "to": "node_8",
-      "distance": 0.26,
-      "duration": 3,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.250633,
-          8.191105
-        ],
-        [
-          46.249459,
-          8.188191
         ]
       ]
     }

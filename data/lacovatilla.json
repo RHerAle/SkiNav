@@ -2,7 +2,14 @@
   "id": "lacovatilla",
   "name": "Sierra de Béjar - La Covatilla",
   "country": "Spain",
+  "countryCode": "ES",
   "flag": "🇪🇸",
+  "timezone": "Europe/Madrid",
+  "season": {
+    "start": "12-01",
+    "end": "04-15",
+    "source": "Ventana genérica del 1 de diciembre al 15 de abril, sin fechas propias de la estación"
+  },
   "bounds": [
     [
       40.3331,
@@ -18,10 +25,16 @@
     -5.6903
   ],
   "stats": {
-    "slopes": "14.2 km",
+    "slopes": "13.8 km",
     "lifts": 4,
-    "elevation": "1990m - 2368m",
-    "drop": "378m"
+    "elevation": "1969m - 2351m",
+    "drop": "382m"
+  },
+  "sources": {
+    "osm": "2026-12-03T02:28:35Z",
+    "elevation": "Copernicus GLO-30",
+    "elevationNotice": "produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.",
+    "generated": "2026-12-03"
   },
   "nodes": [
     {
@@ -29,224 +42,256 @@
       "name": "La Covatilla (Base)",
       "lat": 40.353702,
       "lng": -5.69014,
-      "type": "station"
+      "type": "station",
+      "ele": 1978
     },
     {
       "id": "node_1",
       "name": "Canchal Negro (Mid-Station / Hub)",
       "lat": 40.343053,
       "lng": -5.688574,
-      "type": "station"
+      "type": "station",
+      "ele": 2263
     },
     {
       "id": "node_2",
       "name": "Canchal Negro (Summit / Top)",
       "lat": 40.338391,
       "lng": -5.688981,
-      "type": "station"
+      "type": "station",
+      "ele": 2351
     },
     {
       "id": "node_3",
       "name": "Cinta Debutantes (Base)",
       "lat": 40.354426,
       "lng": -5.691224,
-      "type": "station"
+      "type": "station",
+      "ele": 1970
     },
     {
       "id": "node_4",
       "name": "Cinta Debutantes (Summit / Top)",
       "lat": 40.353249,
       "lng": -5.692571,
-      "type": "station"
+      "type": "station",
+      "ele": 1996
     },
     {
       "id": "node_5",
-      "name": "Debutantes 1 (Base)",
-      "lat": 40.35385,
-      "lng": -5.69084,
-      "type": "station"
+      "name": "Junction: El regato del oso",
+      "lat": 40.347963,
+      "lng": -5.689791,
+      "type": "intersection",
+      "ele": 2141
     },
     {
       "id": "node_6",
       "name": "Debutantes 1 (Summit / Top)",
-      "lat": 40.352922,
-      "lng": -5.692149,
-      "type": "station"
+      "lat": 40.352552,
+      "lng": -5.692177,
+      "type": "station",
+      "ele": 2003
     },
     {
       "id": "node_7",
-      "name": "Junction: El regato del oso",
-      "lat": 40.347963,
-      "lng": -5.689791,
-      "type": "intersection"
+      "name": "Junction: La Muchachina",
+      "lat": 40.343319,
+      "lng": -5.687827,
+      "type": "intersection",
+      "ele": 2256
     },
     {
       "id": "node_8",
-      "name": "Junction: El regato del oso",
-      "lat": 40.352536,
-      "lng": -5.692161,
-      "type": "intersection"
+      "name": "Junction: La Muchachina",
+      "lat": 40.343565,
+      "lng": -5.687469,
+      "type": "intersection",
+      "ele": 2250
     },
     {
       "id": "node_9",
       "name": "Junction: La Muchachina",
-      "lat": 40.343319,
-      "lng": -5.687827,
-      "type": "intersection"
+      "lat": 40.345096,
+      "lng": -5.684197,
+      "type": "intersection",
+      "ele": 2212
     },
     {
       "id": "node_10",
       "name": "Junction: La Muchachina",
-      "lat": 40.343565,
-      "lng": -5.687469,
-      "type": "intersection"
+      "lat": 40.351615,
+      "lng": -5.684369,
+      "type": "intersection",
+      "ele": 2069
     },
     {
       "id": "node_11",
       "name": "Junction: La Muchachina",
-      "lat": 40.345096,
-      "lng": -5.684197,
-      "type": "intersection"
+      "lat": 40.35207,
+      "lng": -5.686113,
+      "type": "intersection",
+      "ele": 2049
     },
     {
       "id": "node_12",
       "name": "Junction: La Muchachina",
-      "lat": 40.351615,
-      "lng": -5.684369,
-      "type": "intersection"
+      "lat": 40.352057,
+      "lng": -5.686514,
+      "type": "intersection",
+      "ele": 2045
     },
     {
       "id": "node_13",
       "name": "Junction: La Muchachina",
-      "lat": 40.35207,
-      "lng": -5.686113,
-      "type": "intersection"
+      "lat": 40.353248,
+      "lng": -5.689726,
+      "type": "intersection",
+      "ele": 1987
     },
     {
       "id": "node_14",
-      "name": "Junction: La Muchachina",
-      "lat": 40.352057,
-      "lng": -5.686514,
-      "type": "intersection"
-    },
-    {
-      "id": "node_15",
-      "name": "Junction: La Muchachina",
-      "lat": 40.353248,
-      "lng": -5.689726,
-      "type": "intersection"
-    },
-    {
-      "id": "node_16",
       "name": "Junction: Canchal Negro",
       "lat": 40.342322,
       "lng": -5.688976,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2281
     },
     {
-      "id": "node_17",
+      "id": "node_15",
       "name": "Junction: La Covatilla",
       "lat": 40.343676,
       "lng": -5.689343,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2241
     },
     {
-      "id": "node_18",
+      "id": "node_16",
       "name": "Junction: El regato de las mulas",
       "lat": 40.348158,
       "lng": -5.689231,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2137
     },
     {
-      "id": "node_19",
+      "id": "node_17",
       "name": "Junction: El regato de las mulas",
       "lat": 40.350604,
       "lng": -5.689417,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2078
+    },
+    {
+      "id": "node_18",
+      "name": "Debutantes 1 (Base)",
+      "lat": 40.35385,
+      "lng": -5.69084,
+      "type": "station",
+      "ele": 1976
+    },
+    {
+      "id": "node_19",
+      "name": "Junction: El Canchalón",
+      "lat": 40.339711,
+      "lng": -5.690018,
+      "type": "intersection",
+      "ele": 2331
     },
     {
       "id": "node_20",
       "name": "Junction: El Canchalón",
-      "lat": 40.339711,
-      "lng": -5.690018,
-      "type": "intersection"
+      "lat": 40.3427,
+      "lng": -5.692764,
+      "type": "intersection",
+      "ele": 2217
     },
     {
       "id": "node_21",
       "name": "Junction: El Canchalón",
-      "lat": 40.3427,
-      "lng": -5.692764,
-      "type": "intersection"
+      "lat": 40.34617,
+      "lng": -5.690682,
+      "type": "intersection",
+      "ele": 2165
     },
     {
       "id": "node_22",
-      "name": "Junction: El Canchalón",
-      "lat": 40.34617,
-      "lng": -5.690682,
-      "type": "intersection"
+      "name": "Junction: El Calvitero",
+      "lat": 40.338145,
+      "lng": -5.692139,
+      "type": "intersection",
+      "ele": 2338
     },
     {
       "id": "node_23",
       "name": "Junction: El Calvitero",
-      "lat": 40.338145,
-      "lng": -5.692139,
-      "type": "intersection"
+      "lat": 40.340273,
+      "lng": -5.695396,
+      "type": "intersection",
+      "ele": 2240
     },
     {
       "id": "node_24",
       "name": "Junction: El Calvitero",
-      "lat": 40.340273,
-      "lng": -5.695396,
-      "type": "intersection"
+      "lat": 40.341876,
+      "lng": -5.694033,
+      "type": "intersection",
+      "ele": 2218
     },
     {
       "id": "node_25",
-      "name": "Junction: El Calvitero",
-      "lat": 40.341876,
-      "lng": -5.694033,
-      "type": "intersection"
+      "name": "Junction: Debutantes I",
+      "lat": 40.352946,
+      "lng": -5.692125,
+      "type": "intersection",
+      "ele": 1996
     },
     {
       "id": "node_26",
       "name": "Junction: Debutantes 3",
       "lat": 40.353627,
       "lng": -5.692578,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1991
     },
     {
       "id": "node_27",
       "name": "Junction: La Cardosa",
       "lat": 40.338484,
       "lng": -5.698044,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2292
     },
     {
       "id": "node_28",
       "name": "Junction: La Cardosa",
       "lat": 40.339582,
       "lng": -5.697819,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2252
     },
     {
       "id": "node_29",
       "name": "Junction: Las Cimeras",
       "lat": 40.347438,
       "lng": -5.684928,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2154
     },
     {
       "id": "node_30",
       "name": "Junction: Debutantes 2",
       "lat": 40.354037,
       "lng": -5.691403,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1974
     },
     {
       "id": "node_31",
       "name": "Junction: Debutantes 4",
       "lat": 40.354757,
       "lng": -5.6912,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1969
     }
   ],
   "edges": [
@@ -257,8 +302,8 @@
       "from": "node_0",
       "to": "node_1",
       "distance": 1.2,
-      "duration": 4,
-      "elevation": 264,
+      "duration": 9,
+      "elevation": 285,
       "geometry": [
         [
           40.353748,
@@ -327,8 +372,8 @@
       "from": "node_1",
       "to": "node_2",
       "distance": 0.56,
-      "duration": 2,
-      "elevation": 123,
+      "duration": 4,
+      "elevation": 88,
       "geometry": [
         [
           40.343177,
@@ -349,8 +394,8 @@
       "from": "node_3",
       "to": "node_4",
       "distance": 0.17,
-      "duration": 2,
-      "elevation": 37,
+      "duration": 6,
+      "elevation": 26,
       "geometry": [
         [
           40.354402,
@@ -365,36 +410,14 @@
       "operatingHours": "08:45-16:45"
     },
     {
-      "id": "lift_259592431",
-      "name": "Debutantes 1",
-      "type": "lift",
-      "from": "node_5",
-      "to": "node_6",
-      "distance": 0.18,
-      "duration": 2,
-      "elevation": 39,
-      "geometry": [
-        [
-          40.353886,
-          -5.690916
-        ],
-        [
-          40.352729,
-          -5.692348
-        ]
-      ],
-      "subtype": "drag_lift",
-      "operatingHours": "08:45-16:45"
-    },
-    {
       "id": "piste_93780315_0",
       "name": "El regato del oso",
       "type": "slope",
-      "from": "node_7",
-      "to": "node_8",
+      "from": "node_5",
+      "to": "node_6",
       "distance": 0.67,
       "duration": 1,
-      "elevation": -107,
+      "elevation": -138,
       "geometry": [
         [
           40.347963,
@@ -488,10 +511,10 @@
       "name": "La Muchachina",
       "type": "slope",
       "from": "node_1",
-      "to": "node_9",
-      "distance": 0.05,
+      "to": "node_7",
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -7,
       "geometry": [
         [
           40.343044,
@@ -508,11 +531,11 @@
       "id": "piste_93780316_4",
       "name": "La Muchachina",
       "type": "slope",
-      "from": "node_9",
-      "to": "node_10",
-      "distance": 0.05,
+      "from": "node_7",
+      "to": "node_8",
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -6,
       "geometry": [
         [
           40.343434,
@@ -529,11 +552,11 @@
       "id": "piste_93780316_5",
       "name": "La Muchachina",
       "type": "slope",
-      "from": "node_10",
-      "to": "node_11",
+      "from": "node_8",
+      "to": "node_9",
       "distance": 0.33,
       "duration": 1,
-      "elevation": -52,
+      "elevation": -38,
       "geometry": [
         [
           40.343565,
@@ -586,11 +609,11 @@
       "id": "piste_93780316_6",
       "name": "La Muchachina",
       "type": "slope",
-      "from": "node_11",
-      "to": "node_12",
+      "from": "node_9",
+      "to": "node_10",
       "distance": 1.2,
       "duration": 3,
-      "elevation": -192,
+      "elevation": -143,
       "geometry": [
         [
           40.345096,
@@ -719,8 +742,8 @@
       "id": "piste_93780316_10",
       "name": "La Muchachina",
       "type": "slope",
-      "from": "node_12",
-      "to": "node_13",
+      "from": "node_10",
+      "to": "node_11",
       "distance": 0.13,
       "duration": 1,
       "elevation": -20,
@@ -756,11 +779,11 @@
       "id": "piste_93780316_12",
       "name": "La Muchachina",
       "type": "slope",
-      "from": "node_13",
-      "to": "node_14",
-      "distance": 0.05,
+      "from": "node_11",
+      "to": "node_12",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -4,
       "geometry": [
         [
           40.352087,
@@ -777,11 +800,11 @@
       "id": "piste_93780316_13",
       "name": "La Muchachina",
       "type": "slope",
-      "from": "node_14",
-      "to": "node_15",
+      "from": "node_12",
+      "to": "node_13",
       "distance": 0.32,
       "duration": 1,
-      "elevation": -51,
+      "elevation": -58,
       "geometry": [
         [
           40.352163,
@@ -827,10 +850,10 @@
       "name": "Canchal Negro",
       "type": "slope",
       "from": "node_2",
-      "to": "node_16",
+      "to": "node_14",
       "distance": 0.43,
       "duration": 1,
-      "elevation": -68,
+      "elevation": -70,
       "geometry": [
         [
           40.338491,
@@ -847,11 +870,11 @@
       "id": "piste_93780317_2",
       "name": "Canchal Negro",
       "type": "slope",
-      "from": "node_16",
+      "from": "node_14",
       "to": "node_1",
       "distance": 0.06,
       "duration": 1,
-      "elevation": -9,
+      "elevation": -18,
       "geometry": [
         [
           40.342322,
@@ -872,7 +895,7 @@
       "to": "node_1",
       "distance": 0.53,
       "duration": 1,
-      "elevation": -84,
+      "elevation": -88,
       "geometry": [
         [
           40.338327,
@@ -897,11 +920,11 @@
       "id": "piste_93780320_0",
       "name": "La Covatilla",
       "type": "slope",
-      "from": "node_16",
-      "to": "node_17",
+      "from": "node_14",
+      "to": "node_15",
       "distance": 0.16,
       "duration": 1,
-      "elevation": -25,
+      "elevation": -40,
       "geometry": [
         [
           40.342322,
@@ -922,11 +945,11 @@
       "id": "piste_93780320_1",
       "name": "La Covatilla",
       "type": "slope",
-      "from": "node_17",
-      "to": "node_7",
+      "from": "node_15",
+      "to": "node_5",
       "distance": 0.48,
       "duration": 1,
-      "elevation": -76,
+      "elevation": -100,
       "geometry": [
         [
           40.343676,
@@ -947,11 +970,11 @@
       "id": "piste_93780320_2",
       "name": "La Covatilla",
       "type": "slope",
-      "from": "node_7",
+      "from": "node_5",
       "to": "node_0",
       "distance": 0.63,
       "duration": 1,
-      "elevation": -100,
+      "elevation": -163,
       "geometry": [
         [
           40.347963,
@@ -976,11 +999,11 @@
       "id": "piste_93780321_0",
       "name": "El regato de las mulas",
       "type": "slope",
-      "from": "node_9",
-      "to": "node_18",
+      "from": "node_7",
+      "to": "node_16",
       "distance": 0.57,
       "duration": 1,
-      "elevation": -91,
+      "elevation": -119,
       "geometry": [
         [
           40.343434,
@@ -1013,11 +1036,11 @@
       "id": "piste_93780321_1",
       "name": "El regato de las mulas",
       "type": "slope",
-      "from": "node_18",
-      "to": "node_19",
+      "from": "node_16",
+      "to": "node_17",
       "distance": 0.27,
       "duration": 1,
-      "elevation": -43,
+      "elevation": -59,
       "geometry": [
         [
           40.348158,
@@ -1038,11 +1061,11 @@
       "id": "piste_93780321_2",
       "name": "El regato de las mulas",
       "type": "slope",
-      "from": "node_19",
-      "to": "node_15",
+      "from": "node_17",
+      "to": "node_13",
       "distance": 0.28,
       "duration": 1,
-      "elevation": -44,
+      "elevation": -91,
       "geometry": [
         [
           40.350604,
@@ -1059,11 +1082,11 @@
       "id": "piste_93780321_4",
       "name": "El regato de las mulas",
       "type": "slope",
-      "from": "node_15",
+      "from": "node_13",
       "to": "node_0",
-      "distance": 0.05,
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -9,
       "geometry": [
         [
           40.353449,
@@ -1077,14 +1100,36 @@
       "difficulty": "red"
     },
     {
+      "id": "lift_259592431",
+      "name": "Debutantes 1",
+      "type": "lift",
+      "from": "node_18",
+      "to": "node_6",
+      "distance": 0.18,
+      "duration": 2,
+      "elevation": 27,
+      "geometry": [
+        [
+          40.353886,
+          -5.690916
+        ],
+        [
+          40.352729,
+          -5.692348
+        ]
+      ],
+      "subtype": "drag_lift",
+      "operatingHours": "08:45-16:45"
+    },
+    {
       "id": "piste_300567260_0",
       "name": "El Canchalón",
       "type": "slope",
       "from": "node_2",
-      "to": "node_20",
+      "to": "node_19",
       "distance": 0.15,
       "duration": 1,
-      "elevation": -24,
+      "elevation": -20,
       "geometry": [
         [
           40.338491,
@@ -1109,11 +1154,11 @@
       "id": "piste_300567260_2",
       "name": "El Canchalón",
       "type": "slope",
-      "from": "node_20",
-      "to": "node_21",
+      "from": "node_19",
+      "to": "node_20",
       "distance": 0.4,
       "duration": 1,
-      "elevation": -64,
+      "elevation": -114,
       "geometry": [
         [
           40.339756,
@@ -1158,11 +1203,11 @@
       "id": "piste_300567260_4",
       "name": "El Canchalón",
       "type": "slope",
-      "from": "node_21",
-      "to": "node_22",
+      "from": "node_20",
+      "to": "node_21",
       "distance": 0.43,
       "duration": 1,
-      "elevation": -68,
+      "elevation": -52,
       "geometry": [
         [
           40.34277,
@@ -1220,10 +1265,10 @@
       "name": "El Calvitero",
       "type": "slope",
       "from": "node_2",
-      "to": "node_23",
+      "to": "node_22",
       "distance": 0.26,
       "duration": 1,
-      "elevation": -41,
+      "elevation": -13,
       "geometry": [
         [
           40.338491,
@@ -1256,11 +1301,11 @@
       "id": "piste_300567261_1",
       "name": "El Calvitero",
       "type": "slope",
-      "from": "node_23",
-      "to": "node_24",
+      "from": "node_22",
+      "to": "node_23",
       "distance": 0.42,
       "duration": 1,
-      "elevation": -67,
+      "elevation": -98,
       "geometry": [
         [
           40.338145,
@@ -1305,11 +1350,11 @@
       "id": "piste_300567261_3",
       "name": "El Calvitero",
       "type": "slope",
-      "from": "node_24",
-      "to": "node_25",
+      "from": "node_23",
+      "to": "node_24",
       "distance": 0.2,
       "duration": 1,
-      "elevation": -32,
+      "elevation": -22,
       "geometry": [
         [
           40.34036,
@@ -1338,11 +1383,11 @@
       "id": "piste_300567261_4",
       "name": "El Calvitero",
       "type": "slope",
-      "from": "node_25",
-      "to": "node_21",
+      "from": "node_24",
+      "to": "node_20",
       "distance": 0.15,
       "duration": 1,
-      "elevation": -24,
+      "elevation": -1,
       "geometry": [
         [
           40.341869,
@@ -1367,11 +1412,11 @@
       "id": "piste_300567264_0",
       "name": "Debutantes I",
       "type": "slope",
-      "from": "node_8",
-      "to": "node_6",
-      "distance": 0.05,
+      "from": "node_6",
+      "to": "node_25",
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -7,
       "geometry": [
         [
           40.352712,
@@ -1388,8 +1433,8 @@
       "id": "piste_300567264_2",
       "name": "Debutantes I",
       "type": "slope",
-      "from": "node_6",
-      "to": "node_5",
+      "from": "node_25",
+      "to": "node_18",
       "distance": 0.13,
       "duration": 1,
       "elevation": -20,
@@ -1427,9 +1472,9 @@
       "type": "slope",
       "from": "node_4",
       "to": "node_26",
-      "distance": 0.05,
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -5,
       "geometry": [
         [
           40.35347,
@@ -1450,7 +1495,7 @@
       "to": "node_3",
       "distance": 0.13,
       "duration": 1,
-      "elevation": -20,
+      "elevation": -21,
       "geometry": [
         [
           40.353651,
@@ -1483,11 +1528,11 @@
       "id": "piste_813593538_0",
       "name": "La Camocha",
       "type": "slope",
-      "from": "node_20",
-      "to": "node_25",
+      "from": "node_19",
+      "to": "node_24",
       "distance": 0.47,
       "duration": 1,
-      "elevation": -75,
+      "elevation": -113,
       "geometry": [
         [
           40.339756,
@@ -1528,11 +1573,11 @@
       "id": "piste_813593540_0",
       "name": "La Cardosa",
       "type": "slope",
-      "from": "node_23",
+      "from": "node_22",
       "to": "node_27",
       "distance": 0.5,
       "duration": 1,
-      "elevation": -80,
+      "elevation": -46,
       "geometry": [
         [
           40.338145,
@@ -1589,7 +1634,7 @@
       "to": "node_28",
       "distance": 0.33,
       "duration": 1,
-      "elevation": -52,
+      "elevation": -40,
       "geometry": [
         [
           40.338435,
@@ -1655,10 +1700,10 @@
       "name": "La Cardosa",
       "type": "slope",
       "from": "node_28",
-      "to": "node_24",
+      "to": "node_23",
       "distance": 0.19,
       "duration": 1,
-      "elevation": -30,
+      "elevation": -12,
       "geometry": [
         [
           40.339652,
@@ -1707,7 +1752,7 @@
       "to": "node_28",
       "distance": 0.09,
       "duration": 1,
-      "elevation": -14,
+      "elevation": -40,
       "geometry": [
         [
           40.338637,
@@ -1736,11 +1781,11 @@
       "id": "piste_813593545_0",
       "name": "Las Cimeras",
       "type": "slope",
-      "from": "node_11",
+      "from": "node_9",
       "to": "node_29",
       "distance": 0.27,
       "duration": 1,
-      "elevation": -43,
+      "elevation": -58,
       "geometry": [
         [
           40.345096,
@@ -1766,10 +1811,10 @@
       "name": "Las Cimeras",
       "type": "slope",
       "from": "node_29",
-      "to": "node_12",
+      "to": "node_10",
       "distance": 0.45,
       "duration": 1,
-      "elevation": -72,
+      "elevation": -85,
       "geometry": [
         [
           40.347438,
@@ -1803,10 +1848,10 @@
       "name": "Las Cimeras (natural)",
       "type": "slope",
       "from": "node_29",
-      "to": "node_19",
+      "to": "node_17",
       "distance": 0.52,
       "duration": 1,
-      "elevation": -83,
+      "elevation": -76,
       "geometry": [
         [
           40.347438,
@@ -1847,8 +1892,8 @@
       "id": "piste_813593547_0",
       "name": "Regajo de las Mulas",
       "type": "slope",
-      "from": "node_18",
-      "to": "node_14",
+      "from": "node_16",
+      "to": "node_12",
       "distance": 0.58,
       "duration": 1,
       "elevation": -92,
@@ -1920,7 +1965,7 @@
       "to": "node_30",
       "distance": 0.13,
       "duration": 1,
-      "elevation": -20,
+      "elevation": -22,
       "geometry": [
         [
           40.353196,
@@ -1943,9 +1988,9 @@
       "type": "slope",
       "from": "node_30",
       "to": "node_3",
-      "distance": 0.05,
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -4,
       "geometry": [
         [
           40.354037,
@@ -1962,11 +2007,11 @@
       "id": "piste_813593552_0",
       "name": "El cerrojo",
       "type": "slope",
-      "from": "node_17",
-      "to": "node_22",
+      "from": "node_15",
+      "to": "node_21",
       "distance": 0.3,
       "duration": 1,
-      "elevation": -48,
+      "elevation": -76,
       "geometry": [
         [
           40.343676,
@@ -1987,11 +2032,11 @@
       "id": "piste_813593552_1",
       "name": "El cerrojo",
       "type": "slope",
-      "from": "node_22",
-      "to": "node_8",
+      "from": "node_21",
+      "to": "node_6",
       "distance": 1.0,
       "duration": 2,
-      "elevation": -160,
+      "elevation": -162,
       "geometry": [
         [
           40.34617,
@@ -2052,11 +2097,11 @@
       "id": "piste_813593552_3",
       "name": "El cerrojo",
       "type": "slope",
-      "from": "node_8",
+      "from": "node_6",
       "to": "node_0",
       "distance": 0.18,
       "duration": 1,
-      "elevation": -28,
+      "elevation": -25,
       "geometry": [
         [
           40.35261,
@@ -2095,9 +2140,9 @@
       "type": "slope",
       "from": "node_4",
       "to": "node_26",
-      "distance": 0.05,
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -5,
       "geometry": [
         [
           40.35347,
@@ -2118,7 +2163,7 @@
       "to": "node_31",
       "distance": 0.19,
       "duration": 1,
-      "elevation": -30,
+      "elevation": -22,
       "geometry": [
         [
           40.353603,
@@ -2181,9 +2226,9 @@
       "type": "slope",
       "from": "node_31",
       "to": "node_3",
-      "distance": 0.05,
+      "distance": 0.01,
       "duration": 1,
-      "elevation": -8,
+      "elevation": 1,
       "geometry": [
         [
           40.354747,
@@ -2198,13 +2243,13 @@
     },
     {
       "id": "piste_1467273307_0",
-      "name": "Piste 1467273307",
+      "name": "",
       "type": "slope",
-      "from": "node_8",
-      "to": "node_6",
-      "distance": 0.05,
+      "from": "node_6",
+      "to": "node_25",
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -7,
       "geometry": [
         [
           40.352812,
@@ -2214,18 +2259,17 @@
           40.35299,
           -5.692208
         ]
-      ],
-      "difficulty": "red"
+      ]
     },
     {
       "id": "piste_1467273308_0",
-      "name": "Piste 1467273308",
+      "name": "",
       "type": "slope",
-      "from": "node_6",
+      "from": "node_25",
       "to": "node_4",
-      "distance": 0.05,
+      "distance": 0.01,
       "duration": 1,
-      "elevation": -8,
+      "elevation": 0,
       "geometry": [
         [
           40.35311,
@@ -2235,18 +2279,17 @@
           40.353196,
           -5.692398
         ]
-      ],
-      "difficulty": "red"
+      ]
     },
     {
       "id": "piste_1467273317_0",
-      "name": "Piste 1467273317",
+      "name": "",
       "type": "slope",
       "from": "node_3",
-      "to": "node_5",
-      "distance": 0.05,
+      "to": "node_18",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": 6,
       "geometry": [
         [
           40.354159,
@@ -2256,18 +2299,17 @@
           40.354018,
           -5.691043
         ]
-      ],
-      "difficulty": "red"
+      ]
     },
     {
       "id": "piste_1467273317_2",
-      "name": "Piste 1467273317",
+      "name": "",
       "type": "slope",
-      "from": "node_5",
+      "from": "node_18",
       "to": "node_0",
       "distance": 0.05,
       "duration": 1,
-      "elevation": -8,
+      "elevation": 2,
       "geometry": [
         [
           40.353915,
@@ -2277,8 +2319,7 @@
           40.353806,
           -5.690179
         ]
-      ],
-      "difficulty": "red"
+      ]
     },
     {
       "id": "walk_node_0_node_3",
@@ -2288,7 +2329,7 @@
       "to": "node_3",
       "distance": 0.12,
       "duration": 2,
-      "elevation": 0,
+      "elevation": -8,
       "bidirectional": true,
       "geometry": [
         [
@@ -2298,132 +2339,6 @@
         [
           40.354426,
           -5.691224
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_0_node_5",
-      "name": "Walk: La Covatilla (Base) ↔ Debutantes 1 (Base)",
-      "type": "walk",
-      "from": "node_0",
-      "to": "node_5",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          40.353702,
-          -5.69014
-        ],
-        [
-          40.35385,
-          -5.69084
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_0_node_15",
-      "name": "Walk: La Covatilla (Base) ↔ Junction: La Muchachina",
-      "type": "walk",
-      "from": "node_0",
-      "to": "node_15",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          40.353702,
-          -5.69014
-        ],
-        [
-          40.353248,
-          -5.689726
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_1_node_9",
-      "name": "Walk: Canchal Negro (Mid-Station / Hub) ↔ Junction: La Muchachina",
-      "type": "walk",
-      "from": "node_1",
-      "to": "node_9",
-      "distance": 0.07,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          40.343053,
-          -5.688574
-        ],
-        [
-          40.343319,
-          -5.687827
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_3_node_5",
-      "name": "Walk: Cinta Debutantes (Base) ↔ Debutantes 1 (Base)",
-      "type": "walk",
-      "from": "node_3",
-      "to": "node_5",
-      "distance": 0.07,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          40.354426,
-          -5.691224
-        ],
-        [
-          40.35385,
-          -5.69084
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_3_node_30",
-      "name": "Walk: Cinta Debutantes (Base) ↔ Junction: Debutantes 2",
-      "type": "walk",
-      "from": "node_3",
-      "to": "node_30",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          40.354426,
-          -5.691224
-        ],
-        [
-          40.354037,
-          -5.691403
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_3_node_31",
-      "name": "Walk: Cinta Debutantes (Base) ↔ Junction: Debutantes 4",
-      "type": "walk",
-      "from": "node_3",
-      "to": "node_31",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          40.354426,
-          -5.691224
-        ],
-        [
-          40.354757,
-          -5.6912
         ]
       ]
     },
@@ -2433,9 +2348,9 @@
       "type": "walk",
       "from": "node_4",
       "to": "node_6",
-      "distance": 0.05,
+      "distance": 0.08,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 7,
       "bidirectional": true,
       "geometry": [
         [
@@ -2443,83 +2358,20 @@
           -5.692571
         ],
         [
-          40.352922,
-          -5.692149
+          40.352552,
+          -5.692177
         ]
       ]
     },
     {
-      "id": "walk_node_4_node_26",
-      "name": "Walk: Cinta Debutantes (Summit / Top) ↔ Junction: Debutantes 3",
-      "type": "walk",
-      "from": "node_4",
-      "to": "node_26",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          40.353249,
-          -5.692571
-        ],
-        [
-          40.353627,
-          -5.692578
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_5_node_30",
-      "name": "Walk: Debutantes 1 (Base) ↔ Junction: Debutantes 2",
-      "type": "walk",
-      "from": "node_5",
-      "to": "node_30",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          40.35385,
-          -5.69084
-        ],
-        [
-          40.354037,
-          -5.691403
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_6_node_8",
-      "name": "Walk: Debutantes 1 (Summit / Top) ↔ Junction: El regato del oso",
-      "type": "walk",
-      "from": "node_6",
-      "to": "node_8",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          40.352922,
-          -5.692149
-        ],
-        [
-          40.352536,
-          -5.692161
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_7_node_18",
+      "id": "walk_node_5_node_16",
       "name": "Walk: Junction: El regato del oso ↔ Junction: El regato de las mulas",
       "type": "walk",
-      "from": "node_7",
-      "to": "node_18",
+      "from": "node_5",
+      "to": "node_16",
       "distance": 0.05,
       "duration": 1,
-      "elevation": 0,
+      "elevation": -4,
       "bidirectional": true,
       "geometry": [
         [
@@ -2533,44 +2385,23 @@
       ]
     },
     {
-      "id": "walk_node_9_node_10",
-      "name": "Walk: Junction: La Muchachina ↔ Junction: La Muchachina",
+      "id": "walk_node_18_node_30",
+      "name": "Walk: Debutantes 1 (Base) ↔ Junction: Debutantes 2",
       "type": "walk",
-      "from": "node_9",
-      "to": "node_10",
-      "distance": 0.04,
+      "from": "node_18",
+      "to": "node_30",
+      "distance": 0.05,
       "duration": 1,
-      "elevation": 0,
+      "elevation": -2,
       "bidirectional": true,
       "geometry": [
         [
-          40.343319,
-          -5.687827
+          40.35385,
+          -5.69084
         ],
         [
-          40.343565,
-          -5.687469
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_13_node_14",
-      "name": "Walk: Junction: La Muchachina ↔ Junction: La Muchachina",
-      "type": "walk",
-      "from": "node_13",
-      "to": "node_14",
-      "distance": 0.03,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          40.35207,
-          -5.686113
-        ],
-        [
-          40.352057,
-          -5.686514
+          40.354037,
+          -5.691403
         ]
       ]
     }

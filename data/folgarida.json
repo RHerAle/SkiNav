@@ -2,10 +2,17 @@
   "id": "folgarida",
   "name": "Folgarida - Marilleva",
   "country": "Italy",
+  "countryCode": "IT",
   "flag": "🇮🇹",
+  "timezone": "Europe/Rome",
+  "season": {
+    "start": "12-01",
+    "end": "04-15",
+    "source": "Ventana genérica del 1 de diciembre al 15 de abril, sin fechas propias de la estación"
+  },
   "bounds": [
     [
-      46.248,
+      46.2457,
       10.8034
     ],
     [
@@ -14,846 +21,1280 @@
     ]
   ],
   "center": [
-    46.288,
-    10.8324
+    46.2861,
+    10.832
   ],
   "stats": {
-    "slopes": "42.9 km",
-    "lifts": 26,
-    "elevation": "1300m - 2180m",
-    "drop": "880m"
+    "slopes": "44.3 km",
+    "lifts": 27,
+    "elevation": "814m - 2167m",
+    "drop": "1353m"
+  },
+  "sources": {
+    "osm": "2026-12-03T01:52:08Z",
+    "elevation": "Copernicus GLO-30",
+    "elevationNotice": "produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.",
+    "generated": "2026-12-03"
   },
   "nodes": [
     {
       "id": "node_0",
-      "name": "Biancaneve (Base)",
-      "lat": 46.301484,
-      "lng": 10.808362,
-      "type": "station"
+      "name": "Spolverino (Summit / Top)",
+      "lat": 46.285521,
+      "lng": 10.837565,
+      "type": "station",
+      "ele": 2091
     },
     {
       "id": "node_1",
-      "name": "Biancaneve (Summit / Top)",
-      "lat": 46.298906,
-      "lng": 10.809376,
-      "type": "station"
-    },
-    {
-      "id": "node_2",
-      "name": "Panciana (Mid-Station / Hub)",
-      "lat": 46.301883,
-      "lng": 10.811963,
-      "type": "station"
-    },
-    {
-      "id": "node_3",
-      "name": "Panciana (Summit / Top)",
-      "lat": 46.285818,
-      "lng": 10.821049,
-      "type": "station"
-    },
-    {
-      "id": "node_4",
-      "name": "Doss della Pesa (Base)",
-      "lat": 46.289636,
-      "lng": 10.82033,
-      "type": "station"
-    },
-    {
-      "id": "node_5",
-      "name": "Doss della Pesa (Summit / Top)",
-      "lat": 46.280188,
-      "lng": 10.815283,
-      "type": "station"
-    },
-    {
-      "id": "node_6",
-      "name": "Malghette (Base)",
-      "lat": 46.2642,
-      "lng": 10.830522,
-      "type": "station"
-    },
-    {
-      "id": "node_7",
-      "name": "Malghette (Summit / Top)",
-      "lat": 46.274806,
-      "lng": 10.827332,
-      "type": "station"
-    },
-    {
-      "id": "node_8",
-      "name": "Folgarida (Base)",
-      "lat": 46.303348,
-      "lng": 10.859159,
-      "type": "station"
-    },
-    {
-      "id": "node_9",
-      "name": "Folgarida (Summit / Top)",
-      "lat": 46.290568,
-      "lng": 10.851608,
-      "type": "station"
-    },
-    {
-      "id": "node_10",
-      "name": "Mastellina (Base)",
-      "lat": 46.28785,
-      "lng": 10.832606,
-      "type": "station"
-    },
-    {
-      "id": "node_11",
-      "name": "Mastellina (Summit / Top)",
-      "lat": 46.279771,
-      "lng": 10.831844,
-      "type": "station"
-    },
-    {
-      "id": "node_12",
-      "name": "Bamby (Base)",
-      "lat": 46.289896,
-      "lng": 10.851692,
-      "type": "station"
-    },
-    {
-      "id": "node_13",
-      "name": "Bamby (Summit / Top)",
-      "lat": 46.28887,
-      "lng": 10.847159,
-      "type": "station"
-    },
-    {
-      "id": "node_14",
-      "name": "Malghet Aut - 2 (Base)",
-      "lat": 46.289132,
-      "lng": 10.8471,
-      "type": "station"
-    },
-    {
-      "id": "node_15",
-      "name": "Malghet Aut - 2 (Summit / Top)",
-      "lat": 46.289782,
-      "lng": 10.843836,
-      "type": "station"
-    },
-    {
-      "id": "node_16",
-      "name": "Vigo (Base)",
-      "lat": 46.278895,
-      "lng": 10.837649,
-      "type": "station"
-    },
-    {
-      "id": "node_17",
-      "name": "Vigo (Summit / Top)",
-      "lat": 46.275454,
-      "lng": 10.827712,
-      "type": "station"
-    },
-    {
-      "id": "node_18",
-      "name": "Orso Bruno (Base)",
-      "lat": 46.287073,
-      "lng": 10.819434,
-      "type": "station"
-    },
-    {
-      "id": "node_19",
-      "name": "Orso Bruno (Summit / Top)",
-      "lat": 46.275224,
-      "lng": 10.827055,
-      "type": "station"
-    },
-    {
-      "id": "node_20",
-      "name": "Spolverino (Summit / Top)",
-      "lat": 46.285416,
-      "lng": 10.837704,
-      "type": "station"
-    },
-    {
-      "id": "node_21",
-      "name": "Bassetta (Base)",
-      "lat": 46.279857,
-      "lng": 10.837463,
-      "type": "station"
-    },
-    {
-      "id": "node_22",
-      "name": "Bassetta (Summit / Top)",
-      "lat": 46.284884,
-      "lng": 10.837216,
-      "type": "station"
-    },
-    {
-      "id": "node_23",
-      "name": "Genziana Express (Base)",
-      "lat": 46.264175,
-      "lng": 10.829947,
-      "type": "station"
-    },
-    {
-      "id": "node_24",
-      "name": "Genziana Express (Summit / Top)",
-      "lat": 46.256306,
-      "lng": 10.813556,
-      "type": "station"
-    },
-    {
-      "id": "node_25",
-      "name": "Sghirlat (Base)",
-      "lat": 46.286468,
-      "lng": 10.822095,
-      "type": "station"
-    },
-    {
-      "id": "node_26",
-      "name": "Sghirlat (Summit / Top)",
-      "lat": 46.282504,
-      "lng": 10.824971,
-      "type": "station"
-    },
-    {
-      "id": "node_27",
-      "name": "Belvedere (Base)",
-      "lat": 46.298729,
-      "lng": 10.866922,
-      "type": "station"
-    },
-    {
-      "id": "node_28",
-      "name": "Brenzi (Base)",
-      "lat": 46.28747,
-      "lng": 10.846703,
-      "type": "station"
-    },
-    {
-      "id": "node_29",
-      "name": "Marilleva (Base)",
-      "lat": 46.301379,
-      "lng": 10.811724,
-      "type": "station"
-    },
-    {
-      "id": "node_30",
-      "name": "Marilleva (Summit / Top)",
-      "lat": 46.29014,
-      "lng": 10.813015,
-      "type": "station"
-    },
-    {
-      "id": "node_31",
-      "name": "Daolasa 1 (Base)",
-      "lat": 46.319179,
-      "lng": 10.836202,
-      "type": "station"
-    },
-    {
-      "id": "node_32",
-      "name": "Daolasa 2 (Mid-Station / Hub)",
-      "lat": 46.302925,
-      "lng": 10.836688,
-      "type": "station"
-    },
-    {
-      "id": "node_33",
-      "name": "Albaré (Base)",
-      "lat": 46.304402,
-      "lng": 10.811621,
-      "type": "station"
-    },
-    {
-      "id": "node_34",
-      "name": "Doss della Pesa (Base)",
-      "lat": 46.283188,
-      "lng": 10.816991,
-      "type": "station"
-    },
-    {
-      "id": "node_35",
-      "name": "Doss della Pesa (Summit / Top)",
-      "lat": 46.280338,
-      "lng": 10.815635,
-      "type": "station"
-    },
-    {
-      "id": "node_36",
-      "name": "Daolasa 2 (Summit / Top)",
-      "lat": 46.280701,
-      "lng": 10.832341,
-      "type": "station"
-    },
-    {
-      "id": "node_37",
-      "name": "Campo primi passi (Base)",
-      "lat": 46.301122,
-      "lng": 10.810441,
-      "type": "station"
-    },
-    {
-      "id": "node_38",
-      "name": "Campo primi passi 2 (Mid-Station / Hub)",
-      "lat": 46.300771,
-      "lng": 10.810905,
-      "type": "station"
-    },
-    {
-      "id": "node_39",
-      "name": "Campo primi passi 2 (Summit / Top)",
-      "lat": 46.300651,
-      "lng": 10.810958,
-      "type": "station"
-    },
-    {
-      "id": "node_40",
-      "name": "Tapis Roulant (Mid-Station / Hub)",
-      "lat": 46.280454,
-      "lng": 10.832508,
-      "type": "station"
-    },
-    {
-      "id": "node_41",
-      "name": "Marilleva 900 (Base)",
-      "lat": 46.314047,
-      "lng": 10.812541,
-      "type": "station"
-    },
-    {
-      "id": "node_42",
-      "name": "Marilleva 900 (Summit / Top)",
-      "lat": 46.301139,
-      "lng": 10.810091,
-      "type": "station"
-    },
-    {
-      "id": "node_43",
-      "name": "Ometto (Base)",
-      "lat": 46.287863,
-      "lng": 10.818783,
-      "type": "station"
-    },
-    {
-      "id": "node_44",
-      "name": "Ometto (Summit / Top)",
-      "lat": 46.274351,
-      "lng": 10.818867,
-      "type": "station"
-    },
-    {
-      "id": "node_45",
-      "name": "Junction: Malghetto",
-      "lat": 46.285538,
-      "lng": 10.837541,
-      "type": "intersection"
-    },
-    {
-      "id": "node_46",
       "name": "Junction: Malghetto",
       "lat": 46.285926,
       "lng": 10.837868,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2086
     },
     {
-      "id": "node_47",
+      "id": "node_2",
       "name": "Junction: Malghetto",
       "lat": 46.286637,
       "lng": 10.838683,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2074
     },
     {
-      "id": "node_48",
+      "id": "node_3",
       "name": "Junction: Malghetto",
       "lat": 46.287527,
       "lng": 10.838351,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2052
     },
     {
-      "id": "node_49",
+      "id": "node_4",
       "name": "Junction: Malghetto",
       "lat": 46.288581,
       "lng": 10.83973,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2018
     },
     {
-      "id": "node_50",
+      "id": "node_5",
       "name": "Junction: Malghetto",
       "lat": 46.289294,
       "lng": 10.841132,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1987
     },
     {
-      "id": "node_51",
+      "id": "node_6",
       "name": "Junction: Malghetto",
       "lat": 46.290048,
       "lng": 10.843101,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1933
     },
     {
-      "id": "node_52",
+      "id": "node_7",
       "name": "Junction: Malghetto",
       "lat": 46.289307,
       "lng": 10.848076,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1869
     },
     {
-      "id": "node_53",
+      "id": "node_8",
+      "name": "Biancaneve (Base)",
+      "lat": 46.301484,
+      "lng": 10.808362,
+      "type": "station",
+      "ele": 1431
+    },
+    {
+      "id": "node_9",
+      "name": "Biancaneve (Summit / Top)",
+      "lat": 46.298906,
+      "lng": 10.809376,
+      "type": "station",
+      "ele": 1491
+    },
+    {
+      "id": "node_10",
+      "name": "Panciana (Mid-Station / Hub)",
+      "lat": 46.301883,
+      "lng": 10.811963,
+      "type": "station",
+      "ele": 1445
+    },
+    {
+      "id": "node_11",
+      "name": "Panciana (Summit / Top)",
+      "lat": 46.285818,
+      "lng": 10.821049,
+      "type": "station",
+      "ele": 1885
+    },
+    {
+      "id": "node_12",
+      "name": "Doss della Pesa (Base)",
+      "lat": 46.289636,
+      "lng": 10.82033,
+      "type": "station",
+      "ele": 1788
+    },
+    {
+      "id": "node_13",
+      "name": "Doss della Pesa (Summit / Top)",
+      "lat": 46.280203,
+      "lng": 10.815318,
+      "type": "station",
+      "ele": 2138
+    },
+    {
+      "id": "node_14",
+      "name": "Malghette (Base)",
+      "lat": 46.264319,
+      "lng": 10.830551,
+      "type": "station",
+      "ele": 1782
+    },
+    {
+      "id": "node_15",
+      "name": "Malghette (Summit / Top)",
+      "lat": 46.274797,
+      "lng": 10.82733,
+      "type": "station",
+      "ele": 2167
+    },
+    {
+      "id": "node_16",
+      "name": "Folgarida (Base)",
+      "lat": 46.303348,
+      "lng": 10.859159,
+      "type": "station",
+      "ele": 1296
+    },
+    {
+      "id": "node_17",
+      "name": "Folgarida (Summit / Top)",
+      "lat": 46.290568,
+      "lng": 10.851608,
+      "type": "station",
+      "ele": 1852
+    },
+    {
+      "id": "node_18",
+      "name": "Mastellina (Base)",
+      "lat": 46.28785,
+      "lng": 10.832606,
+      "type": "station",
+      "ele": 1850
+    },
+    {
+      "id": "node_19",
+      "name": "Mastellina (Summit / Top)",
+      "lat": 46.279771,
+      "lng": 10.831844,
+      "type": "station",
+      "ele": 2043
+    },
+    {
+      "id": "node_20",
       "name": "Junction: Mastellina",
       "lat": 46.279917,
       "lng": 10.832758,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2039
     },
     {
-      "id": "node_54",
+      "id": "node_21",
       "name": "Junction: Mastellina",
       "lat": 46.2814,
       "lng": 10.830441,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2001
     },
     {
-      "id": "node_55",
+      "id": "node_22",
+      "name": "Bamby (Base)",
+      "lat": 46.289896,
+      "lng": 10.851692,
+      "type": "station",
+      "ele": 1844
+    },
+    {
+      "id": "node_23",
+      "name": "Bamby (Summit / Top)",
+      "lat": 46.28887,
+      "lng": 10.847159,
+      "type": "station",
+      "ele": 1873
+    },
+    {
+      "id": "node_24",
+      "name": "Malghet Aut - 2 (Base)",
+      "lat": 46.289132,
+      "lng": 10.8471,
+      "type": "station",
+      "ele": 1875
+    },
+    {
+      "id": "node_25",
+      "name": "Malghet Aut - 2 (Summit / Top)",
+      "lat": 46.289782,
+      "lng": 10.843836,
+      "type": "station",
+      "ele": 1918
+    },
+    {
+      "id": "node_26",
+      "name": "Vigo (Base)",
+      "lat": 46.278895,
+      "lng": 10.837649,
+      "type": "station",
+      "ele": 1961
+    },
+    {
+      "id": "node_27",
+      "name": "Vigo (Summit / Top)",
+      "lat": 46.275454,
+      "lng": 10.827712,
+      "type": "station",
+      "ele": 2161
+    },
+    {
+      "id": "node_28",
+      "name": "Orso Bruno (Base)",
+      "lat": 46.287073,
+      "lng": 10.819434,
+      "type": "station",
+      "ele": 1852
+    },
+    {
+      "id": "node_29",
+      "name": "Orso Bruno (Summit / Top)",
+      "lat": 46.275224,
+      "lng": 10.827055,
+      "type": "station",
+      "ele": 2165
+    },
+    {
+      "id": "node_30",
+      "name": "Bassetta (Base)",
+      "lat": 46.279857,
+      "lng": 10.837463,
+      "type": "station",
+      "ele": 1965
+    },
+    {
+      "id": "node_31",
+      "name": "Bassetta (Summit / Top)",
+      "lat": 46.284884,
+      "lng": 10.837216,
+      "type": "station",
+      "ele": 2090
+    },
+    {
+      "id": "node_32",
       "name": "Junction: Belvedere",
       "lat": 46.288926,
       "lng": 10.858905,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1638
     },
     {
-      "id": "node_56",
+      "id": "node_33",
       "name": "Junction: Belvedere",
       "lat": 46.295059,
       "lng": 10.863232,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1457
     },
     {
-      "id": "node_57",
+      "id": "node_34",
       "name": "Junction: Belvedere",
       "lat": 46.295315,
       "lng": 10.863831,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1449
     },
     {
-      "id": "node_58",
+      "id": "node_35",
       "name": "Junction: Belvedere",
       "lat": 46.297755,
       "lng": 10.866442,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1376
     },
     {
-      "id": "node_59",
+      "id": "node_36",
       "name": "Junction: Orso Bruno",
       "lat": 46.274609,
       "lng": 10.82635,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2153
     },
     {
-      "id": "node_60",
+      "id": "node_37",
       "name": "Junction: Orso Bruno",
       "lat": 46.274148,
       "lng": 10.825947,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2141
     },
     {
-      "id": "node_61",
+      "id": "node_38",
       "name": "Junction: Orso Bruno",
       "lat": 46.273717,
       "lng": 10.824411,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2117
     },
     {
-      "id": "node_62",
+      "id": "node_39",
       "name": "Junction: Orso Bruno",
       "lat": 46.273973,
       "lng": 10.823638,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2105
     },
     {
-      "id": "node_63",
+      "id": "node_40",
       "name": "Junction: Orso Bruno",
       "lat": 46.281423,
       "lng": 10.822391,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1934
     },
     {
-      "id": "node_64",
+      "id": "node_41",
       "name": "Junction: Orso Bruno",
       "lat": 46.281889,
       "lng": 10.822219,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1931
     },
     {
-      "id": "node_65",
+      "id": "node_42",
       "name": "Junction: Orso Bruno",
       "lat": 46.282436,
       "lng": 10.821773,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1927
     },
     {
-      "id": "node_66",
+      "id": "node_43",
+      "name": "Junction: Orso Bruno",
+      "lat": 46.283978,
+      "lng": 10.820666,
+      "type": "intersection",
+      "ele": 1906
+    },
+    {
+      "id": "node_44",
       "name": "Junction: Orso Bruno",
       "lat": 46.285614,
       "lng": 10.820212,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1883
     },
     {
-      "id": "node_67",
+      "id": "node_45",
       "name": "Junction: Spolverino",
       "lat": 46.287469,
       "lng": 10.840528,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2053
     },
     {
-      "id": "node_68",
+      "id": "node_46",
       "name": "Junction: Spolverino",
       "lat": 46.288795,
       "lng": 10.841274,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2003
     },
     {
-      "id": "node_69",
+      "id": "node_47",
       "name": "Junction: Spolverino",
       "lat": 46.289392,
       "lng": 10.842276,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1964
     },
     {
-      "id": "node_70",
+      "id": "node_48",
       "name": "Junction: Provetti",
       "lat": 46.288326,
       "lng": 10.842259,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1979
     },
     {
-      "id": "node_71",
+      "id": "node_49",
       "name": "Junction: Provetti",
       "lat": 46.288316,
       "lng": 10.84596,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1883
     },
     {
-      "id": "node_72",
+      "id": "node_50",
+      "name": "Genziana Express (Base)",
+      "lat": 46.264197,
+      "lng": 10.830155,
+      "type": "station",
+      "ele": 1779
+    },
+    {
+      "id": "node_51",
+      "name": "Genziana Express (Summit / Top)",
+      "lat": 46.256306,
+      "lng": 10.813556,
+      "type": "station",
+      "ele": 2162
+    },
+    {
+      "id": "node_52",
+      "name": "Junction: Fiocco di neve",
+      "lat": 46.256844,
+      "lng": 10.815247,
+      "type": "intersection",
+      "ele": 2125
+    },
+    {
+      "id": "node_53",
+      "name": "Junction: Fiocco di neve",
+      "lat": 46.252992,
+      "lng": 10.820336,
+      "type": "intersection",
+      "ele": 2036
+    },
+    {
+      "id": "node_54",
+      "name": "Junction: Fiocco di neve",
+      "lat": 46.251287,
+      "lng": 10.826217,
+      "type": "intersection",
+      "ele": 1942
+    },
+    {
+      "id": "node_55",
       "name": "Junction: Delle Rocce",
       "lat": 46.276064,
       "lng": 10.828733,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2150
     },
     {
-      "id": "node_73",
+      "id": "node_56",
+      "name": "Sghirlat (Base)",
+      "lat": 46.286468,
+      "lng": 10.822095,
+      "type": "station",
+      "ele": 1881
+    },
+    {
+      "id": "node_57",
+      "name": "Sghirlat (Summit / Top)",
+      "lat": 46.282504,
+      "lng": 10.824971,
+      "type": "station",
+      "ele": 1963
+    },
+    {
+      "id": "node_58",
+      "name": "Junction: Zeledria",
+      "lat": 46.250714,
+      "lng": 10.813313,
+      "type": "intersection",
+      "ele": 2098
+    },
+    {
+      "id": "node_59",
+      "name": "Junction: Zeledria",
+      "lat": 46.25287,
+      "lng": 10.821879,
+      "type": "intersection",
+      "ele": 2011
+    },
+    {
+      "id": "node_60",
+      "name": "Junction: Zeledria",
+      "lat": 46.252878,
+      "lng": 10.822404,
+      "type": "intersection",
+      "ele": 2007
+    },
+    {
+      "id": "node_61",
+      "name": "Belvedere (Base)",
+      "lat": 46.298729,
+      "lng": 10.866922,
+      "type": "station",
+      "ele": 1358
+    },
+    {
+      "id": "node_62",
       "name": "Junction: Casina",
       "lat": 46.294935,
       "lng": 10.860346,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1526
     },
     {
-      "id": "node_74",
+      "id": "node_63",
       "name": "Junction: Casina",
       "lat": 46.294362,
       "lng": 10.861319,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1501
     },
     {
-      "id": "node_75",
+      "id": "node_64",
       "name": "Junction: Nera Folgarida",
       "lat": 46.292004,
       "lng": 10.852913,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1817
     },
     {
-      "id": "node_76",
+      "id": "node_65",
       "name": "Junction: Nera Folgarida",
       "lat": 46.301025,
       "lng": 10.861315,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1398
+    },
+    {
+      "id": "node_66",
+      "name": "Junction: Azzurra",
+      "lat": 46.290733,
+      "lng": 10.85359,
+      "type": "intersection",
+      "ele": 1810
+    },
+    {
+      "id": "node_67",
+      "name": "Junction: Mastellissima",
+      "lat": 46.297964,
+      "lng": 10.838833,
+      "type": "intersection",
+      "ele": 1539
+    },
+    {
+      "id": "node_68",
+      "name": "Junction: Brenzi",
+      "lat": 46.28583,
+      "lng": 10.83844,
+      "type": "intersection",
+      "ele": 2082
+    },
+    {
+      "id": "node_69",
+      "name": "Junction: Brenzi",
+      "lat": 46.285048,
+      "lng": 10.844956,
+      "type": "intersection",
+      "ele": 1935
+    },
+    {
+      "id": "node_70",
+      "name": "Brenzi (Base)",
+      "lat": 46.28747,
+      "lng": 10.846703,
+      "type": "station",
+      "ele": 1863
+    },
+    {
+      "id": "node_71",
+      "name": "Junction: Busa del Vigo",
+      "lat": 46.27437,
+      "lng": 10.827885,
+      "type": "intersection",
+      "ele": 2152
+    },
+    {
+      "id": "node_72",
+      "name": "Junction: Busa del Vigo",
+      "lat": 46.279391,
+      "lng": 10.836092,
+      "type": "intersection",
+      "ele": 1984
+    },
+    {
+      "id": "node_73",
+      "name": "Junction: Busa del Vigo",
+      "lat": 46.279437,
+      "lng": 10.83659,
+      "type": "intersection",
+      "ele": 1975
+    },
+    {
+      "id": "node_74",
+      "name": "Junction: Panoramica",
+      "lat": 46.28523,
+      "lng": 10.837257,
+      "type": "intersection",
+      "ele": 2090
+    },
+    {
+      "id": "node_75",
+      "name": "Junction: Malghette",
+      "lat": 46.263874,
+      "lng": 10.830792,
+      "type": "intersection",
+      "ele": 1777
+    },
+    {
+      "id": "node_76",
+      "name": "Junction: Azzurra",
+      "lat": 46.289664,
+      "lng": 10.8501,
+      "type": "intersection",
+      "ele": 1858
     },
     {
       "id": "node_77",
       "name": "Junction: Azzurra",
-      "lat": 46.290733,
-      "lng": 10.85359,
-      "type": "intersection"
+      "lat": 46.29068,
+      "lng": 10.854114,
+      "type": "intersection",
+      "ele": 1794
     },
     {
       "id": "node_78",
-      "name": "Junction: Mastellissima",
-      "lat": 46.297964,
-      "lng": 10.838833,
-      "type": "intersection"
-    },
-    {
-      "id": "node_79",
-      "name": "Junction: Brenzi",
-      "lat": 46.28583,
-      "lng": 10.83844,
-      "type": "intersection"
-    },
-    {
-      "id": "node_80",
-      "name": "Junction: Busa del Vigo",
-      "lat": 46.27437,
-      "lng": 10.827885,
-      "type": "intersection"
-    },
-    {
-      "id": "node_81",
-      "name": "Junction: Panoramica",
-      "lat": 46.28523,
-      "lng": 10.837257,
-      "type": "intersection"
-    },
-    {
-      "id": "node_82",
-      "name": "Junction: Malghette",
-      "lat": 46.264118,
-      "lng": 10.830326,
-      "type": "intersection"
-    },
-    {
-      "id": "node_83",
-      "name": "Junction: Azzurra",
-      "lat": 46.289664,
-      "lng": 10.8501,
-      "type": "intersection"
-    },
-    {
-      "id": "node_84",
-      "name": "Junction: Azzurra",
-      "lat": 46.29068,
-      "lng": 10.854114,
-      "type": "intersection"
-    },
-    {
-      "id": "node_85",
       "name": "Junction: Azzurra",
       "lat": 46.295966,
       "lng": 10.861341,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1498
     },
     {
-      "id": "node_86",
+      "id": "node_79",
       "name": "Junction: Azzurra",
       "lat": 46.300315,
       "lng": 10.863338,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1415
     },
     {
-      "id": "node_87",
+      "id": "node_80",
+      "name": "Marilleva (Base)",
+      "lat": 46.301379,
+      "lng": 10.811724,
+      "type": "station",
+      "ele": 1449
+    },
+    {
+      "id": "node_81",
+      "name": "Marilleva (Summit / Top)",
+      "lat": 46.29014,
+      "lng": 10.813015,
+      "type": "station",
+      "ele": 1888
+    },
+    {
+      "id": "node_82",
+      "name": "Daolasa 1 (Base)",
+      "lat": 46.319179,
+      "lng": 10.836202,
+      "type": "station",
+      "ele": 814
+    },
+    {
+      "id": "node_83",
+      "name": "Daolasa 2 (Mid-Station / Hub)",
+      "lat": 46.302925,
+      "lng": 10.836688,
+      "type": "station",
+      "ele": 1381
+    },
+    {
+      "id": "node_84",
+      "name": "Albaré (Base)",
+      "lat": 46.304402,
+      "lng": 10.811621,
+      "type": "station",
+      "ele": 1367
+    },
+    {
+      "id": "node_85",
       "name": "Junction: Ometto 2",
       "lat": 46.275551,
       "lng": 10.818764,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2080
     },
     {
-      "id": "node_88",
+      "id": "node_86",
       "name": "Junction: Ometto 2",
       "lat": 46.280732,
       "lng": 10.821559,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1949
+    },
+    {
+      "id": "node_87",
+      "name": "Junction: Doss della Pesa",
+      "lat": 46.279667,
+      "lng": 10.815043,
+      "type": "intersection",
+      "ele": 2136
+    },
+    {
+      "id": "node_88",
+      "name": "Junction: Doss della Pesa",
+      "lat": 46.282043,
+      "lng": 10.819743,
+      "type": "intersection",
+      "ele": 1947
     },
     {
       "id": "node_89",
       "name": "Junction: Doss della Pesa",
-      "lat": 46.279667,
-      "lng": 10.815043,
-      "type": "intersection"
+      "lat": 46.285656,
+      "lng": 10.821728,
+      "type": "intersection",
+      "ele": 1886
     },
     {
       "id": "node_90",
-      "name": "Junction: Doss della Pesa",
-      "lat": 46.282043,
-      "lng": 10.819743,
-      "type": "intersection"
+      "name": "Doss della Pesa (Base)",
+      "lat": 46.283188,
+      "lng": 10.816991,
+      "type": "station",
+      "ele": 2057
     },
     {
       "id": "node_91",
-      "name": "Junction: Doss della Pesa",
-      "lat": 46.285656,
-      "lng": 10.821728,
-      "type": "intersection"
+      "name": "Ometto (Summit / Top)",
+      "lat": 46.274351,
+      "lng": 10.818867,
+      "type": "station",
+      "ele": 2120
     },
     {
       "id": "node_92",
       "name": "Junction: Skiweg Orti",
       "lat": 46.284438,
       "lng": 10.814648,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2075
     },
     {
       "id": "node_93",
       "name": "Junction: Panciana",
       "lat": 46.299897,
       "lng": 10.81183,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1482
     },
     {
       "id": "node_94",
       "name": "Junction: Nera Marilleva",
       "lat": 46.290871,
       "lng": 10.813045,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1872
     },
     {
       "id": "node_95",
       "name": "Junction: Genziana",
-      "lat": 46.260103,
-      "lng": 10.826892,
-      "type": "intersection"
+      "lat": 46.257647,
+      "lng": 10.818525,
+      "type": "intersection",
+      "ele": 2044
     },
     {
       "id": "node_96",
-      "name": "Junction: Sghirlat",
-      "lat": 46.28281,
-      "lng": 10.823896,
-      "type": "intersection"
+      "name": "Junction: Genziana",
+      "lat": 46.260103,
+      "lng": 10.826892,
+      "type": "intersection",
+      "ele": 1905
     },
     {
       "id": "node_97",
-      "name": "Junction: Orti",
-      "lat": 46.290012,
-      "lng": 10.813817,
-      "type": "intersection"
+      "name": "Junction: Sghirlat",
+      "lat": 46.282727,
+      "lng": 10.823965,
+      "type": "intersection",
+      "ele": 1944
     },
     {
       "id": "node_98",
-      "name": "Junction: Biancaneve",
-      "lat": 46.299673,
-      "lng": 10.809363,
-      "type": "intersection"
+      "name": "Junction: Orti",
+      "lat": 46.290012,
+      "lng": 10.813817,
+      "type": "intersection",
+      "ele": 1890
     },
     {
       "id": "node_99",
-      "name": "Junction: Biancaneve",
-      "lat": 46.300619,
-      "lng": 10.808993,
-      "type": "intersection"
+      "name": "Ometto (Base)",
+      "lat": 46.287863,
+      "lng": 10.818783,
+      "type": "station",
+      "ele": 1856
     },
     {
       "id": "node_100",
       "name": "Junction: Biancaneve",
-      "lat": 46.301004,
-      "lng": 10.808696,
-      "type": "intersection"
+      "lat": 46.299673,
+      "lng": 10.809363,
+      "type": "intersection",
+      "ele": 1466
     },
     {
       "id": "node_101",
-      "name": "Junction: Skiweg Albarè",
-      "lat": 46.303609,
-      "lng": 10.808917,
-      "type": "intersection"
+      "name": "Junction: Biancaneve",
+      "lat": 46.300619,
+      "lng": 10.808993,
+      "type": "intersection",
+      "ele": 1443
     },
     {
       "id": "node_102",
-      "name": "Junction: Campo Primi Passi",
-      "lat": 46.300603,
-      "lng": 10.810311,
-      "type": "intersection"
+      "name": "Junction: Biancaneve",
+      "lat": 46.301004,
+      "lng": 10.808696,
+      "type": "intersection",
+      "ele": 1438
     },
     {
       "id": "node_103",
-      "name": "Junction: Bamby",
-      "lat": 46.289325,
-      "lng": 10.848733,
-      "type": "intersection"
+      "name": "Junction: Skiweg Albarè",
+      "lat": 46.303609,
+      "lng": 10.808917,
+      "type": "intersection",
+      "ele": 1390
     },
     {
       "id": "node_104",
-      "name": "Junction: Bamby",
-      "lat": 46.290159,
-      "lng": 10.85163,
-      "type": "intersection"
+      "name": "Junction: Campo Primi Passi",
+      "lat": 46.300603,
+      "lng": 10.810311,
+      "type": "intersection",
+      "ele": 1452
     },
     {
       "id": "node_105",
-      "name": "Junction: Mastellissima",
-      "lat": 46.302012,
-      "lng": 10.838399,
-      "type": "intersection"
+      "name": "Junction: Bamby",
+      "lat": 46.289325,
+      "lng": 10.848733,
+      "type": "intersection",
+      "ele": 1864
     },
     {
       "id": "node_106",
-      "name": "Junction: Genziana bassa",
-      "lat": 46.252992,
-      "lng": 10.820336,
-      "type": "intersection"
+      "name": "Junction: Bamby",
+      "lat": 46.290159,
+      "lng": 10.85163,
+      "type": "intersection",
+      "ele": 1849
     },
     {
       "id": "node_107",
-      "name": "Junction: Belvedere",
-      "lat": 46.298246,
-      "lng": 10.866701,
-      "type": "intersection"
+      "name": "Junction: Mastellissima",
+      "lat": 46.302012,
+      "lng": 10.838399,
+      "type": "intersection",
+      "ele": 1399
     },
     {
       "id": "node_108",
-      "name": "Junction #109",
-      "lat": 46.275939,
-      "lng": 10.828342,
-      "type": "intersection"
+      "name": "Junction: Genziana bassa",
+      "lat": 46.256788,
+      "lng": 10.823846,
+      "type": "intersection",
+      "ele": 1961
     },
     {
       "id": "node_109",
-      "name": "Junction: Azzurra",
-      "lat": 46.300959,
-      "lng": 10.863535,
-      "type": "intersection"
+      "name": "Marilleva 900 (Summit / Top)",
+      "lat": 46.301139,
+      "lng": 10.810091,
+      "type": "station",
+      "ele": 1449
     },
     {
       "id": "node_110",
-      "name": "Junction: Azzurra",
-      "lat": 46.303168,
-      "lng": 10.85952,
-      "type": "intersection"
+      "name": "Campo primi passi (Base)",
+      "lat": 46.301122,
+      "lng": 10.810441,
+      "type": "station",
+      "ele": 1451
     },
     {
       "id": "node_111",
-      "name": "Junction #112",
-      "lat": 46.300989,
-      "lng": 10.80957,
-      "type": "intersection"
+      "name": "Junction: Belvedere",
+      "lat": 46.298246,
+      "lng": 10.866701,
+      "type": "intersection",
+      "ele": 1369
     },
     {
       "id": "node_112",
-      "name": "Junction: Snowpark Marilleva Val Panciana",
-      "lat": 46.283079,
-      "lng": 10.8245,
-      "type": "intersection"
+      "name": "Junction #113",
+      "lat": 46.275939,
+      "lng": 10.828342,
+      "type": "intersection",
+      "ele": 2153
     },
     {
       "id": "node_113",
-      "name": "Junction #114",
-      "lat": 46.280152,
-      "lng": 10.832389,
-      "type": "intersection"
+      "name": "Junction: Azzurra",
+      "lat": 46.300959,
+      "lng": 10.863535,
+      "type": "intersection",
+      "ele": 1401
     },
     {
       "id": "node_114",
-      "name": "Junction: Mastellina",
-      "lat": 46.280401,
-      "lng": 10.831735,
-      "type": "intersection"
+      "name": "Junction: Azzurra",
+      "lat": 46.303168,
+      "lng": 10.85952,
+      "type": "intersection",
+      "ele": 1296
     },
     {
       "id": "node_115",
-      "name": "Junction #116",
-      "lat": 46.295835,
-      "lng": 10.86435,
-      "type": "intersection"
+      "name": "Daolasa 2 (Summit / Top)",
+      "lat": 46.280504,
+      "lng": 10.832329,
+      "type": "station",
+      "ele": 2043
     },
     {
       "id": "node_116",
+      "name": "Junction #117",
+      "lat": 46.300989,
+      "lng": 10.80957,
+      "type": "intersection",
+      "ele": 1448
+    },
+    {
+      "id": "node_117",
+      "name": "Campo primi passi 2 (Mid-Station / Hub)",
+      "lat": 46.300771,
+      "lng": 10.810905,
+      "type": "station",
+      "ele": 1459
+    },
+    {
+      "id": "node_118",
+      "name": "Campo primi passi 2 (Summit / Top)",
+      "lat": 46.300651,
+      "lng": 10.810958,
+      "type": "station",
+      "ele": 1459
+    },
+    {
+      "id": "node_119",
+      "name": "Tapis Roulant (Base)",
+      "lat": 46.280177,
+      "lng": 10.832425,
+      "type": "station",
+      "ele": 2041
+    },
+    {
+      "id": "node_120",
+      "name": "Junction: Mastellina",
+      "lat": 46.280401,
+      "lng": 10.831735,
+      "type": "intersection",
+      "ele": 2032
+    },
+    {
+      "id": "node_121",
+      "name": "Tapis Roulant (Summit / Top)",
+      "lat": 46.280607,
+      "lng": 10.832892,
+      "type": "station",
+      "ele": 2048
+    },
+    {
+      "id": "node_122",
+      "name": "Junction #123",
+      "lat": 46.295835,
+      "lng": 10.86435,
+      "type": "intersection",
+      "ele": 1447
+    },
+    {
+      "id": "node_123",
+      "name": "Marilleva 900 (Base)",
+      "lat": 46.314047,
+      "lng": 10.812541,
+      "type": "station",
+      "ele": 908
+    },
+    {
+      "id": "node_124",
       "name": "Junction: Skiweg Albarè",
       "lat": 46.303781,
       "lng": 10.809338,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1384
     }
   ],
   "edges": [
     {
+      "id": "piste_10039585_4",
+      "name": "Malghetto",
+      "type": "slope",
+      "from": "node_0",
+      "to": "node_1",
+      "distance": 0.02,
+      "duration": 1,
+      "elevation": -5,
+      "geometry": [
+        [
+          46.285814,
+          10.837596
+        ],
+        [
+          46.285926,
+          10.837868
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_10039585_5",
+      "name": "Malghetto",
+      "type": "slope",
+      "from": "node_1",
+      "to": "node_2",
+      "distance": 0.08,
+      "duration": 1,
+      "elevation": -12,
+      "geometry": [
+        [
+          46.285926,
+          10.837868
+        ],
+        [
+          46.286131,
+          10.838188
+        ],
+        [
+          46.286319,
+          10.838394
+        ],
+        [
+          46.286494,
+          10.838564
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_10039585_7",
+      "name": "Malghetto",
+      "type": "slope",
+      "from": "node_2",
+      "to": "node_3",
+      "distance": 0.08,
+      "duration": 1,
+      "elevation": -22,
+      "geometry": [
+        [
+          46.286732,
+          10.838762
+        ],
+        [
+          46.28711,
+          10.838507
+        ],
+        [
+          46.287406,
+          10.838358
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_10039585_10",
+      "name": "Malghetto",
+      "type": "slope",
+      "from": "node_3",
+      "to": "node_4",
+      "distance": 0.15,
+      "duration": 1,
+      "elevation": -34,
+      "geometry": [
+        [
+          46.287705,
+          10.838342
+        ],
+        [
+          46.28794,
+          10.838394
+        ],
+        [
+          46.2881,
+          10.838477
+        ],
+        [
+          46.288335,
+          10.838801
+        ],
+        [
+          46.288471,
+          10.839203
+        ],
+        [
+          46.288561,
+          10.839634
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_10039585_12",
+      "name": "Malghetto",
+      "type": "slope",
+      "from": "node_4",
+      "to": "node_5",
+      "distance": 0.1,
+      "duration": 1,
+      "elevation": -31,
+      "geometry": [
+        [
+          46.288611,
+          10.839875
+        ],
+        [
+          46.288748,
+          10.840161
+        ],
+        [
+          46.288998,
+          10.840512
+        ],
+        [
+          46.28918,
+          10.840907
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_10039585_18",
+      "name": "Malghetto",
+      "type": "slope",
+      "from": "node_5",
+      "to": "node_6",
+      "distance": 0.21,
+      "duration": 1,
+      "elevation": -54,
+      "geometry": [
+        [
+          46.289452,
+          10.840983
+        ],
+        [
+          46.289537,
+          10.840871
+        ],
+        [
+          46.289651,
+          10.840896
+        ],
+        [
+          46.289697,
+          10.84109
+        ],
+        [
+          46.28964,
+          10.841349
+        ],
+        [
+          46.289626,
+          10.841536
+        ],
+        [
+          46.28967,
+          10.841753
+        ],
+        [
+          46.289804,
+          10.8422
+        ],
+        [
+          46.289905,
+          10.842568
+        ],
+        [
+          46.290048,
+          10.843101
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_10039585_19",
+      "name": "Malghetto",
+      "type": "slope",
+      "from": "node_6",
+      "to": "node_7",
+      "distance": 0.46,
+      "duration": 1,
+      "elevation": -64,
+      "geometry": [
+        [
+          46.290048,
+          10.843101
+        ],
+        [
+          46.290586,
+          10.844148
+        ],
+        [
+          46.290687,
+          10.84445
+        ],
+        [
+          46.290661,
+          10.844824
+        ],
+        [
+          46.290676,
+          10.84511
+        ],
+        [
+          46.290761,
+          10.845458
+        ],
+        [
+          46.290781,
+          10.845857
+        ],
+        [
+          46.290568,
+          10.846857
+        ],
+        [
+          46.289953,
+          10.847457
+        ],
+        [
+          46.289459,
+          10.847675
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
       "id": "lift_30286316",
       "name": "Biancaneve",
       "type": "lift",
-      "from": "node_0",
-      "to": "node_1",
+      "from": "node_8",
+      "to": "node_9",
       "distance": 0.3,
       "duration": 2,
-      "elevation": 66,
+      "elevation": 60,
       "geometry": [
         [
           46.301468,
@@ -871,11 +1312,11 @@
       "id": "lift_30286590",
       "name": "Panciana",
       "type": "lift",
-      "from": "node_2",
-      "to": "node_3",
+      "from": "node_10",
+      "to": "node_11",
       "distance": 1.9,
-      "duration": 5,
-      "elevation": 418,
+      "duration": 7,
+      "elevation": 440,
       "geometry": [
         [
           46.301952,
@@ -970,11 +1411,11 @@
       "id": "lift_30286605",
       "name": "Doss della Pesa",
       "type": "lift",
-      "from": "node_4",
-      "to": "node_5",
+      "from": "node_12",
+      "to": "node_13",
       "distance": 1.14,
-      "duration": 4,
-      "elevation": 250,
+      "duration": 9,
+      "elevation": 350,
       "geometry": [
         [
           46.289676,
@@ -1048,47 +1489,67 @@
       "id": "lift_37132695",
       "name": "Malghette",
       "type": "lift",
-      "from": "node_6",
-      "to": "node_7",
-      "distance": 1.19,
+      "from": "node_14",
+      "to": "node_15",
+      "distance": 1.18,
       "duration": 4,
-      "elevation": 261,
+      "elevation": 385,
       "geometry": [
         [
-          46.2642,
-          10.830522
+          46.264319,
+          10.830551
         ],
         [
-          46.266039,
-          10.82997
+          46.264512,
+          10.830491
         ],
         [
-          46.266857,
-          10.829724
+          46.264908,
+          10.830369
         ],
         [
-          46.267487,
-          10.829535
+          46.266041,
+          10.830021
         ],
         [
-          46.268549,
-          10.829216
+          46.266829,
+          10.829792
         ],
         [
-          46.270661,
-          10.828582
+          46.267478,
+          10.829605
         ],
         [
-          46.272768,
-          10.827949
+          46.268541,
+          10.829305
+        ],
+        [
+          46.270668,
+          10.828633
+        ],
+        [
+          46.271761,
+          10.828265
+        ],
+        [
+          46.272736,
+          10.827928
+        ],
+        [
+          46.273136,
+          10.827839
         ],
         [
           46.273637,
           10.827688
         ],
         [
-          46.27469,
-          10.827372
+          46.274441,
+          10.827432
+        ],
+        [
+          46.274657,
+          10.827364
         ]
       ],
       "subtype": "chair_lift",
@@ -1098,11 +1559,11 @@
       "id": "lift_39823167",
       "name": "Folgarida",
       "type": "lift",
-      "from": "node_8",
-      "to": "node_9",
+      "from": "node_16",
+      "to": "node_17",
       "distance": 1.53,
-      "duration": 4,
-      "elevation": 336,
+      "duration": 6,
+      "elevation": 556,
       "geometry": [
         [
           46.30331,
@@ -1169,10 +1630,10 @@
       "id": "lift_42438171",
       "name": "Mastellina",
       "type": "lift",
-      "from": "node_10",
-      "to": "node_11",
+      "from": "node_18",
+      "to": "node_19",
       "distance": 0.88,
-      "duration": 3,
+      "duration": 7,
       "elevation": 193,
       "geometry": [
         [
@@ -1224,14 +1685,63 @@
       "operatingHours": "08:45-16:45"
     },
     {
+      "id": "piste_42438172_0",
+      "name": "Mastellina",
+      "type": "slope",
+      "from": "node_20",
+      "to": "node_21",
+      "distance": 0.36,
+      "duration": 1,
+      "elevation": -38,
+      "geometry": [
+        [
+          46.279812,
+          10.832572
+        ],
+        [
+          46.279476,
+          10.831468
+        ],
+        [
+          46.279461,
+          10.831165
+        ],
+        [
+          46.279451,
+          10.830975
+        ],
+        [
+          46.279547,
+          10.830882
+        ],
+        [
+          46.279863,
+          10.830706
+        ],
+        [
+          46.280102,
+          10.830574
+        ],
+        [
+          46.280781,
+          10.83039
+        ],
+        [
+          46.2814,
+          10.830441
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
       "id": "lift_42445774",
       "name": "Bamby",
       "type": "lift",
-      "from": "node_12",
-      "to": "node_13",
+      "from": "node_22",
+      "to": "node_23",
       "distance": 0.36,
-      "duration": 2,
-      "elevation": 79,
+      "duration": 3,
+      "elevation": 29,
       "geometry": [
         [
           46.290021,
@@ -1265,11 +1775,11 @@
       "id": "lift_42445776",
       "name": "Malghet Aut - 2",
       "type": "lift",
-      "from": "node_14",
-      "to": "node_15",
+      "from": "node_24",
+      "to": "node_25",
       "distance": 0.27,
       "duration": 2,
-      "elevation": 59,
+      "elevation": 43,
       "geometry": [
         [
           46.289103,
@@ -1287,11 +1797,11 @@
       "id": "lift_42445777",
       "name": "Malghet Aut - 1",
       "type": "lift",
-      "from": "node_14",
-      "to": "node_15",
+      "from": "node_24",
+      "to": "node_25",
       "distance": 0.26,
       "duration": 2,
-      "elevation": 57,
+      "elevation": 43,
       "geometry": [
         [
           46.289147,
@@ -1309,11 +1819,11 @@
       "id": "lift_42445778",
       "name": "Vigo",
       "type": "lift",
-      "from": "node_16",
-      "to": "node_17",
+      "from": "node_26",
+      "to": "node_27",
       "distance": 0.85,
       "duration": 3,
-      "elevation": 187,
+      "elevation": 200,
       "geometry": [
         [
           46.278819,
@@ -1359,11 +1869,11 @@
       "id": "lift_42445779",
       "name": "Orso Bruno",
       "type": "lift",
-      "from": "node_18",
-      "to": "node_19",
+      "from": "node_28",
+      "to": "node_29",
       "distance": 1.44,
       "duration": 5,
-      "elevation": 316,
+      "elevation": 313,
       "geometry": [
         [
           46.287047,
@@ -1445,15 +1955,31 @@
       "id": "lift_42445781",
       "name": "Spolverino",
       "type": "lift",
-      "from": "node_12",
-      "to": "node_20",
+      "from": "node_22",
+      "to": "node_0",
       "distance": 1.18,
       "duration": 4,
-      "elevation": 259,
+      "elevation": 247,
       "geometry": [
         [
           46.289932,
           10.851646
+        ],
+        [
+          46.289805,
+          10.851237
+        ],
+        [
+          46.289499,
+          10.850252
+        ],
+        [
+          46.289192,
+          10.849264
+        ],
+        [
+          46.288961,
+          10.84852
         ],
         [
           46.28859,
@@ -1499,11 +2025,11 @@
       "id": "lift_42445782",
       "name": "Bassetta",
       "type": "lift",
-      "from": "node_21",
-      "to": "node_22",
+      "from": "node_30",
+      "to": "node_31",
       "distance": 0.56,
       "duration": 2,
-      "elevation": 123,
+      "elevation": 125,
       "geometry": [
         [
           46.279857,
@@ -1542,1009 +2068,14 @@
       "operatingHours": "08:45-16:45"
     },
     {
-      "id": "lift_42690041",
-      "name": "Genziana Express",
-      "type": "lift",
-      "from": "node_23",
-      "to": "node_24",
-      "distance": 1.53,
-      "duration": 6,
-      "elevation": 336,
-      "geometry": [
-        [
-          46.264175,
-          10.829947
-        ],
-        [
-          46.263199,
-          10.827884
-        ],
-        [
-          46.262783,
-          10.827005
-        ],
-        [
-          46.261207,
-          10.82367
-        ],
-        [
-          46.260623,
-          10.822435
-        ],
-        [
-          46.260194,
-          10.821526
-        ],
-        [
-          46.259464,
-          10.819983
-        ],
-        [
-          46.258649,
-          10.818258
-        ],
-        [
-          46.258328,
-          10.817579
-        ],
-        [
-          46.257531,
-          10.815893
-        ],
-        [
-          46.256571,
-          10.813862
-        ],
-        [
-          46.256405,
-          10.813511
-        ]
-      ],
-      "subtype": "chair_lift",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_47099328",
-      "name": "Sghirlat",
-      "type": "lift",
-      "from": "node_25",
-      "to": "node_26",
-      "distance": 0.48,
-      "duration": 2,
-      "elevation": 105,
-      "geometry": [
-        [
-          46.286466,
-          10.822202
-        ],
-        [
-          46.286023,
-          10.822528
-        ],
-        [
-          46.285377,
-          10.823004
-        ],
-        [
-          46.284727,
-          10.823483
-        ],
-        [
-          46.284204,
-          10.823868
-        ],
-        [
-          46.283346,
-          10.824501
-        ],
-        [
-          46.28286,
-          10.824859
-        ],
-        [
-          46.282586,
-          10.82506
-        ]
-      ],
-      "subtype": "chair_lift",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_50840884",
-      "name": "Belvedere",
-      "type": "lift",
-      "from": "node_27",
-      "to": "node_9",
-      "distance": 1.48,
-      "duration": 4,
-      "elevation": 325,
-      "geometry": [
-        [
-          46.298847,
-          10.866921
-        ],
-        [
-          46.297949,
-          10.865294
-        ],
-        [
-          46.297331,
-          10.864157
-        ],
-        [
-          46.29686,
-          10.863277
-        ],
-        [
-          46.295975,
-          10.861612
-        ],
-        [
-          46.295285,
-          10.860311
-        ],
-        [
-          46.294761,
-          10.859335
-        ],
-        [
-          46.294148,
-          10.858174
-        ],
-        [
-          46.293399,
-          10.856812
-        ],
-        [
-          46.292978,
-          10.855995
-        ],
-        [
-          46.292543,
-          10.855236
-        ],
-        [
-          46.292149,
-          10.85455
-        ],
-        [
-          46.291104,
-          10.852595
-        ],
-        [
-          46.290885,
-          10.852071
-        ],
-        [
-          46.290673,
-          10.851693
-        ]
-      ],
-      "subtype": "gondola",
-      "bidirectional": true,
-      "operatingHours": "08:30-17:00"
-    },
-    {
-      "id": "lift_50844355",
-      "name": "Brenzi",
-      "type": "lift",
-      "from": "node_28",
-      "to": "node_20",
-      "distance": 0.72,
-      "duration": 2,
-      "elevation": 158,
-      "geometry": [
-        [
-          46.287436,
-          10.846572
-        ],
-        [
-          46.287401,
-          10.846426
-        ],
-        [
-          46.286738,
-          10.843634
-        ],
-        [
-          46.286579,
-          10.842968
-        ],
-        [
-          46.286544,
-          10.842818
-        ],
-        [
-          46.28619,
-          10.841333
-        ],
-        [
-          46.285914,
-          10.840171
-        ],
-        [
-          46.285814,
-          10.839747
-        ],
-        [
-          46.285436,
-          10.838159
-        ],
-        [
-          46.285339,
-          10.837751
-        ]
-      ],
-      "subtype": "chair_lift",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_94364347",
-      "name": "Marilleva",
-      "type": "lift",
-      "from": "node_29",
-      "to": "node_30",
-      "distance": 1.25,
-      "duration": 5,
-      "elevation": 275,
-      "geometry": [
-        [
-          46.301432,
-          10.81186
-        ],
-        [
-          46.300906,
-          10.811913
-        ],
-        [
-          46.300408,
-          10.811963
-        ],
-        [
-          46.29922,
-          10.812082
-        ],
-        [
-          46.298408,
-          10.812164
-        ],
-        [
-          46.297715,
-          10.812233
-        ],
-        [
-          46.296942,
-          10.812311
-        ],
-        [
-          46.296376,
-          10.812368
-        ],
-        [
-          46.295194,
-          10.812486
-        ],
-        [
-          46.295002,
-          10.812506
-        ],
-        [
-          46.294574,
-          10.812548
-        ],
-        [
-          46.293394,
-          10.812667
-        ],
-        [
-          46.292542,
-          10.812752
-        ],
-        [
-          46.291773,
-          10.81283
-        ],
-        [
-          46.291218,
-          10.812885
-        ],
-        [
-          46.290729,
-          10.812934
-        ],
-        [
-          46.290511,
-          10.812956
-        ],
-        [
-          46.290356,
-          10.812972
-        ],
-        [
-          46.290239,
-          10.812983
-        ]
-      ],
-      "subtype": "chair_lift",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_94364355",
-      "name": "Daolasa 1",
-      "type": "lift",
-      "from": "node_31",
-      "to": "node_32",
-      "distance": 1.8,
-      "duration": 4,
-      "elevation": 396,
-      "geometry": [
-        [
-          46.319179,
-          10.836202
-        ],
-        [
-          46.318704,
-          10.836217
-        ],
-        [
-          46.318064,
-          10.836237
-        ],
-        [
-          46.31674,
-          10.836315
-        ],
-        [
-          46.315858,
-          10.83634
-        ],
-        [
-          46.314731,
-          10.836373
-        ],
-        [
-          46.313083,
-          10.836422
-        ],
-        [
-          46.311126,
-          10.836479
-        ],
-        [
-          46.30926,
-          10.836534
-        ],
-        [
-          46.307565,
-          10.836584
-        ],
-        [
-          46.305805,
-          10.836619
-        ],
-        [
-          46.304549,
-          10.836645
-        ],
-        [
-          46.303515,
-          10.836719
-        ],
-        [
-          46.303037,
-          10.836753
-        ]
-      ],
-      "subtype": "gondola",
-      "bidirectional": true,
-      "operatingHours": "08:30-17:00"
-    },
-    {
-      "id": "lift_94364358",
-      "name": "Albaré",
-      "type": "lift",
-      "from": "node_33",
-      "to": "node_2",
-      "distance": 0.25,
-      "duration": 2,
-      "elevation": 55,
-      "geometry": [
-        [
-          46.304411,
-          10.811705
-        ],
-        [
-          46.304383,
-          10.811708
-        ],
-        [
-          46.304288,
-          10.811723
-        ],
-        [
-          46.303914,
-          10.811781
-        ],
-        [
-          46.30301,
-          10.811906
-        ],
-        [
-          46.302692,
-          10.811932
-        ],
-        [
-          46.302394,
-          10.811956
-        ],
-        [
-          46.302156,
-          10.81197
-        ]
-      ],
-      "subtype": "gondola",
-      "bidirectional": true,
-      "operatingHours": "08:30-17:00"
-    },
-    {
-      "id": "lift_107041756",
-      "name": "Doss della Pesa",
-      "type": "lift",
-      "from": "node_34",
-      "to": "node_35",
-      "distance": 0.33,
-      "duration": 2,
-      "elevation": 72,
-      "geometry": [
-        [
-          46.283189,
-          10.817028
-        ],
-        [
-          46.280338,
-          10.815635
-        ]
-      ],
-      "subtype": "platter",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_702183347",
-      "name": "Daolasa 2",
-      "type": "lift",
-      "from": "node_32",
-      "to": "node_36",
-      "distance": 2.51,
-      "duration": 6,
-      "elevation": 552,
-      "geometry": [
-        [
-          46.303037,
-          10.836753
-        ],
-        [
-          46.302723,
-          10.8367
-        ],
-        [
-          46.302128,
-          10.8366
-        ],
-        [
-          46.300895,
-          10.836355
-        ],
-        [
-          46.299721,
-          10.836122
-        ],
-        [
-          46.298385,
-          10.835856
-        ],
-        [
-          46.297256,
-          10.835586
-        ],
-        [
-          46.29627,
-          10.835354
-        ],
-        [
-          46.294495,
-          10.83501
-        ],
-        [
-          46.29285,
-          10.834705
-        ],
-        [
-          46.291726,
-          10.834513
-        ],
-        [
-          46.290723,
-          10.834328
-        ],
-        [
-          46.289742,
-          10.834133
-        ],
-        [
-          46.288332,
-          10.833854
-        ],
-        [
-          46.286717,
-          10.833534
-        ],
-        [
-          46.285117,
-          10.833216
-        ],
-        [
-          46.284053,
-          10.833006
-        ],
-        [
-          46.282669,
-          10.832731
-        ],
-        [
-          46.280701,
-          10.832341
-        ]
-      ],
-      "subtype": "gondola",
-      "bidirectional": true,
-      "operatingHours": "08:30-17:00"
-    },
-    {
-      "id": "lift_907693526",
-      "name": "Campo primi passi",
-      "type": "lift",
-      "from": "node_37",
-      "to": "node_38",
-      "distance": 0.05,
-      "duration": 2,
-      "elevation": 11,
-      "geometry": [
-        [
-          46.301048,
-          10.81043
-        ],
-        [
-          46.30081,
-          10.810868
-        ]
-      ],
-      "subtype": "magic_carpet",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_907693527",
-      "name": "Campo primi passi 2",
-      "type": "lift",
-      "from": "node_38",
-      "to": "node_39",
-      "distance": 0.05,
-      "duration": 2,
-      "elevation": 11,
-      "geometry": [
-        [
-          46.300732,
-          10.810942
-        ],
-        [
-          46.300458,
-          10.811324
-        ]
-      ],
-      "subtype": "magic_carpet",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_908011728",
-      "name": "Marilleva 900",
-      "type": "lift",
-      "from": "node_41",
-      "to": "node_42",
-      "distance": 1.42,
-      "duration": 3,
-      "elevation": 312,
-      "geometry": [
-        [
-          46.314047,
-          10.812541
-        ],
-        [
-          46.313172,
-          10.812337
-        ],
-        [
-          46.312396,
-          10.812194
-        ],
-        [
-          46.312013,
-          10.812102
-        ],
-        [
-          46.310672,
-          10.811817
-        ],
-        [
-          46.310003,
-          10.81166
-        ],
-        [
-          46.30945,
-          10.811557
-        ],
-        [
-          46.308258,
-          10.811285
-        ],
-        [
-          46.307185,
-          10.811047
-        ],
-        [
-          46.30604,
-          10.810793
-        ],
-        [
-          46.304483,
-          10.810448
-        ],
-        [
-          46.303711,
-          10.810277
-        ],
-        [
-          46.302605,
-          10.810032
-        ],
-        [
-          46.301715,
-          10.809835
-        ],
-        [
-          46.301387,
-          10.809762
-        ]
-      ],
-      "subtype": "gondola",
-      "bidirectional": true,
-      "operatingHours": "08:30-17:00"
-    },
-    {
-      "id": "lift_1360625135",
-      "name": "Ometto",
-      "type": "lift",
-      "from": "node_43",
-      "to": "node_44",
-      "distance": 1.51,
-      "duration": 6,
-      "elevation": 332,
-      "geometry": [
-        [
-          46.287866,
-          10.818599
-        ],
-        [
-          46.274301,
-          10.818974
-        ]
-      ],
-      "subtype": "chair_lift",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "piste_10039585_4",
-      "name": "Malghetto",
-      "type": "slope",
-      "from": "node_45",
-      "to": "node_46",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": -8,
-      "geometry": [
-        [
-          46.285814,
-          10.837596
-        ],
-        [
-          46.285926,
-          10.837868
-        ]
-      ],
-      "difficulty": "blue"
-    },
-    {
-      "id": "piste_10039585_5",
-      "name": "Malghetto",
-      "type": "slope",
-      "from": "node_46",
-      "to": "node_47",
-      "distance": 0.08,
-      "duration": 1,
-      "elevation": -12,
-      "geometry": [
-        [
-          46.285926,
-          10.837868
-        ],
-        [
-          46.286131,
-          10.838188
-        ],
-        [
-          46.286319,
-          10.838394
-        ],
-        [
-          46.286494,
-          10.838564
-        ]
-      ],
-      "difficulty": "blue"
-    },
-    {
-      "id": "piste_10039585_7",
-      "name": "Malghetto",
-      "type": "slope",
-      "from": "node_47",
-      "to": "node_48",
-      "distance": 0.08,
-      "duration": 1,
-      "elevation": -12,
-      "geometry": [
-        [
-          46.286732,
-          10.838762
-        ],
-        [
-          46.28711,
-          10.838507
-        ],
-        [
-          46.287406,
-          10.838358
-        ]
-      ],
-      "difficulty": "blue"
-    },
-    {
-      "id": "piste_10039585_10",
-      "name": "Malghetto",
-      "type": "slope",
-      "from": "node_48",
-      "to": "node_49",
-      "distance": 0.15,
-      "duration": 1,
-      "elevation": -24,
-      "geometry": [
-        [
-          46.287705,
-          10.838342
-        ],
-        [
-          46.28794,
-          10.838394
-        ],
-        [
-          46.2881,
-          10.838477
-        ],
-        [
-          46.288335,
-          10.838801
-        ],
-        [
-          46.288471,
-          10.839203
-        ],
-        [
-          46.288561,
-          10.839634
-        ]
-      ],
-      "difficulty": "blue"
-    },
-    {
-      "id": "piste_10039585_12",
-      "name": "Malghetto",
-      "type": "slope",
-      "from": "node_49",
-      "to": "node_50",
-      "distance": 0.1,
-      "duration": 1,
-      "elevation": -16,
-      "geometry": [
-        [
-          46.288611,
-          10.839875
-        ],
-        [
-          46.288748,
-          10.840161
-        ],
-        [
-          46.288998,
-          10.840512
-        ],
-        [
-          46.28918,
-          10.840907
-        ]
-      ],
-      "difficulty": "blue"
-    },
-    {
-      "id": "piste_10039585_18",
-      "name": "Malghetto",
-      "type": "slope",
-      "from": "node_50",
-      "to": "node_51",
-      "distance": 0.21,
-      "duration": 1,
-      "elevation": -33,
-      "geometry": [
-        [
-          46.289452,
-          10.840983
-        ],
-        [
-          46.289537,
-          10.840871
-        ],
-        [
-          46.289651,
-          10.840896
-        ],
-        [
-          46.289697,
-          10.84109
-        ],
-        [
-          46.28964,
-          10.841349
-        ],
-        [
-          46.289626,
-          10.841536
-        ],
-        [
-          46.28967,
-          10.841753
-        ],
-        [
-          46.289804,
-          10.8422
-        ],
-        [
-          46.289905,
-          10.842568
-        ],
-        [
-          46.290048,
-          10.843101
-        ]
-      ],
-      "difficulty": "blue"
-    },
-    {
-      "id": "piste_10039585_19",
-      "name": "Malghetto",
-      "type": "slope",
-      "from": "node_51",
-      "to": "node_52",
-      "distance": 0.46,
-      "duration": 1,
-      "elevation": -73,
-      "geometry": [
-        [
-          46.290048,
-          10.843101
-        ],
-        [
-          46.290586,
-          10.844148
-        ],
-        [
-          46.290687,
-          10.84445
-        ],
-        [
-          46.290661,
-          10.844824
-        ],
-        [
-          46.290676,
-          10.84511
-        ],
-        [
-          46.290761,
-          10.845458
-        ],
-        [
-          46.290781,
-          10.845857
-        ],
-        [
-          46.290568,
-          10.846857
-        ],
-        [
-          46.289953,
-          10.847457
-        ],
-        [
-          46.289459,
-          10.847675
-        ]
-      ],
-      "difficulty": "blue"
-    },
-    {
-      "id": "piste_42438172_0",
-      "name": "Mastellina",
-      "type": "slope",
-      "from": "node_53",
-      "to": "node_54",
-      "distance": 0.36,
-      "duration": 1,
-      "elevation": -57,
-      "geometry": [
-        [
-          46.279812,
-          10.832572
-        ],
-        [
-          46.279476,
-          10.831468
-        ],
-        [
-          46.279461,
-          10.831165
-        ],
-        [
-          46.279451,
-          10.830975
-        ],
-        [
-          46.279547,
-          10.830882
-        ],
-        [
-          46.279863,
-          10.830706
-        ],
-        [
-          46.280102,
-          10.830574
-        ],
-        [
-          46.280781,
-          10.83039
-        ],
-        [
-          46.2814,
-          10.830441
-        ]
-      ],
-      "difficulty": "blue"
-    },
-    {
       "id": "piste_42689116_2",
       "name": "Belvedere",
       "type": "slope",
-      "from": "node_55",
-      "to": "node_56",
+      "from": "node_32",
+      "to": "node_33",
       "distance": 1.01,
       "duration": 2,
-      "elevation": -161,
+      "elevation": -181,
       "geometry": [
         [
           46.288813,
@@ -2613,9 +2144,9 @@
       "id": "piste_42689116_4",
       "name": "Belvedere",
       "type": "slope",
-      "from": "node_56",
-      "to": "node_57",
-      "distance": 0.05,
+      "from": "node_33",
+      "to": "node_34",
+      "distance": 0.04,
       "duration": 1,
       "elevation": -8,
       "geometry": [
@@ -2634,11 +2165,11 @@
       "id": "piste_42689116_5",
       "name": "Belvedere",
       "type": "slope",
-      "from": "node_57",
-      "to": "node_58",
+      "from": "node_34",
+      "to": "node_35",
       "distance": 0.34,
       "duration": 1,
-      "elevation": -54,
+      "elevation": -73,
       "geometry": [
         [
           46.295315,
@@ -2687,11 +2218,11 @@
       "id": "piste_42689120_0",
       "name": "Orso Bruno",
       "type": "slope",
-      "from": "node_17",
-      "to": "node_19",
+      "from": "node_27",
+      "to": "node_29",
       "distance": 0.05,
       "duration": 1,
-      "elevation": -8,
+      "elevation": 4,
       "geometry": [
         [
           46.275475,
@@ -2708,11 +2239,11 @@
       "id": "piste_42689120_5",
       "name": "Orso Bruno",
       "type": "slope",
-      "from": "node_19",
-      "to": "node_59",
+      "from": "node_29",
+      "to": "node_36",
       "distance": 0.07,
       "duration": 1,
-      "elevation": -11,
+      "elevation": -12,
       "geometry": [
         [
           46.275243,
@@ -2733,11 +2264,11 @@
       "id": "piste_42689120_7",
       "name": "Orso Bruno",
       "type": "slope",
-      "from": "node_59",
-      "to": "node_60",
-      "distance": 0.05,
+      "from": "node_36",
+      "to": "node_37",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -12,
       "geometry": [
         [
           46.274363,
@@ -2754,11 +2285,11 @@
       "id": "piste_42689120_8",
       "name": "Orso Bruno",
       "type": "slope",
-      "from": "node_60",
-      "to": "node_61",
+      "from": "node_37",
+      "to": "node_38",
       "distance": 0.12,
       "duration": 1,
-      "elevation": -19,
+      "elevation": -24,
       "geometry": [
         [
           46.274148,
@@ -2779,11 +2310,11 @@
       "id": "piste_42689120_10",
       "name": "Orso Bruno",
       "type": "slope",
-      "from": "node_61",
-      "to": "node_62",
+      "from": "node_38",
+      "to": "node_39",
       "distance": 0.05,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -12,
       "geometry": [
         [
           46.273683,
@@ -2804,11 +2335,11 @@
       "id": "piste_42689120_12",
       "name": "Orso Bruno",
       "type": "slope",
-      "from": "node_62",
-      "to": "node_63",
+      "from": "node_39",
+      "to": "node_40",
       "distance": 0.88,
-      "duration": 1,
-      "elevation": -140,
+      "duration": 2,
+      "elevation": -171,
       "geometry": [
         [
           46.274064,
@@ -2873,11 +2404,11 @@
       "id": "piste_42689120_13",
       "name": "Orso Bruno",
       "type": "slope",
-      "from": "node_63",
-      "to": "node_64",
+      "from": "node_40",
+      "to": "node_41",
       "distance": 0.06,
       "duration": 1,
-      "elevation": -9,
+      "elevation": -3,
       "geometry": [
         [
           46.281457,
@@ -2894,11 +2425,11 @@
       "id": "piste_42689120_14",
       "name": "Orso Bruno",
       "type": "slope",
-      "from": "node_64",
-      "to": "node_65",
+      "from": "node_41",
+      "to": "node_42",
       "distance": 0.07,
       "duration": 1,
-      "elevation": -11,
+      "elevation": -4,
       "geometry": [
         [
           46.281889,
@@ -2915,11 +2446,11 @@
       "id": "piste_42689120_15",
       "name": "Orso Bruno",
       "type": "slope",
-      "from": "node_65",
-      "to": "node_66",
-      "distance": 0.38,
+      "from": "node_42",
+      "to": "node_43",
+      "distance": 0.18,
       "duration": 1,
-      "elevation": -60,
+      "elevation": -21,
       "geometry": [
         [
           46.282436,
@@ -2932,7 +2463,20 @@
         [
           46.28389,
           10.82069
-        ],
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_42689120_17",
+      "name": "Orso Bruno",
+      "type": "slope",
+      "from": "node_43",
+      "to": "node_44",
+      "distance": 0.17,
+      "duration": 1,
+      "elevation": -23,
+      "geometry": [
         [
           46.284067,
           10.820641
@@ -2945,14 +2489,14 @@
       "difficulty": "blue"
     },
     {
-      "id": "piste_42689120_17",
+      "id": "piste_42689120_19",
       "name": "Orso Bruno",
       "type": "slope",
-      "from": "node_66",
-      "to": "node_18",
+      "from": "node_44",
+      "to": "node_28",
       "distance": 0.17,
       "duration": 1,
-      "elevation": -27,
+      "elevation": -31,
       "geometry": [
         [
           46.28565,
@@ -2973,11 +2517,11 @@
       "id": "piste_42689123_0",
       "name": "Spolverino",
       "type": "slope",
-      "from": "node_47",
-      "to": "node_67",
+      "from": "node_2",
+      "to": "node_45",
       "distance": 0.15,
       "duration": 1,
-      "elevation": -24,
+      "elevation": -21,
       "geometry": [
         [
           46.286732,
@@ -3006,11 +2550,11 @@
       "id": "piste_42689123_3",
       "name": "Spolverino",
       "type": "slope",
-      "from": "node_67",
-      "to": "node_68",
+      "from": "node_45",
+      "to": "node_46",
       "distance": 0.14,
       "duration": 1,
-      "elevation": -22,
+      "elevation": -50,
       "geometry": [
         [
           46.287614,
@@ -3043,11 +2587,11 @@
       "id": "piste_42689123_5",
       "name": "Spolverino",
       "type": "slope",
-      "from": "node_68",
-      "to": "node_69",
+      "from": "node_46",
+      "to": "node_47",
       "distance": 0.08,
       "duration": 1,
-      "elevation": -12,
+      "elevation": -39,
       "geometry": [
         [
           46.288887,
@@ -3064,11 +2608,11 @@
       "id": "piste_42689123_6",
       "name": "Spolverino",
       "type": "slope",
-      "from": "node_69",
-      "to": "node_51",
+      "from": "node_47",
+      "to": "node_6",
       "distance": 0.1,
       "duration": 1,
-      "elevation": -16,
+      "elevation": -31,
       "geometry": [
         [
           46.289392,
@@ -3085,11 +2629,11 @@
       "id": "piste_42689124_0",
       "name": "Provetti",
       "type": "slope",
-      "from": "node_67",
-      "to": "node_70",
+      "from": "node_45",
+      "to": "node_48",
       "distance": 0.19,
       "duration": 1,
-      "elevation": -30,
+      "elevation": -74,
       "geometry": [
         [
           46.287348,
@@ -3114,11 +2658,11 @@
       "id": "piste_42689124_1",
       "name": "Provetti",
       "type": "slope",
-      "from": "node_70",
-      "to": "node_71",
+      "from": "node_48",
+      "to": "node_49",
       "distance": 0.28,
       "duration": 1,
-      "elevation": -44,
+      "elevation": -96,
       "geometry": [
         [
           46.288271,
@@ -3140,11 +2684,223 @@
       "difficulty": "black"
     },
     {
+      "id": "lift_42690041",
+      "name": "Genziana Express",
+      "type": "lift",
+      "from": "node_50",
+      "to": "node_51",
+      "distance": 1.53,
+      "duration": 6,
+      "elevation": 383,
+      "geometry": [
+        [
+          46.264175,
+          10.829947
+        ],
+        [
+          46.263764,
+          10.82908
+        ],
+        [
+          46.263199,
+          10.827884
+        ],
+        [
+          46.262783,
+          10.827005
+        ],
+        [
+          46.261824,
+          10.824976
+        ],
+        [
+          46.261463,
+          10.824212
+        ],
+        [
+          46.261207,
+          10.82367
+        ],
+        [
+          46.260623,
+          10.822435
+        ],
+        [
+          46.260194,
+          10.821526
+        ],
+        [
+          46.259464,
+          10.819983
+        ],
+        [
+          46.258649,
+          10.818258
+        ],
+        [
+          46.258328,
+          10.817579
+        ],
+        [
+          46.257531,
+          10.815893
+        ],
+        [
+          46.257006,
+          10.814782
+        ],
+        [
+          46.256571,
+          10.813862
+        ],
+        [
+          46.256405,
+          10.813511
+        ]
+      ],
+      "subtype": "chair_lift",
+      "operatingHours": "08:45-16:45"
+    },
+    {
+      "id": "piste_42690042_0",
+      "name": "Fiocco di neve",
+      "type": "slope",
+      "from": "node_52",
+      "to": "node_53",
+      "distance": 0.62,
+      "duration": 1,
+      "elevation": -89,
+      "geometry": [
+        [
+          46.256844,
+          10.815247
+        ],
+        [
+          46.256756,
+          10.815992
+        ],
+        [
+          46.256642,
+          10.816273
+        ],
+        [
+          46.256553,
+          10.816492
+        ],
+        [
+          46.256425,
+          10.816617
+        ],
+        [
+          46.256186,
+          10.81667
+        ],
+        [
+          46.255747,
+          10.816713
+        ],
+        [
+          46.255472,
+          10.816831
+        ],
+        [
+          46.255158,
+          10.817018
+        ],
+        [
+          46.254912,
+          10.817224
+        ],
+        [
+          46.254632,
+          10.817475
+        ],
+        [
+          46.254296,
+          10.817877
+        ],
+        [
+          46.254152,
+          10.818278
+        ],
+        [
+          46.253683,
+          10.819063
+        ],
+        [
+          46.253393,
+          10.819597
+        ],
+        [
+          46.252992,
+          10.820336
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
+      "id": "piste_42690042_1",
+      "name": "Fiocco di neve",
+      "type": "slope",
+      "from": "node_53",
+      "to": "node_54",
+      "distance": 0.5,
+      "duration": 1,
+      "elevation": -94,
+      "geometry": [
+        [
+          46.252992,
+          10.820336
+        ],
+        [
+          46.252731,
+          10.820996
+        ],
+        [
+          46.25251,
+          10.821688
+        ],
+        [
+          46.252337,
+          10.822571
+        ],
+        [
+          46.252352,
+          10.82288
+        ],
+        [
+          46.252161,
+          10.823529
+        ],
+        [
+          46.251885,
+          10.824173
+        ],
+        [
+          46.251715,
+          10.824801
+        ],
+        [
+          46.251587,
+          10.825067
+        ],
+        [
+          46.251447,
+          10.825487
+        ],
+        [
+          46.251428,
+          10.826375
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
       "id": "piste_42733862_2",
       "name": "Delle Rocce",
       "type": "slope",
-      "from": "node_17",
-      "to": "node_72",
+      "from": "node_27",
+      "to": "node_55",
       "distance": 0.07,
       "duration": 1,
       "elevation": -11,
@@ -3168,11 +2924,11 @@
       "id": "piste_42733862_4",
       "name": "Delle Rocce",
       "type": "slope",
-      "from": "node_72",
-      "to": "node_53",
+      "from": "node_55",
+      "to": "node_20",
       "distance": 0.59,
       "duration": 1,
-      "elevation": -94,
+      "elevation": -111,
       "geometry": [
         [
           46.276124,
@@ -3226,14 +2982,307 @@
       "difficulty": "blue"
     },
     {
+      "id": "lift_47099328",
+      "name": "Sghirlat",
+      "type": "lift",
+      "from": "node_56",
+      "to": "node_57",
+      "distance": 0.48,
+      "duration": 2,
+      "elevation": 82,
+      "geometry": [
+        [
+          46.286466,
+          10.822202
+        ],
+        [
+          46.286023,
+          10.822528
+        ],
+        [
+          46.285377,
+          10.823004
+        ],
+        [
+          46.284727,
+          10.823483
+        ],
+        [
+          46.284204,
+          10.823868
+        ],
+        [
+          46.283346,
+          10.824501
+        ],
+        [
+          46.28286,
+          10.824859
+        ],
+        [
+          46.282586,
+          10.82506
+        ]
+      ],
+      "subtype": "chair_lift",
+      "operatingHours": "08:45-16:45"
+    },
+    {
+      "id": "piste_47296788_0",
+      "name": "Zeledria",
+      "type": "slope",
+      "from": "node_58",
+      "to": "node_53",
+      "distance": 0.61,
+      "duration": 1,
+      "elevation": -62,
+      "geometry": [
+        [
+          46.250714,
+          10.813313
+        ],
+        [
+          46.250984,
+          10.813577
+        ],
+        [
+          46.251278,
+          10.814032
+        ],
+        [
+          46.251423,
+          10.814245
+        ],
+        [
+          46.251476,
+          10.81441
+        ],
+        [
+          46.251586,
+          10.815431
+        ],
+        [
+          46.251707,
+          10.8159
+        ],
+        [
+          46.251954,
+          10.816542
+        ],
+        [
+          46.25202,
+          10.816763
+        ],
+        [
+          46.252046,
+          10.81691
+        ],
+        [
+          46.252053,
+          10.817039
+        ],
+        [
+          46.252041,
+          10.817452
+        ],
+        [
+          46.252065,
+          10.817725
+        ],
+        [
+          46.252115,
+          10.817907
+        ],
+        [
+          46.252449,
+          10.818717
+        ],
+        [
+          46.252759,
+          10.819524
+        ],
+        [
+          46.252858,
+          10.819781
+        ],
+        [
+          46.252992,
+          10.820336
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_47296788_1",
+      "name": "Zeledria",
+      "type": "slope",
+      "from": "node_53",
+      "to": "node_59",
+      "distance": 0.11,
+      "duration": 1,
+      "elevation": -25,
+      "geometry": [
+        [
+          46.252992,
+          10.820336
+        ],
+        [
+          46.252879,
+          10.821758
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_47296788_3",
+      "name": "Zeledria",
+      "type": "slope",
+      "from": "node_59",
+      "to": "node_60",
+      "distance": 0.03,
+      "duration": 1,
+      "elevation": -4,
+      "geometry": [
+        [
+          46.252861,
+          10.822
+        ],
+        [
+          46.252878,
+          10.822404
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_47296788_4",
+      "name": "Zeledria",
+      "type": "slope",
+      "from": "node_60",
+      "to": "node_54",
+      "distance": 0.46,
+      "duration": 1,
+      "elevation": -65,
+      "geometry": [
+        [
+          46.252878,
+          10.822404
+        ],
+        [
+          46.253037,
+          10.823901
+        ],
+        [
+          46.253228,
+          10.824859
+        ],
+        [
+          46.253265,
+          10.825353
+        ],
+        [
+          46.253028,
+          10.825717
+        ],
+        [
+          46.252442,
+          10.825857
+        ],
+        [
+          46.25189,
+          10.826259
+        ],
+        [
+          46.251428,
+          10.826375
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "lift_50840884",
+      "name": "Belvedere",
+      "type": "lift",
+      "from": "node_61",
+      "to": "node_17",
+      "distance": 1.48,
+      "duration": 6,
+      "elevation": 494,
+      "geometry": [
+        [
+          46.298847,
+          10.866921
+        ],
+        [
+          46.297949,
+          10.865294
+        ],
+        [
+          46.297331,
+          10.864157
+        ],
+        [
+          46.29686,
+          10.863277
+        ],
+        [
+          46.295975,
+          10.861612
+        ],
+        [
+          46.295285,
+          10.860311
+        ],
+        [
+          46.294761,
+          10.859335
+        ],
+        [
+          46.294148,
+          10.858174
+        ],
+        [
+          46.293399,
+          10.856812
+        ],
+        [
+          46.292978,
+          10.855995
+        ],
+        [
+          46.292543,
+          10.855236
+        ],
+        [
+          46.292149,
+          10.85455
+        ],
+        [
+          46.291104,
+          10.852595
+        ],
+        [
+          46.290885,
+          10.852071
+        ],
+        [
+          46.290673,
+          10.851693
+        ]
+      ],
+      "subtype": "gondola",
+      "bidirectional": true,
+      "operatingHours": "08:30-17:00"
+    },
+    {
       "id": "piste_50841053_0",
       "name": "Casina",
       "type": "slope",
-      "from": "node_73",
-      "to": "node_74",
+      "from": "node_62",
+      "to": "node_63",
       "distance": 0.1,
       "duration": 1,
-      "elevation": -16,
+      "elevation": -25,
       "geometry": [
         [
           46.294935,
@@ -3254,11 +3303,11 @@
       "id": "piste_50841053_2",
       "name": "Casina",
       "type": "slope",
-      "from": "node_74",
-      "to": "node_56",
+      "from": "node_63",
+      "to": "node_33",
       "distance": 0.18,
       "duration": 1,
-      "elevation": -28,
+      "elevation": -44,
       "geometry": [
         [
           46.294304,
@@ -3279,11 +3328,11 @@
       "id": "piste_50843266_0",
       "name": "Nera Folgarida",
       "type": "slope",
-      "from": "node_75",
-      "to": "node_76",
+      "from": "node_64",
+      "to": "node_65",
       "distance": 1.22,
       "duration": 2,
-      "elevation": -195,
+      "elevation": -419,
       "geometry": [
         [
           46.292004,
@@ -3352,11 +3401,11 @@
       "id": "piste_50843268_0",
       "name": "Malghet Aut 1",
       "type": "slope",
-      "from": "node_15",
-      "to": "node_14",
+      "from": "node_25",
+      "to": "node_24",
       "distance": 0.33,
       "duration": 1,
-      "elevation": -52,
+      "elevation": -43,
       "geometry": [
         [
           46.289873,
@@ -3397,11 +3446,11 @@
       "id": "piste_50843269_2",
       "name": "Malghet Aut 2",
       "type": "slope",
-      "from": "node_15",
-      "to": "node_13",
+      "from": "node_25",
+      "to": "node_23",
       "distance": 0.28,
       "duration": 1,
-      "elevation": -44,
+      "elevation": -45,
       "geometry": [
         [
           46.28966,
@@ -3432,13 +3481,13 @@
     },
     {
       "id": "piste_50843270_0",
-      "name": "Piste 50843270",
+      "name": "",
       "type": "slope",
-      "from": "node_75",
-      "to": "node_77",
+      "from": "node_64",
+      "to": "node_66",
       "distance": 0.13,
       "duration": 1,
-      "elevation": -20,
+      "elevation": -7,
       "geometry": [
         [
           46.292004,
@@ -3459,11 +3508,11 @@
       "id": "piste_50844351_0",
       "name": "Mastellissima",
       "type": "slope",
-      "from": "node_10",
-      "to": "node_78",
+      "from": "node_18",
+      "to": "node_67",
       "distance": 1.34,
       "duration": 2,
-      "elevation": -214,
+      "elevation": -311,
       "geometry": [
         [
           46.287942,
@@ -3516,11 +3565,11 @@
       "id": "piste_50844352_0",
       "name": "Brenzi",
       "type": "slope",
-      "from": "node_46",
-      "to": "node_79",
+      "from": "node_1",
+      "to": "node_68",
       "distance": 0.05,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -4,
       "geometry": [
         [
           46.285926,
@@ -3537,11 +3586,11 @@
       "id": "piste_50844352_1",
       "name": "Brenzi",
       "type": "slope",
-      "from": "node_79",
-      "to": "node_28",
-      "distance": 0.9,
+      "from": "node_68",
+      "to": "node_69",
+      "distance": 0.59,
       "duration": 1,
-      "elevation": -144,
+      "elevation": -147,
       "geometry": [
         [
           46.285881,
@@ -3602,6 +3651,23 @@
         [
           46.285048,
           10.844956
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
+      "id": "piste_50844352_2",
+      "name": "Brenzi",
+      "type": "slope",
+      "from": "node_69",
+      "to": "node_70",
+      "distance": 0.31,
+      "duration": 1,
+      "elevation": -72,
+      "geometry": [
+        [
+          46.285048,
+          10.844956
         ],
         [
           46.285533,
@@ -3623,14 +3689,68 @@
       "difficulty": "red"
     },
     {
+      "id": "lift_50844355",
+      "name": "Brenzi",
+      "type": "lift",
+      "from": "node_70",
+      "to": "node_0",
+      "distance": 0.72,
+      "duration": 3,
+      "elevation": 228,
+      "geometry": [
+        [
+          46.287436,
+          10.846572
+        ],
+        [
+          46.287401,
+          10.846426
+        ],
+        [
+          46.286738,
+          10.843634
+        ],
+        [
+          46.286579,
+          10.842968
+        ],
+        [
+          46.286544,
+          10.842818
+        ],
+        [
+          46.28619,
+          10.841333
+        ],
+        [
+          46.285914,
+          10.840171
+        ],
+        [
+          46.285814,
+          10.839747
+        ],
+        [
+          46.285436,
+          10.838159
+        ],
+        [
+          46.285339,
+          10.837751
+        ]
+      ],
+      "subtype": "chair_lift",
+      "operatingHours": "08:45-16:45"
+    },
+    {
       "id": "piste_50844773_2",
       "name": "Busa del Vigo",
       "type": "slope",
-      "from": "node_17",
-      "to": "node_80",
+      "from": "node_27",
+      "to": "node_71",
       "distance": 0.08,
       "duration": 1,
-      "elevation": -12,
+      "elevation": -9,
       "geometry": [
         [
           46.275245,
@@ -3647,11 +3767,11 @@
       "id": "piste_50844773_5",
       "name": "Busa del Vigo",
       "type": "slope",
-      "from": "node_80",
-      "to": "node_16",
-      "distance": 1.06,
-      "duration": 1,
-      "elevation": -169,
+      "from": "node_71",
+      "to": "node_72",
+      "distance": 0.93,
+      "duration": 2,
+      "elevation": -168,
       "geometry": [
         [
           46.274326,
@@ -3700,7 +3820,41 @@
         [
           46.279391,
           10.836092
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
+      "id": "piste_50844773_6",
+      "name": "Busa del Vigo",
+      "type": "slope",
+      "from": "node_72",
+      "to": "node_73",
+      "distance": 0.04,
+      "duration": 1,
+      "elevation": -9,
+      "geometry": [
+        [
+          46.279391,
+          10.836092
         ],
+        [
+          46.279437,
+          10.83659
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
+      "id": "piste_50844773_7",
+      "name": "Busa del Vigo",
+      "type": "slope",
+      "from": "node_73",
+      "to": "node_26",
+      "distance": 0.09,
+      "duration": 1,
+      "elevation": -14,
+      "geometry": [
         [
           46.279437,
           10.83659
@@ -3724,11 +3878,11 @@
       "id": "piste_50844775_0",
       "name": "Panoramica",
       "type": "slope",
-      "from": "node_81",
-      "to": "node_53",
+      "from": "node_74",
+      "to": "node_20",
       "distance": 0.72,
-      "duration": 1,
-      "elevation": -115,
+      "duration": 2,
+      "elevation": -51,
       "geometry": [
         [
           46.28523,
@@ -3785,11 +3939,11 @@
       "id": "piste_50844775_4",
       "name": "Panoramica",
       "type": "slope",
-      "from": "node_53",
-      "to": "node_21",
-      "distance": 0.37,
+      "from": "node_20",
+      "to": "node_72",
+      "distance": 0.24,
       "duration": 1,
-      "elevation": -59,
+      "elevation": -55,
       "geometry": [
         [
           46.279733,
@@ -3814,7 +3968,41 @@
         [
           46.279391,
           10.836092
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_50844775_5",
+      "name": "Panoramica",
+      "type": "slope",
+      "from": "node_72",
+      "to": "node_73",
+      "distance": 0.04,
+      "duration": 1,
+      "elevation": -9,
+      "geometry": [
+        [
+          46.279391,
+          10.836092
         ],
+        [
+          46.279437,
+          10.83659
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_50844775_6",
+      "name": "Panoramica",
+      "type": "slope",
+      "from": "node_73",
+      "to": "node_30",
+      "distance": 0.09,
+      "duration": 1,
+      "elevation": -10,
+      "geometry": [
         [
           46.279437,
           10.83659
@@ -3834,11 +4022,11 @@
       "id": "piste_50845485_2",
       "name": "Malghette",
       "type": "slope",
-      "from": "node_80",
-      "to": "node_82",
+      "from": "node_71",
+      "to": "node_75",
       "distance": 1.59,
-      "duration": 2,
-      "elevation": -254,
+      "duration": 3,
+      "elevation": -375,
       "geometry": [
         [
           46.2741,
@@ -4047,11 +4235,11 @@
       "id": "piste_50847861_0",
       "name": "Azzurra",
       "type": "slope",
-      "from": "node_83",
-      "to": "node_12",
+      "from": "node_76",
+      "to": "node_22",
       "distance": 0.13,
       "duration": 1,
-      "elevation": -20,
+      "elevation": -14,
       "geometry": [
         [
           46.289665,
@@ -4072,11 +4260,11 @@
       "id": "piste_50847861_1",
       "name": "Azzurra",
       "type": "slope",
-      "from": "node_12",
-      "to": "node_77",
+      "from": "node_22",
+      "to": "node_66",
       "distance": 0.16,
       "duration": 1,
-      "elevation": -25,
+      "elevation": -34,
       "geometry": [
         [
           46.289815,
@@ -4101,11 +4289,11 @@
       "id": "piste_50847861_3",
       "name": "Azzurra",
       "type": "slope",
-      "from": "node_77",
-      "to": "node_84",
-      "distance": 0.05,
+      "from": "node_66",
+      "to": "node_77",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -16,
       "geometry": [
         [
           46.290684,
@@ -4122,11 +4310,11 @@
       "id": "piste_50847861_4",
       "name": "Azzurra",
       "type": "slope",
-      "from": "node_84",
-      "to": "node_55",
+      "from": "node_77",
+      "to": "node_32",
       "distance": 0.77,
-      "duration": 1,
-      "elevation": -123,
+      "duration": 2,
+      "elevation": -156,
       "geometry": [
         [
           46.29068,
@@ -4223,11 +4411,11 @@
       "id": "piste_50847861_5",
       "name": "Azzurra",
       "type": "slope",
-      "from": "node_55",
-      "to": "node_73",
+      "from": "node_32",
+      "to": "node_62",
       "distance": 0.72,
-      "duration": 1,
-      "elevation": -115,
+      "duration": 2,
+      "elevation": -112,
       "geometry": [
         [
           46.288994,
@@ -4292,11 +4480,11 @@
       "id": "piste_50847861_6",
       "name": "Azzurra",
       "type": "slope",
-      "from": "node_73",
-      "to": "node_85",
+      "from": "node_62",
+      "to": "node_78",
       "distance": 0.14,
       "duration": 1,
-      "elevation": -22,
+      "elevation": -28,
       "geometry": [
         [
           46.294935,
@@ -4317,11 +4505,11 @@
       "id": "piste_50847861_8",
       "name": "Azzurra",
       "type": "slope",
-      "from": "node_85",
-      "to": "node_86",
+      "from": "node_78",
+      "to": "node_79",
       "distance": 0.5,
       "duration": 1,
-      "elevation": -80,
+      "elevation": -83,
       "geometry": [
         [
           46.295982,
@@ -4364,13 +4552,13 @@
     },
     {
       "id": "piste_50847863_2",
-      "name": "Piste 50847863",
+      "name": "",
       "type": "slope",
-      "from": "node_13",
-      "to": "node_52",
+      "from": "node_23",
+      "to": "node_7",
       "distance": 0.07,
       "duration": 1,
-      "elevation": -11,
+      "elevation": -4,
       "geometry": [
         [
           46.289147,
@@ -4384,14 +4572,226 @@
       "difficulty": "blue"
     },
     {
+      "id": "lift_94364347",
+      "name": "Marilleva",
+      "type": "lift",
+      "from": "node_80",
+      "to": "node_81",
+      "distance": 1.25,
+      "duration": 10,
+      "elevation": 439,
+      "geometry": [
+        [
+          46.301432,
+          10.81186
+        ],
+        [
+          46.300906,
+          10.811913
+        ],
+        [
+          46.300408,
+          10.811963
+        ],
+        [
+          46.29922,
+          10.812082
+        ],
+        [
+          46.298408,
+          10.812164
+        ],
+        [
+          46.297715,
+          10.812233
+        ],
+        [
+          46.296942,
+          10.812311
+        ],
+        [
+          46.296376,
+          10.812368
+        ],
+        [
+          46.295785,
+          10.812427
+        ],
+        [
+          46.295194,
+          10.812486
+        ],
+        [
+          46.295002,
+          10.812506
+        ],
+        [
+          46.294574,
+          10.812548
+        ],
+        [
+          46.293394,
+          10.812667
+        ],
+        [
+          46.292542,
+          10.812752
+        ],
+        [
+          46.291773,
+          10.81283
+        ],
+        [
+          46.291218,
+          10.812885
+        ],
+        [
+          46.290729,
+          10.812934
+        ],
+        [
+          46.290511,
+          10.812956
+        ],
+        [
+          46.290356,
+          10.812972
+        ],
+        [
+          46.290239,
+          10.812983
+        ]
+      ],
+      "subtype": "chair_lift",
+      "operatingHours": "08:45-16:45"
+    },
+    {
+      "id": "lift_94364355",
+      "name": "Daolasa 1",
+      "type": "lift",
+      "from": "node_82",
+      "to": "node_83",
+      "distance": 1.8,
+      "duration": 6,
+      "elevation": 567,
+      "geometry": [
+        [
+          46.319179,
+          10.836202
+        ],
+        [
+          46.318704,
+          10.836217
+        ],
+        [
+          46.318064,
+          10.836237
+        ],
+        [
+          46.31674,
+          10.836315
+        ],
+        [
+          46.315858,
+          10.83634
+        ],
+        [
+          46.314731,
+          10.836373
+        ],
+        [
+          46.313083,
+          10.836422
+        ],
+        [
+          46.311126,
+          10.836479
+        ],
+        [
+          46.30926,
+          10.836534
+        ],
+        [
+          46.307565,
+          10.836584
+        ],
+        [
+          46.305805,
+          10.836619
+        ],
+        [
+          46.304549,
+          10.836645
+        ],
+        [
+          46.303515,
+          10.836719
+        ],
+        [
+          46.303037,
+          10.836753
+        ]
+      ],
+      "subtype": "gondola",
+      "bidirectional": true,
+      "operatingHours": "08:30-17:00"
+    },
+    {
+      "id": "lift_94364358",
+      "name": "Albaré",
+      "type": "lift",
+      "from": "node_84",
+      "to": "node_10",
+      "distance": 0.25,
+      "duration": 1,
+      "elevation": 78,
+      "geometry": [
+        [
+          46.304411,
+          10.811705
+        ],
+        [
+          46.304383,
+          10.811708
+        ],
+        [
+          46.304288,
+          10.811723
+        ],
+        [
+          46.303914,
+          10.811781
+        ],
+        [
+          46.30301,
+          10.811906
+        ],
+        [
+          46.302692,
+          10.811932
+        ],
+        [
+          46.302394,
+          10.811956
+        ],
+        [
+          46.302156,
+          10.81197
+        ]
+      ],
+      "subtype": "gondola",
+      "bidirectional": true,
+      "operatingHours": "08:30-17:00"
+    },
+    {
       "id": "piste_107041750_0",
       "name": "Ometto 2",
       "type": "slope",
-      "from": "node_87",
-      "to": "node_88",
+      "from": "node_85",
+      "to": "node_86",
       "distance": 0.8,
-      "duration": 1,
-      "elevation": -128,
+      "duration": 2,
+      "elevation": -131,
       "geometry": [
         [
           46.275551,
@@ -4444,11 +4844,11 @@
       "id": "piste_107041750_1",
       "name": "Ometto 2",
       "type": "slope",
-      "from": "node_88",
-      "to": "node_63",
+      "from": "node_86",
+      "to": "node_40",
       "distance": 0.1,
       "duration": 1,
-      "elevation": -16,
+      "elevation": -15,
       "geometry": [
         [
           46.280732,
@@ -4469,11 +4869,11 @@
       "id": "piste_107041750_2",
       "name": "Ometto 2",
       "type": "slope",
-      "from": "node_63",
-      "to": "node_64",
+      "from": "node_40",
+      "to": "node_41",
       "distance": 0.05,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -3,
       "geometry": [
         [
           46.281405,
@@ -4490,11 +4890,11 @@
       "id": "piste_107041751_1",
       "name": "Doss della Pesa",
       "type": "slope",
-      "from": "node_89",
-      "to": "node_90",
+      "from": "node_87",
+      "to": "node_88",
       "distance": 0.8,
       "duration": 1,
-      "elevation": -128,
+      "elevation": -189,
       "geometry": [
         [
           46.279484,
@@ -4599,11 +4999,11 @@
       "id": "piste_107041751_2",
       "name": "Doss della Pesa",
       "type": "slope",
-      "from": "node_90",
-      "to": "node_91",
-      "distance": 0.42,
+      "from": "node_88",
+      "to": "node_43",
+      "distance": 0.22,
       "duration": 1,
-      "elevation": -67,
+      "elevation": -41,
       "geometry": [
         [
           46.282057,
@@ -4620,7 +5020,20 @@
         [
           46.28389,
           10.82069
-        ],
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
+      "id": "piste_107041751_4",
+      "name": "Doss della Pesa",
+      "type": "slope",
+      "from": "node_43",
+      "to": "node_89",
+      "distance": 0.18,
+      "duration": 1,
+      "elevation": -20,
+      "geometry": [
         [
           46.284067,
           10.820641
@@ -4640,11 +5053,11 @@
       "id": "piste_107041754_0",
       "name": "Doss della Pesa facile",
       "type": "slope",
-      "from": "node_89",
-      "to": "node_5",
+      "from": "node_87",
+      "to": "node_13",
       "distance": 0.06,
       "duration": 1,
-      "elevation": -9,
+      "elevation": 2,
       "geometry": [
         [
           46.279672,
@@ -4661,11 +5074,11 @@
       "id": "piste_107041754_1",
       "name": "Doss della Pesa facile",
       "type": "slope",
-      "from": "node_5",
-      "to": "node_34",
+      "from": "node_13",
+      "to": "node_90",
       "distance": 0.37,
       "duration": 1,
-      "elevation": -59,
+      "elevation": -81,
       "geometry": [
         [
           46.280231,
@@ -4698,11 +5111,11 @@
       "id": "piste_107041755_1",
       "name": "Ometto 1",
       "type": "slope",
-      "from": "node_44",
-      "to": "node_87",
+      "from": "node_91",
+      "to": "node_85",
       "distance": 0.13,
       "duration": 1,
-      "elevation": -20,
+      "elevation": -40,
       "geometry": [
         [
           46.274401,
@@ -4727,11 +5140,11 @@
       "id": "piste_107041755_2",
       "name": "Ometto 1",
       "type": "slope",
-      "from": "node_87",
-      "to": "node_88",
+      "from": "node_85",
+      "to": "node_86",
       "distance": 0.79,
-      "duration": 1,
-      "elevation": -126,
+      "duration": 2,
+      "elevation": -131,
       "geometry": [
         [
           46.275551,
@@ -4789,14 +5202,36 @@
       "difficulty": "blue"
     },
     {
+      "id": "lift_107041756",
+      "name": "Doss della Pesa",
+      "type": "lift",
+      "from": "node_90",
+      "to": "node_13",
+      "distance": 0.33,
+      "duration": 3,
+      "elevation": 81,
+      "geometry": [
+        [
+          46.283189,
+          10.817028
+        ],
+        [
+          46.280338,
+          10.815635
+        ]
+      ],
+      "subtype": "platter",
+      "operatingHours": "08:45-16:45"
+    },
+    {
       "id": "piste_107041757_0",
       "name": "Skiweg Orti",
       "type": "slope",
-      "from": "node_89",
-      "to": "node_5",
+      "from": "node_87",
+      "to": "node_13",
       "distance": 0.06,
       "duration": 1,
-      "elevation": -9,
+      "elevation": 2,
       "geometry": [
         [
           46.279672,
@@ -4813,11 +5248,11 @@
       "id": "piste_107041757_1",
       "name": "Skiweg Orti",
       "type": "slope",
-      "from": "node_5",
+      "from": "node_13",
       "to": "node_92",
       "distance": 0.46,
       "duration": 1,
-      "elevation": -73,
+      "elevation": -63,
       "geometry": [
         [
           46.280253,
@@ -4851,10 +5286,10 @@
       "name": "Skiweg Orti",
       "type": "slope",
       "from": "node_92",
-      "to": "node_34",
+      "to": "node_90",
       "distance": 0.26,
       "duration": 1,
-      "elevation": -41,
+      "elevation": -18,
       "geometry": [
         [
           46.284542,
@@ -4887,11 +5322,11 @@
       "id": "piste_107041759_1",
       "name": "Panciana",
       "type": "slope",
-      "from": "node_3",
-      "to": "node_91",
-      "distance": 0.05,
+      "from": "node_11",
+      "to": "node_89",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": 1,
       "geometry": [
         [
           46.285754,
@@ -4912,11 +5347,11 @@
       "id": "piste_107041759_2",
       "name": "Panciana",
       "type": "slope",
-      "from": "node_91",
-      "to": "node_4",
+      "from": "node_89",
+      "to": "node_12",
       "distance": 0.42,
       "duration": 1,
-      "elevation": -67,
+      "elevation": -98,
       "geometry": [
         [
           46.285777,
@@ -4949,11 +5384,11 @@
       "id": "piste_107041759_4",
       "name": "Panciana",
       "type": "slope",
-      "from": "node_4",
+      "from": "node_12",
       "to": "node_93",
       "distance": 1.44,
       "duration": 2,
-      "elevation": -230,
+      "elevation": -306,
       "geometry": [
         [
           46.289797,
@@ -5047,10 +5482,10 @@
       "name": "Panciana",
       "type": "slope",
       "from": "node_93",
-      "to": "node_29",
+      "to": "node_80",
       "distance": 0.15,
       "duration": 1,
-      "elevation": -24,
+      "elevation": -33,
       "geometry": [
         [
           46.299897,
@@ -5071,19 +5506,19 @@
       "id": "piste_107041759_7",
       "name": "Panciana",
       "type": "slope",
-      "from": "node_2",
-      "to": "node_29",
-      "distance": 0.05,
+      "from": "node_80",
+      "to": "node_10",
+      "distance": 0.04,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -4,
       "geometry": [
-        [
-          46.301768,
-          10.811915
-        ],
         [
           46.301441,
           10.811701
+        ],
+        [
+          46.301768,
+          10.811915
         ]
       ],
       "difficulty": "red"
@@ -5096,7 +5531,7 @@
       "to": "node_93",
       "distance": 1.26,
       "duration": 2,
-      "elevation": -201,
+      "elevation": -390,
       "geometry": [
         [
           46.29092,
@@ -5189,11 +5624,11 @@
       "id": "piste_107050432_2",
       "name": "Genziana",
       "type": "slope",
-      "from": "node_24",
-      "to": "node_95",
-      "distance": 1.19,
-      "duration": 2,
-      "elevation": -190,
+      "from": "node_51",
+      "to": "node_52",
+      "distance": 0.14,
+      "duration": 1,
+      "elevation": -37,
       "geometry": [
         [
           46.256221,
@@ -5207,6 +5642,23 @@
           46.256322,
           10.814369
         ],
+        [
+          46.256844,
+          10.815247
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
+      "id": "piste_107050432_3",
+      "name": "Genziana",
+      "type": "slope",
+      "from": "node_52",
+      "to": "node_95",
+      "distance": 0.34,
+      "duration": 1,
+      "elevation": -81,
+      "geometry": [
         [
           46.256844,
           10.815247
@@ -5235,6 +5687,23 @@
           46.257753,
           10.817934
         ],
+        [
+          46.257647,
+          10.818525
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
+      "id": "piste_107050432_4",
+      "name": "Genziana",
+      "type": "slope",
+      "from": "node_95",
+      "to": "node_96",
+      "distance": 0.71,
+      "duration": 1,
+      "elevation": -139,
+      "geometry": [
         [
           46.257647,
           10.818525
@@ -5267,14 +5736,14 @@
       "difficulty": "red"
     },
     {
-      "id": "piste_107050432_3",
+      "id": "piste_107050432_5",
       "name": "Genziana",
       "type": "slope",
-      "from": "node_95",
-      "to": "node_82",
+      "from": "node_96",
+      "to": "node_75",
       "distance": 0.53,
       "duration": 1,
-      "elevation": -84,
+      "elevation": -128,
       "geometry": [
         [
           46.260103,
@@ -5379,11 +5848,11 @@
       "id": "piste_107057302_3",
       "name": "Skiweg Malghet Aut",
       "type": "slope",
-      "from": "node_53",
-      "to": "node_71",
-      "distance": 1.6,
+      "from": "node_20",
+      "to": "node_69",
+      "distance": 1.21,
       "duration": 3,
-      "elevation": -256,
+      "elevation": -104,
       "geometry": [
         [
           46.279992,
@@ -5532,6 +6001,23 @@
         [
           46.285048,
           10.844956
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_107057302_4",
+      "name": "Skiweg Malghet Aut",
+      "type": "slope",
+      "from": "node_69",
+      "to": "node_49",
+      "distance": 0.39,
+      "duration": 1,
+      "elevation": -52,
+      "geometry": [
+        [
+          46.285048,
+          10.844956
         ],
         [
           46.285347,
@@ -5565,14 +6051,14 @@
       "difficulty": "blue"
     },
     {
-      "id": "piste_107057302_4",
+      "id": "piste_107057302_5",
       "name": "Skiweg Malghet Aut",
       "type": "slope",
-      "from": "node_71",
-      "to": "node_13",
+      "from": "node_49",
+      "to": "node_23",
       "distance": 0.1,
       "duration": 1,
-      "elevation": -16,
+      "elevation": -10,
       "geometry": [
         [
           46.288316,
@@ -5589,11 +6075,11 @@
       "id": "piste_307890418_0",
       "name": "Sghirlat",
       "type": "slope",
-      "from": "node_96",
-      "to": "node_91",
+      "from": "node_97",
+      "to": "node_89",
       "distance": 0.37,
       "duration": 1,
-      "elevation": -59,
+      "elevation": -58,
       "geometry": [
         [
           46.282727,
@@ -5626,11 +6112,11 @@
       "id": "piste_307890418_2",
       "name": "Sghirlat",
       "type": "slope",
-      "from": "node_91",
-      "to": "node_25",
+      "from": "node_89",
+      "to": "node_56",
       "distance": 0.08,
       "duration": 1,
-      "elevation": -12,
+      "elevation": -5,
       "geometry": [
         [
           46.285777,
@@ -5648,10 +6134,10 @@
       "name": "Orti",
       "type": "slope",
       "from": "node_92",
-      "to": "node_97",
+      "to": "node_98",
       "distance": 0.62,
       "duration": 1,
-      "elevation": -99,
+      "elevation": -185,
       "geometry": [
         [
           46.284542,
@@ -5692,11 +6178,11 @@
       "id": "piste_319980590_1",
       "name": "Orti",
       "type": "slope",
-      "from": "node_97",
+      "from": "node_98",
       "to": "node_94",
       "distance": 0.1,
       "duration": 1,
-      "elevation": -16,
+      "elevation": -18,
       "geometry": [
         [
           46.290016,
@@ -5717,11 +6203,11 @@
       "id": "piste_320339196_1",
       "name": "Doss della Pesa / Ometto",
       "type": "slope",
-      "from": "node_90",
-      "to": "node_63",
+      "from": "node_88",
+      "to": "node_40",
       "distance": 0.2,
       "duration": 1,
-      "elevation": -32,
+      "elevation": -13,
       "geometry": [
         [
           46.282022,
@@ -5762,11 +6248,11 @@
       "id": "piste_320340256_0",
       "name": "junction",
       "type": "slope",
-      "from": "node_5",
-      "to": "node_89",
-      "distance": 0.05,
+      "from": "node_13",
+      "to": "node_87",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -2,
       "geometry": [
         [
           46.279922,
@@ -5783,11 +6269,11 @@
       "id": "piste_320340816_3",
       "name": "Skiweg Panciana",
       "type": "slope",
-      "from": "node_97",
-      "to": "node_43",
+      "from": "node_98",
+      "to": "node_99",
       "distance": 0.43,
       "duration": 1,
-      "elevation": -68,
+      "elevation": -34,
       "geometry": [
         [
           46.289992,
@@ -5856,11 +6342,11 @@
       "id": "piste_320340816_5",
       "name": "Skiweg Panciana",
       "type": "slope",
-      "from": "node_43",
-      "to": "node_18",
+      "from": "node_99",
+      "to": "node_28",
       "distance": 0.08,
       "duration": 1,
-      "elevation": -12,
+      "elevation": -4,
       "geometry": [
         [
           46.287751,
@@ -5881,11 +6367,11 @@
       "id": "piste_320372929_0",
       "name": "Biancaneve",
       "type": "slope",
-      "from": "node_1",
-      "to": "node_98",
+      "from": "node_9",
+      "to": "node_100",
       "distance": 0.09,
       "duration": 1,
-      "elevation": -14,
+      "elevation": -25,
       "geometry": [
         [
           46.298906,
@@ -5906,11 +6392,11 @@
       "id": "piste_320372929_1",
       "name": "Biancaneve",
       "type": "slope",
-      "from": "node_98",
-      "to": "node_99",
+      "from": "node_100",
+      "to": "node_101",
       "distance": 0.09,
       "duration": 1,
-      "elevation": -14,
+      "elevation": -23,
       "geometry": [
         [
           46.299672,
@@ -5931,11 +6417,11 @@
       "id": "piste_320372929_3",
       "name": "Biancaneve",
       "type": "slope",
-      "from": "node_99",
-      "to": "node_100",
-      "distance": 0.05,
+      "from": "node_101",
+      "to": "node_102",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -5,
       "geometry": [
         [
           46.300551,
@@ -5952,11 +6438,11 @@
       "id": "piste_320372929_6",
       "name": "Biancaneve",
       "type": "slope",
-      "from": "node_100",
-      "to": "node_0",
-      "distance": 0.05,
+      "from": "node_102",
+      "to": "node_8",
+      "distance": 0.04,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -7,
       "geometry": [
         [
           46.301153,
@@ -5973,11 +6459,11 @@
       "id": "piste_320373174_0",
       "name": "Skiweg Albarè",
       "type": "slope",
-      "from": "node_100",
-      "to": "node_101",
+      "from": "node_102",
+      "to": "node_103",
       "distance": 0.29,
       "duration": 1,
-      "elevation": -46,
+      "elevation": -48,
       "geometry": [
         [
           46.301153,
@@ -6003,10 +6489,10 @@
       "name": "Campo Primi Passi",
       "type": "slope",
       "from": "node_93",
-      "to": "node_102",
+      "to": "node_104",
       "distance": 0.11,
       "duration": 1,
-      "elevation": -17,
+      "elevation": -30,
       "geometry": [
         [
           46.299897,
@@ -6027,11 +6513,11 @@
       "id": "piste_320373290_4",
       "name": "Campo Primi Passi",
       "type": "slope",
-      "from": "node_102",
-      "to": "node_99",
+      "from": "node_104",
+      "to": "node_101",
       "distance": 0.08,
       "duration": 1,
-      "elevation": -12,
+      "elevation": -9,
       "geometry": [
         [
           46.300607,
@@ -6046,55 +6532,59 @@
     },
     {
       "id": "piste_320767994_0",
-      "name": "Piste 320767994",
+      "name": "",
       "type": "slope",
-      "from": "node_82",
-      "to": "node_6",
+      "from": "node_75",
+      "to": "node_14",
       "distance": 0.05,
       "duration": 1,
-      "elevation": -8,
+      "elevation": 5,
       "geometry": [
         [
           46.263874,
           10.830792
         ],
         [
-          46.2642,
-          10.830522
+          46.264319,
+          10.830551
         ]
       ],
       "difficulty": "blue"
     },
     {
-      "id": "piste_320767995_8",
-      "name": "Piste 320767995",
+      "id": "piste_320767995_0",
+      "name": "",
       "type": "slope",
-      "from": "node_82",
-      "to": "node_23",
+      "from": "node_75",
+      "to": "node_50",
       "distance": 0.05,
       "duration": 1,
-      "elevation": -8,
+      "elevation": 2,
       "geometry": [
         [
-          46.264228,
-          10.830055
+          46.263874,
+          10.830792
         ],
         [
-          46.264175,
-          10.829947
+          46.264023,
+          10.830379
+        ],
+        [
+          46.264106,
+          10.830293
         ]
       ],
       "difficulty": "blue"
     },
     {
       "id": "piste_320770150_0",
-      "name": "Piste 320770150",
+      "name": "",
       "type": "slope",
-      "from": "node_20",
-      "to": "node_81",
-      "distance": 0.05,
+      "from": "node_0",
+      "to": "node_74",
+      "distance": 0.04,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -1,
       "geometry": [
         [
           46.285339,
@@ -6108,35 +6598,14 @@
       "difficulty": "blue"
     },
     {
-      "id": "piste_320770151_1",
-      "name": "Piste 320770151",
-      "type": "slope",
-      "from": "node_45",
-      "to": "node_81",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": -8,
-      "geometry": [
-        [
-          46.285511,
-          10.837488
-        ],
-        [
-          46.28523,
-          10.837257
-        ]
-      ],
-      "difficulty": "blue"
-    },
-    {
       "id": "piste_320770620_3",
       "name": "Bamby",
       "type": "slope",
-      "from": "node_13",
-      "to": "node_52",
+      "from": "node_23",
+      "to": "node_7",
       "distance": 0.1,
       "duration": 1,
-      "elevation": -16,
+      "elevation": -4,
       "geometry": [
         [
           46.288919,
@@ -6153,11 +6622,11 @@
       "id": "piste_320770620_4",
       "name": "Bamby",
       "type": "slope",
-      "from": "node_52",
-      "to": "node_103",
-      "distance": 0.05,
+      "from": "node_7",
+      "to": "node_105",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -5,
       "geometry": [
         [
           46.289268,
@@ -6174,11 +6643,11 @@
       "id": "piste_320770620_5",
       "name": "Bamby",
       "type": "slope",
-      "from": "node_103",
-      "to": "node_83",
+      "from": "node_105",
+      "to": "node_76",
       "distance": 0.11,
       "duration": 1,
-      "elevation": -17,
+      "elevation": -6,
       "geometry": [
         [
           46.289325,
@@ -6199,11 +6668,11 @@
       "id": "piste_320770620_6",
       "name": "Bamby",
       "type": "slope",
-      "from": "node_83",
-      "to": "node_104",
+      "from": "node_76",
+      "to": "node_106",
       "distance": 0.09,
       "duration": 1,
-      "elevation": -14,
+      "elevation": -9,
       "geometry": [
         [
           46.289665,
@@ -6222,13 +6691,13 @@
     },
     {
       "id": "piste_324486208_1",
-      "name": "Piste 324486208",
+      "name": "",
       "type": "slope",
-      "from": "node_11",
-      "to": "node_53",
+      "from": "node_19",
+      "to": "node_20",
       "distance": 0.06,
       "duration": 1,
-      "elevation": -9,
+      "elevation": -4,
       "geometry": [
         [
           46.279722,
@@ -6245,11 +6714,11 @@
       "id": "piste_329654544_0",
       "name": "Snowpark Marilleva",
       "type": "slope",
-      "from": "node_89",
-      "to": "node_34",
+      "from": "node_87",
+      "to": "node_90",
       "distance": 0.45,
       "duration": 1,
-      "elevation": -72,
+      "elevation": -79,
       "geometry": [
         [
           46.279922,
@@ -6286,11 +6755,11 @@
       "id": "piste_329656434_0",
       "name": "Skiweg Mastellissima",
       "type": "slope",
-      "from": "node_4",
-      "to": "node_78",
+      "from": "node_12",
+      "to": "node_67",
       "distance": 1.98,
       "duration": 3,
-      "elevation": -316,
+      "elevation": -249,
       "geometry": [
         [
           46.289797,
@@ -6443,11 +6912,11 @@
       "id": "piste_329656436_0",
       "name": "Mastellissima",
       "type": "slope",
-      "from": "node_78",
-      "to": "node_105",
+      "from": "node_67",
+      "to": "node_107",
       "distance": 0.49,
       "duration": 1,
-      "elevation": -78,
+      "elevation": -140,
       "geometry": [
         [
           46.297964,
@@ -6480,11 +6949,11 @@
       "id": "piste_329656436_2",
       "name": "Mastellissima",
       "type": "slope",
-      "from": "node_105",
-      "to": "node_32",
+      "from": "node_107",
+      "to": "node_83",
       "distance": 0.14,
       "duration": 1,
-      "elevation": -22,
+      "elevation": -18,
       "geometry": [
         [
           46.302049,
@@ -6505,11 +6974,11 @@
       "id": "piste_395885488_0",
       "name": "Genziana bassa",
       "type": "slope",
-      "from": "node_106",
-      "to": "node_95",
-      "distance": 1.08,
+      "from": "node_53",
+      "to": "node_59",
+      "distance": 0.11,
       "duration": 1,
-      "elevation": -172,
+      "elevation": -25,
       "geometry": [
         [
           46.252992,
@@ -6518,11 +6987,41 @@
         [
           46.252879,
           10.821758
-        ],
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
+      "id": "piste_395885488_2",
+      "name": "Genziana bassa",
+      "type": "slope",
+      "from": "node_59",
+      "to": "node_60",
+      "distance": 0.03,
+      "duration": 1,
+      "elevation": -4,
+      "geometry": [
         [
           46.252861,
           10.822
         ],
+        [
+          46.252878,
+          10.822404
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
+      "id": "piste_395885488_3",
+      "name": "Genziana bassa",
+      "type": "slope",
+      "from": "node_60",
+      "to": "node_108",
+      "distance": 0.46,
+      "duration": 1,
+      "elevation": -46,
+      "geometry": [
         [
           46.252878,
           10.822404
@@ -6558,7 +7057,20 @@
         [
           46.256679,
           10.823837
-        ],
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
+      "id": "piste_395885488_5",
+      "name": "Genziana bassa",
+      "type": "slope",
+      "from": "node_108",
+      "to": "node_96",
+      "distance": 0.44,
+      "duration": 1,
+      "elevation": -56,
+      "geometry": [
         [
           46.256861,
           10.823853
@@ -6611,14 +7123,59 @@
       "difficulty": "red"
     },
     {
+      "id": "piste_395885496_0",
+      "name": "Variante Genziana",
+      "type": "slope",
+      "from": "node_95",
+      "to": "node_108",
+      "distance": 0.47,
+      "duration": 1,
+      "elevation": -83,
+      "geometry": [
+        [
+          46.257647,
+          10.818525
+        ],
+        [
+          46.257361,
+          10.819054
+        ],
+        [
+          46.256859,
+          10.819573
+        ],
+        [
+          46.256613,
+          10.820235
+        ],
+        [
+          46.256413,
+          10.821392
+        ],
+        [
+          46.256425,
+          10.822348
+        ],
+        [
+          46.256604,
+          10.823344
+        ],
+        [
+          46.256861,
+          10.823853
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
       "id": "piste_462302621_1",
       "name": "Little Grizzly",
       "type": "slope",
-      "from": "node_17",
-      "to": "node_65",
+      "from": "node_27",
+      "to": "node_42",
       "distance": 0.94,
-      "duration": 1,
-      "elevation": -150,
+      "duration": 2,
+      "elevation": -234,
       "geometry": [
         [
           46.275631,
@@ -6665,13 +7222,13 @@
     },
     {
       "id": "piste_562246474_0",
-      "name": "Piste 562246474",
+      "name": "",
       "type": "slope",
-      "from": "node_102",
-      "to": "node_42",
+      "from": "node_104",
+      "to": "node_109",
       "distance": 0.06,
       "duration": 1,
-      "elevation": -9,
+      "elevation": -3,
       "geometry": [
         [
           46.300607,
@@ -6686,13 +7243,13 @@
     },
     {
       "id": "piste_562246475_3",
-      "name": "Piste 562246475",
+      "name": "",
       "type": "slope",
-      "from": "node_42",
-      "to": "node_37",
-      "distance": 0.05,
+      "from": "node_109",
+      "to": "node_110",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": 2,
       "geometry": [
         [
           46.301222,
@@ -6707,21 +7264,21 @@
     },
     {
       "id": "piste_562246475_4",
-      "name": "Piste 562246475",
+      "name": "",
       "type": "slope",
-      "from": "node_2",
-      "to": "node_37",
+      "from": "node_110",
+      "to": "node_10",
       "distance": 0.12,
       "duration": 1,
-      "elevation": -19,
+      "elevation": -6,
       "geometry": [
-        [
-          46.301768,
-          10.811915
-        ],
         [
           46.30133,
           10.810548
+        ],
+        [
+          46.301768,
+          10.811915
         ]
       ],
       "difficulty": "blue"
@@ -6730,11 +7287,11 @@
       "id": "piste_662312868_0",
       "name": "Belvedere",
       "type": "slope",
-      "from": "node_58",
-      "to": "node_107",
-      "distance": 0.05,
+      "from": "node_35",
+      "to": "node_111",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -7,
       "geometry": [
         [
           46.297865,
@@ -6749,13 +7306,13 @@
     },
     {
       "id": "piste_662313192_0",
-      "name": "Piste 662313192",
+      "name": "",
       "type": "slope",
-      "from": "node_68",
-      "to": "node_70",
+      "from": "node_46",
+      "to": "node_48",
       "distance": 0.08,
       "duration": 1,
-      "elevation": -12,
+      "elevation": -24,
       "geometry": [
         [
           46.288733,
@@ -6778,13 +7335,13 @@
     },
     {
       "id": "piste_662321156_0",
-      "name": "Piste 662321156",
+      "name": "",
       "type": "slope",
-      "from": "node_9",
-      "to": "node_104",
-      "distance": 0.05,
+      "from": "node_17",
+      "to": "node_106",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -3,
       "geometry": [
         [
           46.290515,
@@ -6799,11 +7356,11 @@
     },
     {
       "id": "piste_662321165_5",
-      "name": "Piste 662321165",
+      "name": "",
       "type": "slope",
-      "from": "node_17",
-      "to": "node_108",
-      "distance": 0.05,
+      "from": "node_27",
+      "to": "node_112",
+      "distance": 0.04,
       "duration": 1,
       "elevation": -8,
       "geometry": [
@@ -6824,13 +7381,13 @@
     },
     {
       "id": "piste_662321166_4",
-      "name": "Piste 662321166",
+      "name": "",
       "type": "slope",
-      "from": "node_7",
-      "to": "node_19",
-      "distance": 0.05,
+      "from": "node_15",
+      "to": "node_29",
+      "distance": 0.01,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -2,
       "geometry": [
         [
           46.275021,
@@ -6845,13 +7402,13 @@
     },
     {
       "id": "piste_662321166_6",
-      "name": "Piste 662321166",
+      "name": "",
       "type": "slope",
-      "from": "node_19",
-      "to": "node_17",
-      "distance": 0.05,
+      "from": "node_29",
+      "to": "node_27",
+      "distance": 0.01,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -4,
       "geometry": [
         [
           46.275209,
@@ -6866,13 +7423,13 @@
     },
     {
       "id": "piste_662321179_0",
-      "name": "Piste 662321179",
+      "name": "",
       "type": "slope",
-      "from": "node_50",
-      "to": "node_69",
+      "from": "node_5",
+      "to": "node_47",
       "distance": 0.08,
       "duration": 1,
-      "elevation": -12,
+      "elevation": -23,
       "geometry": [
         [
           46.289295,
@@ -6887,13 +7444,13 @@
     },
     {
       "id": "piste_662367221_0",
-      "name": "Piste 662367221",
+      "name": "",
       "type": "slope",
-      "from": "node_81",
-      "to": "node_45",
-      "distance": 0.05,
+      "from": "node_74",
+      "to": "node_0",
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": 1,
       "geometry": [
         [
           46.28523,
@@ -6908,13 +7465,13 @@
     },
     {
       "id": "piste_662367221_3",
-      "name": "Piste 662367221",
+      "name": "",
       "type": "slope",
-      "from": "node_45",
-      "to": "node_79",
-      "distance": 0.05,
+      "from": "node_0",
+      "to": "node_68",
+      "distance": 0.04,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -9,
       "geometry": [
         [
           46.285539,
@@ -6935,11 +7492,11 @@
       "id": "piste_662741262_0",
       "name": "Azzurra",
       "type": "slope",
-      "from": "node_86",
-      "to": "node_109",
+      "from": "node_79",
+      "to": "node_113",
       "distance": 0.05,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -14,
       "geometry": [
         [
           46.300435,
@@ -6956,11 +7513,11 @@
       "id": "piste_662741263_1",
       "name": "Azzurra",
       "type": "slope",
-      "from": "node_109",
-      "to": "node_110",
+      "from": "node_113",
+      "to": "node_114",
       "distance": 0.46,
       "duration": 1,
-      "elevation": -73,
+      "elevation": -105,
       "geometry": [
         [
           46.301039,
@@ -7021,11 +7578,11 @@
       "id": "piste_662741263_3",
       "name": "Azzurra",
       "type": "slope",
-      "from": "node_110",
-      "to": "node_8",
-      "distance": 0.05,
+      "from": "node_114",
+      "to": "node_16",
+      "distance": 0.01,
       "duration": 1,
-      "elevation": -8,
+      "elevation": 0,
       "geometry": [
         [
           46.303259,
@@ -7039,14 +7596,109 @@
       "difficulty": "blue"
     },
     {
+      "id": "lift_702183347",
+      "name": "Daolasa 2",
+      "type": "lift",
+      "from": "node_83",
+      "to": "node_115",
+      "distance": 2.51,
+      "duration": 8,
+      "elevation": 662,
+      "geometry": [
+        [
+          46.303037,
+          10.836753
+        ],
+        [
+          46.302723,
+          10.8367
+        ],
+        [
+          46.302128,
+          10.8366
+        ],
+        [
+          46.300895,
+          10.836355
+        ],
+        [
+          46.299721,
+          10.836122
+        ],
+        [
+          46.298385,
+          10.835856
+        ],
+        [
+          46.297256,
+          10.835586
+        ],
+        [
+          46.29627,
+          10.835354
+        ],
+        [
+          46.294495,
+          10.83501
+        ],
+        [
+          46.29285,
+          10.834705
+        ],
+        [
+          46.291726,
+          10.834513
+        ],
+        [
+          46.290723,
+          10.834328
+        ],
+        [
+          46.289742,
+          10.834133
+        ],
+        [
+          46.288332,
+          10.833854
+        ],
+        [
+          46.286717,
+          10.833534
+        ],
+        [
+          46.285117,
+          10.833216
+        ],
+        [
+          46.284053,
+          10.833006
+        ],
+        [
+          46.282669,
+          10.832731
+        ],
+        [
+          46.281236,
+          10.832447
+        ],
+        [
+          46.280701,
+          10.832341
+        ]
+      ],
+      "subtype": "gondola",
+      "bidirectional": true,
+      "operatingHours": "08:30-17:00"
+    },
+    {
       "id": "piste_907693523_0",
-      "name": "Piste 907693523",
+      "name": "",
       "type": "slope",
-      "from": "node_2",
-      "to": "node_29",
-      "distance": 0.05,
+      "from": "node_10",
+      "to": "node_80",
+      "distance": 0.04,
       "duration": 1,
-      "elevation": -8,
+      "elevation": 4,
       "geometry": [
         [
           46.301768,
@@ -7061,13 +7713,13 @@
     },
     {
       "id": "piste_907693524_0",
-      "name": "Piste 907693524",
+      "name": "",
       "type": "slope",
-      "from": "node_42",
-      "to": "node_111",
-      "distance": 0.05,
+      "from": "node_109",
+      "to": "node_116",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -1,
       "geometry": [
         [
           46.301085,
@@ -7082,13 +7734,13 @@
     },
     {
       "id": "piste_907693524_1",
-      "name": "Piste 907693524",
+      "name": "",
       "type": "slope",
-      "from": "node_111",
-      "to": "node_99",
+      "from": "node_116",
+      "to": "node_101",
       "distance": 0.05,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -5,
       "geometry": [
         [
           46.300899,
@@ -7102,14 +7754,58 @@
       "difficulty": "green"
     },
     {
+      "id": "lift_907693526",
+      "name": "Campo primi passi",
+      "type": "lift",
+      "from": "node_110",
+      "to": "node_117",
+      "distance": 0.04,
+      "duration": 2,
+      "elevation": 8,
+      "geometry": [
+        [
+          46.301048,
+          10.81043
+        ],
+        [
+          46.30081,
+          10.810868
+        ]
+      ],
+      "subtype": "magic_carpet",
+      "operatingHours": "08:45-16:45"
+    },
+    {
+      "id": "lift_907693527",
+      "name": "Campo primi passi 2",
+      "type": "lift",
+      "from": "node_117",
+      "to": "node_118",
+      "distance": 0.04,
+      "duration": 2,
+      "elevation": 0,
+      "geometry": [
+        [
+          46.300732,
+          10.810942
+        ],
+        [
+          46.300458,
+          10.811324
+        ]
+      ],
+      "subtype": "magic_carpet",
+      "operatingHours": "08:45-16:45"
+    },
+    {
       "id": "piste_907693529_1",
       "name": "Campo Primi passi",
       "type": "slope",
-      "from": "node_39",
-      "to": "node_102",
-      "distance": 0.05,
+      "from": "node_118",
+      "to": "node_104",
+      "distance": 0.01,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -7,
       "geometry": [
         [
           46.30078,
@@ -7126,11 +7822,11 @@
       "id": "piste_907693529_2",
       "name": "Campo Primi passi",
       "type": "slope",
-      "from": "node_102",
-      "to": "node_37",
-      "distance": 0.05,
+      "from": "node_104",
+      "to": "node_110",
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -1,
       "geometry": [
         [
           46.300838,
@@ -7147,32 +7843,32 @@
       "id": "piste_907693529_3",
       "name": "Campo Primi passi",
       "type": "slope",
-      "from": "node_42",
-      "to": "node_37",
-      "distance": 0.05,
+      "from": "node_110",
+      "to": "node_109",
+      "distance": 0.01,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -2,
       "geometry": [
-        [
-          46.30103,
-          10.810319
-        ],
         [
           46.30095,
           10.810339
+        ],
+        [
+          46.30103,
+          10.810319
         ]
       ],
       "difficulty": "green"
     },
     {
       "id": "piste_907693532_0",
-      "name": "Piste 907693532",
+      "name": "",
       "type": "slope",
-      "from": "node_99",
-      "to": "node_111",
+      "from": "node_101",
+      "to": "node_116",
       "distance": 0.06,
       "duration": 1,
-      "elevation": -9,
+      "elevation": 5,
       "geometry": [
         [
           46.300448,
@@ -7187,13 +7883,13 @@
     },
     {
       "id": "piste_907693533_0",
-      "name": "Piste 907693533",
+      "name": "",
       "type": "slope",
-      "from": "node_98",
-      "to": "node_102",
+      "from": "node_100",
+      "to": "node_104",
       "distance": 0.12,
       "duration": 1,
-      "elevation": -19,
+      "elevation": -14,
       "geometry": [
         [
           46.299672,
@@ -7208,13 +7904,13 @@
     },
     {
       "id": "piste_907693540_0",
-      "name": "Connection 907693540",
+      "name": "",
       "type": "slope",
-      "from": "node_96",
-      "to": "node_63",
+      "from": "node_97",
+      "to": "node_40",
       "distance": 0.19,
       "duration": 1,
-      "elevation": -30,
+      "elevation": -10,
       "geometry": [
         [
           46.282727,
@@ -7239,11 +7935,11 @@
       "id": "piste_907693541_1",
       "name": "Sghirlat",
       "type": "slope",
-      "from": "node_26",
-      "to": "node_96",
+      "from": "node_57",
+      "to": "node_97",
       "distance": 0.08,
       "duration": 1,
-      "elevation": -12,
+      "elevation": -19,
       "geometry": [
         [
           46.282422,
@@ -7261,64 +7957,14 @@
       "difficulty": "blue"
     },
     {
-      "id": "piste_907693542_0",
-      "name": "Snowpark Marilleva Val Panciana",
-      "type": "slope",
-      "from": "node_112",
-      "to": "node_96",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": -9,
-      "geometry": [
-        [
-          46.283079,
-          10.8245
-        ],
-        [
-          46.282935,
-          10.823793
-        ]
-      ],
-      "difficulty": "red"
-    },
-    {
-      "id": "piste_907693542_1",
-      "name": "Snowpark Marilleva Val Panciana",
-      "type": "slope",
-      "from": "node_96",
-      "to": "node_112",
-      "distance": 0.51,
-      "duration": 1,
-      "elevation": -81,
-      "geometry": [
-        [
-          46.282935,
-          10.823793
-        ],
-        [
-          46.284725,
-          10.822397
-        ],
-        [
-          46.284912,
-          10.823078
-        ],
-        [
-          46.283079,
-          10.8245
-        ]
-      ],
-      "difficulty": "red"
-    },
-    {
       "id": "piste_907693543_1",
-      "name": "Piste 907693543",
+      "name": "",
       "type": "slope",
-      "from": "node_5",
-      "to": "node_89",
+      "from": "node_13",
+      "to": "node_87",
       "distance": 0.06,
       "duration": 1,
-      "elevation": -9,
+      "elevation": -2,
       "geometry": [
         [
           46.280231,
@@ -7333,13 +7979,13 @@
     },
     {
       "id": "piste_907693544_1",
-      "name": "Piste 907693544",
+      "name": "",
       "type": "slope",
-      "from": "node_30",
-      "to": "node_97",
+      "from": "node_81",
+      "to": "node_98",
       "distance": 0.05,
       "duration": 1,
-      "elevation": -8,
+      "elevation": 2,
       "geometry": [
         [
           46.29004,
@@ -7358,13 +8004,13 @@
     },
     {
       "id": "piste_907693545_2",
-      "name": "Connection 907693545",
+      "name": "",
       "type": "slope",
-      "from": "node_80",
-      "to": "node_60",
+      "from": "node_71",
+      "to": "node_37",
       "distance": 0.14,
       "duration": 1,
-      "elevation": -22,
+      "elevation": -11,
       "geometry": [
         [
           46.274396,
@@ -7387,13 +8033,13 @@
     },
     {
       "id": "piste_907693546_0",
-      "name": "Connection 907693546",
+      "name": "",
       "type": "slope",
-      "from": "node_61",
-      "to": "node_62",
+      "from": "node_38",
+      "to": "node_39",
       "distance": 0.16,
       "duration": 1,
-      "elevation": -25,
+      "elevation": -12,
       "geometry": [
         [
           46.273739,
@@ -7432,13 +8078,13 @@
     },
     {
       "id": "piste_907693547_1",
-      "name": "Piste 907693547",
+      "name": "",
       "type": "slope",
-      "from": "node_40",
-      "to": "node_113",
-      "distance": 0.05,
+      "from": "node_115",
+      "to": "node_119",
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -2,
       "geometry": [
         [
           46.280356,
@@ -7453,13 +8099,13 @@
     },
     {
       "id": "piste_907693547_3",
-      "name": "Piste 907693547",
+      "name": "",
       "type": "slope",
-      "from": "node_113",
-      "to": "node_53",
-      "distance": 0.05,
+      "from": "node_119",
+      "to": "node_20",
+      "distance": 0.04,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -2,
       "geometry": [
         [
           46.280096,
@@ -7474,13 +8120,13 @@
     },
     {
       "id": "piste_907693548_0",
-      "name": "Piste 907693548",
+      "name": "",
       "type": "slope",
-      "from": "node_113",
-      "to": "node_114",
-      "distance": 0.05,
+      "from": "node_119",
+      "to": "node_120",
+      "distance": 0.04,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -9,
       "geometry": [
         [
           46.280132,
@@ -7494,14 +8140,36 @@
       "difficulty": "blue"
     },
     {
+      "id": "lift_907693550",
+      "name": "Tapis Roulant",
+      "type": "lift",
+      "from": "node_119",
+      "to": "node_121",
+      "distance": 0.03,
+      "duration": 2,
+      "elevation": 7,
+      "geometry": [
+        [
+          46.280347,
+          10.832676
+        ],
+        [
+          46.280607,
+          10.832892
+        ]
+      ],
+      "subtype": "magic_carpet",
+      "operatingHours": "08:45-16:45"
+    },
+    {
       "id": "piste_907693551_0",
-      "name": "Piste 907693551",
+      "name": "",
       "type": "slope",
-      "from": "node_48",
-      "to": "node_49",
+      "from": "node_3",
+      "to": "node_4",
       "distance": 0.17,
       "duration": 1,
-      "elevation": -27,
+      "elevation": -34,
       "geometry": [
         [
           46.287489,
@@ -7538,11 +8206,11 @@
       "id": "piste_908011718_0",
       "name": "Skiweg Brenzi",
       "type": "slope",
-      "from": "node_13",
-      "to": "node_28",
+      "from": "node_23",
+      "to": "node_70",
       "distance": 0.13,
       "duration": 1,
-      "elevation": -20,
+      "elevation": -10,
       "geometry": [
         [
           46.288676,
@@ -7567,11 +8235,11 @@
       "id": "piste_908011721_0",
       "name": "Nera Folgarida",
       "type": "slope",
-      "from": "node_104",
-      "to": "node_9",
-      "distance": 0.05,
+      "from": "node_106",
+      "to": "node_17",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": 3,
       "geometry": [
         [
           46.290272,
@@ -7588,11 +8256,11 @@
       "id": "piste_908011721_1",
       "name": "Nera Folgarida",
       "type": "slope",
-      "from": "node_9",
-      "to": "node_75",
+      "from": "node_17",
+      "to": "node_64",
       "distance": 0.19,
       "duration": 1,
-      "elevation": -30,
+      "elevation": -35,
       "geometry": [
         [
           46.290502,
@@ -7625,11 +8293,11 @@
       "id": "piste_908011722_1",
       "name": "Belvedere",
       "type": "slope",
-      "from": "node_107",
-      "to": "node_27",
-      "distance": 0.05,
+      "from": "node_111",
+      "to": "node_61",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -11,
       "geometry": [
         [
           46.29836,
@@ -7648,13 +8316,13 @@
     },
     {
       "id": "piste_908011724_1",
-      "name": "Piste 908011724",
+      "name": "",
       "type": "slope",
-      "from": "node_74",
-      "to": "node_85",
+      "from": "node_63",
+      "to": "node_78",
       "distance": 0.16,
       "duration": 1,
-      "elevation": -25,
+      "elevation": -3,
       "geometry": [
         [
           46.294548,
@@ -7681,13 +8349,13 @@
     },
     {
       "id": "piste_908011725_0",
-      "name": "Piste 908011725",
+      "name": "",
       "type": "slope",
-      "from": "node_57",
-      "to": "node_115",
+      "from": "node_34",
+      "to": "node_122",
       "distance": 0.07,
       "duration": 1,
-      "elevation": -11,
+      "elevation": -2,
       "geometry": [
         [
           46.295315,
@@ -7697,18 +8365,92 @@
           46.295835,
           10.86435
         ]
+      ]
+    },
+    {
+      "id": "lift_908011728",
+      "name": "Marilleva 900",
+      "type": "lift",
+      "from": "node_123",
+      "to": "node_109",
+      "distance": 1.42,
+      "duration": 6,
+      "elevation": 541,
+      "geometry": [
+        [
+          46.314047,
+          10.812541
+        ],
+        [
+          46.313172,
+          10.812337
+        ],
+        [
+          46.312396,
+          10.812194
+        ],
+        [
+          46.312013,
+          10.812102
+        ],
+        [
+          46.310672,
+          10.811817
+        ],
+        [
+          46.310003,
+          10.81166
+        ],
+        [
+          46.30945,
+          10.811557
+        ],
+        [
+          46.308258,
+          10.811285
+        ],
+        [
+          46.307185,
+          10.811047
+        ],
+        [
+          46.30604,
+          10.810793
+        ],
+        [
+          46.304483,
+          10.810448
+        ],
+        [
+          46.303711,
+          10.810277
+        ],
+        [
+          46.302605,
+          10.810032
+        ],
+        [
+          46.301715,
+          10.809835
+        ],
+        [
+          46.301387,
+          10.809762
+        ]
       ],
-      "difficulty": "red"
+      "subtype": "gondola",
+      "bidirectional": true,
+      "operatingHours": "08:30-17:00"
     },
     {
       "id": "piste_908011729_0",
       "name": "Mastellina",
       "type": "slope",
-      "from": "node_53",
-      "to": "node_114",
+      "from": "node_20",
+      "to": "node_120",
       "distance": 0.08,
       "duration": 1,
-      "elevation": -12,
+      "elevation": -7,
       "geometry": [
         [
           46.279812,
@@ -7725,11 +8467,11 @@
       "id": "piste_908011729_2",
       "name": "Mastellina",
       "type": "slope",
-      "from": "node_114",
-      "to": "node_54",
+      "from": "node_120",
+      "to": "node_21",
       "distance": 0.13,
       "duration": 1,
-      "elevation": -20,
+      "elevation": -31,
       "geometry": [
         [
           46.280534,
@@ -7746,11 +8488,11 @@
       "id": "piste_908011729_3",
       "name": "Mastellina",
       "type": "slope",
-      "from": "node_54",
-      "to": "node_10",
+      "from": "node_21",
+      "to": "node_18",
       "distance": 0.81,
-      "duration": 1,
-      "elevation": -129,
+      "duration": 2,
+      "elevation": -151,
       "geometry": [
         [
           46.2814,
@@ -7795,11 +8537,11 @@
       "id": "piste_908011732_0",
       "name": "Skiweg Malghetto",
       "type": "slope",
-      "from": "node_105",
-      "to": "node_32",
+      "from": "node_107",
+      "to": "node_83",
       "distance": 0.17,
       "duration": 1,
-      "elevation": -27,
+      "elevation": -18,
       "geometry": [
         [
           46.302049,
@@ -7828,11 +8570,11 @@
       "id": "piste_908011734_0",
       "name": "Nera Folgarida",
       "type": "slope",
-      "from": "node_76",
-      "to": "node_110",
+      "from": "node_65",
+      "to": "node_114",
       "distance": 0.27,
       "duration": 1,
-      "elevation": -43,
+      "elevation": -102,
       "geometry": [
         [
           46.301025,
@@ -7859,13 +8601,13 @@
     },
     {
       "id": "piste_1096985202_1",
-      "name": "Piste 1096985202",
+      "name": "",
       "type": "slope",
-      "from": "node_7",
-      "to": "node_59",
+      "from": "node_15",
+      "to": "node_36",
       "distance": 0.06,
       "duration": 1,
-      "elevation": -9,
+      "elevation": -14,
       "geometry": [
         [
           46.274739,
@@ -7884,13 +8626,13 @@
     },
     {
       "id": "piste_1096987705_1",
-      "name": "Piste 1096987705",
+      "name": "",
       "type": "slope",
-      "from": "node_7",
-      "to": "node_17",
+      "from": "node_15",
+      "to": "node_27",
       "distance": 0.06,
       "duration": 1,
-      "elevation": -9,
+      "elevation": -6,
       "geometry": [
         [
           46.275071,
@@ -7904,14 +8646,36 @@
       "difficulty": "blue"
     },
     {
+      "id": "lift_1360625135",
+      "name": "Ometto",
+      "type": "lift",
+      "from": "node_99",
+      "to": "node_91",
+      "distance": 1.51,
+      "duration": 6,
+      "elevation": 264,
+      "geometry": [
+        [
+          46.287866,
+          10.818599
+        ],
+        [
+          46.274301,
+          10.818974
+        ]
+      ],
+      "subtype": "chair_lift",
+      "operatingHours": "08:45-16:45"
+    },
+    {
       "id": "piste_1494325809_0",
-      "name": "Piste 1494325809",
+      "name": "",
       "type": "slope",
-      "from": "node_3",
-      "to": "node_66",
-      "distance": 0.05,
+      "from": "node_11",
+      "to": "node_44",
+      "distance": 0.04,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -2,
       "geometry": [
         [
           46.285779,
@@ -7928,11 +8692,11 @@
       "id": "piste_1494325810_0",
       "name": "Orso Bruno",
       "type": "slope",
-      "from": "node_18",
-      "to": "node_4",
+      "from": "node_28",
+      "to": "node_12",
       "distance": 0.28,
       "duration": 1,
-      "elevation": -44,
+      "elevation": -64,
       "geometry": [
         [
           46.287047,
@@ -7961,11 +8725,11 @@
       "id": "piste_1510316976_0",
       "name": "Skiweg Albarè",
       "type": "slope",
-      "from": "node_101",
-      "to": "node_116",
-      "distance": 0.05,
+      "from": "node_103",
+      "to": "node_124",
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -6,
       "geometry": [
         [
           46.303714,
@@ -7982,11 +8746,11 @@
       "id": "piste_1510316976_1",
       "name": "Skiweg Albarè",
       "type": "slope",
-      "from": "node_116",
-      "to": "node_33",
+      "from": "node_124",
+      "to": "node_84",
       "distance": 0.18,
       "duration": 1,
-      "elevation": -28,
+      "elevation": -17,
       "geometry": [
         [
           46.303781,
@@ -8008,14 +8772,77 @@
       "difficulty": "blue"
     },
     {
-      "id": "walk_node_0_node_42",
-      "name": "Walk: Biancaneve (Base) ↔ Marilleva 900 (Summit / Top)",
+      "id": "walk_node_0_node_31",
+      "name": "Walk: Spolverino (Summit / Top) ↔ Bassetta (Summit / Top)",
       "type": "walk",
       "from": "node_0",
-      "to": "node_42",
+      "to": "node_31",
+      "distance": 0.08,
+      "duration": 1,
+      "elevation": -1,
+      "bidirectional": true,
+      "geometry": [
+        [
+          46.285521,
+          10.837565
+        ],
+        [
+          46.284884,
+          10.837216
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_5_node_46",
+      "name": "Walk: Junction: Malghetto ↔ Junction: Spolverino",
+      "type": "walk",
+      "from": "node_5",
+      "to": "node_46",
+      "distance": 0.06,
+      "duration": 1,
+      "elevation": 16,
+      "bidirectional": true,
+      "geometry": [
+        [
+          46.289294,
+          10.841132
+        ],
+        [
+          46.288795,
+          10.841274
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_6_node_25",
+      "name": "Walk: Junction: Malghetto ↔ Malghet Aut - 2 (Summit / Top)",
+      "type": "walk",
+      "from": "node_6",
+      "to": "node_25",
+      "distance": 0.06,
+      "duration": 1,
+      "elevation": -15,
+      "bidirectional": true,
+      "geometry": [
+        [
+          46.290048,
+          10.843101
+        ],
+        [
+          46.289782,
+          10.843836
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_8_node_109",
+      "name": "Walk: Biancaneve (Base) ↔ Marilleva 900 (Summit / Top)",
+      "type": "walk",
+      "from": "node_8",
+      "to": "node_109",
       "distance": 0.14,
       "duration": 2,
-      "elevation": 0,
+      "elevation": 18,
       "bidirectional": true,
       "geometry": [
         [
@@ -8029,56 +8856,14 @@
       ]
     },
     {
-      "id": "walk_node_0_node_100",
-      "name": "Walk: Biancaneve (Base) ↔ Junction: Biancaneve",
-      "type": "walk",
-      "from": "node_0",
-      "to": "node_100",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.301484,
-          10.808362
-        ],
-        [
-          46.301004,
-          10.808696
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_2_node_29",
-      "name": "Walk: Panciana (Mid-Station / Hub) ↔ Marilleva (Base)",
-      "type": "walk",
-      "from": "node_2",
-      "to": "node_29",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.301883,
-          10.811963
-        ],
-        [
-          46.301379,
-          10.811724
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_3_node_25",
+      "id": "walk_node_11_node_56",
       "name": "Walk: Panciana (Summit / Top) ↔ Sghirlat (Base)",
       "type": "walk",
-      "from": "node_3",
-      "to": "node_25",
+      "from": "node_11",
+      "to": "node_56",
       "distance": 0.11,
       "duration": 1,
-      "elevation": 0,
+      "elevation": -4,
       "bidirectional": true,
       "geometry": [
         [
@@ -8092,187 +8877,40 @@
       ]
     },
     {
-      "id": "walk_node_3_node_66",
-      "name": "Walk: Panciana (Summit / Top) ↔ Junction: Orso Bruno",
-      "type": "walk",
-      "from": "node_3",
-      "to": "node_66",
-      "distance": 0.07,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.285818,
-          10.821049
-        ],
-        [
-          46.285614,
-          10.820212
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_3_node_91",
-      "name": "Walk: Panciana (Summit / Top) ↔ Junction: Doss della Pesa",
-      "type": "walk",
-      "from": "node_3",
-      "to": "node_91",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.285818,
-          10.821049
-        ],
-        [
-          46.285656,
-          10.821728
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_5_node_35",
-      "name": "Walk: Doss della Pesa (Summit / Top) ↔ Doss della Pesa (Summit / Top)",
-      "type": "walk",
-      "from": "node_5",
-      "to": "node_35",
-      "distance": 0.03,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.280188,
-          10.815283
-        ],
-        [
-          46.280338,
-          10.815635
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_5_node_89",
-      "name": "Walk: Doss della Pesa (Summit / Top) ↔ Junction: Doss della Pesa",
-      "type": "walk",
-      "from": "node_5",
-      "to": "node_89",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.280188,
-          10.815283
-        ],
-        [
-          46.279667,
-          10.815043
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_6_node_23",
+      "id": "walk_node_14_node_50",
       "name": "Walk: Malghette (Base) ↔ Genziana Express (Base)",
       "type": "walk",
-      "from": "node_6",
-      "to": "node_23",
-      "distance": 0.04,
+      "from": "node_14",
+      "to": "node_50",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": 0,
+      "elevation": -3,
       "bidirectional": true,
       "geometry": [
         [
-          46.2642,
-          10.830522
+          46.264319,
+          10.830551
         ],
         [
-          46.264175,
-          10.829947
+          46.264197,
+          10.830155
         ]
       ]
     },
     {
-      "id": "walk_node_6_node_82",
-      "name": "Walk: Malghette (Base) ↔ Junction: Malghette",
-      "type": "walk",
-      "from": "node_6",
-      "to": "node_82",
-      "distance": 0.02,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.2642,
-          10.830522
-        ],
-        [
-          46.264118,
-          10.830326
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_7_node_17",
-      "name": "Walk: Malghette (Summit / Top) ↔ Vigo (Summit / Top)",
-      "type": "walk",
-      "from": "node_7",
-      "to": "node_17",
-      "distance": 0.08,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.274806,
-          10.827332
-        ],
-        [
-          46.275454,
-          10.827712
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_7_node_19",
-      "name": "Walk: Malghette (Summit / Top) ↔ Orso Bruno (Summit / Top)",
-      "type": "walk",
-      "from": "node_7",
-      "to": "node_19",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.274806,
-          10.827332
-        ],
-        [
-          46.275224,
-          10.827055
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_7_node_80",
+      "id": "walk_node_15_node_71",
       "name": "Walk: Malghette (Summit / Top) ↔ Junction: Busa del Vigo",
       "type": "walk",
-      "from": "node_7",
-      "to": "node_80",
+      "from": "node_15",
+      "to": "node_71",
       "distance": 0.06,
       "duration": 1,
-      "elevation": 0,
+      "elevation": -15,
       "bidirectional": true,
       "geometry": [
         [
-          46.274806,
-          10.827332
+          46.274797,
+          10.82733
         ],
         [
           46.27437,
@@ -8281,35 +8919,14 @@
       ]
     },
     {
-      "id": "walk_node_8_node_110",
-      "name": "Walk: Folgarida (Base) ↔ Junction: Azzurra",
-      "type": "walk",
-      "from": "node_8",
-      "to": "node_110",
-      "distance": 0.03,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.303348,
-          10.859159
-        ],
-        [
-          46.303168,
-          10.85952
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_9_node_12",
+      "id": "walk_node_17_node_22",
       "name": "Walk: Folgarida (Summit / Top) ↔ Bamby (Base)",
       "type": "walk",
-      "from": "node_9",
-      "to": "node_12",
+      "from": "node_17",
+      "to": "node_22",
       "distance": 0.08,
       "duration": 1,
-      "elevation": 0,
+      "elevation": -8,
       "bidirectional": true,
       "geometry": [
         [
@@ -8323,53 +8940,11 @@
       ]
     },
     {
-      "id": "walk_node_9_node_104",
-      "name": "Walk: Folgarida (Summit / Top) ↔ Junction: Bamby",
-      "type": "walk",
-      "from": "node_9",
-      "to": "node_104",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.290568,
-          10.851608
-        ],
-        [
-          46.290159,
-          10.85163
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_11_node_36",
+      "id": "walk_node_19_node_115",
       "name": "Walk: Mastellina (Summit / Top) ↔ Daolasa 2 (Summit / Top)",
       "type": "walk",
-      "from": "node_11",
-      "to": "node_36",
-      "distance": 0.11,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.279771,
-          10.831844
-        ],
-        [
-          46.280701,
-          10.832341
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_11_node_40",
-      "name": "Walk: Mastellina (Summit / Top) ↔ Tapis Roulant (Mid-Station / Hub)",
-      "type": "walk",
-      "from": "node_11",
-      "to": "node_40",
+      "from": "node_19",
+      "to": "node_115",
       "distance": 0.09,
       "duration": 1,
       "elevation": 0,
@@ -8380,20 +8955,20 @@
           10.831844
         ],
         [
-          46.280454,
-          10.832508
+          46.280504,
+          10.832329
         ]
       ]
     },
     {
-      "id": "walk_node_11_node_113",
-      "name": "Walk: Mastellina (Summit / Top) ↔ Junction #114",
+      "id": "walk_node_19_node_119",
+      "name": "Walk: Mastellina (Summit / Top) ↔ Tapis Roulant (Base)",
       "type": "walk",
-      "from": "node_11",
-      "to": "node_113",
+      "from": "node_19",
+      "to": "node_119",
       "distance": 0.06,
       "duration": 1,
-      "elevation": 0,
+      "elevation": -2,
       "bidirectional": true,
       "geometry": [
         [
@@ -8401,20 +8976,41 @@
           10.831844
         ],
         [
-          46.280152,
-          10.832389
+          46.280177,
+          10.832425
         ]
       ]
     },
     {
-      "id": "walk_node_12_node_104",
+      "id": "walk_node_19_node_121",
+      "name": "Walk: Mastellina (Summit / Top) ↔ Tapis Roulant (Summit / Top)",
+      "type": "walk",
+      "from": "node_19",
+      "to": "node_121",
+      "distance": 0.12,
+      "duration": 2,
+      "elevation": 5,
+      "bidirectional": true,
+      "geometry": [
+        [
+          46.279771,
+          10.831844
+        ],
+        [
+          46.280607,
+          10.832892
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_22_node_106",
       "name": "Walk: Bamby (Base) ↔ Junction: Bamby",
       "type": "walk",
-      "from": "node_12",
-      "to": "node_104",
+      "from": "node_22",
+      "to": "node_106",
       "distance": 0.03,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 5,
       "bidirectional": true,
       "geometry": [
         [
@@ -8428,14 +9024,14 @@
       ]
     },
     {
-      "id": "walk_node_13_node_14",
+      "id": "walk_node_23_node_24",
       "name": "Walk: Bamby (Summit / Top) ↔ Malghet Aut - 2 (Base)",
       "type": "walk",
-      "from": "node_13",
-      "to": "node_14",
+      "from": "node_23",
+      "to": "node_24",
       "distance": 0.03,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 2,
       "bidirectional": true,
       "geometry": [
         [
@@ -8449,35 +9045,14 @@
       ]
     },
     {
-      "id": "walk_node_15_node_51",
-      "name": "Walk: Malghet Aut - 2 (Summit / Top) ↔ Junction: Malghetto",
-      "type": "walk",
-      "from": "node_15",
-      "to": "node_51",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.289782,
-          10.843836
-        ],
-        [
-          46.290048,
-          10.843101
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_16_node_21",
+      "id": "walk_node_26_node_30",
       "name": "Walk: Vigo (Base) ↔ Bassetta (Base)",
       "type": "walk",
-      "from": "node_16",
-      "to": "node_21",
+      "from": "node_26",
+      "to": "node_30",
       "distance": 0.11,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 4,
       "bidirectional": true,
       "geometry": [
         [
@@ -8491,137 +9066,11 @@
       ]
     },
     {
-      "id": "walk_node_17_node_19",
-      "name": "Walk: Vigo (Summit / Top) ↔ Orso Bruno (Summit / Top)",
-      "type": "walk",
-      "from": "node_17",
-      "to": "node_19",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.275454,
-          10.827712
-        ],
-        [
-          46.275224,
-          10.827055
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_18_node_43",
-      "name": "Walk: Orso Bruno (Base) ↔ Ometto (Base)",
-      "type": "walk",
-      "from": "node_18",
-      "to": "node_43",
-      "distance": 0.1,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.287073,
-          10.819434
-        ],
-        [
-          46.287863,
-          10.818783
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_20_node_22",
-      "name": "Walk: Spolverino (Summit / Top) ↔ Bassetta (Summit / Top)",
-      "type": "walk",
-      "from": "node_20",
-      "to": "node_22",
-      "distance": 0.07,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.285416,
-          10.837704
-        ],
-        [
-          46.284884,
-          10.837216
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_20_node_45",
-      "name": "Walk: Spolverino (Summit / Top) ↔ Junction: Malghetto",
-      "type": "walk",
-      "from": "node_20",
-      "to": "node_45",
-      "distance": 0.02,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.285416,
-          10.837704
-        ],
-        [
-          46.285538,
-          10.837541
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_20_node_46",
-      "name": "Walk: Spolverino (Summit / Top) ↔ Junction: Malghetto",
-      "type": "walk",
-      "from": "node_20",
-      "to": "node_46",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.285416,
-          10.837704
-        ],
-        [
-          46.285926,
-          10.837868
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_20_node_81",
-      "name": "Walk: Spolverino (Summit / Top) ↔ Junction: Panoramica",
-      "type": "walk",
-      "from": "node_20",
-      "to": "node_81",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.285416,
-          10.837704
-        ],
-        [
-          46.28523,
-          10.837257
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_22_node_81",
+      "id": "walk_node_31_node_74",
       "name": "Walk: Bassetta (Summit / Top) ↔ Junction: Panoramica",
       "type": "walk",
-      "from": "node_22",
-      "to": "node_81",
+      "from": "node_31",
+      "to": "node_74",
       "distance": 0.04,
       "duration": 1,
       "elevation": 0,
@@ -8638,116 +9087,32 @@
       ]
     },
     {
-      "id": "walk_node_23_node_82",
-      "name": "Walk: Genziana Express (Base) ↔ Junction: Malghette",
+      "id": "walk_node_55_node_112",
+      "name": "Walk: Junction: Delle Rocce ↔ Junction #113",
       "type": "walk",
-      "from": "node_23",
-      "to": "node_82",
+      "from": "node_55",
+      "to": "node_112",
       "distance": 0.03,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 3,
       "bidirectional": true,
       "geometry": [
         [
-          46.264175,
-          10.829947
+          46.276064,
+          10.828733
         ],
         [
-          46.264118,
-          10.830326
+          46.275939,
+          10.828342
         ]
       ]
     },
     {
-      "id": "walk_node_27_node_107",
-      "name": "Walk: Belvedere (Base) ↔ Junction: Belvedere",
-      "type": "walk",
-      "from": "node_27",
-      "to": "node_107",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.298729,
-          10.866922
-        ],
-        [
-          46.298246,
-          10.866701
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_29_node_37",
-      "name": "Walk: Marilleva (Base) ↔ Campo primi passi (Base)",
-      "type": "walk",
-      "from": "node_29",
-      "to": "node_37",
-      "distance": 0.1,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.301379,
-          10.811724
-        ],
-        [
-          46.301122,
-          10.810441
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_29_node_38",
-      "name": "Walk: Marilleva (Base) ↔ Campo primi passi 2 (Mid-Station / Hub)",
-      "type": "walk",
-      "from": "node_29",
-      "to": "node_38",
-      "distance": 0.09,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.301379,
-          10.811724
-        ],
-        [
-          46.300771,
-          10.810905
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_29_node_39",
-      "name": "Walk: Marilleva (Base) ↔ Campo primi passi 2 (Summit / Top)",
-      "type": "walk",
-      "from": "node_29",
-      "to": "node_39",
-      "distance": 0.1,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.301379,
-          10.811724
-        ],
-        [
-          46.300651,
-          10.810958
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_29_node_42",
+      "id": "walk_node_80_node_109",
       "name": "Walk: Marilleva (Base) ↔ Marilleva 900 (Summit / Top)",
       "type": "walk",
-      "from": "node_29",
-      "to": "node_42",
+      "from": "node_80",
+      "to": "node_109",
       "distance": 0.13,
       "duration": 2,
       "elevation": 0,
@@ -8764,817 +9129,208 @@
       ]
     },
     {
-      "id": "walk_node_30_node_97",
-      "name": "Walk: Marilleva (Summit / Top) ↔ Junction: Orti",
+      "id": "walk_node_80_node_110",
+      "name": "Walk: Marilleva (Base) ↔ Campo primi passi (Base)",
       "type": "walk",
-      "from": "node_30",
-      "to": "node_97",
-      "distance": 0.06,
+      "from": "node_80",
+      "to": "node_110",
+      "distance": 0.1,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 2,
       "bidirectional": true,
       "geometry": [
         [
-          46.29014,
-          10.813015
+          46.301379,
+          10.811724
         ],
-        [
-          46.290012,
-          10.813817
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_36_node_40",
-      "name": "Walk: Daolasa 2 (Summit / Top) ↔ Tapis Roulant (Mid-Station / Hub)",
-      "type": "walk",
-      "from": "node_36",
-      "to": "node_40",
-      "distance": 0.03,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.280701,
-          10.832341
-        ],
-        [
-          46.280454,
-          10.832508
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_36_node_113",
-      "name": "Walk: Daolasa 2 (Summit / Top) ↔ Junction #114",
-      "type": "walk",
-      "from": "node_36",
-      "to": "node_113",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.280701,
-          10.832341
-        ],
-        [
-          46.280152,
-          10.832389
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_36_node_114",
-      "name": "Walk: Daolasa 2 (Summit / Top) ↔ Junction: Mastellina",
-      "type": "walk",
-      "from": "node_36",
-      "to": "node_114",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.280701,
-          10.832341
-        ],
-        [
-          46.280401,
-          10.831735
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_37_node_38",
-      "name": "Walk: Campo primi passi (Base) ↔ Campo primi passi 2 (Mid-Station / Hub)",
-      "type": "walk",
-      "from": "node_37",
-      "to": "node_38",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
         [
           46.301122,
           10.810441
-        ],
-        [
-          46.300771,
-          10.810905
         ]
       ]
     },
     {
-      "id": "walk_node_37_node_39",
-      "name": "Walk: Campo primi passi (Base) ↔ Campo primi passi 2 (Summit / Top)",
+      "id": "walk_node_80_node_117",
+      "name": "Walk: Marilleva (Base) ↔ Campo primi passi 2 (Mid-Station / Hub)",
       "type": "walk",
-      "from": "node_37",
-      "to": "node_39",
-      "distance": 0.07,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.301122,
-          10.810441
-        ],
-        [
-          46.300651,
-          10.810958
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_37_node_42",
-      "name": "Walk: Campo primi passi (Base) ↔ Marilleva 900 (Summit / Top)",
-      "type": "walk",
-      "from": "node_37",
-      "to": "node_42",
-      "distance": 0.03,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.301122,
-          10.810441
-        ],
-        [
-          46.301139,
-          10.810091
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_37_node_102",
-      "name": "Walk: Campo primi passi (Base) ↔ Junction: Campo Primi Passi",
-      "type": "walk",
-      "from": "node_37",
-      "to": "node_102",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.301122,
-          10.810441
-        ],
-        [
-          46.300603,
-          10.810311
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_37_node_111",
-      "name": "Walk: Campo primi passi (Base) ↔ Junction #112",
-      "type": "walk",
-      "from": "node_37",
-      "to": "node_111",
-      "distance": 0.07,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.301122,
-          10.810441
-        ],
-        [
-          46.300989,
-          10.80957
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_38_node_39",
-      "name": "Walk: Campo primi passi 2 (Mid-Station / Hub) ↔ Campo primi passi 2 (Summit / Top)",
-      "type": "walk",
-      "from": "node_38",
-      "to": "node_39",
-      "distance": 0.01,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.300771,
-          10.810905
-        ],
-        [
-          46.300651,
-          10.810958
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_38_node_42",
-      "name": "Walk: Campo primi passi 2 (Mid-Station / Hub) ↔ Marilleva 900 (Summit / Top)",
-      "type": "walk",
-      "from": "node_38",
-      "to": "node_42",
-      "distance": 0.07,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.300771,
-          10.810905
-        ],
-        [
-          46.301139,
-          10.810091
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_38_node_102",
-      "name": "Walk: Campo primi passi 2 (Mid-Station / Hub) ↔ Junction: Campo Primi Passi",
-      "type": "walk",
-      "from": "node_38",
-      "to": "node_102",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.300771,
-          10.810905
-        ],
-        [
-          46.300603,
-          10.810311
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_39_node_42",
-      "name": "Walk: Campo primi passi 2 (Summit / Top) ↔ Marilleva 900 (Summit / Top)",
-      "type": "walk",
-      "from": "node_39",
-      "to": "node_42",
+      "from": "node_80",
+      "to": "node_117",
       "distance": 0.09,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 10,
       "bidirectional": true,
       "geometry": [
+        [
+          46.301379,
+          10.811724
+        ],
+        [
+          46.300771,
+          10.810905
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_80_node_118",
+      "name": "Walk: Marilleva (Base) ↔ Campo primi passi 2 (Summit / Top)",
+      "type": "walk",
+      "from": "node_80",
+      "to": "node_118",
+      "distance": 0.1,
+      "duration": 1,
+      "elevation": 10,
+      "bidirectional": true,
+      "geometry": [
+        [
+          46.301379,
+          10.811724
+        ],
         [
           46.300651,
           10.810958
-        ],
-        [
-          46.301139,
-          10.810091
         ]
       ]
     },
     {
-      "id": "walk_node_39_node_102",
-      "name": "Walk: Campo primi passi 2 (Summit / Top) ↔ Junction: Campo Primi Passi",
+      "id": "walk_node_102_node_116",
+      "name": "Walk: Junction: Biancaneve ↔ Junction #117",
       "type": "walk",
-      "from": "node_39",
-      "to": "node_102",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.300651,
-          10.810958
-        ],
-        [
-          46.300603,
-          10.810311
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_40_node_53",
-      "name": "Walk: Tapis Roulant (Mid-Station / Hub) ↔ Junction: Mastellina",
-      "type": "walk",
-      "from": "node_40",
-      "to": "node_53",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.280454,
-          10.832508
-        ],
-        [
-          46.279917,
-          10.832758
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_40_node_113",
-      "name": "Walk: Tapis Roulant (Mid-Station / Hub) ↔ Junction #114",
-      "type": "walk",
-      "from": "node_40",
-      "to": "node_113",
-      "distance": 0.03,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.280454,
-          10.832508
-        ],
-        [
-          46.280152,
-          10.832389
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_40_node_114",
-      "name": "Walk: Tapis Roulant (Mid-Station / Hub) ↔ Junction: Mastellina",
-      "type": "walk",
-      "from": "node_40",
-      "to": "node_114",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.280454,
-          10.832508
-        ],
-        [
-          46.280401,
-          10.831735
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_42_node_102",
-      "name": "Walk: Marilleva 900 (Summit / Top) ↔ Junction: Campo Primi Passi",
-      "type": "walk",
-      "from": "node_42",
-      "to": "node_102",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.301139,
-          10.810091
-        ],
-        [
-          46.300603,
-          10.810311
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_42_node_111",
-      "name": "Walk: Marilleva 900 (Summit / Top) ↔ Junction #112",
-      "type": "walk",
-      "from": "node_42",
-      "to": "node_111",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.301139,
-          10.810091
-        ],
-        [
-          46.300989,
-          10.80957
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_45_node_46",
-      "name": "Walk: Junction: Malghetto ↔ Junction: Malghetto",
-      "type": "walk",
-      "from": "node_45",
-      "to": "node_46",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.285538,
-          10.837541
-        ],
-        [
-          46.285926,
-          10.837868
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_45_node_81",
-      "name": "Walk: Junction: Malghetto ↔ Junction: Panoramica",
-      "type": "walk",
-      "from": "node_45",
-      "to": "node_81",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.285538,
-          10.837541
-        ],
-        [
-          46.28523,
-          10.837257
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_46_node_79",
-      "name": "Walk: Junction: Malghetto ↔ Junction: Brenzi",
-      "type": "walk",
-      "from": "node_46",
-      "to": "node_79",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.285926,
-          10.837868
-        ],
-        [
-          46.28583,
-          10.83844
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_50_node_68",
-      "name": "Walk: Junction: Malghetto ↔ Junction: Spolverino",
-      "type": "walk",
-      "from": "node_50",
-      "to": "node_68",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.289294,
-          10.841132
-        ],
-        [
-          46.288795,
-          10.841274
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_52_node_103",
-      "name": "Walk: Junction: Malghetto ↔ Junction: Bamby",
-      "type": "walk",
-      "from": "node_52",
-      "to": "node_103",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.289307,
-          10.848076
-        ],
-        [
-          46.289325,
-          10.848733
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_53_node_113",
-      "name": "Walk: Junction: Mastellina ↔ Junction #114",
-      "type": "walk",
-      "from": "node_53",
-      "to": "node_113",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.279917,
-          10.832758
-        ],
-        [
-          46.280152,
-          10.832389
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_56_node_57",
-      "name": "Walk: Junction: Belvedere ↔ Junction: Belvedere",
-      "type": "walk",
-      "from": "node_56",
-      "to": "node_57",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.295059,
-          10.863232
-        ],
-        [
-          46.295315,
-          10.863831
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_58_node_107",
-      "name": "Walk: Junction: Belvedere ↔ Junction: Belvedere",
-      "type": "walk",
-      "from": "node_58",
-      "to": "node_107",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.297755,
-          10.866442
-        ],
-        [
-          46.298246,
-          10.866701
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_59_node_60",
-      "name": "Walk: Junction: Orso Bruno ↔ Junction: Orso Bruno",
-      "type": "walk",
-      "from": "node_59",
-      "to": "node_60",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.274609,
-          10.82635
-        ],
-        [
-          46.274148,
-          10.825947
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_61_node_62",
-      "name": "Walk: Junction: Orso Bruno ↔ Junction: Orso Bruno",
-      "type": "walk",
-      "from": "node_61",
-      "to": "node_62",
-      "distance": 0.07,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.273717,
-          10.824411
-        ],
-        [
-          46.273973,
-          10.823638
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_63_node_64",
-      "name": "Walk: Junction: Orso Bruno ↔ Junction: Orso Bruno",
-      "type": "walk",
-      "from": "node_63",
-      "to": "node_64",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.281423,
-          10.822391
-        ],
-        [
-          46.281889,
-          10.822219
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_64_node_65",
-      "name": "Walk: Junction: Orso Bruno ↔ Junction: Orso Bruno",
-      "type": "walk",
-      "from": "node_64",
-      "to": "node_65",
-      "distance": 0.07,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.281889,
-          10.822219
-        ],
-        [
-          46.282436,
-          10.821773
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_72_node_108",
-      "name": "Walk: Junction: Delle Rocce ↔ Junction #109",
-      "type": "walk",
-      "from": "node_72",
-      "to": "node_108",
-      "distance": 0.03,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.276064,
-          10.828733
-        ],
-        [
-          46.275939,
-          10.828342
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_77_node_84",
-      "name": "Walk: Junction: Azzurra ↔ Junction: Azzurra",
-      "type": "walk",
-      "from": "node_77",
-      "to": "node_84",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.290733,
-          10.85359
-        ],
-        [
-          46.29068,
-          10.854114
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_96_node_112",
-      "name": "Walk: Junction: Sghirlat ↔ Junction: Snowpark Marilleva Val Panciana",
-      "type": "walk",
-      "from": "node_96",
-      "to": "node_112",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.28281,
-          10.823896
-        ],
-        [
-          46.283079,
-          10.8245
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_99_node_100",
-      "name": "Walk: Junction: Biancaneve ↔ Junction: Biancaneve",
-      "type": "walk",
-      "from": "node_99",
-      "to": "node_100",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.300619,
-          10.808993
-        ],
-        [
-          46.301004,
-          10.808696
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_99_node_111",
-      "name": "Walk: Junction: Biancaneve ↔ Junction #112",
-      "type": "walk",
-      "from": "node_99",
-      "to": "node_111",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.300619,
-          10.808993
-        ],
-        [
-          46.300989,
-          10.80957
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_100_node_111",
-      "name": "Walk: Junction: Biancaneve ↔ Junction #112",
-      "type": "walk",
-      "from": "node_100",
-      "to": "node_111",
-      "distance": 0.07,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.301004,
-          10.808696
-        ],
-        [
-          46.300989,
-          10.80957
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_101_node_116",
-      "name": "Walk: Junction: Skiweg Albarè ↔ Junction: Skiweg Albarè",
-      "type": "walk",
-      "from": "node_101",
+      "from": "node_102",
       "to": "node_116",
-      "distance": 0.04,
+      "distance": 0.07,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 10,
       "bidirectional": true,
       "geometry": [
         [
-          46.303609,
-          10.808917
+          46.301004,
+          10.808696
         ],
         [
-          46.303781,
-          10.809338
+          46.300989,
+          10.80957
         ]
       ]
     },
     {
-      "id": "walk_node_113_node_114",
-      "name": "Walk: Junction #114 ↔ Junction: Mastellina",
+      "id": "walk_node_104_node_117",
+      "name": "Walk: Junction: Campo Primi Passi ↔ Campo primi passi 2 (Mid-Station / Hub)",
       "type": "walk",
-      "from": "node_113",
-      "to": "node_114",
-      "distance": 0.06,
+      "from": "node_104",
+      "to": "node_117",
+      "distance": 0.05,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 7,
       "bidirectional": true,
       "geometry": [
         [
-          46.280152,
-          10.832389
+          46.300603,
+          10.810311
+        ],
+        [
+          46.300771,
+          10.810905
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_109_node_117",
+      "name": "Walk: Marilleva 900 (Summit / Top) ↔ Campo primi passi 2 (Mid-Station / Hub)",
+      "type": "walk",
+      "from": "node_109",
+      "to": "node_117",
+      "distance": 0.07,
+      "duration": 1,
+      "elevation": 10,
+      "bidirectional": true,
+      "geometry": [
+        [
+          46.301139,
+          10.810091
+        ],
+        [
+          46.300771,
+          10.810905
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_109_node_118",
+      "name": "Walk: Marilleva 900 (Summit / Top) ↔ Campo primi passi 2 (Summit / Top)",
+      "type": "walk",
+      "from": "node_109",
+      "to": "node_118",
+      "distance": 0.09,
+      "duration": 1,
+      "elevation": 10,
+      "bidirectional": true,
+      "geometry": [
+        [
+          46.301139,
+          10.810091
+        ],
+        [
+          46.300651,
+          10.810958
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_110_node_116",
+      "name": "Walk: Campo primi passi (Base) ↔ Junction #117",
+      "type": "walk",
+      "from": "node_110",
+      "to": "node_116",
+      "distance": 0.07,
+      "duration": 1,
+      "elevation": -3,
+      "bidirectional": true,
+      "geometry": [
+        [
+          46.301122,
+          10.810441
+        ],
+        [
+          46.300989,
+          10.80957
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_110_node_118",
+      "name": "Walk: Campo primi passi (Base) ↔ Campo primi passi 2 (Summit / Top)",
+      "type": "walk",
+      "from": "node_110",
+      "to": "node_118",
+      "distance": 0.07,
+      "duration": 1,
+      "elevation": 8,
+      "bidirectional": true,
+      "geometry": [
+        [
+          46.301122,
+          10.810441
+        ],
+        [
+          46.300651,
+          10.810958
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_115_node_120",
+      "name": "Walk: Daolasa 2 (Summit / Top) ↔ Junction: Mastellina",
+      "type": "walk",
+      "from": "node_115",
+      "to": "node_120",
+      "distance": 0.05,
+      "duration": 1,
+      "elevation": -11,
+      "bidirectional": true,
+      "geometry": [
+        [
+          46.280504,
+          10.832329
         ],
         [
           46.280401,
@@ -9583,29 +9339,23 @@
       ]
     },
     {
-      "id": "bus_node_0_node_4",
-      "name": "Skibus Folgarida – Marilleva",
-      "type": "bus",
-      "from": "node_0",
-      "to": "node_4",
-      "distance": 1.61,
-      "duration": 4,
-      "elevation": 0,
+      "id": "walk_node_115_node_121",
+      "name": "Walk: Daolasa 2 (Summit / Top) ↔ Tapis Roulant (Summit / Top)",
+      "type": "walk",
+      "from": "node_115",
+      "to": "node_121",
+      "distance": 0.04,
+      "duration": 1,
+      "elevation": 5,
       "bidirectional": true,
-      "schedule": {
-        "lineName": "Skibus Folgarida – Marilleva",
-        "startTime": "08:15",
-        "endTime": "17:45",
-        "frequencyMinutes": 15
-      },
       "geometry": [
         [
-          46.301484,
-          10.808362
+          46.280504,
+          10.832329
         ],
         [
-          46.289636,
-          10.82033
+          46.280607,
+          10.832892
         ]
       ]
     }

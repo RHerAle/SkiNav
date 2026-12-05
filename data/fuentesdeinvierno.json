@@ -2,26 +2,39 @@
   "id": "fuentesdeinvierno",
   "name": "Fuentes de Invierno",
   "country": "Spain",
+  "countryCode": "ES",
   "flag": "🇪🇸",
+  "timezone": "Europe/Madrid",
+  "season": {
+    "start": "12-01",
+    "end": "04-15",
+    "source": "Ventana genérica del 1 de diciembre al 15 de abril, sin fechas propias de la estación"
+  },
   "bounds": [
     [
       43.0444,
       -5.4116
     ],
     [
-      43.0678,
+      43.0672,
       -5.3885
     ]
   ],
   "center": [
-    43.0545,
+    43.0542,
     -5.3993
   ],
   "stats": {
-    "slopes": "10.2 km",
+    "slopes": "8.5 km",
     "lifts": 5,
-    "elevation": "1487m - 1950m",
-    "drop": "463m"
+    "elevation": "1493m - 1948m",
+    "drop": "455m"
+  },
+  "sources": {
+    "osm": "2026-12-03T02:28:35Z",
+    "elevation": "Copernicus GLO-30",
+    "elevationNotice": "produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.",
+    "generated": "2026-12-03"
   },
   "nodes": [
     {
@@ -29,203 +42,208 @@
       "name": "Hoya del Toneo (Base)",
       "lat": 43.054561,
       "lng": -5.396116,
-      "type": "station"
+      "type": "station",
+      "ele": 1677
     },
     {
       "id": "node_1",
       "name": "Hoya del Toneo (Summit / Top)",
       "lat": 43.054516,
       "lng": -5.39514,
-      "type": "station"
+      "type": "station",
+      "ele": 1681
     },
     {
       "id": "node_2",
-      "name": "Entresierras (Base)",
-      "lat": 43.0539,
-      "lng": -5.397779,
-      "type": "station"
-    },
-    {
-      "id": "node_3",
-      "name": "Entresierras (Summit / Top)",
-      "lat": 43.051009,
-      "lng": -5.406569,
-      "type": "station"
-    },
-    {
-      "id": "node_4",
-      "name": "Toneo (Base)",
-      "lat": 43.055629,
-      "lng": -5.393947,
-      "type": "station"
-    },
-    {
-      "id": "node_5",
       "name": "Toneo (Summit / Top)",
       "lat": 43.052905,
       "lng": -5.394628,
-      "type": "station"
+      "type": "station",
+      "ele": 1717
     },
     {
-      "id": "node_6",
-      "name": "Llomba (Summit / Top)",
-      "lat": 43.049438,
-      "lng": -5.403608,
-      "type": "station"
+      "id": "node_3",
+      "name": "Toneo (Base)",
+      "lat": 43.055629,
+      "lng": -5.393947,
+      "type": "station",
+      "ele": 1663
     },
     {
-      "id": "node_7",
-      "name": "Llana'l Fitu (Base)",
-      "lat": 43.062171,
-      "lng": -5.393951,
-      "type": "station"
+      "id": "node_4",
+      "name": "Entresierras (Summit / Top)",
+      "lat": 43.051009,
+      "lng": -5.406569,
+      "type": "station",
+      "ele": 1902
     },
     {
-      "id": "node_8",
-      "name": "Llana'l Fitu (Summit / Top)",
-      "lat": 43.05487,
-      "lng": -5.39633,
-      "type": "station"
-    },
-    {
-      "id": "node_9",
+      "id": "node_5",
       "name": "Junction: Entresierras",
       "lat": 43.053793,
       "lng": -5.405792,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1833
     },
     {
-      "id": "node_10",
-      "name": "Junction: Entresierras",
-      "lat": 43.054347,
-      "lng": -5.405361,
-      "type": "intersection"
-    },
-    {
-      "id": "node_11",
+      "id": "node_6",
       "name": "Junction: Entresierras",
       "lat": 43.054819,
       "lng": -5.403911,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1804
     },
     {
-      "id": "node_12",
+      "id": "node_7",
       "name": "Junction: Entresierras",
       "lat": 43.055374,
       "lng": -5.398295,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1698
     },
     {
-      "id": "node_13",
+      "id": "node_8",
       "name": "Junction: Entresierras",
       "lat": 43.056167,
       "lng": -5.396148,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1664
     },
     {
-      "id": "node_14",
+      "id": "node_9",
       "name": "Junction: Tubu Entresierras",
       "lat": 43.052603,
       "lng": -5.402811,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1775
     },
     {
-      "id": "node_15",
+      "id": "node_10",
       "name": "Junction: Tubo del Toneo",
       "lat": 43.04968,
       "lng": -5.400803,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1867
+    },
+    {
+      "id": "node_11",
+      "name": "Entresierras (Base)",
+      "lat": 43.053846,
+      "lng": -5.397695,
+      "type": "station",
+      "ele": 1673
+    },
+    {
+      "id": "node_12",
+      "name": "Llomba (Summit / Top)",
+      "lat": 43.049438,
+      "lng": -5.403608,
+      "type": "station",
+      "ele": 1943
+    },
+    {
+      "id": "node_13",
+      "name": "Junction: Llomba",
+      "lat": 43.051005,
+      "lng": -5.401275,
+      "type": "intersection",
+      "ele": 1838
+    },
+    {
+      "id": "node_14",
+      "name": "Junction: Llomba",
+      "lat": 43.051923,
+      "lng": -5.402127,
+      "type": "intersection",
+      "ele": 1803
+    },
+    {
+      "id": "node_15",
+      "name": "Junction: Llomba",
+      "lat": 43.052929,
+      "lng": -5.403106,
+      "type": "intersection",
+      "ele": 1769
     },
     {
       "id": "node_16",
       "name": "Junction: Llomba",
-      "lat": 43.051005,
-      "lng": -5.401275,
-      "type": "intersection"
+      "lat": 43.05342,
+      "lng": -5.403494,
+      "type": "intersection",
+      "ele": 1764
     },
     {
       "id": "node_17",
-      "name": "Junction: Llomba",
-      "lat": 43.051923,
-      "lng": -5.402127,
-      "type": "intersection"
-    },
-    {
-      "id": "node_18",
-      "name": "Junction: Llomba",
-      "lat": 43.052929,
-      "lng": -5.403106,
-      "type": "intersection"
-    },
-    {
-      "id": "node_19",
-      "name": "Junction: Llomba",
-      "lat": 43.05342,
-      "lng": -5.403494,
-      "type": "intersection"
-    },
-    {
-      "id": "node_20",
       "name": "Junction: Rebecos",
       "lat": 43.049727,
       "lng": -5.403937,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1948
     },
     {
-      "id": "node_21",
+      "id": "node_18",
       "name": "Junction: Abedules",
       "lat": 43.057471,
       "lng": -5.393502,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1626
     },
     {
-      "id": "node_22",
+      "id": "node_19",
       "name": "Junction: Abedules",
       "lat": 43.058584,
       "lng": -5.394418,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1606
     },
     {
-      "id": "node_23",
+      "id": "node_20",
       "name": "Junction: Abedules",
       "lat": 43.059827,
       "lng": -5.39543,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1568
     },
     {
-      "id": "node_24",
-      "name": "Junction: Brezales",
-      "lat": 43.053797,
-      "lng": -5.397389,
-      "type": "intersection"
+      "id": "node_21",
+      "name": "Llana'l Fitu (Base)",
+      "lat": 43.062171,
+      "lng": -5.393951,
+      "type": "station",
+      "ele": 1493
     },
     {
-      "id": "node_25",
+      "id": "node_22",
       "name": "Junction: Piornales",
       "lat": 43.053501,
       "lng": -5.404148,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1779
     },
     {
-      "id": "node_26",
+      "id": "node_23",
       "name": "Junction: La Hoya",
-      "lat": 43.054336,
-      "lng": -5.398016,
-      "type": "intersection"
+      "lat": 43.054309,
+      "lng": -5.398004,
+      "type": "intersection",
+      "ele": 1674
     },
     {
-      "id": "node_27",
+      "id": "node_24",
       "name": "Junction: Llana'l Fitu",
       "lat": 43.054439,
       "lng": -5.396603,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1674
     },
     {
-      "id": "node_28",
-      "name": "Junction #29",
-      "lat": 43.062811,
-      "lng": -5.395819,
-      "type": "intersection"
+      "id": "node_25",
+      "name": "Llana'l Fitu (Summit / Top)",
+      "lat": 43.05487,
+      "lng": -5.39633,
+      "type": "station",
+      "ele": 1674
     }
   ],
   "edges": [
@@ -237,7 +255,7 @@
       "to": "node_1",
       "distance": 0.07,
       "duration": 2,
-      "elevation": 15,
+      "elevation": 4,
       "geometry": [
         [
           43.054445,
@@ -252,206 +270,14 @@
       "operatingHours": "08:45-16:45"
     },
     {
-      "id": "lift_194973302",
-      "name": "Entresierras",
-      "type": "lift",
-      "from": "node_2",
-      "to": "node_3",
-      "distance": 0.77,
-      "duration": 3,
-      "elevation": 169,
-      "geometry": [
-        [
-          43.053887,
-          -5.397873
-        ],
-        [
-          43.053572,
-          -5.398807
-        ],
-        [
-          43.053103,
-          -5.400198
-        ],
-        [
-          43.05296,
-          -5.400621
-        ],
-        [
-          43.052486,
-          -5.402009
-        ],
-        [
-          43.052383,
-          -5.402304
-        ],
-        [
-          43.052144,
-          -5.402974
-        ],
-        [
-          43.051642,
-          -5.404436
-        ],
-        [
-          43.051127,
-          -5.405977
-        ],
-        [
-          43.050954,
-          -5.406519
-        ]
-      ],
-      "subtype": "chair_lift",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_194973310",
-      "name": "Toneo",
-      "type": "lift",
-      "from": "node_4",
-      "to": "node_5",
-      "distance": 0.31,
-      "duration": 2,
-      "elevation": 68,
-      "geometry": [
-        [
-          43.055594,
-          -5.393892
-        ],
-        [
-          43.055174,
-          -5.393972
-        ],
-        [
-          43.054704,
-          -5.394062
-        ],
-        [
-          43.054078,
-          -5.394183
-        ],
-        [
-          43.05348,
-          -5.394297
-        ],
-        [
-          43.052866,
-          -5.394415
-        ]
-      ],
-      "subtype": "platter",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_194973311",
-      "name": "Llomba",
-      "type": "lift",
-      "from": "node_2",
-      "to": "node_6",
-      "distance": 0.65,
-      "duration": 2,
-      "elevation": 143,
-      "geometry": [
-        [
-          43.053612,
-          -5.397947
-        ],
-        [
-          43.053353,
-          -5.398319
-        ],
-        [
-          43.052883,
-          -5.398994
-        ],
-        [
-          43.052273,
-          -5.399872
-        ],
-        [
-          43.051642,
-          -5.40078
-        ],
-        [
-          43.051031,
-          -5.401658
-        ],
-        [
-          43.050266,
-          -5.402759
-        ],
-        [
-          43.049571,
-          -5.403759
-        ]
-      ],
-      "subtype": "chair_lift",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_194973312",
-      "name": "Llana'l Fitu",
-      "type": "lift",
-      "from": "node_7",
-      "to": "node_8",
-      "distance": 0.85,
-      "duration": 3,
-      "elevation": 187,
-      "geometry": [
-        [
-          43.06232,
-          -5.394175
-        ],
-        [
-          43.061678,
-          -5.394361
-        ],
-        [
-          43.060983,
-          -5.394562
-        ],
-        [
-          43.059891,
-          -5.394878
-        ],
-        [
-          43.059776,
-          -5.394911
-        ],
-        [
-          43.05945,
-          -5.395005
-        ],
-        [
-          43.05851,
-          -5.395277
-        ],
-        [
-          43.05742,
-          -5.395593
-        ],
-        [
-          43.056278,
-          -5.395923
-        ],
-        [
-          43.05487,
-          -5.39633
-        ]
-      ],
-      "subtype": "chair_lift",
-      "operatingHours": "08:45-16:45"
-    },
-    {
       "id": "piste_97026309_0",
       "name": "Toneo",
       "type": "slope",
-      "from": "node_5",
+      "from": "node_2",
       "to": "node_1",
       "distance": 0.21,
       "duration": 1,
-      "elevation": -33,
+      "elevation": -36,
       "geometry": [
         [
           43.052883,
@@ -493,10 +319,10 @@
       "name": "Toneo",
       "type": "slope",
       "from": "node_1",
-      "to": "node_4",
+      "to": "node_3",
       "distance": 0.15,
       "duration": 1,
-      "elevation": -24,
+      "elevation": -18,
       "geometry": [
         [
           43.054539,
@@ -521,11 +347,11 @@
       "id": "piste_97026314_1",
       "name": "Entresierras",
       "type": "slope",
-      "from": "node_3",
-      "to": "node_9",
+      "from": "node_4",
+      "to": "node_5",
       "distance": 0.29,
       "duration": 1,
-      "elevation": -46,
+      "elevation": -69,
       "geometry": [
         [
           43.051148,
@@ -562,11 +388,11 @@
       "id": "piste_97026314_3",
       "name": "Entresierras",
       "type": "slope",
-      "from": "node_9",
-      "to": "node_10",
-      "distance": 0.05,
+      "from": "node_5",
+      "to": "node_6",
+      "distance": 0.19,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -29,
       "geometry": [
         [
           43.053892,
@@ -575,20 +401,7 @@
         [
           43.054166,
           -5.405536
-        ]
-      ],
-      "difficulty": "blue"
-    },
-    {
-      "id": "piste_97026314_5",
-      "name": "Entresierras",
-      "type": "slope",
-      "from": "node_10",
-      "to": "node_11",
-      "distance": 0.12,
-      "duration": 1,
-      "elevation": -19,
-      "geometry": [
+        ],
         [
           43.054355,
           -5.405283
@@ -609,14 +422,14 @@
       "difficulty": "blue"
     },
     {
-      "id": "piste_97026314_6",
+      "id": "piste_97026314_4",
       "name": "Entresierras",
       "type": "slope",
-      "from": "node_11",
-      "to": "node_12",
+      "from": "node_6",
+      "to": "node_7",
       "distance": 0.43,
       "duration": 1,
-      "elevation": -68,
+      "elevation": -106,
       "geometry": [
         [
           43.054819,
@@ -686,14 +499,14 @@
       "difficulty": "blue"
     },
     {
-      "id": "piste_97026314_9",
+      "id": "piste_97026314_7",
       "name": "Entresierras",
       "type": "slope",
-      "from": "node_12",
-      "to": "node_13",
+      "from": "node_7",
+      "to": "node_8",
       "distance": 0.17,
       "duration": 1,
-      "elevation": -27,
+      "elevation": -34,
       "geometry": [
         [
           43.055471,
@@ -726,11 +539,11 @@
       "id": "piste_97026318_0",
       "name": "Tubu Entresierras",
       "type": "slope",
-      "from": "node_3",
-      "to": "node_14",
+      "from": "node_4",
+      "to": "node_9",
       "distance": 0.37,
       "duration": 1,
-      "elevation": -59,
+      "elevation": -127,
       "geometry": [
         [
           43.050924,
@@ -775,11 +588,11 @@
       "id": "piste_97026330_0",
       "name": "Tubo del Toneo",
       "type": "slope",
-      "from": "node_15",
-      "to": "node_2",
+      "from": "node_10",
+      "to": "node_11",
       "distance": 0.65,
       "duration": 1,
-      "elevation": -104,
+      "elevation": -194,
       "geometry": [
         [
           43.049683,
@@ -856,11 +669,11 @@
       "id": "piste_97026332_1",
       "name": "Llomba",
       "type": "slope",
-      "from": "node_6",
-      "to": "node_15",
+      "from": "node_12",
+      "to": "node_10",
       "distance": 0.25,
       "duration": 1,
-      "elevation": -40,
+      "elevation": -76,
       "geometry": [
         [
           43.04935,
@@ -921,11 +734,11 @@
       "id": "piste_97026332_3",
       "name": "Llomba",
       "type": "slope",
-      "from": "node_15",
-      "to": "node_16",
+      "from": "node_10",
+      "to": "node_13",
       "distance": 0.15,
       "duration": 1,
-      "elevation": -24,
+      "elevation": -29,
       "geometry": [
         [
           43.049683,
@@ -950,11 +763,11 @@
       "id": "piste_97026332_5",
       "name": "Llomba",
       "type": "slope",
-      "from": "node_16",
-      "to": "node_17",
+      "from": "node_13",
+      "to": "node_14",
       "distance": 0.12,
       "duration": 1,
-      "elevation": -19,
+      "elevation": -35,
       "geometry": [
         [
           43.051075,
@@ -979,11 +792,11 @@
       "id": "piste_97026332_6",
       "name": "Llomba",
       "type": "slope",
-      "from": "node_17",
-      "to": "node_14",
+      "from": "node_14",
+      "to": "node_9",
       "distance": 0.08,
       "duration": 1,
-      "elevation": -12,
+      "elevation": -28,
       "geometry": [
         [
           43.051923,
@@ -1004,11 +817,11 @@
       "id": "piste_97026332_8",
       "name": "Llomba",
       "type": "slope",
-      "from": "node_14",
-      "to": "node_18",
-      "distance": 0.05,
+      "from": "node_9",
+      "to": "node_15",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -6,
       "geometry": [
         [
           43.052687,
@@ -1025,11 +838,11 @@
       "id": "piste_97026332_9",
       "name": "Llomba",
       "type": "slope",
-      "from": "node_18",
-      "to": "node_19",
+      "from": "node_15",
+      "to": "node_16",
       "distance": 0.05,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -5,
       "geometry": [
         [
           43.052929,
@@ -1050,11 +863,11 @@
       "id": "piste_97026338_0",
       "name": "Arandaneras",
       "type": "slope",
-      "from": "node_6",
-      "to": "node_16",
+      "from": "node_12",
+      "to": "node_13",
       "distance": 0.25,
       "duration": 1,
-      "elevation": -40,
+      "elevation": -105,
       "geometry": [
         [
           43.04935,
@@ -1081,9 +894,9 @@
       "type": "slope",
       "from": "node_1",
       "to": "node_0",
-      "distance": 0.05,
+      "distance": 0.04,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -4,
       "geometry": [
         [
           43.054563,
@@ -1100,11 +913,11 @@
       "id": "piste_97026340_0",
       "name": "Rebecos",
       "type": "slope",
-      "from": "node_6",
-      "to": "node_20",
-      "distance": 0.05,
+      "from": "node_12",
+      "to": "node_17",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": 5,
       "geometry": [
         [
           43.049505,
@@ -1121,11 +934,11 @@
       "id": "piste_97026340_1",
       "name": "Rebecos",
       "type": "slope",
-      "from": "node_20",
-      "to": "node_17",
+      "from": "node_17",
+      "to": "node_14",
       "distance": 0.31,
       "duration": 1,
-      "elevation": -49,
+      "elevation": -145,
       "geometry": [
         [
           43.049727,
@@ -1174,11 +987,11 @@
       "id": "piste_97026348_5",
       "name": "Abedules",
       "type": "slope",
-      "from": "node_21",
-      "to": "node_22",
+      "from": "node_18",
+      "to": "node_19",
       "distance": 0.1,
       "duration": 1,
-      "elevation": -16,
+      "elevation": -20,
       "geometry": [
         [
           43.057604,
@@ -1271,11 +1084,11 @@
       "id": "piste_97026348_24",
       "name": "Abedules",
       "type": "slope",
-      "from": "node_22",
-      "to": "node_23",
+      "from": "node_19",
+      "to": "node_20",
       "distance": 0.11,
       "duration": 1,
-      "elevation": -17,
+      "elevation": -38,
       "geometry": [
         [
           43.058722,
@@ -1432,11 +1245,11 @@
       "id": "piste_97026348_37",
       "name": "Abedules",
       "type": "slope",
-      "from": "node_23",
-      "to": "node_7",
+      "from": "node_20",
+      "to": "node_21",
       "distance": 0.27,
       "duration": 1,
-      "elevation": -43,
+      "elevation": -75,
       "geometry": [
         [
           43.060092,
@@ -1829,11 +1642,11 @@
       "id": "piste_97026353_1",
       "name": "Brezales",
       "type": "slope",
-      "from": "node_5",
-      "to": "node_24",
+      "from": "node_2",
+      "to": "node_11",
       "distance": 0.26,
       "duration": 1,
-      "elevation": -41,
+      "elevation": -44,
       "geometry": [
         [
           43.052947,
@@ -1879,35 +1692,14 @@
       "difficulty": "blue"
     },
     {
-      "id": "piste_97026353_2",
-      "name": "Brezales",
-      "type": "slope",
-      "from": "node_24",
-      "to": "node_2",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": -8,
-      "geometry": [
-        [
-          43.053797,
-          -5.397389
-        ],
-        [
-          43.053807,
-          -5.397702
-        ]
-      ],
-      "difficulty": "blue"
-    },
-    {
       "id": "piste_97026357_0",
       "name": "Piornales",
       "type": "slope",
-      "from": "node_9",
-      "to": "node_25",
+      "from": "node_5",
+      "to": "node_22",
       "distance": 0.12,
       "duration": 1,
-      "elevation": -19,
+      "elevation": -54,
       "geometry": [
         [
           43.053892,
@@ -1932,11 +1724,11 @@
       "id": "piste_97026359_0",
       "name": "Aller",
       "type": "slope",
-      "from": "node_3",
-      "to": "node_25",
+      "from": "node_4",
+      "to": "node_22",
       "distance": 0.36,
       "duration": 1,
-      "elevation": -57,
+      "elevation": -123,
       "geometry": [
         [
           43.050924,
@@ -2021,11 +1813,11 @@
       "id": "piste_97026359_2",
       "name": "Aller",
       "type": "slope",
-      "from": "node_25",
-      "to": "node_19",
-      "distance": 0.05,
+      "from": "node_22",
+      "to": "node_16",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -15,
       "geometry": [
         [
           43.053515,
@@ -2042,11 +1834,11 @@
       "id": "piste_97026359_3",
       "name": "Aller",
       "type": "slope",
-      "from": "node_19",
-      "to": "node_2",
+      "from": "node_16",
+      "to": "node_11",
       "distance": 0.48,
       "duration": 1,
-      "elevation": -76,
+      "elevation": -91,
       "geometry": [
         [
           43.053515,
@@ -2099,11 +1891,11 @@
       "id": "piste_97026361_0",
       "name": "La Hoya",
       "type": "slope",
-      "from": "node_11",
-      "to": "node_26",
+      "from": "node_6",
+      "to": "node_23",
       "distance": 0.53,
       "duration": 1,
-      "elevation": -84,
+      "elevation": -130,
       "geometry": [
         [
           43.054819,
@@ -2221,10 +2013,10 @@
       "name": "Llana'l Fitu",
       "type": "slope",
       "from": "node_0",
-      "to": "node_27",
-      "distance": 0.05,
+      "to": "node_24",
+      "distance": 0.04,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -3,
       "geometry": [
         [
           43.054709,
@@ -2241,11 +2033,11 @@
       "id": "piste_97026363_1",
       "name": "Llana'l Fitu",
       "type": "slope",
-      "from": "node_27",
-      "to": "node_2",
+      "from": "node_24",
+      "to": "node_11",
       "distance": 0.09,
       "duration": 1,
-      "elevation": -14,
+      "elevation": -1,
       "geometry": [
         [
           43.054439,
@@ -2271,22 +2063,22 @@
       "difficulty": "green"
     },
     {
-      "id": "piste_97026363_4",
+      "id": "piste_97026363_3",
       "name": "Llana'l Fitu",
       "type": "slope",
-      "from": "node_2",
-      "to": "node_26",
-      "distance": 0.05,
+      "from": "node_11",
+      "to": "node_23",
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": 1,
       "geometry": [
+        [
+          43.054041,
+          -5.397736
+        ],
         [
           43.054149,
           -5.397929
-        ],
-        [
-          43.05424,
-          -5.397967
         ]
       ],
       "difficulty": "green"
@@ -2295,11 +2087,11 @@
       "id": "piste_97026363_7",
       "name": "Llana'l Fitu",
       "type": "slope",
-      "from": "node_26",
-      "to": "node_13",
+      "from": "node_23",
+      "to": "node_8",
       "distance": 0.23,
       "duration": 1,
-      "elevation": -36,
+      "elevation": -10,
       "geometry": [
         [
           43.054478,
@@ -2384,11 +2176,11 @@
       "id": "piste_97026363_10",
       "name": "Llana'l Fitu",
       "type": "slope",
-      "from": "node_13",
-      "to": "node_21",
+      "from": "node_8",
+      "to": "node_18",
       "distance": 0.26,
       "duration": 1,
-      "elevation": -41,
+      "elevation": -38,
       "geometry": [
         [
           43.056297,
@@ -2437,11 +2229,11 @@
       "id": "piste_97026363_11",
       "name": "Llana'l Fitu",
       "type": "slope",
-      "from": "node_21",
-      "to": "node_7",
+      "from": "node_18",
+      "to": "node_21",
       "distance": 1.55,
       "duration": 4,
-      "elevation": -248,
+      "elevation": -133,
       "geometry": [
         [
           43.057362,
@@ -2682,11 +2474,11 @@
       "id": "piste_103078988_4",
       "name": "Enlace",
       "type": "slope",
-      "from": "node_12",
-      "to": "node_26",
+      "from": "node_7",
+      "to": "node_23",
       "distance": 0.09,
       "duration": 1,
-      "elevation": -14,
+      "elevation": -24,
       "geometry": [
         [
           43.055218,
@@ -2716,187 +2508,206 @@
       "difficulty": "red"
     },
     {
-      "id": "piste_329460114_1",
-      "name": "Piste 329460114",
-      "type": "slope",
-      "from": "node_10",
-      "to": "node_28",
-      "distance": 1.54,
-      "duration": 2,
-      "elevation": -246,
+      "id": "lift_194973302",
+      "name": "Entresierras",
+      "type": "lift",
+      "from": "node_11",
+      "to": "node_4",
+      "distance": 0.77,
+      "duration": 5,
+      "elevation": 229,
       "geometry": [
         [
-          43.054516,
-          -5.405305
+          43.053887,
+          -5.397873
         ],
         [
-          43.054869,
-          -5.405157
+          43.053572,
+          -5.398807
         ],
         [
-          43.055138,
-          -5.4052
+          43.053103,
+          -5.400198
         ],
         [
-          43.055569,
-          -5.405352
+          43.05296,
+          -5.400621
         ],
         [
-          43.055658,
-          -5.405384
+          43.052486,
+          -5.402009
         ],
         [
-          43.056167,
-          -5.405484
+          43.052383,
+          -5.402304
         ],
         [
-          43.056623,
-          -5.405814
+          43.052144,
+          -5.402974
         ],
         [
-          43.057478,
-          -5.406074
+          43.051642,
+          -5.404436
         ],
         [
-          43.058219,
-          -5.406001
+          43.051127,
+          -5.405977
         ],
         [
-          43.058755,
-          -5.405817
-        ],
-        [
-          43.059031,
-          -5.405821
-        ],
-        [
-          43.059244,
-          -5.40577
-        ],
-        [
-          43.059514,
-          -5.405612
-        ],
-        [
-          43.059637,
-          -5.405257
-        ],
-        [
-          43.059668,
-          -5.404662
-        ],
-        [
-          43.059836,
-          -5.404192
-        ],
-        [
-          43.060376,
-          -5.403362
-        ],
-        [
-          43.060714,
-          -5.403229
-        ],
-        [
-          43.061053,
-          -5.402897
-        ],
-        [
-          43.061054,
-          -5.402481
-        ],
-        [
-          43.060974,
-          -5.402108
-        ],
-        [
-          43.061122,
-          -5.401817
-        ],
-        [
-          43.061373,
-          -5.401527
-        ],
-        [
-          43.061644,
-          -5.401486
-        ],
-        [
-          43.061857,
-          -5.401184
-        ],
-        [
-          43.061828,
-          -5.400908
-        ],
-        [
-          43.061931,
-          -5.400553
-        ],
-        [
-          43.061992,
-          -5.400172
-        ],
-        [
-          43.062108,
-          -5.399669
-        ],
-        [
-          43.062219,
-          -5.399165
-        ],
-        [
-          43.062269,
-          -5.398514
-        ],
-        [
-          43.062508,
-          -5.398135
-        ],
-        [
-          43.062665,
-          -5.397686
-        ],
-        [
-          43.062804,
-          -5.39731
-        ],
-        [
-          43.062905,
-          -5.397167
-        ],
-        [
-          43.06296,
-          -5.396925
-        ],
-        [
-          43.062897,
-          -5.396719
-        ],
-        [
-          43.062729,
-          -5.396517
-        ],
-        [
-          43.062786,
-          -5.396227
-        ],
-        [
-          43.06276,
-          -5.395916
+          43.050954,
+          -5.406519
         ]
       ],
-      "difficulty": "black"
+      "subtype": "chair_lift",
+      "operatingHours": "08:45-16:45"
+    },
+    {
+      "id": "lift_194973310",
+      "name": "Toneo",
+      "type": "lift",
+      "from": "node_3",
+      "to": "node_2",
+      "distance": 0.31,
+      "duration": 3,
+      "elevation": 54,
+      "geometry": [
+        [
+          43.055594,
+          -5.393892
+        ],
+        [
+          43.055174,
+          -5.393972
+        ],
+        [
+          43.054704,
+          -5.394062
+        ],
+        [
+          43.054078,
+          -5.394183
+        ],
+        [
+          43.05348,
+          -5.394297
+        ],
+        [
+          43.052866,
+          -5.394415
+        ]
+      ],
+      "subtype": "platter",
+      "operatingHours": "08:45-16:45"
+    },
+    {
+      "id": "lift_194973311",
+      "name": "Llomba",
+      "type": "lift",
+      "from": "node_11",
+      "to": "node_12",
+      "distance": 0.65,
+      "duration": 5,
+      "elevation": 270,
+      "geometry": [
+        [
+          43.053612,
+          -5.397947
+        ],
+        [
+          43.053353,
+          -5.398319
+        ],
+        [
+          43.052883,
+          -5.398994
+        ],
+        [
+          43.052273,
+          -5.399872
+        ],
+        [
+          43.051642,
+          -5.40078
+        ],
+        [
+          43.051031,
+          -5.401658
+        ],
+        [
+          43.050266,
+          -5.402759
+        ],
+        [
+          43.049571,
+          -5.403759
+        ]
+      ],
+      "subtype": "chair_lift",
+      "operatingHours": "08:45-16:45"
+    },
+    {
+      "id": "lift_194973312",
+      "name": "Llana'l Fitu",
+      "type": "lift",
+      "from": "node_21",
+      "to": "node_25",
+      "distance": 0.85,
+      "duration": 3,
+      "elevation": 181,
+      "geometry": [
+        [
+          43.06232,
+          -5.394175
+        ],
+        [
+          43.061678,
+          -5.394361
+        ],
+        [
+          43.060983,
+          -5.394562
+        ],
+        [
+          43.059891,
+          -5.394878
+        ],
+        [
+          43.059776,
+          -5.394911
+        ],
+        [
+          43.05945,
+          -5.395005
+        ],
+        [
+          43.05851,
+          -5.395277
+        ],
+        [
+          43.05742,
+          -5.395593
+        ],
+        [
+          43.056278,
+          -5.395923
+        ],
+        [
+          43.05487,
+          -5.39633
+        ]
+      ],
+      "subtype": "chair_lift",
+      "operatingHours": "08:45-16:45"
     },
     {
       "id": "piste_515082933_1",
       "name": "Variante de Abedules",
       "type": "slope",
-      "from": "node_22",
-      "to": "node_23",
+      "from": "node_19",
+      "to": "node_20",
       "distance": 0.16,
       "duration": 1,
-      "elevation": -25,
+      "elevation": -38,
       "geometry": [
         [
           43.05874,
@@ -2958,35 +2769,14 @@
       "difficulty": "red"
     },
     {
-      "id": "walk_node_0_node_1",
-      "name": "Walk: Hoya del Toneo (Base) ↔ Hoya del Toneo (Summit / Top)",
-      "type": "walk",
-      "from": "node_0",
-      "to": "node_1",
-      "distance": 0.08,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          43.054561,
-          -5.396116
-        ],
-        [
-          43.054516,
-          -5.39514
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_0_node_8",
+      "id": "walk_node_0_node_25",
       "name": "Walk: Hoya del Toneo (Base) ↔ Llana'l Fitu (Summit / Top)",
       "type": "walk",
       "from": "node_0",
-      "to": "node_8",
+      "to": "node_25",
       "distance": 0.04,
       "duration": 1,
-      "elevation": 0,
+      "elevation": -3,
       "bidirectional": true,
       "geometry": [
         [
@@ -3000,35 +2790,14 @@
       ]
     },
     {
-      "id": "walk_node_0_node_27",
-      "name": "Walk: Hoya del Toneo (Base) ↔ Junction: Llana'l Fitu",
-      "type": "walk",
-      "from": "node_0",
-      "to": "node_27",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          43.054561,
-          -5.396116
-        ],
-        [
-          43.054439,
-          -5.396603
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_1_node_8",
+      "id": "walk_node_1_node_25",
       "name": "Walk: Hoya del Toneo (Summit / Top) ↔ Llana'l Fitu (Summit / Top)",
       "type": "walk",
       "from": "node_1",
-      "to": "node_8",
+      "to": "node_25",
       "distance": 0.1,
       "duration": 1,
-      "elevation": 0,
+      "elevation": -7,
       "bidirectional": true,
       "geometry": [
         [
@@ -3042,136 +2811,10 @@
       ]
     },
     {
-      "id": "walk_node_2_node_24",
-      "name": "Walk: Entresierras (Base) ↔ Junction: Brezales",
+      "id": "walk_node_24_node_25",
+      "name": "Walk: Junction: Llana'l Fitu ↔ Llana'l Fitu (Summit / Top)",
       "type": "walk",
-      "from": "node_2",
-      "to": "node_24",
-      "distance": 0.03,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          43.0539,
-          -5.397779
-        ],
-        [
-          43.053797,
-          -5.397389
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_2_node_26",
-      "name": "Walk: Entresierras (Base) ↔ Junction: La Hoya",
-      "type": "walk",
-      "from": "node_2",
-      "to": "node_26",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          43.0539,
-          -5.397779
-        ],
-        [
-          43.054336,
-          -5.398016
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_6_node_20",
-      "name": "Walk: Llomba (Summit / Top) ↔ Junction: Rebecos",
-      "type": "walk",
-      "from": "node_6",
-      "to": "node_20",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          43.049438,
-          -5.403608
-        ],
-        [
-          43.049727,
-          -5.403937
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_8_node_27",
-      "name": "Walk: Llana'l Fitu (Summit / Top) ↔ Junction: Llana'l Fitu",
-      "type": "walk",
-      "from": "node_8",
-      "to": "node_27",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          43.05487,
-          -5.39633
-        ],
-        [
-          43.054439,
-          -5.396603
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_14_node_18",
-      "name": "Walk: Junction: Tubu Entresierras ↔ Junction: Llomba",
-      "type": "walk",
-      "from": "node_14",
-      "to": "node_18",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          43.052603,
-          -5.402811
-        ],
-        [
-          43.052929,
-          -5.403106
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_18_node_19",
-      "name": "Walk: Junction: Llomba ↔ Junction: Llomba",
-      "type": "walk",
-      "from": "node_18",
-      "to": "node_19",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          43.052929,
-          -5.403106
-        ],
-        [
-          43.05342,
-          -5.403494
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_19_node_25",
-      "name": "Walk: Junction: Llomba ↔ Junction: Piornales",
-      "type": "walk",
-      "from": "node_19",
+      "from": "node_24",
       "to": "node_25",
       "distance": 0.05,
       "duration": 1,
@@ -3179,12 +2822,12 @@
       "bidirectional": true,
       "geometry": [
         [
-          43.05342,
-          -5.403494
+          43.054439,
+          -5.396603
         ],
         [
-          43.053501,
-          -5.404148
+          43.05487,
+          -5.39633
         ]
       ]
     }

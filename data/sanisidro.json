@@ -2,7 +2,14 @@
   "id": "sanisidro",
   "name": "San Isidro",
   "country": "Spain",
+  "countryCode": "ES",
   "flag": "🇪🇸",
+  "timezone": "Europe/Madrid",
+  "season": {
+    "start": "12-01",
+    "end": "04-15",
+    "source": "Ventana genérica del 1 de diciembre al 15 de abril, sin fechas propias de la estación"
+  },
   "bounds": [
     [
       43.0286,
@@ -14,914 +21,537 @@
     ]
   ],
   "center": [
-    43.0461,
-    -5.3912
+    43.0451,
+    -5.3914
   ],
   "stats": {
-    "slopes": "23.5 km",
+    "slopes": "23.1 km",
     "lifts": 14,
-    "elevation": "1500m - 2100m",
-    "drop": "600m"
+    "elevation": "1500m - 2019m",
+    "drop": "519m"
+  },
+  "sources": {
+    "osm": "2026-12-03T02:28:35Z",
+    "elevation": "Copernicus GLO-30",
+    "elevationNotice": "produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.",
+    "generated": "2026-12-03"
   },
   "nodes": [
     {
-      "id": "node_0",
-      "name": "Cinta Riopinos (Base)",
-      "lat": 43.044184,
-      "lng": -5.409774,
-      "type": "station"
-    },
-    {
-      "id": "node_1",
-      "name": "Cinta Riopinos (Summit / Top)",
-      "lat": 43.044087,
-      "lng": -5.408806,
-      "type": "station"
-    },
-    {
-      "id": "node_2",
-      "name": "Cinta Cebolledo II (Base)",
-      "lat": 43.042433,
-      "lng": -5.387675,
-      "type": "station"
-    },
-    {
-      "id": "node_3",
-      "name": "Cinta Cebolledo II (Summit / Top)",
-      "lat": 43.04231,
-      "lng": -5.389104,
-      "type": "station"
-    },
-    {
-      "id": "node_4",
-      "name": "Cinta El Rebeco (Base)",
-      "lat": 43.036431,
-      "lng": -5.396514,
-      "type": "station"
-    },
-    {
-      "id": "node_5",
-      "name": "Cinta El Rebeco (Summit / Top)",
-      "lat": 43.036783,
-      "lng": -5.397114,
-      "type": "station"
-    },
-    {
-      "id": "node_6",
-      "name": "Requejines (Base)",
-      "lat": 43.036973,
-      "lng": -5.383673,
-      "type": "station"
-    },
-    {
-      "id": "node_7",
-      "name": "Requejines (Summit / Top)",
-      "lat": 43.033897,
-      "lng": -5.396872,
-      "type": "station"
-    },
-    {
       "id": "node_8",
-      "name": "Onofre (Base)",
-      "lat": 43.042799,
-      "lng": -5.386532,
-      "type": "station"
+      "name": "Junction: El Toneo",
+      "lat": 43.040926,
+      "lng": -5.396686,
+      "type": "intersection",
+      "ele": 1891
     },
     {
       "id": "node_9",
-      "name": "Onofre (Summit / Top)",
-      "lat": 43.041989,
-      "lng": -5.397881,
-      "type": "station"
+      "name": "Cinta Cebolledo II (Summit / Top)",
+      "lat": 43.04231,
+      "lng": -5.389104,
+      "type": "station",
+      "ele": 1705
     },
     {
       "id": "node_10",
-      "name": "Riopinos (Base)",
-      "lat": 43.044708,
-      "lng": -5.410171,
-      "type": "station"
+      "name": "Cinta Cebolledo II (Base)",
+      "lat": 43.042433,
+      "lng": -5.387675,
+      "type": "station",
+      "ele": 1687
     },
     {
       "id": "node_11",
       "name": "Cebolledo (Base)",
-      "lat": 43.042387,
-      "lng": -5.386957,
-      "type": "station"
+      "lat": 43.042416,
+      "lng": -5.387021,
+      "type": "station",
+      "ele": 1683
     },
     {
       "id": "node_12",
-      "name": "Requejines (Base)",
-      "lat": 43.03501,
-      "lng": -5.388454,
-      "type": "station"
-    },
-    {
-      "id": "node_13",
-      "name": "Requejines (Summit / Top)",
-      "lat": 43.035094,
-      "lng": -5.397142,
-      "type": "station"
+      "name": "Onofre (Base)",
+      "lat": 43.042799,
+      "lng": -5.386532,
+      "type": "station",
+      "ele": 1681
     },
     {
       "id": "node_14",
-      "name": "Debutantes (Base)",
-      "lat": 43.03545,
-      "lng": -5.393559,
-      "type": "station"
+      "name": "Requejines (Summit / Top)",
+      "lat": 43.033897,
+      "lng": -5.396872,
+      "type": "station",
+      "ele": 2019
     },
     {
       "id": "node_15",
-      "name": "Debutantes (Summit / Top)",
-      "lat": 43.036822,
-      "lng": -5.393481,
-      "type": "station"
-    },
-    {
-      "id": "node_16",
-      "name": "Salencias II (Base)",
-      "lat": 43.061964,
-      "lng": -5.378259,
-      "type": "station"
-    },
-    {
-      "id": "node_17",
-      "name": "Salencias II (Summit / Top)",
-      "lat": 43.057326,
-      "lng": -5.381264,
-      "type": "station"
-    },
-    {
-      "id": "node_18",
-      "name": "Debutantes Salencias (Base)",
-      "lat": 43.063569,
-      "lng": -5.380358,
-      "type": "station"
-    },
-    {
-      "id": "node_19",
-      "name": "Debutantes Salencias (Summit / Top)",
-      "lat": 43.063086,
-      "lng": -5.382287,
-      "type": "station"
-    },
-    {
-      "id": "node_20",
-      "name": "La Raya (Base)",
-      "lat": 43.065136,
-      "lng": -5.38444,
-      "type": "station"
-    },
-    {
-      "id": "node_21",
-      "name": "La Raya (Summit / Top)",
-      "lat": 43.06339,
-      "lng": -5.384896,
-      "type": "station"
-    },
-    {
-      "id": "node_22",
-      "name": "Junction: El Toneo",
-      "lat": 43.040926,
-      "lng": -5.396686,
-      "type": "intersection"
-    },
-    {
-      "id": "node_23",
-      "name": "Junction: El Toneo",
-      "lat": 43.042505,
-      "lng": -5.387213,
-      "type": "intersection"
-    },
-    {
-      "id": "node_24",
       "name": "Junction: Peñanevares",
       "lat": 43.033579,
       "lng": -5.389705,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1871
     },
     {
-      "id": "node_25",
-      "name": "Junction: Los Sentiles",
-      "lat": 43.036202,
-      "lng": -5.395886,
-      "type": "intersection"
+      "id": "node_16",
+      "name": "Junction: Peñanevares",
+      "lat": 43.035188,
+      "lng": -5.388121,
+      "type": "intersection",
+      "ele": 1836
     },
     {
-      "id": "node_26",
-      "name": "Junction: Gran Cañón",
-      "lat": 43.038477,
-      "lng": -5.394328,
-      "type": "intersection"
+      "id": "node_17",
+      "name": "Junction: Peñanevares",
+      "lat": 43.035606,
+      "lng": -5.387726,
+      "type": "intersection",
+      "ele": 1835
     },
     {
-      "id": "node_27",
-      "name": "Junction: Los Sentiles",
-      "lat": 43.036817,
-      "lng": -5.396142,
-      "type": "intersection"
+      "id": "node_18",
+      "name": "Junction: Peñanevares",
+      "lat": 43.036134,
+      "lng": -5.386862,
+      "type": "intersection",
+      "ele": 1823
     },
     {
-      "id": "node_28",
-      "name": "Junction: Los Sentiles",
-      "lat": 43.038605,
-      "lng": -5.392065,
-      "type": "intersection"
+      "id": "node_19",
+      "name": "Junction: Peñanevares",
+      "lat": 43.036442,
+      "lng": -5.386215,
+      "type": "intersection",
+      "ele": 1818
     },
     {
-      "id": "node_29",
-      "name": "Junction: La Travesía",
-      "lat": 43.039374,
-      "lng": -5.395561,
-      "type": "intersection"
+      "id": "node_20",
+      "name": "Junction: Peñanevares",
+      "lat": 43.036626,
+      "lng": -5.385569,
+      "type": "intersection",
+      "ele": 1812
     },
     {
-      "id": "node_30",
-      "name": "Junction: La Travesía",
-      "lat": 43.039267,
-      "lng": -5.394312,
-      "type": "intersection"
+      "id": "node_21",
+      "name": "Junction: Peñanevares",
+      "lat": 43.036974,
+      "lng": -5.384005,
+      "type": "intersection",
+      "ele": 1800
+    },
+    {
+      "id": "node_22",
+      "name": "Requejines (Base)",
+      "lat": 43.036935,
+      "lng": -5.383442,
+      "type": "station",
+      "ele": 1798
+    },
+    {
+      "id": "node_23",
+      "name": "Requejines (Base)",
+      "lat": 43.034989,
+      "lng": -5.388552,
+      "type": "station",
+      "ele": 1839
     },
     {
       "id": "node_31",
-      "name": "Junction: Las Lomas 2",
-      "lat": 43.057791,
-      "lng": -5.382479,
-      "type": "intersection"
+      "name": "Cinta El Rebeco (Summit / Top)",
+      "lat": 43.036609,
+      "lng": -5.396908,
+      "type": "station",
+      "ele": 1953
     },
     {
       "id": "node_32",
-      "name": "Junction: Las Lomas 2",
-      "lat": 43.061763,
-      "lng": -5.378743,
-      "type": "intersection"
-    },
-    {
-      "id": "node_33",
-      "name": "Junction: F-1",
-      "lat": 43.064289,
-      "lng": -5.384348,
-      "type": "intersection"
-    },
-    {
-      "id": "node_34",
-      "name": "Junction: El Valle",
-      "lat": 43.043944,
-      "lng": -5.398504,
-      "type": "intersection"
-    },
-    {
-      "id": "node_35",
-      "name": "Junction: El Valle",
-      "lat": 43.044711,
-      "lng": -5.409549,
-      "type": "intersection"
-    },
-    {
-      "id": "node_36",
-      "name": "Junction: F-2",
-      "lat": 43.064807,
-      "lng": -5.384755,
-      "type": "intersection"
-    },
-    {
-      "id": "node_37",
-      "name": "Junction: La Tortuga",
-      "lat": 43.057506,
-      "lng": -5.381968,
-      "type": "intersection"
-    },
-    {
-      "id": "node_38",
-      "name": "Junction: La Tortuga",
-      "lat": 43.059405,
-      "lng": -5.382574,
-      "type": "intersection"
+      "name": "Cinta El Rebeco (Base)",
+      "lat": 43.036235,
+      "lng": -5.395939,
+      "type": "station",
+      "ele": 1942
     },
     {
       "id": "node_39",
-      "name": "Junction: Respina",
-      "lat": 43.035935,
-      "lng": -5.390239,
-      "type": "intersection"
+      "name": "Junction: Gran Cañón",
+      "lat": 43.036882,
+      "lng": -5.397214,
+      "type": "intersection",
+      "ele": 1950
     },
     {
       "id": "node_40",
-      "name": "Junction: El Circo",
-      "lat": 43.041511,
-      "lng": -5.39775,
-      "type": "intersection"
+      "name": "Junction: Gran Cañón",
+      "lat": 43.037568,
+      "lng": -5.395798,
+      "type": "intersection",
+      "ele": 1910
     },
     {
       "id": "node_41",
-      "name": "Junction #42",
-      "lat": 43.03599,
-      "lng": -5.394956,
-      "type": "intersection"
+      "name": "Junction: Gran Cañón",
+      "lat": 43.03787,
+      "lng": -5.395062,
+      "type": "intersection",
+      "ele": 1890
     },
     {
       "id": "node_42",
-      "name": "Junction: Las Fuentes",
-      "lat": 43.035043,
-      "lng": -5.393266,
-      "type": "intersection"
+      "name": "Junction: Gran Cañón",
+      "lat": 43.038477,
+      "lng": -5.394328,
+      "type": "intersection",
+      "ele": 1870
     },
     {
       "id": "node_43",
-      "name": "Junction: Las Fuentes",
-      "lat": 43.035041,
-      "lng": -5.395231,
-      "type": "intersection"
-    },
-    {
-      "id": "node_44",
-      "name": "Junction: Del Oso",
-      "lat": 43.044646,
-      "lng": -5.404033,
-      "type": "intersection"
-    },
-    {
-      "id": "node_45",
-      "name": "Junction: La Collada",
-      "lat": 43.041627,
-      "lng": -5.386861,
-      "type": "intersection"
+      "name": "Junction: Gran Cañón",
+      "lat": 43.038837,
+      "lng": -5.393856,
+      "type": "intersection",
+      "ele": 1860
     },
     {
       "id": "node_46",
-      "name": "Junction: variante",
-      "lat": 43.063501,
-      "lng": -5.384384,
-      "type": "intersection"
+      "name": "Junction: Los Sentiles",
+      "lat": 43.036817,
+      "lng": -5.396142,
+      "type": "intersection",
+      "ele": 1937
     },
     {
       "id": "node_47",
-      "name": "Junction: variante",
-      "lat": 43.063694,
-      "lng": -5.383577,
-      "type": "intersection"
+      "name": "Junction: Los Sentiles",
+      "lat": 43.038605,
+      "lng": -5.392065,
+      "type": "intersection",
+      "ele": 1833
     },
     {
       "id": "node_48",
+      "name": "Junction: La Travesía",
+      "lat": 43.040071,
+      "lng": -5.3981,
+      "type": "intersection",
+      "ele": 1920
+    },
+    {
+      "id": "node_49",
+      "name": "Junction: La Travesía",
+      "lat": 43.039374,
+      "lng": -5.395561,
+      "type": "intersection",
+      "ele": 1884
+    },
+    {
+      "id": "node_50",
+      "name": "Junction: La Travesía",
+      "lat": 43.039267,
+      "lng": -5.394312,
+      "type": "intersection",
+      "ele": 1861
+    },
+    {
+      "id": "node_51",
+      "name": "Cinta Riopinos (Summit / Top)",
+      "lat": 43.044087,
+      "lng": -5.408806,
+      "type": "station",
+      "ele": 1671
+    },
+    {
+      "id": "node_52",
+      "name": "Cinta Riopinos (Base)",
+      "lat": 43.044184,
+      "lng": -5.409774,
+      "type": "station",
+      "ele": 1660
+    },
+    {
+      "id": "node_53",
+      "name": "Junction: Las Lomas 2",
+      "lat": 43.057722,
+      "lng": -5.38238,
+      "type": "intersection",
+      "ele": 1659
+    },
+    {
+      "id": "node_54",
+      "name": "Junction: Las Lomas 2",
+      "lat": 43.061025,
+      "lng": -5.37946,
+      "type": "intersection",
+      "ele": 1541
+    },
+    {
+      "id": "node_55",
+      "name": "Junction: Las Lomas 2",
+      "lat": 43.061337,
+      "lng": -5.379064,
+      "type": "intersection",
+      "ele": 1524
+    },
+    {
+      "id": "node_56",
+      "name": "Salencias II (Base)",
+      "lat": 43.061783,
+      "lng": -5.378692,
+      "type": "station",
+      "ele": 1504
+    },
+    {
+      "id": "node_57",
+      "name": "La Raya (Summit / Top)",
+      "lat": 43.06339,
+      "lng": -5.384896,
+      "type": "station",
+      "ele": 1550
+    },
+    {
+      "id": "node_58",
+      "name": "Junction: F-1",
+      "lat": 43.064289,
+      "lng": -5.384348,
+      "type": "intersection",
+      "ele": 1519
+    },
+    {
+      "id": "node_59",
+      "name": "La Raya (Base)",
+      "lat": 43.065136,
+      "lng": -5.38444,
+      "type": "station",
+      "ele": 1510
+    },
+    {
+      "id": "node_60",
+      "name": "Junction: El Valle",
+      "lat": 43.043944,
+      "lng": -5.398504,
+      "type": "intersection",
+      "ele": 1896
+    },
+    {
+      "id": "node_61",
+      "name": "Junction: El Valle",
+      "lat": 43.044343,
+      "lng": -5.408069,
+      "type": "intersection",
+      "ele": 1686
+    },
+    {
+      "id": "node_62",
+      "name": "Junction: El Valle",
+      "lat": 43.044486,
+      "lng": -5.408849,
+      "type": "intersection",
+      "ele": 1674
+    },
+    {
+      "id": "node_63",
+      "name": "Junction: El Valle",
+      "lat": 43.044711,
+      "lng": -5.409549,
+      "type": "intersection",
+      "ele": 1667
+    },
+    {
+      "id": "node_64",
+      "name": "Junction: F-2",
+      "lat": 43.064807,
+      "lng": -5.384755,
+      "type": "intersection",
+      "ele": 1513
+    },
+    {
+      "id": "node_65",
+      "name": "Salencias II (Summit / Top)",
+      "lat": 43.057382,
+      "lng": -5.381465,
+      "type": "station",
+      "ele": 1671
+    },
+    {
+      "id": "node_66",
+      "name": "Junction: La Tortuga",
+      "lat": 43.059405,
+      "lng": -5.382574,
+      "type": "intersection",
+      "ele": 1608
+    },
+    {
+      "id": "node_67",
+      "name": "Salcencias I (Base)",
+      "lat": 43.061971,
+      "lng": -5.378247,
+      "type": "station",
+      "ele": 1502
+    },
+    {
+      "id": "node_68",
+      "name": "Debutantes (Summit / Top)",
+      "lat": 43.036822,
+      "lng": -5.393481,
+      "type": "station",
+      "ele": 1943
+    },
+    {
+      "id": "node_69",
+      "name": "Junction: Respina",
+      "lat": 43.035935,
+      "lng": -5.390239,
+      "type": "intersection",
+      "ele": 1853
+    },
+    {
+      "id": "node_70",
+      "name": "Junction: Los Piornos",
+      "lat": 43.057291,
+      "lng": -5.381203,
+      "type": "intersection",
+      "ele": 1671
+    },
+    {
+      "id": "node_71",
+      "name": "Junction: La Solana",
+      "lat": 43.042176,
+      "lng": -5.397778,
+      "type": "intersection",
+      "ele": 1944
+    },
+    {
+      "id": "node_72",
+      "name": "Onofre (Summit / Top)",
+      "lat": 43.041653,
+      "lng": -5.397759,
+      "type": "station",
+      "ele": 1942
+    },
+    {
+      "id": "node_73",
+      "name": "Junction #74",
+      "lat": 43.03599,
+      "lng": -5.394956,
+      "type": "intersection",
+      "ele": 1943
+    },
+    {
+      "id": "node_74",
+      "name": "Debutantes (Base)",
+      "lat": 43.03545,
+      "lng": -5.393559,
+      "type": "station",
+      "ele": 1930
+    },
+    {
+      "id": "node_75",
+      "name": "Junction: Las Fuentes",
+      "lat": 43.035043,
+      "lng": -5.393266,
+      "type": "intersection",
+      "ele": 1926
+    },
+    {
+      "id": "node_76",
+      "name": "Debutantes Salencias (Summit / Top)",
+      "lat": 43.063086,
+      "lng": -5.382287,
+      "type": "station",
+      "ele": 1514
+    },
+    {
+      "id": "node_77",
+      "name": "Debutantes Salencias (Base)",
+      "lat": 43.063569,
+      "lng": -5.380358,
+      "type": "station",
+      "ele": 1500
+    },
+    {
+      "id": "node_78",
+      "name": "Requejines (Summit / Top)",
+      "lat": 43.035094,
+      "lng": -5.397142,
+      "type": "station",
+      "ele": 2009
+    },
+    {
+      "id": "node_79",
+      "name": "Junction: Las Fuentes",
+      "lat": 43.035041,
+      "lng": -5.395231,
+      "type": "intersection",
+      "ele": 1963
+    },
+    {
+      "id": "node_80",
+      "name": "Junction: Del Oso",
+      "lat": 43.044646,
+      "lng": -5.404033,
+      "type": "intersection",
+      "ele": 1749
+    },
+    {
+      "id": "node_81",
+      "name": "Riopinos (Base)",
+      "lat": 43.044708,
+      "lng": -5.410171,
+      "type": "station",
+      "ele": 1661
+    },
+    {
+      "id": "node_82",
+      "name": "Riopinos (Summit / Top)",
+      "lat": 43.041932,
+      "lng": -5.398058,
+      "type": "station",
+      "ele": 1945
+    },
+    {
+      "id": "node_83",
+      "name": "Junction: La Collada",
+      "lat": 43.041627,
+      "lng": -5.386861,
+      "type": "intersection",
+      "ele": 1699
+    },
+    {
+      "id": "node_84",
+      "name": "Junction: variante",
+      "lat": 43.063501,
+      "lng": -5.384384,
+      "type": "intersection",
+      "ele": 1545
+    },
+    {
+      "id": "node_85",
+      "name": "Junction: variante",
+      "lat": 43.063694,
+      "lng": -5.383577,
+      "type": "intersection",
+      "ele": 1535
+    },
+    {
+      "id": "node_86",
       "name": "Junction: enlace",
       "lat": 43.054075,
       "lng": -5.377787,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1566
     }
   ],
   "edges": [
     {
-      "id": "lift_103076341",
-      "name": "Cinta Riopinos",
-      "type": "lift",
-      "from": "node_0",
-      "to": "node_1",
-      "distance": 0.08,
-      "duration": 2,
-      "elevation": 17,
-      "geometry": [
-        [
-          43.044298,
-          -5.409705
-        ],
-        [
-          43.044132,
-          -5.408747
-        ]
-      ],
-      "subtype": "magic_carpet",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_103076342",
-      "name": "Cinta Cebolledo II",
-      "type": "lift",
-      "from": "node_2",
-      "to": "node_3",
-      "distance": 0.14,
-      "duration": 2,
-      "elevation": 30,
-      "geometry": [
-        [
-          43.042526,
-          -5.387561
-        ],
-        [
-          43.042277,
-          -5.389239
-        ]
-      ],
-      "subtype": "magic_carpet",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_103076360",
-      "name": "Cinta El Rebeco",
-      "type": "lift",
-      "from": "node_4",
-      "to": "node_5",
-      "distance": 0.06,
-      "duration": 2,
-      "elevation": 13,
-      "geometry": [
-        [
-          43.036433,
-          -5.396258
-        ],
-        [
-          43.036679,
-          -5.396877
-        ]
-      ],
-      "subtype": "magic_carpet",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_194973303",
-      "name": "Requejines",
-      "type": "lift",
-      "from": "node_6",
-      "to": "node_7",
-      "distance": 1.14,
-      "duration": 4,
-      "elevation": 250,
-      "geometry": [
-        [
-          43.036859,
-          -5.383491
-        ],
-        [
-          43.036342,
-          -5.385843
-        ],
-        [
-          43.036079,
-          -5.387036
-        ],
-        [
-          43.036026,
-          -5.387277
-        ],
-        [
-          43.035778,
-          -5.388405
-        ],
-        [
-          43.035404,
-          -5.390105
-        ],
-        [
-          43.035186,
-          -5.391097
-        ],
-        [
-          43.034949,
-          -5.392175
-        ],
-        [
-          43.03459,
-          -5.393806
-        ],
-        [
-          43.034185,
-          -5.395648
-        ],
-        [
-          43.033903,
-          -5.39693
-        ]
-      ],
-      "subtype": "chair_lift",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_194973304",
-      "name": "Onofre",
-      "type": "lift",
-      "from": "node_8",
-      "to": "node_9",
-      "distance": 0.91,
-      "duration": 3,
-      "elevation": 200,
-      "geometry": [
-        [
-          43.042843,
-          -5.386537
-        ],
-        [
-          43.042756,
-          -5.387458
-        ],
-        [
-          43.04262,
-          -5.3889
-        ],
-        [
-          43.042497,
-          -5.39019
-        ],
-        [
-          43.042381,
-          -5.391417
-        ],
-        [
-          43.042248,
-          -5.392819
-        ],
-        [
-          43.042107,
-          -5.394306
-        ],
-        [
-          43.041957,
-          -5.395895
-        ],
-        [
-          43.041828,
-          -5.397251
-        ],
-        [
-          43.041787,
-          -5.397684
-        ]
-      ],
-      "subtype": "chair_lift",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_194973305",
-      "name": "Riopinos",
-      "type": "lift",
-      "from": "node_10",
-      "to": "node_9",
-      "distance": 1.04,
-      "duration": 4,
-      "elevation": 228,
-      "geometry": [
-        [
-          43.044686,
-          -5.410191
-        ],
-        [
-          43.044535,
-          -5.409499
-        ],
-        [
-          43.044334,
-          -5.408573
-        ],
-        [
-          43.044135,
-          -5.40766
-        ],
-        [
-          43.043888,
-          -5.406525
-        ],
-        [
-          43.043689,
-          -5.405609
-        ],
-        [
-          43.043405,
-          -5.404304
-        ],
-        [
-          43.04321,
-          -5.403408
-        ],
-        [
-          43.042873,
-          -5.401861
-        ],
-        [
-          43.042631,
-          -5.400751
-        ],
-        [
-          43.042317,
-          -5.399304
-        ],
-        [
-          43.042122,
-          -5.398409
-        ],
-        [
-          43.042069,
-          -5.398165
-        ],
-        [
-          43.042019,
-          -5.397936
-        ]
-      ],
-      "subtype": "chair_lift",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_194973307",
-      "name": "Cebolledo",
-      "type": "lift",
-      "from": "node_11",
-      "to": "node_5",
-      "distance": 1.03,
-      "duration": 4,
-      "elevation": 226,
-      "geometry": [
-        [
-          43.042292,
-          -5.386785
-        ],
-        [
-          43.042192,
-          -5.386969
-        ],
-        [
-          43.042082,
-          -5.387172
-        ],
-        [
-          43.041518,
-          -5.388213
-        ],
-        [
-          43.040801,
-          -5.389537
-        ],
-        [
-          43.040275,
-          -5.390506
-        ],
-        [
-          43.039683,
-          -5.3916
-        ],
-        [
-          43.039609,
-          -5.391736
-        ],
-        [
-          43.039013,
-          -5.392836
-        ],
-        [
-          43.038714,
-          -5.393387
-        ],
-        [
-          43.038136,
-          -5.394454
-        ],
-        [
-          43.037449,
-          -5.395721
-        ],
-        [
-          43.036755,
-          -5.397003
-        ]
-      ],
-      "subtype": "chair_lift",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_194973308",
-      "name": "Requejines",
-      "type": "lift",
-      "from": "node_12",
-      "to": "node_13",
-      "distance": 0.72,
-      "duration": 2,
-      "elevation": 158,
-      "geometry": [
-        [
-          43.035147,
-          -5.388504
-        ],
-        [
-          43.035173,
-          -5.396872
-        ],
-        [
-          43.035174,
-          -5.397328
-        ]
-      ],
-      "subtype": "platter",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_194973309",
-      "name": "Debutantes",
-      "type": "lift",
-      "from": "node_14",
-      "to": "node_15",
-      "distance": 0.14,
-      "duration": 2,
-      "elevation": 30,
-      "geometry": [
-        [
-          43.035567,
-          -5.393482
-        ],
-        [
-          43.036809,
-          -5.3935
-        ]
-      ],
-      "subtype": "platter",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_194983594",
-      "name": "Salencias II",
-      "type": "lift",
-      "from": "node_16",
-      "to": "node_17",
-      "distance": 0.56,
-      "duration": 2,
-      "elevation": 123,
-      "geometry": [
-        [
-          43.061927,
-          -5.378334
-        ],
-        [
-          43.061572,
-          -5.378565
-        ],
-        [
-          43.060941,
-          -5.378977
-        ],
-        [
-          43.06023,
-          -5.379442
-        ],
-        [
-          43.059507,
-          -5.379913
-        ],
-        [
-          43.058641,
-          -5.380478
-        ],
-        [
-          43.058206,
-          -5.380762
-        ],
-        [
-          43.057604,
-          -5.381155
-        ],
-        [
-          43.057391,
-          -5.381294
-        ]
-      ],
-      "subtype": "platter",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_194983595",
-      "name": "Salcencias I",
-      "type": "lift",
-      "from": "node_16",
-      "to": "node_17",
-      "distance": 0.56,
-      "duration": 2,
-      "elevation": 123,
-      "geometry": [
-        [
-          43.061892,
-          -5.37822
-        ],
-        [
-          43.061524,
-          -5.378461
-        ],
-        [
-          43.060907,
-          -5.378866
-        ],
-        [
-          43.06019,
-          -5.379335
-        ],
-        [
-          43.059472,
-          -5.379805
-        ],
-        [
-          43.0586,
-          -5.380377
-        ],
-        [
-          43.058163,
-          -5.380663
-        ],
-        [
-          43.057574,
-          -5.381049
-        ],
-        [
-          43.057353,
-          -5.381194
-        ]
-      ],
-      "subtype": "platter",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_194983596",
-      "name": "Debutantes Salencias",
-      "type": "lift",
-      "from": "node_18",
-      "to": "node_19",
-      "distance": 0.16,
-      "duration": 2,
-      "elevation": 35,
-      "geometry": [
-        [
-          43.063516,
-          -5.380326
-        ],
-        [
-          43.063354,
-          -5.381104
-        ],
-        [
-          43.063167,
-          -5.382007
-        ],
-        [
-          43.063117,
-          -5.38225
-        ]
-      ],
-      "subtype": "platter",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_194983597",
-      "name": "La Raya",
-      "type": "lift",
-      "from": "node_20",
-      "to": "node_21",
-      "distance": 0.22,
-      "duration": 2,
-      "elevation": 48,
-      "geometry": [
-        [
-          43.065163,
-          -5.384499
-        ],
-        [
-          43.064322,
-          -5.384715
-        ],
-        [
-          43.063443,
-          -5.384941
-        ],
-        [
-          43.063209,
-          -5.385001
-        ]
-      ],
-      "subtype": "platter",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_1236289800",
-      "name": "Cinta Cebolledo I",
-      "type": "lift",
-      "from": "node_2",
-      "to": "node_3",
-      "distance": 0.14,
-      "duration": 2,
-      "elevation": 30,
-      "geometry": [
-        [
-          43.042546,
-          -5.387576
-        ],
-        [
-          43.042293,
-          -5.389241
-        ]
-      ],
-      "subtype": "magic_carpet",
-      "operatingHours": "08:45-16:45"
-    },
-    {
       "id": "piste_97026316_0",
       "name": "El Toneo",
       "type": "slope",
-      "from": "node_22",
-      "to": "node_3",
+      "from": "node_8",
+      "to": "node_9",
       "distance": 0.65,
       "duration": 1,
-      "elevation": -104,
+      "elevation": -186,
       "geometry": [
         [
           43.040926,
@@ -970,11 +600,11 @@
       "id": "piste_97026316_1",
       "name": "El Toneo",
       "type": "slope",
-      "from": "node_3",
-      "to": "node_2",
+      "from": "node_9",
+      "to": "node_10",
       "distance": 0.09,
       "duration": 1,
-      "elevation": -14,
+      "elevation": -18,
       "geometry": [
         [
           43.042223,
@@ -991,11 +621,11 @@
       "id": "piste_97026316_2",
       "name": "El Toneo",
       "type": "slope",
-      "from": "node_2",
-      "to": "node_23",
+      "from": "node_10",
+      "to": "node_11",
       "distance": 0.05,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -4,
       "geometry": [
         [
           43.042394,
@@ -1012,11 +642,11 @@
       "id": "piste_97026316_3",
       "name": "El Toneo",
       "type": "slope",
-      "from": "node_23",
-      "to": "node_8",
+      "from": "node_11",
+      "to": "node_12",
       "distance": 0.06,
       "duration": 1,
-      "elevation": -9,
+      "elevation": -2,
       "geometry": [
         [
           43.042505,
@@ -1033,11 +663,11 @@
       "id": "piste_97026322_3",
       "name": "Peñanevares",
       "type": "slope",
-      "from": "node_7",
-      "to": "node_24",
+      "from": "node_14",
+      "to": "node_15",
       "distance": 0.55,
       "duration": 1,
-      "elevation": -88,
+      "elevation": -148,
       "geometry": [
         [
           43.033684,
@@ -1106,11 +736,11 @@
       "id": "piste_97026322_6",
       "name": "Peñanevares",
       "type": "slope",
-      "from": "node_24",
-      "to": "node_12",
+      "from": "node_15",
+      "to": "node_16",
       "distance": 0.2,
       "duration": 1,
-      "elevation": -32,
+      "elevation": -35,
       "geometry": [
         [
           43.033625,
@@ -1144,19 +774,15 @@
       "difficulty": "red"
     },
     {
-      "id": "piste_97026322_7",
+      "id": "piste_97026322_8",
       "name": "Peñanevares",
       "type": "slope",
-      "from": "node_12",
-      "to": "node_6",
-      "distance": 0.43,
+      "from": "node_16",
+      "to": "node_17",
+      "distance": 0.05,
       "duration": 1,
-      "elevation": -68,
+      "elevation": -1,
       "geometry": [
-        [
-          43.035063,
-          -5.388209
-        ],
         [
           43.03525,
           -5.388077
@@ -1164,11 +790,41 @@
         [
           43.035606,
           -5.387726
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
+      "id": "piste_97026322_9",
+      "name": "Peñanevares",
+      "type": "slope",
+      "from": "node_17",
+      "to": "node_18",
+      "distance": 0.07,
+      "duration": 1,
+      "elevation": -12,
+      "geometry": [
+        [
+          43.035606,
+          -5.387726
         ],
         [
           43.036027,
           -5.387033
-        ],
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
+      "id": "piste_97026322_11",
+      "name": "Peñanevares",
+      "type": "slope",
+      "from": "node_18",
+      "to": "node_19",
+      "distance": 0.05,
+      "duration": 1,
+      "elevation": -5,
+      "geometry": [
         [
           43.036206,
           -5.386747
@@ -1176,7 +832,41 @@
         [
           43.036442,
           -5.386215
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
+      "id": "piste_97026322_12",
+      "name": "Peñanevares",
+      "type": "slope",
+      "from": "node_19",
+      "to": "node_20",
+      "distance": 0.06,
+      "duration": 1,
+      "elevation": -6,
+      "geometry": [
+        [
+          43.036442,
+          -5.386215
         ],
+        [
+          43.036626,
+          -5.385569
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
+      "id": "piste_97026322_13",
+      "name": "Peñanevares",
+      "type": "slope",
+      "from": "node_20",
+      "to": "node_21",
+      "distance": 0.12,
+      "duration": 1,
+      "elevation": -12,
+      "geometry": [
         [
           43.036626,
           -5.385569
@@ -1184,10 +874,27 @@
         [
           43.03695,
           -5.384183
-        ],
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
+      "id": "piste_97026322_15",
+      "name": "Peñanevares",
+      "type": "slope",
+      "from": "node_21",
+      "to": "node_22",
+      "distance": 0.03,
+      "duration": 1,
+      "elevation": -2,
+      "geometry": [
         [
           43.036998,
           -5.383828
+        ],
+        [
+          43.03696,
+          -5.383425
         ]
       ],
       "difficulty": "red"
@@ -1196,11 +903,11 @@
       "id": "piste_97026324_3",
       "name": "Las Liebres",
       "type": "slope",
-      "from": "node_7",
-      "to": "node_12",
+      "from": "node_14",
+      "to": "node_23",
       "distance": 0.78,
-      "duration": 1,
-      "elevation": -124,
+      "duration": 2,
+      "elevation": -180,
       "geometry": [
         [
           43.034158,
@@ -1329,11 +1036,11 @@
       "id": "piste_97026324_5",
       "name": "Las Liebres",
       "type": "slope",
-      "from": "node_12",
-      "to": "node_6",
-      "distance": 0.45,
+      "from": "node_23",
+      "to": "node_16",
+      "distance": 0.04,
       "duration": 1,
-      "elevation": -72,
+      "elevation": -3,
       "geometry": [
         [
           43.03497,
@@ -1342,7 +1049,41 @@
         [
           43.03525,
           -5.388077
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_97026324_6",
+      "name": "Las Liebres",
+      "type": "slope",
+      "from": "node_16",
+      "to": "node_17",
+      "distance": 0.05,
+      "duration": 1,
+      "elevation": -1,
+      "geometry": [
+        [
+          43.03525,
+          -5.388077
         ],
+        [
+          43.035606,
+          -5.387726
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_97026324_7",
+      "name": "Las Liebres",
+      "type": "slope",
+      "from": "node_17",
+      "to": "node_18",
+      "distance": 0.07,
+      "duration": 1,
+      "elevation": -12,
+      "geometry": [
         [
           43.035606,
           -5.387726
@@ -1354,7 +1095,20 @@
         [
           43.036027,
           -5.387033
-        ],
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_97026324_9",
+      "name": "Las Liebres",
+      "type": "slope",
+      "from": "node_18",
+      "to": "node_19",
+      "distance": 0.05,
+      "duration": 1,
+      "elevation": -5,
+      "geometry": [
         [
           43.036206,
           -5.386747
@@ -1362,7 +1116,41 @@
         [
           43.036442,
           -5.386215
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_97026324_10",
+      "name": "Las Liebres",
+      "type": "slope",
+      "from": "node_19",
+      "to": "node_20",
+      "distance": 0.06,
+      "duration": 1,
+      "elevation": -6,
+      "geometry": [
+        [
+          43.036442,
+          -5.386215
         ],
+        [
+          43.036626,
+          -5.385569
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_97026324_11",
+      "name": "Las Liebres",
+      "type": "slope",
+      "from": "node_20",
+      "to": "node_21",
+      "distance": 0.12,
+      "duration": 1,
+      "elevation": -12,
+      "geometry": [
         [
           43.036626,
           -5.385569
@@ -1370,44 +1158,40 @@
         [
           43.03695,
           -5.384183
-        ],
-        [
-          43.036998,
-          -5.383828
         ]
       ],
       "difficulty": "blue"
     },
     {
-      "id": "piste_97026337_1",
-      "name": "Piste 97026337",
+      "id": "piste_97026324_13",
+      "name": "Las Liebres",
       "type": "slope",
-      "from": "node_5",
-      "to": "node_4",
-      "distance": 0.05,
+      "from": "node_21",
+      "to": "node_22",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -2,
       "geometry": [
         [
-          43.036591,
-          -5.39692
+          43.036998,
+          -5.383828
         ],
         [
-          43.03643,
-          -5.396641
+          43.03696,
+          -5.383425
         ]
       ],
-      "difficulty": "green"
+      "difficulty": "blue"
     },
     {
       "id": "piste_97026337_2",
-      "name": "Piste 97026337",
+      "name": "",
       "type": "slope",
-      "from": "node_4",
-      "to": "node_25",
+      "from": "node_31",
+      "to": "node_32",
       "distance": 0.06,
       "duration": 1,
-      "elevation": -9,
+      "elevation": -11,
       "geometry": [
         [
           43.03643,
@@ -1424,11 +1208,11 @@
       "id": "piste_97026351_1",
       "name": "Gran Cañón",
       "type": "slope",
-      "from": "node_5",
-      "to": "node_26",
-      "distance": 0.27,
+      "from": "node_39",
+      "to": "node_40",
+      "distance": 0.11,
       "duration": 1,
-      "elevation": -43,
+      "elevation": -40,
       "geometry": [
         [
           43.036922,
@@ -1441,11 +1225,41 @@
         [
           43.037481,
           -5.395937
-        ],
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
+      "id": "piste_97026351_3",
+      "name": "Gran Cañón",
+      "type": "slope",
+      "from": "node_40",
+      "to": "node_41",
+      "distance": 0.05,
+      "duration": 1,
+      "elevation": -20,
+      "geometry": [
         [
           43.037655,
           -5.395658
         ],
+        [
+          43.03787,
+          -5.395062
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
+      "id": "piste_97026351_4",
+      "name": "Gran Cañón",
+      "type": "slope",
+      "from": "node_41",
+      "to": "node_42",
+      "distance": 0.08,
+      "duration": 1,
+      "elevation": -20,
+      "geometry": [
         [
           43.03787,
           -5.395062
@@ -1458,19 +1272,36 @@
       "difficulty": "red"
     },
     {
-      "id": "piste_97026351_3",
+      "id": "piste_97026351_6",
       "name": "Gran Cañón",
       "type": "slope",
-      "from": "node_26",
-      "to": "node_11",
-      "distance": 0.73,
+      "from": "node_42",
+      "to": "node_43",
+      "distance": 0.05,
       "duration": 1,
-      "elevation": -116,
+      "elevation": -10,
       "geometry": [
         [
           43.038536,
           -5.394256
         ],
+        [
+          43.038837,
+          -5.393856
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
+      "id": "piste_97026351_7",
+      "name": "Gran Cañón",
+      "type": "slope",
+      "from": "node_43",
+      "to": "node_11",
+      "distance": 0.69,
+      "duration": 1,
+      "elevation": -177,
+      "geometry": [
         [
           43.038837,
           -5.393856
@@ -1510,11 +1341,11 @@
       "id": "piste_103076314_0",
       "name": "Los Sentiles",
       "type": "slope",
-      "from": "node_25",
-      "to": "node_27",
-      "distance": 0.05,
+      "from": "node_32",
+      "to": "node_46",
+      "distance": 0.04,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -5,
       "geometry": [
         [
           43.036265,
@@ -1531,11 +1362,11 @@
       "id": "piste_103076314_3",
       "name": "Los Sentiles",
       "type": "slope",
-      "from": "node_27",
-      "to": "node_28",
-      "distance": 0.39,
+      "from": "node_46",
+      "to": "node_40",
+      "distance": 0.06,
       "duration": 1,
-      "elevation": -62,
+      "elevation": -27,
       "geometry": [
         [
           43.037042,
@@ -1548,11 +1379,41 @@
         [
           43.037481,
           -5.395937
-        ],
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
+      "id": "piste_103076314_5",
+      "name": "Los Sentiles",
+      "type": "slope",
+      "from": "node_40",
+      "to": "node_41",
+      "distance": 0.05,
+      "duration": 1,
+      "elevation": -20,
+      "geometry": [
         [
           43.037655,
           -5.395658
         ],
+        [
+          43.03787,
+          -5.395062
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
+      "id": "piste_103076314_6",
+      "name": "Los Sentiles",
+      "type": "slope",
+      "from": "node_41",
+      "to": "node_47",
+      "distance": 0.25,
+      "duration": 1,
+      "elevation": -57,
+      "geometry": [
         [
           43.03787,
           -5.395062
@@ -1573,14 +1434,14 @@
       "difficulty": "red"
     },
     {
-      "id": "piste_103076314_5",
+      "id": "piste_103076314_8",
       "name": "Los Sentiles",
       "type": "slope",
-      "from": "node_28",
+      "from": "node_47",
       "to": "node_11",
       "distance": 0.59,
       "duration": 1,
-      "elevation": -94,
+      "elevation": -150,
       "geometry": [
         [
           43.038651,
@@ -1626,14 +1487,35 @@
       "difficulty": "red"
     },
     {
+      "id": "piste_103076318_0",
+      "name": "La Travesía",
+      "type": "slope",
+      "from": "node_31",
+      "to": "node_39",
+      "distance": 0.02,
+      "duration": 1,
+      "elevation": -3,
+      "geometry": [
+        [
+          43.036699,
+          -5.397131
+        ],
+        [
+          43.036822,
+          -5.397223
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
       "id": "piste_103076318_2",
       "name": "La Travesía",
       "type": "slope",
-      "from": "node_5",
-      "to": "node_29",
-      "distance": 0.62,
+      "from": "node_39",
+      "to": "node_48",
+      "distance": 0.4,
       "duration": 1,
-      "elevation": -99,
+      "elevation": -30,
       "geometry": [
         [
           43.036931,
@@ -1694,6 +1576,23 @@
         [
           43.040071,
           -5.3981
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_103076318_3",
+      "name": "La Travesía",
+      "type": "slope",
+      "from": "node_48",
+      "to": "node_49",
+      "distance": 0.22,
+      "duration": 1,
+      "elevation": -36,
+      "geometry": [
+        [
+          43.040071,
+          -5.3981
         ],
         [
           43.040081,
@@ -1715,14 +1614,14 @@
       "difficulty": "blue"
     },
     {
-      "id": "piste_103076318_3",
+      "id": "piste_103076318_4",
       "name": "La Travesía",
       "type": "slope",
-      "from": "node_29",
-      "to": "node_30",
+      "from": "node_49",
+      "to": "node_50",
       "distance": 0.09,
       "duration": 1,
-      "elevation": -14,
+      "elevation": -23,
       "geometry": [
         [
           43.039374,
@@ -1744,14 +1643,14 @@
       "difficulty": "blue"
     },
     {
-      "id": "piste_103076318_5",
+      "id": "piste_103076318_6",
       "name": "La Travesía",
       "type": "slope",
-      "from": "node_30",
-      "to": "node_2",
+      "from": "node_50",
+      "to": "node_10",
       "distance": 0.69,
       "duration": 1,
-      "elevation": -110,
+      "elevation": -174,
       "geometry": [
         [
           43.039358,
@@ -1809,14 +1708,14 @@
       "difficulty": "blue"
     },
     {
-      "id": "piste_103076318_6",
+      "id": "piste_103076318_7",
       "name": "La Travesía",
       "type": "slope",
-      "from": "node_2",
+      "from": "node_10",
       "to": "node_11",
       "distance": 0.05,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -4,
       "geometry": [
         [
           43.042257,
@@ -1833,11 +1732,11 @@
       "id": "piste_103076323_2",
       "name": "Cinta Riopinos",
       "type": "slope",
-      "from": "node_1",
-      "to": "node_0",
+      "from": "node_51",
+      "to": "node_52",
       "distance": 0.06,
       "duration": 1,
-      "elevation": -9,
+      "elevation": -11,
       "geometry": [
         [
           43.044064,
@@ -1862,11 +1761,11 @@
       "id": "piste_103076324_0",
       "name": "Las Lomas 2",
       "type": "slope",
-      "from": "node_31",
-      "to": "node_32",
-      "distance": 0.58,
+      "from": "node_53",
+      "to": "node_54",
+      "distance": 0.49,
       "duration": 1,
-      "elevation": -92,
+      "elevation": -118,
       "geometry": [
         [
           43.057729,
@@ -1951,7 +1850,41 @@
         [
           43.061025,
           -5.37946
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
+      "id": "piste_103076324_1",
+      "name": "Las Lomas 2",
+      "type": "slope",
+      "from": "node_54",
+      "to": "node_55",
+      "distance": 0.05,
+      "duration": 1,
+      "elevation": -17,
+      "geometry": [
+        [
+          43.061025,
+          -5.37946
         ],
+        [
+          43.061337,
+          -5.379064
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
+      "id": "piste_103076324_2",
+      "name": "Las Lomas 2",
+      "type": "slope",
+      "from": "node_55",
+      "to": "node_56",
+      "distance": 0.04,
+      "duration": 1,
+      "elevation": -20,
+      "geometry": [
         [
           43.061337,
           -5.379064
@@ -1967,11 +1900,11 @@
       "id": "piste_103076330_2",
       "name": "F-1",
       "type": "slope",
-      "from": "node_21",
-      "to": "node_33",
+      "from": "node_57",
+      "to": "node_58",
       "distance": 0.06,
       "duration": 1,
-      "elevation": -9,
+      "elevation": -31,
       "geometry": [
         [
           43.063595,
@@ -1992,8 +1925,8 @@
       "id": "piste_103076330_5",
       "name": "F-1",
       "type": "slope",
-      "from": "node_33",
-      "to": "node_20",
+      "from": "node_58",
+      "to": "node_59",
       "distance": 0.06,
       "duration": 1,
       "elevation": -9,
@@ -2021,11 +1954,11 @@
       "id": "piste_103076332_0",
       "name": "El Valle",
       "type": "slope",
-      "from": "node_34",
-      "to": "node_35",
-      "distance": 0.92,
+      "from": "node_60",
+      "to": "node_61",
+      "distance": 0.79,
       "duration": 1,
-      "elevation": -147,
+      "elevation": -210,
       "geometry": [
         [
           43.043944,
@@ -2078,7 +2011,41 @@
         [
           43.044343,
           -5.408069
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
+      "id": "piste_103076332_1",
+      "name": "El Valle",
+      "type": "slope",
+      "from": "node_61",
+      "to": "node_62",
+      "distance": 0.07,
+      "duration": 1,
+      "elevation": -12,
+      "geometry": [
+        [
+          43.044343,
+          -5.408069
         ],
+        [
+          43.044486,
+          -5.408849
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
+      "id": "piste_103076332_2",
+      "name": "El Valle",
+      "type": "slope",
+      "from": "node_62",
+      "to": "node_63",
+      "distance": 0.06,
+      "duration": 1,
+      "elevation": -7,
+      "geometry": [
         [
           43.044486,
           -5.408849
@@ -2094,11 +2061,11 @@
       "id": "piste_103076333_0",
       "name": "F-2",
       "type": "slope",
-      "from": "node_21",
-      "to": "node_36",
+      "from": "node_57",
+      "to": "node_64",
       "distance": 0.17,
       "duration": 1,
-      "elevation": -27,
+      "elevation": -37,
       "geometry": [
         [
           43.06327,
@@ -2132,43 +2099,22 @@
       "difficulty": "red"
     },
     {
-      "id": "piste_103076334_0",
+      "id": "piste_103076334_1",
       "name": "La Tortuga",
       "type": "slope",
-      "from": "node_17",
-      "to": "node_37",
-      "distance": 0.05,
+      "from": "node_65",
+      "to": "node_53",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -12,
       "geometry": [
-        [
-          43.057338,
-          -5.38149
-        ],
         [
           43.05746,
           -5.381805
-        ]
-      ],
-      "difficulty": "blue"
-    },
-    {
-      "id": "piste_103076334_2",
-      "name": "La Tortuga",
-      "type": "slope",
-      "from": "node_37",
-      "to": "node_31",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": -8,
-      "geometry": [
+        ],
         [
           43.057552,
           -5.382131
-        ],
-        [
-          43.057729,
-          -5.382407
         ]
       ],
       "difficulty": "blue"
@@ -2177,11 +2123,11 @@
       "id": "piste_103076334_4",
       "name": "La Tortuga",
       "type": "slope",
-      "from": "node_31",
-      "to": "node_38",
+      "from": "node_53",
+      "to": "node_66",
       "distance": 0.15,
       "duration": 1,
-      "elevation": -24,
+      "elevation": -51,
       "geometry": [
         [
           43.057883,
@@ -2218,11 +2164,11 @@
       "id": "piste_103076334_6",
       "name": "La Tortuga",
       "type": "slope",
-      "from": "node_38",
-      "to": "node_16",
+      "from": "node_66",
+      "to": "node_67",
       "distance": 0.73,
-      "duration": 1,
-      "elevation": -116,
+      "duration": 2,
+      "elevation": -106,
       "geometry": [
         [
           43.059397,
@@ -2279,11 +2225,11 @@
       "id": "piste_103076335_1",
       "name": "Cinta Cebolledo II",
       "type": "slope",
-      "from": "node_3",
-      "to": "node_2",
+      "from": "node_9",
+      "to": "node_10",
       "distance": 0.1,
       "duration": 1,
-      "elevation": -16,
+      "elevation": -18,
       "geometry": [
         [
           43.042443,
@@ -2304,11 +2250,11 @@
       "id": "piste_103076337_0",
       "name": "Respina",
       "type": "slope",
-      "from": "node_15",
-      "to": "node_39",
+      "from": "node_68",
+      "to": "node_69",
       "distance": 0.27,
       "duration": 1,
-      "elevation": -43,
+      "elevation": -90,
       "geometry": [
         [
           43.036832,
@@ -2341,11 +2287,11 @@
       "id": "piste_103076338_0",
       "name": "Los Piornos",
       "type": "slope",
-      "from": "node_17",
-      "to": "node_16",
+      "from": "node_70",
+      "to": "node_67",
       "distance": 0.77,
-      "duration": 1,
-      "elevation": -123,
+      "duration": 2,
+      "elevation": -169,
       "geometry": [
         [
           43.057291,
@@ -2430,11 +2376,11 @@
       "id": "piste_103076339_0",
       "name": "La Solana",
       "type": "slope",
-      "from": "node_9",
-      "to": "node_8",
+      "from": "node_71",
+      "to": "node_12",
       "distance": 0.91,
-      "duration": 1,
-      "elevation": -145,
+      "duration": 2,
+      "elevation": -263,
       "geometry": [
         [
           43.042179,
@@ -2476,35 +2422,14 @@
       "difficulty": "black"
     },
     {
-      "id": "piste_103076340_0",
-      "name": "El Circo",
-      "type": "slope",
-      "from": "node_9",
-      "to": "node_40",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": -8,
-      "geometry": [
-        [
-          43.0418,
-          -5.397851
-        ],
-        [
-          43.041511,
-          -5.39775
-        ]
-      ],
-      "difficulty": "red"
-    },
-    {
       "id": "piste_103076340_1",
       "name": "El Circo",
       "type": "slope",
-      "from": "node_40",
-      "to": "node_22",
-      "distance": 0.31,
+      "from": "node_72",
+      "to": "node_48",
+      "distance": 0.16,
       "duration": 1,
-      "elevation": -49,
+      "elevation": -22,
       "geometry": [
         [
           43.041511,
@@ -2521,6 +2446,23 @@
         [
           43.040071,
           -5.3981
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
+      "id": "piste_103076340_2",
+      "name": "El Circo",
+      "type": "slope",
+      "from": "node_48",
+      "to": "node_8",
+      "distance": 0.15,
+      "duration": 1,
+      "elevation": -29,
+      "geometry": [
+        [
+          43.040071,
+          -5.3981
         ],
         [
           43.040523,
@@ -2534,14 +2476,14 @@
       "difficulty": "red"
     },
     {
-      "id": "piste_103076340_2",
+      "id": "piste_103076340_3",
       "name": "El Circo",
       "type": "slope",
-      "from": "node_22",
-      "to": "node_2",
+      "from": "node_8",
+      "to": "node_10",
       "distance": 0.85,
       "duration": 1,
-      "elevation": -136,
+      "elevation": -204,
       "geometry": [
         [
           43.040926,
@@ -2603,14 +2545,14 @@
       "difficulty": "red"
     },
     {
-      "id": "piste_103076340_3",
+      "id": "piste_103076340_4",
       "name": "El Circo",
       "type": "slope",
-      "from": "node_2",
+      "from": "node_10",
       "to": "node_11",
       "distance": 0.05,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -4,
       "geometry": [
         [
           43.042316,
@@ -2624,14 +2566,14 @@
       "difficulty": "red"
     },
     {
-      "id": "piste_103076340_4",
+      "id": "piste_103076340_5",
       "name": "El Circo",
       "type": "slope",
       "from": "node_11",
-      "to": "node_8",
+      "to": "node_12",
       "distance": 0.06,
       "duration": 1,
-      "elevation": -9,
+      "elevation": -2,
       "geometry": [
         [
           43.042463,
@@ -2645,14 +2587,58 @@
       "difficulty": "red"
     },
     {
+      "id": "lift_103076341",
+      "name": "Cinta Riopinos",
+      "type": "lift",
+      "from": "node_52",
+      "to": "node_51",
+      "distance": 0.08,
+      "duration": 2,
+      "elevation": 11,
+      "geometry": [
+        [
+          43.044298,
+          -5.409705
+        ],
+        [
+          43.044132,
+          -5.408747
+        ]
+      ],
+      "subtype": "magic_carpet",
+      "operatingHours": "08:45-16:45"
+    },
+    {
+      "id": "lift_103076342",
+      "name": "Cinta Cebolledo II",
+      "type": "lift",
+      "from": "node_10",
+      "to": "node_9",
+      "distance": 0.14,
+      "duration": 2,
+      "elevation": 18,
+      "geometry": [
+        [
+          43.042526,
+          -5.387561
+        ],
+        [
+          43.042277,
+          -5.389239
+        ]
+      ],
+      "subtype": "magic_carpet",
+      "operatingHours": "08:45-16:45"
+    },
+    {
       "id": "piste_103076343_0",
-      "name": "Piste 103076343",
+      "name": "",
       "type": "slope",
-      "from": "node_25",
-      "to": "node_41",
+      "from": "node_32",
+      "to": "node_73",
       "distance": 0.09,
       "duration": 1,
-      "elevation": -14,
+      "elevation": 1,
       "geometry": [
         [
           43.036265,
@@ -2671,13 +2657,13 @@
     },
     {
       "id": "piste_103076343_1",
-      "name": "Piste 103076343",
+      "name": "",
       "type": "slope",
-      "from": "node_41",
-      "to": "node_14",
+      "from": "node_73",
+      "to": "node_74",
       "distance": 0.13,
       "duration": 1,
-      "elevation": -20,
+      "elevation": -13,
       "geometry": [
         [
           43.036058,
@@ -2700,13 +2686,13 @@
     },
     {
       "id": "piste_103076343_2",
-      "name": "Piste 103076343",
+      "name": "",
       "type": "slope",
-      "from": "node_14",
-      "to": "node_42",
-      "distance": 0.05,
+      "from": "node_74",
+      "to": "node_75",
+      "distance": 0.04,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -4,
       "geometry": [
         [
           43.03536,
@@ -2723,11 +2709,11 @@
       "id": "piste_103076344_1",
       "name": "La Perdiz",
       "type": "slope",
-      "from": "node_38",
-      "to": "node_32",
-      "distance": 0.4,
+      "from": "node_66",
+      "to": "node_54",
+      "distance": 0.3,
       "duration": 1,
-      "elevation": -64,
+      "elevation": -67,
       "geometry": [
         [
           43.059609,
@@ -2764,7 +2750,41 @@
         [
           43.061025,
           -5.37946
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
+      "id": "piste_103076344_2",
+      "name": "La Perdiz",
+      "type": "slope",
+      "from": "node_54",
+      "to": "node_55",
+      "distance": 0.05,
+      "duration": 1,
+      "elevation": -17,
+      "geometry": [
+        [
+          43.061025,
+          -5.37946
         ],
+        [
+          43.061337,
+          -5.379064
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
+      "id": "piste_103076344_3",
+      "name": "La Perdiz",
+      "type": "slope",
+      "from": "node_55",
+      "to": "node_56",
+      "distance": 0.04,
+      "duration": 1,
+      "elevation": -20,
+      "geometry": [
         [
           43.061337,
           -5.379064
@@ -2777,14 +2797,14 @@
       "difficulty": "red"
     },
     {
-      "id": "piste_103076344_3",
+      "id": "piste_103076344_5",
       "name": "La Perdiz",
       "type": "slope",
-      "from": "node_32",
-      "to": "node_16",
-      "distance": 0.05,
+      "from": "node_56",
+      "to": "node_67",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -2,
       "geometry": [
         [
           43.061863,
@@ -2801,11 +2821,11 @@
       "id": "piste_103076352_0",
       "name": "El Silencio",
       "type": "slope",
-      "from": "node_7",
-      "to": "node_24",
+      "from": "node_14",
+      "to": "node_15",
       "distance": 0.71,
       "duration": 1,
-      "elevation": -113,
+      "elevation": -148,
       "geometry": [
         [
           43.03377,
@@ -2902,11 +2922,11 @@
       "id": "piste_103076354_0",
       "name": "Debutantes Saliencias",
       "type": "slope",
-      "from": "node_19",
-      "to": "node_18",
+      "from": "node_76",
+      "to": "node_77",
       "distance": 0.19,
       "duration": 1,
-      "elevation": -30,
+      "elevation": -14,
       "geometry": [
         [
           43.063056,
@@ -2941,13 +2961,13 @@
     },
     {
       "id": "piste_103076356_0",
-      "name": "Piste 103076356",
+      "name": "",
       "type": "slope",
-      "from": "node_26",
-      "to": "node_30",
+      "from": "node_42",
+      "to": "node_50",
       "distance": 0.08,
       "duration": 1,
-      "elevation": -12,
+      "elevation": -9,
       "geometry": [
         [
           43.038438,
@@ -2965,14 +2985,36 @@
       "difficulty": "red"
     },
     {
+      "id": "lift_103076360",
+      "name": "Cinta El Rebeco",
+      "type": "lift",
+      "from": "node_32",
+      "to": "node_31",
+      "distance": 0.06,
+      "duration": 2,
+      "elevation": 11,
+      "geometry": [
+        [
+          43.036433,
+          -5.396258
+        ],
+        [
+          43.036679,
+          -5.396877
+        ]
+      ],
+      "subtype": "magic_carpet",
+      "operatingHours": "08:45-16:45"
+    },
+    {
       "id": "piste_103076363_0",
       "name": "Las Lomas 1",
       "type": "slope",
-      "from": "node_17",
-      "to": "node_16",
+      "from": "node_70",
+      "to": "node_67",
       "distance": 0.66,
       "duration": 1,
-      "elevation": -105,
+      "elevation": -169,
       "geometry": [
         [
           43.057291,
@@ -3049,11 +3091,11 @@
       "id": "piste_103076365_1",
       "name": "Las Fuentes",
       "type": "slope",
-      "from": "node_13",
-      "to": "node_43",
+      "from": "node_78",
+      "to": "node_79",
       "distance": 0.13,
       "duration": 1,
-      "elevation": -20,
+      "elevation": -46,
       "geometry": [
         [
           43.035034,
@@ -3078,11 +3120,11 @@
       "id": "piste_103076365_3",
       "name": "Las Fuentes",
       "type": "slope",
-      "from": "node_43",
-      "to": "node_42",
+      "from": "node_79",
+      "to": "node_75",
       "distance": 0.15,
       "duration": 1,
-      "elevation": -24,
+      "elevation": -37,
       "geometry": [
         [
           43.035048,
@@ -3103,11 +3145,11 @@
       "id": "piste_103076365_4",
       "name": "Las Fuentes",
       "type": "slope",
-      "from": "node_42",
-      "to": "node_39",
+      "from": "node_75",
+      "to": "node_69",
       "distance": 0.27,
       "duration": 1,
-      "elevation": -43,
+      "elevation": -73,
       "geometry": [
         [
           43.035043,
@@ -3132,11 +3174,11 @@
       "id": "piste_103076365_5",
       "name": "Las Fuentes",
       "type": "slope",
-      "from": "node_39",
-      "to": "node_6",
-      "distance": 0.53,
+      "from": "node_69",
+      "to": "node_18",
+      "distance": 0.28,
       "duration": 1,
-      "elevation": -84,
+      "elevation": -30,
       "geometry": [
         [
           43.03588,
@@ -3157,7 +3199,41 @@
         [
           43.036206,
           -5.386747
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_103076365_6",
+      "name": "Las Fuentes",
+      "type": "slope",
+      "from": "node_18",
+      "to": "node_19",
+      "distance": 0.05,
+      "duration": 1,
+      "elevation": -5,
+      "geometry": [
+        [
+          43.036206,
+          -5.386747
         ],
+        [
+          43.036442,
+          -5.386215
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_103076365_7",
+      "name": "Las Fuentes",
+      "type": "slope",
+      "from": "node_19",
+      "to": "node_20",
+      "distance": 0.06,
+      "duration": 1,
+      "elevation": -6,
+      "geometry": [
         [
           43.036442,
           -5.386215
@@ -3165,14 +3241,48 @@
         [
           43.036626,
           -5.385569
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_103076365_8",
+      "name": "Las Fuentes",
+      "type": "slope",
+      "from": "node_20",
+      "to": "node_21",
+      "distance": 0.12,
+      "duration": 1,
+      "elevation": -12,
+      "geometry": [
+        [
+          43.036626,
+          -5.385569
         ],
         [
           43.03695,
           -5.384183
-        ],
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_103076365_10",
+      "name": "Las Fuentes",
+      "type": "slope",
+      "from": "node_21",
+      "to": "node_22",
+      "distance": 0.03,
+      "duration": 1,
+      "elevation": -2,
+      "geometry": [
         [
           43.036998,
           -5.383828
+        ],
+        [
+          43.03696,
+          -5.383425
         ]
       ],
       "difficulty": "blue"
@@ -3181,11 +3291,11 @@
       "id": "piste_103076367_0",
       "name": "Del Oso",
       "type": "slope",
-      "from": "node_9",
-      "to": "node_34",
+      "from": "node_71",
+      "to": "node_60",
       "distance": 0.2,
       "duration": 1,
-      "elevation": -32,
+      "elevation": -48,
       "geometry": [
         [
           43.042209,
@@ -3210,11 +3320,11 @@
       "id": "piste_103076367_1",
       "name": "Del Oso",
       "type": "slope",
-      "from": "node_34",
-      "to": "node_44",
+      "from": "node_60",
+      "to": "node_80",
       "distance": 0.59,
       "duration": 1,
-      "elevation": -94,
+      "elevation": -147,
       "geometry": [
         [
           43.043944,
@@ -3291,11 +3401,11 @@
       "id": "piste_103076367_3",
       "name": "Del Oso",
       "type": "slope",
-      "from": "node_44",
-      "to": "node_35",
+      "from": "node_80",
+      "to": "node_63",
       "distance": 0.45,
       "duration": 1,
-      "elevation": -72,
+      "elevation": -82,
       "geometry": [
         [
           43.044632,
@@ -3336,11 +3446,11 @@
       "id": "piste_103076367_4",
       "name": "Del Oso",
       "type": "slope",
-      "from": "node_35",
-      "to": "node_10",
-      "distance": 0.05,
+      "from": "node_63",
+      "to": "node_81",
+      "distance": 0.04,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -6,
       "geometry": [
         [
           43.04465,
@@ -3357,11 +3467,11 @@
       "id": "piste_103076370_0",
       "name": "Los Cazadores",
       "type": "slope",
-      "from": "node_9",
-      "to": "node_0",
+      "from": "node_82",
+      "to": "node_52",
       "distance": 1.03,
-      "duration": 1,
-      "elevation": -164,
+      "duration": 2,
+      "elevation": -285,
       "geometry": [
         [
           43.041831,
@@ -3406,11 +3516,11 @@
       "id": "piste_103076370_1",
       "name": "Los Cazadores",
       "type": "slope",
-      "from": "node_0",
-      "to": "node_10",
-      "distance": 0.05,
+      "from": "node_52",
+      "to": "node_81",
+      "distance": 0.04,
       "duration": 1,
-      "elevation": -8,
+      "elevation": 1,
       "geometry": [
         [
           43.044122,
@@ -3427,11 +3537,11 @@
       "id": "piste_103076374_0",
       "name": "Vegarada Express",
       "type": "slope",
-      "from": "node_9",
-      "to": "node_35",
-      "distance": 1.02,
-      "duration": 1,
-      "elevation": -163,
+      "from": "node_71",
+      "to": "node_61",
+      "distance": 0.89,
+      "duration": 2,
+      "elevation": -258,
       "geometry": [
         [
           43.04214,
@@ -3492,7 +3602,41 @@
         [
           43.044343,
           -5.408069
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
+      "id": "piste_103076374_1",
+      "name": "Vegarada Express",
+      "type": "slope",
+      "from": "node_61",
+      "to": "node_62",
+      "distance": 0.07,
+      "duration": 1,
+      "elevation": -12,
+      "geometry": [
+        [
+          43.044343,
+          -5.408069
         ],
+        [
+          43.044486,
+          -5.408849
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
+      "id": "piste_103076374_2",
+      "name": "Vegarada Express",
+      "type": "slope",
+      "from": "node_62",
+      "to": "node_63",
+      "distance": 0.06,
+      "duration": 1,
+      "elevation": -7,
+      "geometry": [
         [
           43.044486,
           -5.408849
@@ -3505,14 +3649,14 @@
       "difficulty": "red"
     },
     {
-      "id": "piste_103076374_1",
+      "id": "piste_103076374_3",
       "name": "Vegarada Express",
       "type": "slope",
-      "from": "node_35",
-      "to": "node_10",
-      "distance": 0.05,
+      "from": "node_63",
+      "to": "node_81",
+      "distance": 0.04,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -6,
       "geometry": [
         [
           43.04465,
@@ -3529,11 +3673,11 @@
       "id": "piste_103076376_0",
       "name": "Debutante Requejines",
       "type": "slope",
-      "from": "node_15",
-      "to": "node_14",
+      "from": "node_68",
+      "to": "node_74",
       "distance": 0.16,
       "duration": 1,
-      "elevation": -25,
+      "elevation": -13,
       "geometry": [
         [
           43.036827,
@@ -3566,11 +3710,11 @@
       "id": "piste_103076378_0",
       "name": "La Collada",
       "type": "slope",
-      "from": "node_27",
-      "to": "node_45",
+      "from": "node_46",
+      "to": "node_83",
       "distance": 0.99,
-      "duration": 1,
-      "elevation": -158,
+      "duration": 2,
+      "elevation": -238,
       "geometry": [
         [
           43.036795,
@@ -3631,11 +3775,11 @@
       "id": "piste_103076381_1",
       "name": "La Raya",
       "type": "slope",
-      "from": "node_21",
-      "to": "node_36",
+      "from": "node_57",
+      "to": "node_64",
       "distance": 0.32,
       "duration": 1,
-      "elevation": -51,
+      "elevation": -37,
       "geometry": [
         [
           43.063441,
@@ -3700,11 +3844,11 @@
       "id": "piste_103076381_2",
       "name": "La Raya",
       "type": "slope",
-      "from": "node_36",
-      "to": "node_20",
-      "distance": 0.05,
+      "from": "node_64",
+      "to": "node_59",
+      "distance": 0.04,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -3,
       "geometry": [
         [
           43.064839,
@@ -3721,11 +3865,11 @@
       "id": "piste_103076382_0",
       "name": "Curueño",
       "type": "slope",
-      "from": "node_44",
-      "to": "node_35",
+      "from": "node_80",
+      "to": "node_63",
       "distance": 0.44,
       "duration": 1,
-      "elevation": -70,
+      "elevation": -82,
       "geometry": [
         [
           43.044632,
@@ -3786,11 +3930,11 @@
       "id": "piste_103076382_2",
       "name": "Curueño",
       "type": "slope",
-      "from": "node_35",
-      "to": "node_10",
-      "distance": 0.05,
+      "from": "node_63",
+      "to": "node_81",
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -6,
       "geometry": [
         [
           43.044754,
@@ -3804,19 +3948,492 @@
       "difficulty": "blue"
     },
     {
+      "id": "lift_194973303",
+      "name": "Requejines",
+      "type": "lift",
+      "from": "node_22",
+      "to": "node_14",
+      "distance": 1.14,
+      "duration": 10,
+      "elevation": 221,
+      "geometry": [
+        [
+          43.036859,
+          -5.383491
+        ],
+        [
+          43.036342,
+          -5.385843
+        ],
+        [
+          43.036079,
+          -5.387036
+        ],
+        [
+          43.036026,
+          -5.387277
+        ],
+        [
+          43.035778,
+          -5.388405
+        ],
+        [
+          43.035404,
+          -5.390105
+        ],
+        [
+          43.035186,
+          -5.391097
+        ],
+        [
+          43.034949,
+          -5.392175
+        ],
+        [
+          43.03459,
+          -5.393806
+        ],
+        [
+          43.034185,
+          -5.395648
+        ],
+        [
+          43.033903,
+          -5.39693
+        ]
+      ],
+      "subtype": "chair_lift",
+      "operatingHours": "08:45-16:45"
+    },
+    {
+      "id": "lift_194973304",
+      "name": "Onofre",
+      "type": "lift",
+      "from": "node_12",
+      "to": "node_72",
+      "distance": 0.91,
+      "duration": 8,
+      "elevation": 261,
+      "geometry": [
+        [
+          43.042843,
+          -5.386537
+        ],
+        [
+          43.042756,
+          -5.387458
+        ],
+        [
+          43.04262,
+          -5.3889
+        ],
+        [
+          43.042497,
+          -5.39019
+        ],
+        [
+          43.042381,
+          -5.391417
+        ],
+        [
+          43.042248,
+          -5.392819
+        ],
+        [
+          43.042107,
+          -5.394306
+        ],
+        [
+          43.041957,
+          -5.395895
+        ],
+        [
+          43.041828,
+          -5.397251
+        ],
+        [
+          43.041787,
+          -5.397684
+        ]
+      ],
+      "subtype": "chair_lift",
+      "operatingHours": "08:45-16:45"
+    },
+    {
+      "id": "lift_194973305",
+      "name": "Riopinos",
+      "type": "lift",
+      "from": "node_81",
+      "to": "node_82",
+      "distance": 1.04,
+      "duration": 10,
+      "elevation": 284,
+      "geometry": [
+        [
+          43.044686,
+          -5.410191
+        ],
+        [
+          43.044535,
+          -5.409499
+        ],
+        [
+          43.044334,
+          -5.408573
+        ],
+        [
+          43.044135,
+          -5.40766
+        ],
+        [
+          43.043888,
+          -5.406525
+        ],
+        [
+          43.043689,
+          -5.405609
+        ],
+        [
+          43.043405,
+          -5.404304
+        ],
+        [
+          43.04321,
+          -5.403408
+        ],
+        [
+          43.042873,
+          -5.401861
+        ],
+        [
+          43.042631,
+          -5.400751
+        ],
+        [
+          43.042317,
+          -5.399304
+        ],
+        [
+          43.042122,
+          -5.398409
+        ],
+        [
+          43.042069,
+          -5.398165
+        ],
+        [
+          43.042019,
+          -5.397936
+        ]
+      ],
+      "subtype": "chair_lift",
+      "operatingHours": "08:45-16:45"
+    },
+    {
+      "id": "lift_194973307",
+      "name": "Cebolledo",
+      "type": "lift",
+      "from": "node_11",
+      "to": "node_31",
+      "distance": 1.03,
+      "duration": 4,
+      "elevation": 270,
+      "geometry": [
+        [
+          43.042292,
+          -5.386785
+        ],
+        [
+          43.042192,
+          -5.386969
+        ],
+        [
+          43.042082,
+          -5.387172
+        ],
+        [
+          43.041518,
+          -5.388213
+        ],
+        [
+          43.040801,
+          -5.389537
+        ],
+        [
+          43.040275,
+          -5.390506
+        ],
+        [
+          43.039683,
+          -5.3916
+        ],
+        [
+          43.039609,
+          -5.391736
+        ],
+        [
+          43.039013,
+          -5.392836
+        ],
+        [
+          43.038714,
+          -5.393387
+        ],
+        [
+          43.038136,
+          -5.394454
+        ],
+        [
+          43.037449,
+          -5.395721
+        ],
+        [
+          43.036755,
+          -5.397003
+        ]
+      ],
+      "subtype": "chair_lift",
+      "operatingHours": "08:45-16:45"
+    },
+    {
+      "id": "lift_194973308",
+      "name": "Requejines",
+      "type": "lift",
+      "from": "node_23",
+      "to": "node_78",
+      "distance": 0.72,
+      "duration": 4,
+      "elevation": 170,
+      "geometry": [
+        [
+          43.035147,
+          -5.388504
+        ],
+        [
+          43.035173,
+          -5.396872
+        ],
+        [
+          43.035174,
+          -5.397328
+        ]
+      ],
+      "subtype": "platter",
+      "operatingHours": "08:45-16:45"
+    },
+    {
+      "id": "lift_194973309",
+      "name": "Debutantes",
+      "type": "lift",
+      "from": "node_74",
+      "to": "node_68",
+      "distance": 0.14,
+      "duration": 2,
+      "elevation": 13,
+      "geometry": [
+        [
+          43.035567,
+          -5.393482
+        ],
+        [
+          43.036809,
+          -5.3935
+        ]
+      ],
+      "subtype": "platter",
+      "operatingHours": "08:45-16:45"
+    },
+    {
+      "id": "lift_194983594",
+      "name": "Salencias II",
+      "type": "lift",
+      "from": "node_56",
+      "to": "node_65",
+      "distance": 0.56,
+      "duration": 5,
+      "elevation": 167,
+      "geometry": [
+        [
+          43.061927,
+          -5.378334
+        ],
+        [
+          43.061572,
+          -5.378565
+        ],
+        [
+          43.060941,
+          -5.378977
+        ],
+        [
+          43.06023,
+          -5.379442
+        ],
+        [
+          43.059507,
+          -5.379913
+        ],
+        [
+          43.058641,
+          -5.380478
+        ],
+        [
+          43.058206,
+          -5.380762
+        ],
+        [
+          43.057604,
+          -5.381155
+        ],
+        [
+          43.057391,
+          -5.381294
+        ]
+      ],
+      "subtype": "platter",
+      "operatingHours": "08:45-16:45"
+    },
+    {
+      "id": "lift_194983595",
+      "name": "Salcencias I",
+      "type": "lift",
+      "from": "node_67",
+      "to": "node_65",
+      "distance": 0.56,
+      "duration": 5,
+      "elevation": 169,
+      "geometry": [
+        [
+          43.061892,
+          -5.37822
+        ],
+        [
+          43.061524,
+          -5.378461
+        ],
+        [
+          43.060907,
+          -5.378866
+        ],
+        [
+          43.06019,
+          -5.379335
+        ],
+        [
+          43.059472,
+          -5.379805
+        ],
+        [
+          43.0586,
+          -5.380377
+        ],
+        [
+          43.058163,
+          -5.380663
+        ],
+        [
+          43.057574,
+          -5.381049
+        ],
+        [
+          43.057353,
+          -5.381194
+        ]
+      ],
+      "subtype": "platter",
+      "operatingHours": "08:45-16:45"
+    },
+    {
+      "id": "lift_194983596",
+      "name": "Debutantes Salencias",
+      "type": "lift",
+      "from": "node_77",
+      "to": "node_76",
+      "distance": 0.16,
+      "duration": 3,
+      "elevation": 14,
+      "geometry": [
+        [
+          43.063516,
+          -5.380326
+        ],
+        [
+          43.063354,
+          -5.381104
+        ],
+        [
+          43.063167,
+          -5.382007
+        ],
+        [
+          43.063117,
+          -5.38225
+        ]
+      ],
+      "subtype": "platter",
+      "operatingHours": "08:45-16:45"
+    },
+    {
+      "id": "lift_194983597",
+      "name": "La Raya",
+      "type": "lift",
+      "from": "node_59",
+      "to": "node_57",
+      "distance": 0.22,
+      "duration": 2,
+      "elevation": 40,
+      "geometry": [
+        [
+          43.065163,
+          -5.384499
+        ],
+        [
+          43.064322,
+          -5.384715
+        ],
+        [
+          43.063443,
+          -5.384941
+        ],
+        [
+          43.063209,
+          -5.385001
+        ]
+      ],
+      "subtype": "platter",
+      "operatingHours": "08:45-16:45"
+    },
+    {
       "id": "piste_255830480_0",
-      "name": "Piste 255830480",
+      "name": "",
       "type": "slope",
-      "from": "node_29",
-      "to": "node_28",
-      "distance": 0.29,
+      "from": "node_49",
+      "to": "node_43",
+      "distance": 0.15,
       "duration": 1,
-      "elevation": -46,
+      "elevation": -24,
       "geometry": [
         [
           43.039374,
           -5.395561
         ],
+        [
+          43.038837,
+          -5.393856
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
+      "id": "piste_255830480_1",
+      "name": "",
+      "type": "slope",
+      "from": "node_43",
+      "to": "node_47",
+      "distance": 0.14,
+      "duration": 1,
+      "elevation": -27,
+      "geometry": [
         [
           43.038837,
           -5.393856
@@ -3836,11 +4453,11 @@
       "id": "piste_818023701_0",
       "name": "variante",
       "type": "slope",
-      "from": "node_21",
-      "to": "node_46",
-      "distance": 0.05,
+      "from": "node_57",
+      "to": "node_84",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -5,
       "geometry": [
         [
           43.063405,
@@ -3857,11 +4474,11 @@
       "id": "piste_818023701_1",
       "name": "variante",
       "type": "slope",
-      "from": "node_46",
-      "to": "node_47",
+      "from": "node_84",
+      "to": "node_85",
       "distance": 0.05,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -10,
       "geometry": [
         [
           43.063501,
@@ -3882,11 +4499,11 @@
       "id": "piste_818023701_6",
       "name": "variante",
       "type": "slope",
-      "from": "node_47",
-      "to": "node_33",
+      "from": "node_85",
+      "to": "node_58",
       "distance": 0.06,
       "duration": 1,
-      "elevation": -9,
+      "elevation": -16,
       "geometry": [
         [
           43.063878,
@@ -3911,11 +4528,11 @@
       "id": "piste_895731023_0",
       "name": "enlace",
       "type": "slope",
-      "from": "node_17",
-      "to": "node_48",
+      "from": "node_65",
+      "to": "node_86",
       "distance": 0.47,
       "duration": 1,
-      "elevation": -75,
+      "elevation": -105,
       "geometry": [
         [
           43.057291,
@@ -3972,8 +4589,8 @@
       "id": "piste_895731024_1",
       "name": "Enlace",
       "type": "slope",
-      "from": "node_47",
-      "to": "node_18",
+      "from": "node_85",
+      "to": "node_77",
       "distance": 0.22,
       "duration": 1,
       "elevation": -35,
@@ -4017,11 +4634,11 @@
       "id": "piste_895731024_3",
       "name": "Enlace",
       "type": "slope",
-      "from": "node_18",
-      "to": "node_16",
+      "from": "node_77",
+      "to": "node_67",
       "distance": 0.23,
       "duration": 1,
-      "elevation": -36,
+      "elevation": 2,
       "geometry": [
         [
           43.063537,
@@ -4052,13 +4669,13 @@
     },
     {
       "id": "piste_1236289799_0",
-      "name": "Piste 1236289799",
+      "name": "",
       "type": "slope",
-      "from": "node_43",
-      "to": "node_41",
+      "from": "node_79",
+      "to": "node_73",
       "distance": 0.1,
       "duration": 1,
-      "elevation": -16,
+      "elevation": -20,
       "geometry": [
         [
           43.035048,
@@ -4080,14 +4697,36 @@
       "difficulty": "blue"
     },
     {
+      "id": "lift_1236289800",
+      "name": "Cinta Cebolledo I",
+      "type": "lift",
+      "from": "node_10",
+      "to": "node_9",
+      "distance": 0.14,
+      "duration": 5,
+      "elevation": 18,
+      "geometry": [
+        [
+          43.042546,
+          -5.387576
+        ],
+        [
+          43.042293,
+          -5.389241
+        ]
+      ],
+      "subtype": "magic_carpet",
+      "operatingHours": "08:45-16:45"
+    },
+    {
       "id": "piste_1369589630_0",
-      "name": "Piste 1369589630",
+      "name": "",
       "type": "slope",
-      "from": "node_43",
-      "to": "node_25",
+      "from": "node_79",
+      "to": "node_32",
       "distance": 0.12,
       "duration": 1,
-      "elevation": -19,
+      "elevation": -21,
       "geometry": [
         [
           43.035048,
@@ -4113,119 +4752,14 @@
       "difficulty": "blue"
     },
     {
-      "id": "walk_node_0_node_1",
-      "name": "Walk: Cinta Riopinos (Base) ↔ Cinta Riopinos (Summit / Top)",
-      "type": "walk",
-      "from": "node_0",
-      "to": "node_1",
-      "distance": 0.08,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          43.044184,
-          -5.409774
-        ],
-        [
-          43.044087,
-          -5.408806
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_0_node_10",
-      "name": "Walk: Cinta Riopinos (Base) ↔ Riopinos (Base)",
-      "type": "walk",
-      "from": "node_0",
-      "to": "node_10",
-      "distance": 0.07,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          43.044184,
-          -5.409774
-        ],
-        [
-          43.044708,
-          -5.410171
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_0_node_35",
-      "name": "Walk: Cinta Riopinos (Base) ↔ Junction: El Valle",
-      "type": "walk",
-      "from": "node_0",
-      "to": "node_35",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          43.044184,
-          -5.409774
-        ],
-        [
-          43.044711,
-          -5.409549
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_1_node_10",
-      "name": "Walk: Cinta Riopinos (Summit / Top) ↔ Riopinos (Base)",
-      "type": "walk",
-      "from": "node_1",
-      "to": "node_10",
-      "distance": 0.13,
-      "duration": 2,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          43.044087,
-          -5.408806
-        ],
-        [
-          43.044708,
-          -5.410171
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_2_node_3",
-      "name": "Walk: Cinta Cebolledo II (Base) ↔ Cinta Cebolledo II (Summit / Top)",
-      "type": "walk",
-      "from": "node_2",
-      "to": "node_3",
-      "distance": 0.12,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          43.042433,
-          -5.387675
-        ],
-        [
-          43.04231,
-          -5.389104
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_2_node_8",
+      "id": "walk_node_10_node_12",
       "name": "Walk: Cinta Cebolledo II (Base) ↔ Onofre (Base)",
       "type": "walk",
-      "from": "node_2",
-      "to": "node_8",
+      "from": "node_10",
+      "to": "node_12",
       "distance": 0.1,
       "duration": 1,
-      "elevation": 0,
+      "elevation": -6,
       "bidirectional": true,
       "geometry": [
         [
@@ -4239,119 +4773,14 @@
       ]
     },
     {
-      "id": "walk_node_2_node_11",
-      "name": "Walk: Cinta Cebolledo II (Base) ↔ Cebolledo (Base)",
-      "type": "walk",
-      "from": "node_2",
-      "to": "node_11",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          43.042433,
-          -5.387675
-        ],
-        [
-          43.042387,
-          -5.386957
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_2_node_23",
-      "name": "Walk: Cinta Cebolledo II (Base) ↔ Junction: El Toneo",
-      "type": "walk",
-      "from": "node_2",
-      "to": "node_23",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          43.042433,
-          -5.387675
-        ],
-        [
-          43.042505,
-          -5.387213
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_4_node_5",
-      "name": "Walk: Cinta El Rebeco (Base) ↔ Cinta El Rebeco (Summit / Top)",
-      "type": "walk",
-      "from": "node_4",
-      "to": "node_5",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          43.036431,
-          -5.396514
-        ],
-        [
-          43.036783,
-          -5.397114
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_4_node_25",
-      "name": "Walk: Cinta El Rebeco (Base) ↔ Junction: Los Sentiles",
-      "type": "walk",
-      "from": "node_4",
-      "to": "node_25",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          43.036431,
-          -5.396514
-        ],
-        [
-          43.036202,
-          -5.395886
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_4_node_27",
-      "name": "Walk: Cinta El Rebeco (Base) ↔ Junction: Los Sentiles",
-      "type": "walk",
-      "from": "node_4",
-      "to": "node_27",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          43.036431,
-          -5.396514
-        ],
-        [
-          43.036817,
-          -5.396142
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_7_node_13",
+      "id": "walk_node_14_node_78",
       "name": "Walk: Requejines (Summit / Top) ↔ Requejines (Summit / Top)",
       "type": "walk",
-      "from": "node_7",
-      "to": "node_13",
+      "from": "node_14",
+      "to": "node_78",
       "distance": 0.13,
       "duration": 2,
-      "elevation": 0,
+      "elevation": -10,
       "bidirectional": true,
       "geometry": [
         [
@@ -4365,82 +4794,124 @@
       ]
     },
     {
-      "id": "walk_node_8_node_11",
-      "name": "Walk: Onofre (Base) ↔ Cebolledo (Base)",
+      "id": "walk_node_31_node_46",
+      "name": "Walk: Cinta El Rebeco (Summit / Top) ↔ Junction: Los Sentiles",
       "type": "walk",
-      "from": "node_8",
-      "to": "node_11",
+      "from": "node_31",
+      "to": "node_46",
+      "distance": 0.07,
+      "duration": 1,
+      "elevation": -16,
+      "bidirectional": true,
+      "geometry": [
+        [
+          43.036609,
+          -5.396908
+        ],
+        [
+          43.036817,
+          -5.396142
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_43_node_50",
+      "name": "Walk: Junction: Gran Cañón ↔ Junction: La Travesía",
+      "type": "walk",
+      "from": "node_43",
+      "to": "node_50",
       "distance": 0.06,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 1,
       "bidirectional": true,
       "geometry": [
         [
-          43.042799,
-          -5.386532
+          43.038837,
+          -5.393856
         ],
         [
-          43.042387,
-          -5.386957
+          43.039267,
+          -5.394312
         ]
       ]
     },
     {
-      "id": "walk_node_8_node_23",
-      "name": "Walk: Onofre (Base) ↔ Junction: El Toneo",
+      "id": "walk_node_51_node_81",
+      "name": "Walk: Cinta Riopinos (Summit / Top) ↔ Riopinos (Base)",
       "type": "walk",
-      "from": "node_8",
-      "to": "node_23",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
+      "from": "node_51",
+      "to": "node_81",
+      "distance": 0.13,
+      "duration": 2,
+      "elevation": -10,
       "bidirectional": true,
       "geometry": [
         [
-          43.042799,
-          -5.386532
+          43.044087,
+          -5.408806
         ],
-        [
-          43.042505,
-          -5.387213
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_9_node_40",
-      "name": "Walk: Onofre (Summit / Top) ↔ Junction: El Circo",
-      "type": "walk",
-      "from": "node_9",
-      "to": "node_40",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          43.041989,
-          -5.397881
-        ],
-        [
-          43.041511,
-          -5.39775
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_10_node_35",
-      "name": "Walk: Riopinos (Base) ↔ Junction: El Valle",
-      "type": "walk",
-      "from": "node_10",
-      "to": "node_35",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
         [
           43.044708,
           -5.410171
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_51_node_61",
+      "name": "Walk: Cinta Riopinos (Summit / Top) ↔ Junction: El Valle",
+      "type": "walk",
+      "from": "node_51",
+      "to": "node_61",
+      "distance": 0.07,
+      "duration": 1,
+      "elevation": 15,
+      "bidirectional": true,
+      "geometry": [
+        [
+          43.044087,
+          -5.408806
+        ],
+        [
+          43.044343,
+          -5.408069
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_51_node_62",
+      "name": "Walk: Cinta Riopinos (Summit / Top) ↔ Junction: El Valle",
+      "type": "walk",
+      "from": "node_51",
+      "to": "node_62",
+      "distance": 0.04,
+      "duration": 1,
+      "elevation": 3,
+      "bidirectional": true,
+      "geometry": [
+        [
+          43.044087,
+          -5.408806
+        ],
+        [
+          43.044486,
+          -5.408849
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_52_node_63",
+      "name": "Walk: Cinta Riopinos (Base) ↔ Junction: El Valle",
+      "type": "walk",
+      "from": "node_52",
+      "to": "node_63",
+      "distance": 0.06,
+      "duration": 1,
+      "elevation": 7,
+      "bidirectional": true,
+      "geometry": [
+        [
+          43.044184,
+          -5.409774
         ],
         [
           43.044711,
@@ -4449,161 +4920,14 @@
       ]
     },
     {
-      "id": "walk_node_11_node_23",
-      "name": "Walk: Cebolledo (Base) ↔ Junction: El Toneo",
-      "type": "walk",
-      "from": "node_11",
-      "to": "node_23",
-      "distance": 0.02,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          43.042387,
-          -5.386957
-        ],
-        [
-          43.042505,
-          -5.387213
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_14_node_42",
-      "name": "Walk: Debutantes (Base) ↔ Junction: Las Fuentes",
-      "type": "walk",
-      "from": "node_14",
-      "to": "node_42",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          43.03545,
-          -5.393559
-        ],
-        [
-          43.035043,
-          -5.393266
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_16_node_32",
-      "name": "Walk: Salencias II (Base) ↔ Junction: Las Lomas 2",
-      "type": "walk",
-      "from": "node_16",
-      "to": "node_32",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          43.061964,
-          -5.378259
-        ],
-        [
-          43.061763,
-          -5.378743
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_17_node_37",
-      "name": "Walk: Salencias II (Summit / Top) ↔ Junction: La Tortuga",
-      "type": "walk",
-      "from": "node_17",
-      "to": "node_37",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          43.057326,
-          -5.381264
-        ],
-        [
-          43.057506,
-          -5.381968
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_20_node_36",
-      "name": "Walk: La Raya (Base) ↔ Junction: F-2",
-      "type": "walk",
-      "from": "node_20",
-      "to": "node_36",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          43.065136,
-          -5.38444
-        ],
-        [
-          43.064807,
-          -5.384755
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_21_node_46",
-      "name": "Walk: La Raya (Summit / Top) ↔ Junction: variante",
-      "type": "walk",
-      "from": "node_21",
-      "to": "node_46",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          43.06339,
-          -5.384896
-        ],
-        [
-          43.063501,
-          -5.384384
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_31_node_37",
-      "name": "Walk: Junction: Las Lomas 2 ↔ Junction: La Tortuga",
-      "type": "walk",
-      "from": "node_31",
-      "to": "node_37",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          43.057791,
-          -5.382479
-        ],
-        [
-          43.057506,
-          -5.381968
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_33_node_36",
+      "id": "walk_node_58_node_64",
       "name": "Walk: Junction: F-1 ↔ Junction: F-2",
       "type": "walk",
-      "from": "node_33",
-      "to": "node_36",
+      "from": "node_58",
+      "to": "node_64",
       "distance": 0.07,
       "duration": 1,
-      "elevation": 0,
+      "elevation": -6,
       "bidirectional": true,
       "geometry": [
         [
@@ -4617,92 +4941,86 @@
       ]
     },
     {
-      "id": "walk_node_46_node_47",
-      "name": "Walk: Junction: variante ↔ Junction: variante",
+      "id": "walk_node_65_node_70",
+      "name": "Walk: Salencias II (Summit / Top) ↔ Junction: Los Piornos",
       "type": "walk",
-      "from": "node_46",
-      "to": "node_47",
-      "distance": 0.07,
+      "from": "node_65",
+      "to": "node_70",
+      "distance": 0.02,
       "duration": 1,
       "elevation": 0,
       "bidirectional": true,
       "geometry": [
         [
-          43.063501,
-          -5.384384
+          43.057382,
+          -5.381465
         ],
         [
-          43.063694,
-          -5.383577
+          43.057291,
+          -5.381203
         ]
       ]
     },
     {
-      "id": "bus_sector_node_8_node_17",
-      "name": "Ski Bus Cebolledo - Riopinos - Salencias",
-      "type": "bus",
-      "from": "node_8",
-      "to": "node_17",
-      "distance": 1.67,
-      "duration": 4,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          43.042799,
-          -5.386532
-        ],
-        [
-          43.057326,
-          -5.381264
-        ]
-      ],
-      "schedule": {
-        "lineName": "Ski Bus Cebolledo - Riopinos - Salencias",
-        "startTime": "09:00",
-        "endTime": "17:00",
-        "frequencyMinutes": 20
-      }
-    },
-    {
-      "id": "walk_connect_node_32_node_18",
-      "name": "Walk: Junction: Las Lomas 2 ↔ Debutantes Salencias (Base)",
+      "id": "walk_node_71_node_72",
+      "name": "Walk: Junction: La Solana ↔ Onofre (Summit / Top)",
       "type": "walk",
-      "from": "node_32",
-      "to": "node_18",
-      "distance": 0.24,
-      "duration": 3,
-      "elevation": 0,
+      "from": "node_71",
+      "to": "node_72",
+      "distance": 0.06,
+      "duration": 1,
+      "elevation": -2,
       "bidirectional": true,
       "geometry": [
         [
-          43.061763,
-          -5.378743
+          43.042176,
+          -5.397778
         ],
         [
-          43.063569,
-          -5.380358
+          43.041653,
+          -5.397759
         ]
       ]
     },
     {
-      "id": "walk_connect_node_19_node_20",
-      "name": "Walk: Debutantes Salencias (Summit / Top) ↔ La Raya (Base)",
+      "id": "walk_node_71_node_82",
+      "name": "Walk: Junction: La Solana ↔ Riopinos (Summit / Top)",
       "type": "walk",
-      "from": "node_19",
-      "to": "node_20",
-      "distance": 0.29,
-      "duration": 4,
-      "elevation": 0,
+      "from": "node_71",
+      "to": "node_82",
+      "distance": 0.04,
+      "duration": 1,
+      "elevation": 1,
       "bidirectional": true,
       "geometry": [
         [
-          43.063086,
-          -5.382287
+          43.042176,
+          -5.397778
         ],
         [
-          43.065136,
-          -5.38444
+          43.041932,
+          -5.398058
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_72_node_82",
+      "name": "Walk: Onofre (Summit / Top) ↔ Riopinos (Summit / Top)",
+      "type": "walk",
+      "from": "node_72",
+      "to": "node_82",
+      "distance": 0.04,
+      "duration": 1,
+      "elevation": 3,
+      "bidirectional": true,
+      "geometry": [
+        [
+          43.041653,
+          -5.397759
+        ],
+        [
+          43.041932,
+          -5.398058
         ]
       ]
     }

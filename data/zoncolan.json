@@ -2,7 +2,14 @@
   "id": "zoncolan",
   "name": "Monte Zoncolan",
   "country": "Italy",
+  "countryCode": "IT",
   "flag": "🇮🇹",
+  "timezone": "Europe/Rome",
+  "season": {
+    "start": "12-01",
+    "end": "04-15",
+    "source": "Ventana genérica del 1 de diciembre al 15 de abril, sin fechas propias de la estación"
+  },
   "bounds": [
     [
       46.4855,
@@ -14,1465 +21,819 @@
     ]
   ],
   "center": [
-    46.5063,
-    12.9371
+    46.5058,
+    12.9369
   ],
   "stats": {
-    "slopes": "23.7 km",
-    "lifts": 17,
-    "elevation": "950m - 1970m",
-    "drop": "1020m"
+    "slopes": "22.5 km",
+    "lifts": 16,
+    "elevation": "890m - 1964m",
+    "drop": "1074m"
+  },
+  "sources": {
+    "osm": "2026-12-03T01:52:59Z",
+    "elevation": "Copernicus GLO-30",
+    "elevationNotice": "produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.",
+    "generated": "2026-12-03"
   },
   "nodes": [
     {
       "id": "node_0",
-      "name": "Tappeto Cima Zoncolan (Base)",
-      "lat": 46.505823,
-      "lng": 12.931552,
-      "type": "station"
+      "name": "Junction: 2 A -Variante Zoncolan 2",
+      "lat": 46.506729,
+      "lng": 12.932597,
+      "type": "intersection",
+      "ele": 1709
     },
     {
       "id": "node_1",
-      "name": "Tappeto Cima Zoncolan (Summit / Top)",
-      "lat": 46.505321,
-      "lng": 12.930361,
-      "type": "station"
+      "name": "Junction: 2 A -Variante Zoncolan 2",
+      "lat": 46.506281,
+      "lng": 12.932698,
+      "type": "intersection",
+      "ele": 1700
     },
     {
       "id": "node_2",
-      "name": "Seggiovia Cuel d'Ajar (Mid-Station / Hub)",
-      "lat": 46.510723,
-      "lng": 12.950905,
-      "type": "station"
+      "name": "Seggiovia Valvan (Base)",
+      "lat": 46.511621,
+      "lng": 12.951155,
+      "type": "station",
+      "ele": 1315
     },
     {
       "id": "node_3",
-      "name": "Seggiovia Cuel d'Ajar (Summit / Top)",
-      "lat": 46.501749,
-      "lng": 12.944372,
-      "type": "station"
+      "name": "Tappeto Collegamento Cjalcenal (Summit / Top)",
+      "lat": 46.511076,
+      "lng": 12.951081,
+      "type": "station",
+      "ele": 1315
     },
     {
       "id": "node_4",
-      "name": "Lavet (Base)",
-      "lat": 46.521052,
-      "lng": 12.921372,
-      "type": "station"
-    },
-    {
-      "id": "node_5",
-      "name": "Lavet (Summit / Top)",
-      "lat": 46.514394,
-      "lng": 12.926937,
-      "type": "station"
-    },
-    {
-      "id": "node_6",
-      "name": "Seggiovia Tamai 2000 (Base)",
-      "lat": 46.501306,
-      "lng": 12.942045,
-      "type": "station"
-    },
-    {
-      "id": "node_7",
-      "name": "Seggiovia Tamai 2000 (Summit / Top)",
-      "lat": 46.493655,
-      "lng": 12.93293,
-      "type": "station"
-    },
-    {
-      "id": "node_8",
-      "name": "Seggiovia Valvan (Base)",
-      "lat": 46.511683,
-      "lng": 12.951112,
-      "type": "station"
-    },
-    {
-      "id": "node_9",
-      "name": "Seggiovia Valvan (Summit / Top)",
-      "lat": 46.506439,
-      "lng": 12.932566,
-      "type": "station"
-    },
-    {
-      "id": "node_10",
-      "name": "Funivia Funifor Monte Zoncolan (Base)",
-      "lat": 46.521537,
-      "lng": 12.919839,
-      "type": "station"
-    },
-    {
-      "id": "node_11",
-      "name": "Funivia Funifor Monte Zoncolan (Summit / Top)",
-      "lat": 46.507218,
-      "lng": 12.932363,
-      "type": "station"
-    },
-    {
-      "id": "node_12",
-      "name": "Seggiovia Cima Tamai (Base)",
-      "lat": 46.495003,
-      "lng": 12.935257,
-      "type": "station"
-    },
-    {
-      "id": "node_13",
-      "name": "Seggiovia Cima Tamai (Summit / Top)",
-      "lat": 46.490463,
-      "lng": 12.936379,
-      "type": "station"
-    },
-    {
-      "id": "node_14",
-      "name": "Madessa 1 (Base)",
-      "lat": 46.520636,
-      "lng": 12.920482,
-      "type": "station"
-    },
-    {
-      "id": "node_15",
-      "name": "Madessa 1 (Summit / Top)",
-      "lat": 46.519953,
-      "lng": 12.921745,
-      "type": "station"
-    },
-    {
-      "id": "node_16",
-      "name": "Madessa 1 (Base)",
-      "lat": 46.520371,
-      "lng": 12.919721,
-      "type": "station"
-    },
-    {
-      "id": "node_17",
-      "name": "Madessa 1 (Summit / Top)",
-      "lat": 46.519725,
-      "lng": 12.920654,
-      "type": "station"
-    },
-    {
-      "id": "node_18",
-      "name": "Tappeto Lausc (Base)",
-      "lat": 46.511967,
-      "lng": 12.950738,
-      "type": "station"
-    },
-    {
-      "id": "node_19",
-      "name": "Tappeto Lausc (Summit / Top)",
-      "lat": 46.511411,
-      "lng": 12.948856,
-      "type": "station"
-    },
-    {
-      "id": "node_20",
-      "name": "Tappeto Cjalcenal (Base)",
-      "lat": 46.510621,
-      "lng": 12.952208,
-      "type": "station"
-    },
-    {
-      "id": "node_21",
-      "name": "Skilift Arvenis (Base)",
-      "lat": 46.500244,
-      "lng": 12.93568,
-      "type": "station"
-    },
-    {
-      "id": "node_22",
-      "name": "Skilift Arvenis (Summit / Top)",
-      "lat": 46.496017,
-      "lng": 12.934698,
-      "type": "station"
-    },
-    {
-      "id": "node_23",
-      "name": "Seggiovia Giro d'Italia (Base)",
-      "lat": 46.504619,
-      "lng": 12.941846,
-      "type": "station"
-    },
-    {
-      "id": "node_24",
-      "name": "Seggiovia Giro d'Italia (Summit / Top)",
-      "lat": 46.500305,
-      "lng": 12.928347,
-      "type": "station"
-    },
-    {
-      "id": "node_25",
-      "name": "Tappeto Collegamento Parcheggi - Casse Skipass (Base)",
-      "lat": 46.51271,
-      "lng": 12.951049,
-      "type": "station"
-    },
-    {
-      "id": "node_26",
-      "name": "Tappeto Collegamento Parcheggi - Casse Skipass (Summit / Top)",
-      "lat": 46.512213,
-      "lng": 12.951282,
-      "type": "station"
-    },
-    {
-      "id": "node_27",
-      "name": "Tappeto Collegamento Cjalcenal (Summit / Top)",
-      "lat": 46.511457,
-      "lng": 12.951167,
-      "type": "station"
-    },
-    {
-      "id": "node_28",
-      "name": "Madessa 3 (Base)",
-      "lat": 46.520522,
-      "lng": 12.916939,
-      "type": "station"
-    },
-    {
-      "id": "node_29",
-      "name": "Madessa 3 (Summit / Top)",
-      "lat": 46.519661,
-      "lng": 12.916582,
-      "type": "station"
-    },
-    {
-      "id": "node_30",
-      "name": "Madessa 2 (Base)",
-      "lat": 46.519811,
-      "lng": 12.918905,
-      "type": "station"
-    },
-    {
-      "id": "node_31",
-      "name": "Madessa 2 (Summit / Top)",
-      "lat": 46.519265,
-      "lng": 12.918584,
-      "type": "station"
-    },
-    {
-      "id": "node_32",
-      "name": "Junction: 2 A -Variante Zoncolan 2",
-      "lat": 46.506889,
-      "lng": 12.932599,
-      "type": "intersection"
-    },
-    {
-      "id": "node_33",
       "name": "Junction: Zoncolan 1",
       "lat": 46.509444,
       "lng": 12.939601,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1485
     },
     {
-      "id": "node_34",
+      "id": "node_5",
       "name": "Junction: Zoncolan 2",
       "lat": 46.509689,
       "lng": 12.941329,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1446
     },
     {
-      "id": "node_35",
+      "id": "node_6",
       "name": "Junction: Zoncolan 1",
       "lat": 46.51055,
       "lng": 12.942731,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1408
+    },
+    {
+      "id": "node_7",
+      "name": "Junction: Zoncolan 2",
+      "lat": 46.510292,
+      "lng": 12.943524,
+      "type": "intersection",
+      "ele": 1399
+    },
+    {
+      "id": "node_8",
+      "name": "Seggiovia Cuel d'Ajar (Summit / Top)",
+      "lat": 46.501749,
+      "lng": 12.944372,
+      "type": "station",
+      "ele": 1534
+    },
+    {
+      "id": "node_9",
+      "name": "Junction: Zoncolan 4",
+      "lat": 46.501131,
+      "lng": 12.94309,
+      "type": "intersection",
+      "ele": 1515
+    },
+    {
+      "id": "node_10",
+      "name": "Junction: Zoncolan 4",
+      "lat": 46.501958,
+      "lng": 12.942108,
+      "type": "intersection",
+      "ele": 1502
+    },
+    {
+      "id": "node_11",
+      "name": "Junction: Zoncolan 4",
+      "lat": 46.503282,
+      "lng": 12.942318,
+      "type": "intersection",
+      "ele": 1478
+    },
+    {
+      "id": "node_12",
+      "name": "Junction: Zoncolan 4",
+      "lat": 46.504005,
+      "lng": 12.942381,
+      "type": "intersection",
+      "ele": 1468
+    },
+    {
+      "id": "node_13",
+      "name": "Junction: Zoncolan 4",
+      "lat": 46.505135,
+      "lng": 12.942816,
+      "type": "intersection",
+      "ele": 1457
+    },
+    {
+      "id": "node_14",
+      "name": "Junction: Zoncolan 4",
+      "lat": 46.50634,
+      "lng": 12.946263,
+      "type": "intersection",
+      "ele": 1402
+    },
+    {
+      "id": "node_15",
+      "name": "Junction: Zoncolan 4",
+      "lat": 46.507668,
+      "lng": 12.947028,
+      "type": "intersection",
+      "ele": 1367
+    },
+    {
+      "id": "node_16",
+      "name": "Junction: Zoncolan 4",
+      "lat": 46.508799,
+      "lng": 12.946045,
+      "type": "intersection",
+      "ele": 1350
+    },
+    {
+      "id": "node_17",
+      "name": "Junction: Zoncolan 4",
+      "lat": 46.509465,
+      "lng": 12.946306,
+      "type": "intersection",
+      "ele": 1347
+    },
+    {
+      "id": "node_18",
+      "name": "Junction: Zoncolan 4",
+      "lat": 46.510031,
+      "lng": 12.94696,
+      "type": "intersection",
+      "ele": 1343
+    },
+    {
+      "id": "node_19",
+      "name": "Junction: Zoncolan 3 - Bassa",
+      "lat": 46.506676,
+      "lng": 12.942795,
+      "type": "intersection",
+      "ele": 1436
+    },
+    {
+      "id": "node_20",
+      "name": "Junction: Zoncolan 3 - Bassa",
+      "lat": 46.5108,
+      "lng": 12.948694,
+      "type": "intersection",
+      "ele": 1332
+    },
+    {
+      "id": "node_21",
+      "name": "Seggiovia Giro d'Italia (Summit / Top)",
+      "lat": 46.500305,
+      "lng": 12.928347,
+      "type": "station",
+      "ele": 1759
+    },
+    {
+      "id": "node_22",
+      "name": "Junction: Goles",
+      "lat": 46.501877,
+      "lng": 12.927119,
+      "type": "intersection",
+      "ele": 1737
+    },
+    {
+      "id": "node_23",
+      "name": "Junction: Goles",
+      "lat": 46.50312,
+      "lng": 12.929354,
+      "type": "intersection",
+      "ele": 1688
+    },
+    {
+      "id": "node_24",
+      "name": "Junction: Goles",
+      "lat": 46.50403,
+      "lng": 12.933581,
+      "type": "intersection",
+      "ele": 1624
+    },
+    {
+      "id": "node_25",
+      "name": "Tappeto Cima Zoncolan (Summit / Top)",
+      "lat": 46.505321,
+      "lng": 12.930361,
+      "type": "station",
+      "ele": 1723
+    },
+    {
+      "id": "node_26",
+      "name": "Junction: A - Skiweg Goles",
+      "lat": 46.501294,
+      "lng": 12.931282,
+      "type": "intersection",
+      "ele": 1709
+    },
+    {
+      "id": "node_27",
+      "name": "Junction: 5 A - Variante Goles",
+      "lat": 46.502829,
+      "lng": 12.934023,
+      "type": "intersection",
+      "ele": 1608
+    },
+    {
+      "id": "node_28",
+      "name": "Junction: Tamai 1",
+      "lat": 46.500179,
+      "lng": 12.935104,
+      "type": "intersection",
+      "ele": 1674
+    },
+    {
+      "id": "node_29",
+      "name": "Junction: Tamai 1",
+      "lat": 46.500596,
+      "lng": 12.934927,
+      "type": "intersection",
+      "ele": 1667
+    },
+    {
+      "id": "node_30",
+      "name": "Junction: Tamai 1",
+      "lat": 46.501574,
+      "lng": 12.941503,
+      "type": "intersection",
+      "ele": 1512
+    },
+    {
+      "id": "node_31",
+      "name": "Junction: B - Skiweg Arvenis 1",
+      "lat": 46.499867,
+      "lng": 12.934508,
+      "type": "intersection",
+      "ele": 1687
+    },
+    {
+      "id": "node_32",
+      "name": "Tappeto Cima Zoncolan (Base)",
+      "lat": 46.505823,
+      "lng": 12.931552,
+      "type": "station",
+      "ele": 1712
+    },
+    {
+      "id": "node_33",
+      "name": "Seggiovia Valvan (Summit / Top)",
+      "lat": 46.50633,
+      "lng": 12.932223,
+      "type": "station",
+      "ele": 1710
+    },
+    {
+      "id": "node_34",
+      "name": "Seggiovia Giro d'Italia (Base)",
+      "lat": 46.504591,
+      "lng": 12.941956,
+      "type": "station",
+      "ele": 1461
+    },
+    {
+      "id": "node_35",
+      "name": "Junction: Zoncolan 2",
+      "lat": 46.506228,
+      "lng": 12.934019,
+      "type": "intersection",
+      "ele": 1666
     },
     {
       "id": "node_36",
       "name": "Junction: Zoncolan 2",
-      "lat": 46.510292,
-      "lng": 12.943524,
-      "type": "intersection"
+      "lat": 46.506907,
+      "lng": 12.935306,
+      "type": "intersection",
+      "ele": 1628
     },
     {
       "id": "node_37",
-      "name": "Junction: Zoncolan 4",
-      "lat": 46.501131,
-      "lng": 12.94309,
-      "type": "intersection"
-    },
-    {
-      "id": "node_38",
-      "name": "Junction: Zoncolan 4",
-      "lat": 46.501958,
-      "lng": 12.942108,
-      "type": "intersection"
-    },
-    {
-      "id": "node_39",
-      "name": "Junction: Zoncolan 4",
-      "lat": 46.503282,
-      "lng": 12.942318,
-      "type": "intersection"
-    },
-    {
-      "id": "node_40",
-      "name": "Junction: Zoncolan 4",
-      "lat": 46.504005,
-      "lng": 12.942381,
-      "type": "intersection"
-    },
-    {
-      "id": "node_41",
-      "name": "Junction: Zoncolan 4",
-      "lat": 46.505135,
-      "lng": 12.942816,
-      "type": "intersection"
-    },
-    {
-      "id": "node_42",
-      "name": "Junction: Zoncolan 4",
-      "lat": 46.50634,
-      "lng": 12.946263,
-      "type": "intersection"
-    },
-    {
-      "id": "node_43",
-      "name": "Junction: Zoncolan 4",
-      "lat": 46.507668,
-      "lng": 12.947028,
-      "type": "intersection"
-    },
-    {
-      "id": "node_44",
-      "name": "Junction: Zoncolan 4",
-      "lat": 46.508799,
-      "lng": 12.946045,
-      "type": "intersection"
-    },
-    {
-      "id": "node_45",
-      "name": "Junction: Zoncolan 4",
-      "lat": 46.509465,
-      "lng": 12.946306,
-      "type": "intersection"
-    },
-    {
-      "id": "node_46",
-      "name": "Junction: Zoncolan 4",
-      "lat": 46.510031,
-      "lng": 12.94696,
-      "type": "intersection"
-    },
-    {
-      "id": "node_47",
-      "name": "Junction: Zoncolan 3 - Bassa",
-      "lat": 46.506676,
-      "lng": 12.942795,
-      "type": "intersection"
-    },
-    {
-      "id": "node_48",
-      "name": "Junction: Zoncolan 3 - Bassa",
-      "lat": 46.5108,
-      "lng": 12.948694,
-      "type": "intersection"
-    },
-    {
-      "id": "node_49",
-      "name": "Junction: Goles",
-      "lat": 46.501877,
-      "lng": 12.927119,
-      "type": "intersection"
-    },
-    {
-      "id": "node_50",
-      "name": "Junction: Goles",
-      "lat": 46.50312,
-      "lng": 12.929354,
-      "type": "intersection"
-    },
-    {
-      "id": "node_51",
-      "name": "Junction: Goles",
-      "lat": 46.50403,
-      "lng": 12.933581,
-      "type": "intersection"
-    },
-    {
-      "id": "node_52",
-      "name": "Junction: A - Skiweg Goles",
-      "lat": 46.501294,
-      "lng": 12.931282,
-      "type": "intersection"
-    },
-    {
-      "id": "node_53",
-      "name": "Junction: 5 A - Variante Goles",
-      "lat": 46.502829,
-      "lng": 12.934023,
-      "type": "intersection"
-    },
-    {
-      "id": "node_54",
-      "name": "Junction: Tamai 1",
-      "lat": 46.500179,
-      "lng": 12.935104,
-      "type": "intersection"
-    },
-    {
-      "id": "node_55",
-      "name": "Junction: Tamai 1",
-      "lat": 46.500596,
-      "lng": 12.934927,
-      "type": "intersection"
-    },
-    {
-      "id": "node_56",
-      "name": "Junction: Tamai 1",
-      "lat": 46.501574,
-      "lng": 12.941503,
-      "type": "intersection"
-    },
-    {
-      "id": "node_57",
-      "name": "Junction: B - Skiweg Arvenis 1",
-      "lat": 46.499867,
-      "lng": 12.934508,
-      "type": "intersection"
-    },
-    {
-      "id": "node_58",
-      "name": "Junction: Zoncolan 2",
-      "lat": 46.506304,
-      "lng": 12.932236,
-      "type": "intersection"
-    },
-    {
-      "id": "node_59",
-      "name": "Junction #60",
-      "lat": 46.504549,
-      "lng": 12.94212,
-      "type": "intersection"
-    },
-    {
-      "id": "node_60",
-      "name": "Junction: Zoncolan 2",
-      "lat": 46.506907,
-      "lng": 12.935306,
-      "type": "intersection"
-    },
-    {
-      "id": "node_61",
       "name": "Junction: Zoncolan 2",
       "lat": 46.507194,
       "lng": 12.937073,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1581
     },
     {
-      "id": "node_62",
+      "id": "node_38",
       "name": "Junction: Zoncolan 2",
       "lat": 46.511264,
       "lng": 12.948976,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1332
     },
     {
-      "id": "node_63",
+      "id": "node_39",
       "name": "Junction: Zoncolan 1",
-      "lat": 46.507211,
-      "lng": 12.933016,
-      "type": "intersection"
+      "lat": 46.507167,
+      "lng": 12.932883,
+      "type": "intersection",
+      "ele": 1707
     },
     {
-      "id": "node_64",
+      "id": "node_40",
       "name": "Junction: Zoncolan 1",
       "lat": 46.511316,
       "lng": 12.948352,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1340
     },
     {
-      "id": "node_65",
+      "id": "node_41",
+      "name": "Seggiovia Cima Tamai (Summit / Top)",
+      "lat": 46.490463,
+      "lng": 12.936379,
+      "type": "station",
+      "ele": 1964
+    },
+    {
+      "id": "node_42",
       "name": "Junction: Tamai",
       "lat": 46.494975,
       "lng": 12.935009,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1742
     },
     {
-      "id": "node_66",
+      "id": "node_43",
       "name": "Junction: Tamai",
       "lat": 46.496299,
       "lng": 12.935729,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1739
     },
     {
-      "id": "node_67",
+      "id": "node_44",
       "name": "Junction: Tamai",
       "lat": 46.496707,
       "lng": 12.93617,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1734
     },
     {
-      "id": "node_68",
+      "id": "node_45",
+      "name": "Seggiovia Cuel d'Ajar (Mid-Station / Hub)",
+      "lat": 46.510667,
+      "lng": 12.950914,
+      "type": "station",
+      "ele": 1312
+    },
+    {
+      "id": "node_46",
+      "name": "Seggiovia Tamai 2000 (Base)",
+      "lat": 46.501306,
+      "lng": 12.942045,
+      "type": "station",
+      "ele": 1511
+    },
+    {
+      "id": "node_47",
+      "name": "Seggiovia Tamai 2000 (Summit / Top)",
+      "lat": 46.493655,
+      "lng": 12.93293,
+      "type": "station",
+      "ele": 1803
+    },
+    {
+      "id": "node_48",
+      "name": "Funivia Funifor Monte Zoncolan (Base)",
+      "lat": 46.521537,
+      "lng": 12.919839,
+      "type": "station",
+      "ele": 891
+    },
+    {
+      "id": "node_49",
+      "name": "Funivia Funifor Monte Zoncolan (Summit / Top)",
+      "lat": 46.507249,
+      "lng": 12.932278,
+      "type": "station",
+      "ele": 1714
+    },
+    {
+      "id": "node_50",
       "name": "Junction: Canalone",
       "lat": 46.511927,
       "lng": 12.930943,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1355
     },
     {
-      "id": "node_69",
+      "id": "node_51",
       "name": "Junction: Canalone",
       "lat": 46.51273,
       "lng": 12.92893,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1276
     },
     {
-      "id": "node_70",
+      "id": "node_52",
       "name": "Junction: Canalone",
       "lat": 46.51276,
       "lng": 12.928645,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1268
     },
     {
-      "id": "node_71",
+      "id": "node_53",
+      "name": "Madessa 3 (Summit / Top)",
+      "lat": 46.519661,
+      "lng": 12.916582,
+      "type": "station",
+      "ele": 906
+    },
+    {
+      "id": "node_54",
+      "name": "Madessa 1 (Base)",
+      "lat": 46.520371,
+      "lng": 12.919721,
+      "type": "station",
+      "ele": 890
+    },
+    {
+      "id": "node_55",
+      "name": "Madessa 1 (Base)",
+      "lat": 46.520636,
+      "lng": 12.920482,
+      "type": "station",
+      "ele": 893
+    },
+    {
+      "id": "node_56",
+      "name": "Seggiovia Cima Tamai (Base)",
+      "lat": 46.495003,
+      "lng": 12.935257,
+      "type": "station",
+      "ele": 1740
+    },
+    {
+      "id": "node_57",
       "name": "Junction: 8 A - Variante Tamai 2",
       "lat": 46.494262,
       "lng": 12.932054,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1788
     },
     {
-      "id": "node_72",
+      "id": "node_58",
       "name": "Junction: 8 A - Variante Tamai 2",
       "lat": 46.49486,
       "lng": 12.932454,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1765
     },
     {
-      "id": "node_73",
+      "id": "node_59",
+      "name": "Junction: 8 A - Variante Tamai 2",
+      "lat": 46.495774,
+      "lng": 12.933646,
+      "type": "intersection",
+      "ele": 1754
+    },
+    {
+      "id": "node_60",
+      "name": "Skilift Arvenis (Summit / Top)",
+      "lat": 46.49599,
+      "lng": 12.934522,
+      "type": "station",
+      "ele": 1750
+    },
+    {
+      "id": "node_61",
+      "name": "Junction: 8 A - Variante Tamai 2",
+      "lat": 46.496056,
+      "lng": 12.934962,
+      "type": "intersection",
+      "ele": 1745
+    },
+    {
+      "id": "node_62",
       "name": "Junction: 8 A - Variante Tamai 2",
       "lat": 46.497159,
       "lng": 12.937169,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1726
     },
     {
-      "id": "node_74",
+      "id": "node_63",
       "name": "Junction: 8 A - Variante Tamai 2",
       "lat": 46.497836,
       "lng": 12.937872,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1706
     },
     {
-      "id": "node_75",
+      "id": "node_64",
       "name": "Junction: 8 A - Variante Tamai 2",
       "lat": 46.497816,
       "lng": 12.938942,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1690
     },
     {
-      "id": "node_76",
+      "id": "node_65",
       "name": "Junction: Area Freestyle",
       "lat": 46.49652,
       "lng": 12.935617,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1740
     },
     {
-      "id": "node_77",
+      "id": "node_66",
       "name": "Junction: Area Freestyle",
       "lat": 46.497369,
       "lng": 12.936562,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1725
     },
     {
-      "id": "node_78",
+      "id": "node_67",
       "name": "Junction: Area Freestyle",
       "lat": 46.500178,
       "lng": 12.935742,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1670
     },
     {
-      "id": "node_79",
+      "id": "node_68",
+      "name": "Madessa 1 (Summit / Top)",
+      "lat": 46.519953,
+      "lng": 12.921745,
+      "type": "station",
+      "ele": 916
+    },
+    {
+      "id": "node_69",
+      "name": "Madessa 1 (Summit / Top)",
+      "lat": 46.519725,
+      "lng": 12.920654,
+      "type": "station",
+      "ele": 909
+    },
+    {
+      "id": "node_70",
+      "name": "Tappeto Lausc (Base)",
+      "lat": 46.511967,
+      "lng": 12.950738,
+      "type": "station",
+      "ele": 1315
+    },
+    {
+      "id": "node_71",
+      "name": "Tappeto Lausc (Summit / Top)",
+      "lat": 46.511411,
+      "lng": 12.948856,
+      "type": "station",
+      "ele": 1333
+    },
+    {
+      "id": "node_72",
+      "name": "Tappeto Cjalcenal (Base)",
+      "lat": 46.510621,
+      "lng": 12.952208,
+      "type": "station",
+      "ele": 1301
+    },
+    {
+      "id": "node_73",
+      "name": "Skilift Arvenis (Base)",
+      "lat": 46.500244,
+      "lng": 12.93568,
+      "type": "station",
+      "ele": 1670
+    },
+    {
+      "id": "node_74",
+      "name": "Tappeto Collegamento Parcheggi - Casse Skipass (Summit / Top)",
+      "lat": 46.512213,
+      "lng": 12.951282,
+      "type": "station",
+      "ele": 1311
+    },
+    {
+      "id": "node_75",
       "name": "Junction: Collegamento Valvan - Parcheggi",
       "lat": 46.512628,
       "lng": 12.951881,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1303
     },
     {
-      "id": "node_80",
-      "name": "Junction #81",
+      "id": "node_76",
+      "name": "Junction #77",
       "lat": 46.512371,
       "lng": 12.950145,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1306
     },
     {
-      "id": "node_81",
+      "id": "node_77",
+      "name": "Junction: Skiweb Cuel Picciul",
+      "lat": 46.514401,
+      "lng": 12.927005,
+      "type": "intersection",
+      "ele": 1320
+    },
+    {
+      "id": "node_78",
       "name": "Junction: 8b - Vecchia Tamai",
       "lat": 46.498758,
       "lng": 12.940086,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1637
     },
     {
-      "id": "node_82",
+      "id": "node_79",
       "name": "Junction: 3 A - Zoncolan 3 - Alta",
       "lat": 46.503313,
       "lng": 12.939152,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1541
     },
     {
-      "id": "node_83",
+      "id": "node_80",
       "name": "Junction: 3 A - Zoncolan 3 - Alta",
       "lat": 46.502455,
       "lng": 12.93598,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1580
     },
     {
-      "id": "node_84",
+      "id": "node_81",
+      "name": "Junction: C - Skiweg Arvenis 2",
+      "lat": 46.496762,
+      "lng": 12.934266,
+      "type": "intersection",
+      "ele": 1743
+    },
+    {
+      "id": "node_82",
       "name": "Junction: Campo Scuola Cjalcenal",
       "lat": 46.510675,
       "lng": 12.951688,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1306
     },
     {
-      "id": "node_85",
+      "id": "node_83",
       "name": "Junction: 2 C - Variante Laugiane",
       "lat": 46.507394,
       "lng": 12.939878,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1512
+    },
+    {
+      "id": "node_84",
+      "name": "Tappeto Collegamento Parcheggi - Casse Skipass (Base)",
+      "lat": 46.51271,
+      "lng": 12.951049,
+      "type": "station",
+      "ele": 1302
+    },
+    {
+      "id": "node_85",
+      "name": "Junction: 6 A - Arvenis",
+      "lat": 46.496433,
+      "lng": 12.935036,
+      "type": "intersection",
+      "ele": 1745
     },
     {
       "id": "node_86",
       "name": "Junction: 6 A - Arvenis",
-      "lat": 46.496433,
-      "lng": 12.935036,
-      "type": "intersection"
+      "lat": 46.496548,
+      "lng": 12.934551,
+      "type": "intersection",
+      "ele": 1747
     },
     {
       "id": "node_87",
-      "name": "Junction: 6 A - Arvenis",
-      "lat": 46.496584,
-      "lng": 12.934497,
-      "type": "intersection"
+      "name": "Junction #88",
+      "lat": 46.506687,
+      "lng": 12.932079,
+      "type": "intersection",
+      "ele": 1713
     },
     {
       "id": "node_88",
-      "name": "Junction #89",
-      "lat": 46.506663,
-      "lng": 12.932074,
-      "type": "intersection"
-    },
-    {
-      "id": "node_89",
       "name": "Junction: Arena Freestyle",
       "lat": 46.499727,
       "lng": 12.935937,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1675
+    },
+    {
+      "id": "node_89",
+      "name": "Madessa 3 (Base)",
+      "lat": 46.520522,
+      "lng": 12.916939,
+      "type": "station",
+      "ele": 893
     },
     {
       "id": "node_90",
-      "name": "Junction #91",
-      "lat": 46.511081,
-      "lng": 12.95125,
-      "type": "intersection"
+      "name": "Junction: Skiweb Stella Alpina",
+      "lat": 46.514463,
+      "lng": 12.927515,
+      "type": "intersection",
+      "ele": 1328
     },
     {
       "id": "node_91",
-      "name": "Junction: Skiweb Stella Alpina",
-      "lat": 46.51447,
-      "lng": 12.927342,
-      "type": "intersection"
+      "name": "Madessa 2 (Summit / Top)",
+      "lat": 46.519265,
+      "lng": 12.918584,
+      "type": "station",
+      "ele": 904
+    },
+    {
+      "id": "node_92",
+      "name": "Madessa 2 (Base)",
+      "lat": 46.519811,
+      "lng": 12.918905,
+      "type": "station",
+      "ele": 895
     }
   ],
   "edges": [
     {
-      "id": "lift_29153417",
-      "name": "Tappeto Cima Zoncolan",
-      "type": "lift",
-      "from": "node_0",
-      "to": "node_1",
-      "distance": 0.11,
-      "duration": 2,
-      "elevation": 24,
-      "geometry": [
-        [
-          46.505866,
-          12.931589
-        ],
-        [
-          46.505373,
-          12.930347
-        ]
-      ],
-      "subtype": "magic_carpet",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_79596437",
-      "name": "Seggiovia Cuel d'Ajar",
-      "type": "lift",
-      "from": "node_2",
-      "to": "node_3",
-      "distance": 1.1,
-      "duration": 4,
-      "elevation": 242,
-      "geometry": [
-        [
-          46.510661,
-          12.95061
-        ],
-        [
-          46.510408,
-          12.950434
-        ],
-        [
-          46.509592,
-          12.949864
-        ],
-        [
-          46.509108,
-          12.949525
-        ],
-        [
-          46.508162,
-          12.948857
-        ],
-        [
-          46.507006,
-          12.948047
-        ],
-        [
-          46.506671,
-          12.947815
-        ],
-        [
-          46.505747,
-          12.947159
-        ],
-        [
-          46.505053,
-          12.946682
-        ],
-        [
-          46.504345,
-          12.946188
-        ],
-        [
-          46.503501,
-          12.945595
-        ],
-        [
-          46.502979,
-          12.94523
-        ],
-        [
-          46.502812,
-          12.945113
-        ],
-        [
-          46.502057,
-          12.944587
-        ],
-        [
-          46.501997,
-          12.944543
-        ],
-        [
-          46.501749,
-          12.944372
-        ]
-      ],
-      "subtype": "chair_lift",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_79596511",
-      "name": "Lavet",
-      "type": "lift",
-      "from": "node_4",
-      "to": "node_5",
-      "distance": 0.85,
-      "duration": 3,
-      "elevation": 187,
-      "geometry": [
-        [
-          46.521052,
-          12.921372
-        ],
-        [
-          46.520659,
-          12.921721
-        ],
-        [
-          46.520154,
-          12.922168
-        ],
-        [
-          46.519444,
-          12.922799
-        ],
-        [
-          46.518916,
-          12.923267
-        ],
-        [
-          46.518634,
-          12.923517
-        ],
-        [
-          46.51818,
-          12.92392
-        ],
-        [
-          46.517495,
-          12.924527
-        ],
-        [
-          46.516834,
-          12.925114
-        ],
-        [
-          46.516115,
-          12.925752
-        ],
-        [
-          46.515877,
-          12.925963
-        ],
-        [
-          46.515385,
-          12.926399
-        ],
-        [
-          46.514837,
-          12.926885
-        ],
-        [
-          46.514563,
-          12.927129
-        ]
-      ],
-      "subtype": "chair_lift",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_79596581",
-      "name": "Seggiovia Tamai 2000",
-      "type": "lift",
-      "from": "node_6",
-      "to": "node_7",
-      "distance": 1.09,
-      "duration": 4,
-      "elevation": 239,
-      "geometry": [
-        [
-          46.501153,
-          12.941983
-        ],
-        [
-          46.501021,
-          12.941828
-        ],
-        [
-          46.50098,
-          12.941779
-        ],
-        [
-          46.500846,
-          12.941621
-        ],
-        [
-          46.500118,
-          12.940766
-        ],
-        [
-          46.499501,
-          12.940038
-        ],
-        [
-          46.498583,
-          12.938954
-        ],
-        [
-          46.49798,
-          12.938252
-        ],
-        [
-          46.497426,
-          12.937585
-        ],
-        [
-          46.496497,
-          12.936499
-        ],
-        [
-          46.496133,
-          12.936069
-        ],
-        [
-          46.495045,
-          12.934786
-        ],
-        [
-          46.494377,
-          12.93401
-        ],
-        [
-          46.494332,
-          12.93395
-        ],
-        [
-          46.493832,
-          12.933365
-        ],
-        [
-          46.493788,
-          12.933309
-        ],
-        [
-          46.49357,
-          12.933053
-        ]
-      ],
-      "subtype": "chair_lift",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_79596639",
-      "name": "Seggiovia Valvan",
-      "type": "lift",
-      "from": "node_8",
-      "to": "node_9",
-      "distance": 1.54,
-      "duration": 6,
-      "elevation": 338,
-      "geometry": [
-        [
-          46.511597,
-          12.950972
-        ],
-        [
-          46.511529,
-          12.950704
-        ],
-        [
-          46.511374,
-          12.950131
-        ],
-        [
-          46.510979,
-          12.948662
-        ],
-        [
-          46.510472,
-          12.946784
-        ],
-        [
-          46.510017,
-          12.945078
-        ],
-        [
-          46.509693,
-          12.943874
-        ],
-        [
-          46.509509,
-          12.943184
-        ],
-        [
-          46.509156,
-          12.941868
-        ],
-        [
-          46.508649,
-          12.939984
-        ],
-        [
-          46.508402,
-          12.939057
-        ],
-        [
-          46.508256,
-          12.938525
-        ],
-        [
-          46.508102,
-          12.93794
-        ],
-        [
-          46.507957,
-          12.937407
-        ],
-        [
-          46.507691,
-          12.936425
-        ],
-        [
-          46.507495,
-          12.935705
-        ],
-        [
-          46.507134,
-          12.934361
-        ],
-        [
-          46.507115,
-          12.934295
-        ],
-        [
-          46.506888,
-          12.933436
-        ],
-        [
-          46.506684,
-          12.932668
-        ],
-        [
-          46.506563,
-          12.932201
-        ]
-      ],
-      "subtype": "chair_lift",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_79596762",
-      "name": "Funivia Funifor Monte Zoncolan",
-      "type": "lift",
-      "from": "node_10",
-      "to": "node_11",
-      "distance": 1.85,
-      "duration": 5,
-      "elevation": 407,
-      "geometry": [
-        [
-          46.521537,
-          12.919839
-        ],
-        [
-          46.514492,
-          12.925972
-        ],
-        [
-          46.507249,
-          12.932278
-        ]
-      ],
-      "subtype": "cable_car",
-      "bidirectional": true,
-      "operatingHours": "08:30-17:00"
-    },
-    {
-      "id": "lift_249172671",
-      "name": "Seggiovia Cima Tamai",
-      "type": "lift",
-      "from": "node_12",
-      "to": "node_13",
-      "distance": 0.51,
-      "duration": 2,
-      "elevation": 112,
-      "geometry": [
-        [
-          46.495003,
-          12.935257
-        ],
-        [
-          46.494891,
-          12.93528
-        ],
-        [
-          46.494573,
-          12.935352
-        ],
-        [
-          46.493582,
-          12.935571
-        ],
-        [
-          46.49297,
-          12.935708
-        ],
-        [
-          46.492451,
-          12.935824
-        ],
-        [
-          46.49135,
-          12.93607
-        ],
-        [
-          46.490761,
-          12.936202
-        ],
-        [
-          46.490705,
-          12.936215
-        ],
-        [
-          46.490485,
-          12.936263
-        ]
-      ],
-      "subtype": "chair_lift",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_325097748",
-      "name": "Madessa 1",
-      "type": "lift",
-      "from": "node_14",
-      "to": "node_15",
-      "distance": 0.13,
-      "duration": 2,
-      "elevation": 28,
-      "geometry": [
-        [
-          46.520648,
-          12.92045
-        ],
-        [
-          46.519951,
-          12.92175
-        ]
-      ],
-      "subtype": "magic_carpet",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_325097749",
-      "name": "Madessa 1",
-      "type": "lift",
-      "from": "node_16",
-      "to": "node_17",
-      "distance": 0.1,
-      "duration": 2,
-      "elevation": 22,
-      "geometry": [
-        [
-          46.52035,
-          12.919689
-        ],
-        [
-          46.519724,
-          12.920658
-        ]
-      ],
-      "subtype": "magic_carpet",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_325098147",
-      "name": "Tappeto Lausc",
-      "type": "lift",
-      "from": "node_18",
-      "to": "node_19",
-      "distance": 0.16,
-      "duration": 2,
-      "elevation": 35,
-      "geometry": [
-        [
-          46.512053,
-          12.950663
-        ],
-        [
-          46.511451,
-          12.948826
-        ]
-      ],
-      "subtype": "magic_carpet",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_325098299",
-      "name": "Tappeto Cjalcenal",
-      "type": "lift",
-      "from": "node_20",
-      "to": "node_2",
-      "distance": 0.1,
-      "duration": 2,
-      "elevation": 22,
-      "geometry": [
-        [
-          46.510543,
-          12.952288
-        ],
-        [
-          46.510587,
-          12.951037
-        ]
-      ],
-      "subtype": "magic_carpet",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_325098813",
-      "name": "Skilift Arvenis",
-      "type": "lift",
-      "from": "node_21",
-      "to": "node_22",
-      "distance": 0.46,
-      "duration": 2,
-      "elevation": 101,
-      "geometry": [
-        [
-          46.500244,
-          12.93568
-        ],
-        [
-          46.500229,
-          12.935677
-        ],
-        [
-          46.499864,
-          12.935584
-        ],
-        [
-          46.499432,
-          12.935472
-        ],
-        [
-          46.498809,
-          12.935311
-        ],
-        [
-          46.497785,
-          12.935047
-        ],
-        [
-          46.497078,
-          12.93486
-        ],
-        [
-          46.496623,
-          12.934745
-        ],
-        [
-          46.496487,
-          12.93471
-        ],
-        [
-          46.496144,
-          12.93462
-        ]
-      ],
-      "subtype": "platter",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_948139049",
-      "name": "Seggiovia Giro d'Italia",
-      "type": "lift",
-      "from": "node_23",
-      "to": "node_24",
-      "distance": 1.11,
-      "duration": 4,
-      "elevation": 244,
-      "geometry": [
-        [
-          46.504565,
-          12.941549
-        ],
-        [
-          46.504514,
-          12.94139
-        ],
-        [
-          46.504223,
-          12.940544
-        ],
-        [
-          46.503779,
-          12.93924
-        ],
-        [
-          46.503464,
-          12.9383
-        ],
-        [
-          46.502937,
-          12.93659
-        ],
-        [
-          46.502325,
-          12.934743
-        ],
-        [
-          46.501835,
-          12.933245
-        ],
-        [
-          46.501492,
-          12.932188
-        ],
-        [
-          46.500715,
-          12.92982
-        ],
-        [
-          46.500338,
-          12.928688
-        ],
-        [
-          46.500273,
-          12.928491
-        ]
-      ],
-      "subtype": "chair_lift",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_1462800881",
-      "name": "Tappeto Collegamento Parcheggi - Casse Skipass",
-      "type": "lift",
-      "from": "node_25",
-      "to": "node_26",
-      "distance": 0.06,
-      "duration": 2,
-      "elevation": 13,
-      "geometry": [
-        [
-          46.512695,
-          12.950947
-        ],
-        [
-          46.512162,
-          12.951213
-        ]
-      ],
-      "subtype": "magic_carpet",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_1465033692",
-      "name": "Tappeto Collegamento Cjalcenal",
-      "type": "lift",
-      "from": "node_2",
-      "to": "node_27",
-      "distance": 0.05,
-      "duration": 2,
-      "elevation": 11,
-      "geometry": [
-        [
-          46.510655,
-          12.950995
-        ],
-        [
-          46.511072,
-          12.951188
-        ]
-      ],
-      "subtype": "magic_carpet",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_1465073710",
-      "name": "Madessa 3",
-      "type": "lift",
-      "from": "node_28",
-      "to": "node_29",
-      "distance": 0.1,
-      "duration": 2,
-      "elevation": 22,
-      "geometry": [
-        [
-          46.520571,
-          12.916965
-        ],
-        [
-          46.519674,
-          12.916556
-        ]
-      ],
-      "subtype": "magic_carpet",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_1465075691",
-      "name": "Madessa 2",
-      "type": "lift",
-      "from": "node_30",
-      "to": "node_31",
-      "distance": 0.07,
-      "duration": 2,
-      "elevation": 15,
-      "geometry": [
-        [
-          46.519808,
-          12.919051
-        ],
-        [
-          46.519232,
-          12.918682
-        ]
-      ],
-      "subtype": "magic_carpet",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "piste_29131039_3",
+      "id": "piste_29131039_6",
       "name": "2 A -Variante Zoncolan 2",
       "type": "slope",
-      "from": "node_32",
-      "to": "node_9",
-      "distance": 0.05,
+      "from": "node_0",
+      "to": "node_1",
+      "distance": 0.01,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -9,
       "geometry": [
         [
-          46.50673,
-          12.932709
+          46.506386,
+          12.932575
         ],
         [
-          46.506665,
-          12.932753
-        ],
-        [
-          46.506602,
-          12.932739
-        ],
-        [
-          46.5065,
-          12.932649
+          46.506281,
+          12.932698
         ]
       ],
       "difficulty": "red"
     },
     {
       "id": "piste_29131044_0",
-      "name": "Piste 29131044",
+      "name": "",
       "type": "slope",
-      "from": "node_27",
-      "to": "node_8",
-      "distance": 0.05,
+      "from": "node_2",
+      "to": "node_3",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": 0,
       "geometry": [
-        [
-          46.511215,
-          12.951124
-        ],
         [
           46.511498,
           12.951131
-        ]
-      ],
-      "difficulty": "blue"
-    },
-    {
-      "id": "piste_29131044_2",
-      "name": "Piste 29131044",
-      "type": "slope",
-      "from": "node_27",
-      "to": "node_2",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": -8,
-      "geometry": [
-        [
-          46.511083,
-          12.951109
         ],
         [
-          46.510974,
-          12.95094
+          46.511215,
+          12.951124
         ]
       ],
       "difficulty": "blue"
     },
     {
       "id": "piste_29131045_0",
-      "name": "Piste 29131045",
+      "name": "",
       "type": "slope",
-      "from": "node_33",
-      "to": "node_34",
+      "from": "node_4",
+      "to": "node_5",
       "distance": 0.14,
       "duration": 1,
-      "elevation": -22,
+      "elevation": -39,
       "geometry": [
         [
           46.509444,
@@ -1495,10 +856,10 @@
     },
     {
       "id": "piste_29131046_0",
-      "name": "Piste 29131046",
+      "name": "",
       "type": "slope",
-      "from": "node_35",
-      "to": "node_36",
+      "from": "node_6",
+      "to": "node_7",
       "distance": 0.06,
       "duration": 1,
       "elevation": -9,
@@ -1518,8 +879,8 @@
       "id": "piste_29153405_0",
       "name": "Zoncolan 4",
       "type": "slope",
-      "from": "node_3",
-      "to": "node_37",
+      "from": "node_8",
+      "to": "node_9",
       "distance": 0.12,
       "duration": 1,
       "elevation": -19,
@@ -1551,11 +912,11 @@
       "id": "piste_29153405_1",
       "name": "Zoncolan 4",
       "type": "slope",
-      "from": "node_37",
-      "to": "node_38",
+      "from": "node_9",
+      "to": "node_10",
       "distance": 0.11,
       "duration": 1,
-      "elevation": -17,
+      "elevation": -13,
       "geometry": [
         [
           46.501132,
@@ -1576,11 +937,11 @@
       "id": "piste_29153405_3",
       "name": "Zoncolan 4",
       "type": "slope",
-      "from": "node_38",
-      "to": "node_39",
+      "from": "node_10",
+      "to": "node_11",
       "distance": 0.14,
       "duration": 1,
-      "elevation": -22,
+      "elevation": -24,
       "geometry": [
         [
           46.502027,
@@ -1597,11 +958,11 @@
       "id": "piste_29153405_4",
       "name": "Zoncolan 4",
       "type": "slope",
-      "from": "node_39",
-      "to": "node_40",
+      "from": "node_11",
+      "to": "node_12",
       "distance": 0.07,
       "duration": 1,
-      "elevation": -11,
+      "elevation": -10,
       "geometry": [
         [
           46.503282,
@@ -1622,11 +983,11 @@
       "id": "piste_29153405_5",
       "name": "Zoncolan 4",
       "type": "slope",
-      "from": "node_40",
-      "to": "node_41",
+      "from": "node_12",
+      "to": "node_13",
       "distance": 0.14,
       "duration": 1,
-      "elevation": -22,
+      "elevation": -11,
       "geometry": [
         [
           46.503914,
@@ -1647,11 +1008,11 @@
       "id": "piste_29153405_6",
       "name": "Zoncolan 4",
       "type": "slope",
-      "from": "node_41",
-      "to": "node_42",
+      "from": "node_13",
+      "to": "node_14",
       "distance": 0.32,
       "duration": 1,
-      "elevation": -51,
+      "elevation": -55,
       "geometry": [
         [
           46.505135,
@@ -1688,11 +1049,11 @@
       "id": "piste_29153405_7",
       "name": "Zoncolan 4",
       "type": "slope",
-      "from": "node_42",
-      "to": "node_43",
+      "from": "node_14",
+      "to": "node_15",
       "distance": 0.14,
       "duration": 1,
-      "elevation": -22,
+      "elevation": -35,
       "geometry": [
         [
           46.50634,
@@ -1717,11 +1078,11 @@
       "id": "piste_29153405_9",
       "name": "Zoncolan 4",
       "type": "slope",
-      "from": "node_43",
-      "to": "node_44",
+      "from": "node_15",
+      "to": "node_16",
       "distance": 0.15,
       "duration": 1,
-      "elevation": -24,
+      "elevation": -17,
       "geometry": [
         [
           46.507769,
@@ -1746,11 +1107,11 @@
       "id": "piste_29153405_10",
       "name": "Zoncolan 4",
       "type": "slope",
-      "from": "node_44",
-      "to": "node_45",
+      "from": "node_16",
+      "to": "node_17",
       "distance": 0.05,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -3,
       "geometry": [
         [
           46.508895,
@@ -1767,11 +1128,11 @@
       "id": "piste_29153405_12",
       "name": "Zoncolan 4",
       "type": "slope",
-      "from": "node_45",
-      "to": "node_46",
+      "from": "node_17",
+      "to": "node_18",
       "distance": 0.05,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -4,
       "geometry": [
         [
           46.509613,
@@ -1788,11 +1149,11 @@
       "id": "piste_29153405_13",
       "name": "Zoncolan 4",
       "type": "slope",
-      "from": "node_46",
-      "to": "node_2",
+      "from": "node_18",
+      "to": "node_3",
       "distance": 0.32,
       "duration": 1,
-      "elevation": -51,
+      "elevation": -28,
       "geometry": [
         [
           46.509968,
@@ -1821,11 +1182,11 @@
       "id": "piste_29153407_0",
       "name": "Zoncolan 3 - Bassa",
       "type": "slope",
-      "from": "node_41",
-      "to": "node_47",
+      "from": "node_13",
+      "to": "node_19",
       "distance": 0.18,
       "duration": 1,
-      "elevation": -28,
+      "elevation": -21,
       "geometry": [
         [
           46.505135,
@@ -1850,11 +1211,11 @@
       "id": "piste_29153407_1",
       "name": "Zoncolan 3 - Bassa",
       "type": "slope",
-      "from": "node_47",
-      "to": "node_44",
+      "from": "node_19",
+      "to": "node_16",
       "distance": 0.32,
       "duration": 1,
-      "elevation": -51,
+      "elevation": -86,
       "geometry": [
         [
           46.506706,
@@ -1887,11 +1248,11 @@
       "id": "piste_29153408_1",
       "name": "Zoncolan 3 - Bassa",
       "type": "slope",
-      "from": "node_46",
-      "to": "node_48",
+      "from": "node_18",
+      "to": "node_20",
       "distance": 0.13,
       "duration": 1,
-      "elevation": -20,
+      "elevation": -11,
       "geometry": [
         [
           46.510125,
@@ -1912,11 +1273,11 @@
       "id": "piste_29153409_3",
       "name": "Goles",
       "type": "slope",
-      "from": "node_24",
-      "to": "node_49",
+      "from": "node_21",
+      "to": "node_22",
       "distance": 0.17,
       "duration": 1,
-      "elevation": -27,
+      "elevation": -22,
       "geometry": [
         [
           46.50042,
@@ -1945,11 +1306,11 @@
       "id": "piste_29153409_5",
       "name": "Goles",
       "type": "slope",
-      "from": "node_49",
-      "to": "node_50",
+      "from": "node_22",
+      "to": "node_23",
       "distance": 0.21,
       "duration": 1,
-      "elevation": -33,
+      "elevation": -49,
       "geometry": [
         [
           46.501939,
@@ -2002,11 +1363,11 @@
       "id": "piste_29153409_7",
       "name": "Goles",
       "type": "slope",
-      "from": "node_50",
-      "to": "node_51",
+      "from": "node_23",
+      "to": "node_24",
       "distance": 0.34,
       "duration": 1,
-      "elevation": -54,
+      "elevation": -64,
       "geometry": [
         [
           46.503316,
@@ -2083,11 +1444,11 @@
       "id": "piste_29153410_1",
       "name": "F - Skiweg Cima Zoncolan - Goles",
       "type": "slope",
-      "from": "node_49",
-      "to": "node_1",
+      "from": "node_22",
+      "to": "node_25",
       "distance": 0.5,
       "duration": 1,
-      "elevation": -80,
+      "elevation": -14,
       "geometry": [
         [
           46.501991,
@@ -2196,11 +1557,11 @@
       "id": "piste_29153411_3",
       "name": "A - Skiweg Goles",
       "type": "slope",
-      "from": "node_52",
-      "to": "node_50",
+      "from": "node_26",
+      "to": "node_23",
       "distance": 0.26,
       "duration": 1,
-      "elevation": -41,
+      "elevation": -21,
       "geometry": [
         [
           46.50148,
@@ -2281,11 +1642,11 @@
       "id": "piste_29153412_1",
       "name": "5 A - Variante Goles",
       "type": "slope",
-      "from": "node_50",
-      "to": "node_53",
+      "from": "node_23",
+      "to": "node_27",
       "distance": 0.34,
       "duration": 1,
-      "elevation": -54,
+      "elevation": -80,
       "geometry": [
         [
           46.503102,
@@ -2366,11 +1727,11 @@
       "id": "piste_29153413_1",
       "name": "Tamai 1",
       "type": "slope",
-      "from": "node_54",
-      "to": "node_55",
-      "distance": 0.05,
+      "from": "node_28",
+      "to": "node_29",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -7,
       "geometry": [
         [
           46.500242,
@@ -2387,11 +1748,11 @@
       "id": "piste_29153413_4",
       "name": "Tamai 1",
       "type": "slope",
-      "from": "node_55",
-      "to": "node_56",
+      "from": "node_29",
+      "to": "node_30",
       "distance": 0.56,
       "duration": 1,
-      "elevation": -89,
+      "elevation": -155,
       "geometry": [
         [
           46.500719,
@@ -2488,11 +1849,11 @@
       "id": "piste_29153414_0",
       "name": "B - Skiweg Arvenis 1",
       "type": "slope",
-      "from": "node_49",
-      "to": "node_52",
+      "from": "node_22",
+      "to": "node_26",
       "distance": 0.31,
       "duration": 1,
-      "elevation": -49,
+      "elevation": -28,
       "geometry": [
         [
           46.501788,
@@ -2545,11 +1906,11 @@
       "id": "piste_29153414_4",
       "name": "B - Skiweg Arvenis 1",
       "type": "slope",
-      "from": "node_52",
-      "to": "node_57",
+      "from": "node_26",
+      "to": "node_31",
       "distance": 0.28,
       "duration": 1,
-      "elevation": -44,
+      "elevation": -22,
       "geometry": [
         [
           46.501233,
@@ -2622,11 +1983,11 @@
       "id": "piste_29153414_5",
       "name": "B - Skiweg Arvenis 1",
       "type": "slope",
-      "from": "node_57",
-      "to": "node_54",
-      "distance": 0.05,
+      "from": "node_31",
+      "to": "node_28",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -13,
       "geometry": [
         [
           46.499867,
@@ -2643,11 +2004,11 @@
       "id": "piste_29153415_2",
       "name": "Campi Scuola Cima Zoncolan",
       "type": "slope",
-      "from": "node_1",
-      "to": "node_0",
+      "from": "node_25",
+      "to": "node_32",
       "distance": 0.09,
       "duration": 1,
-      "elevation": -14,
+      "elevation": -11,
       "geometry": [
         [
           46.50526,
@@ -2669,14 +2030,36 @@
       "difficulty": "green"
     },
     {
+      "id": "lift_29153417",
+      "name": "Tappeto Cima Zoncolan",
+      "type": "lift",
+      "from": "node_32",
+      "to": "node_25",
+      "distance": 0.11,
+      "duration": 2,
+      "elevation": 11,
+      "geometry": [
+        [
+          46.505866,
+          12.931589
+        ],
+        [
+          46.505373,
+          12.930347
+        ]
+      ],
+      "subtype": "magic_carpet",
+      "operatingHours": "08:45-16:45"
+    },
+    {
       "id": "piste_29153421_0",
-      "name": "Piste 29153421",
+      "name": "",
       "type": "slope",
-      "from": "node_0",
-      "to": "node_58",
+      "from": "node_32",
+      "to": "node_33",
       "distance": 0.06,
       "duration": 1,
-      "elevation": -9,
+      "elevation": -2,
       "geometry": [
         [
           46.505866,
@@ -2691,13 +2074,13 @@
     },
     {
       "id": "piste_29153423_1",
-      "name": "Piste 29153423",
+      "name": "",
       "type": "slope",
-      "from": "node_40",
-      "to": "node_59",
-      "distance": 0.05,
+      "from": "node_12",
+      "to": "node_34",
+      "distance": 0.04,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -7,
       "geometry": [
         [
           46.504142,
@@ -2715,35 +2098,14 @@
       "difficulty": "blue"
     },
     {
-      "id": "piste_29153423_3",
-      "name": "Piste 29153423",
-      "type": "slope",
-      "from": "node_59",
-      "to": "node_23",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": -8,
-      "geometry": [
-        [
-          46.504596,
-          12.942085
-        ],
-        [
-          46.504642,
-          12.941986
-        ]
-      ],
-      "difficulty": "blue"
-    },
-    {
       "id": "piste_29153424_2",
       "name": "Zoncolan 2",
       "type": "slope",
-      "from": "node_58",
-      "to": "node_60",
-      "distance": 0.22,
+      "from": "node_33",
+      "to": "node_35",
+      "distance": 0.1,
       "duration": 1,
-      "elevation": -35,
+      "elevation": -44,
       "geometry": [
         [
           46.506281,
@@ -2760,6 +2122,23 @@
         [
           46.506228,
           12.934019
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
+      "id": "piste_29153424_3",
+      "name": "Zoncolan 2",
+      "type": "slope",
+      "from": "node_35",
+      "to": "node_36",
+      "distance": 0.11,
+      "duration": 1,
+      "elevation": -38,
+      "geometry": [
+        [
+          46.506228,
+          12.934019
         ],
         [
           46.506326,
@@ -2773,14 +2152,14 @@
       "difficulty": "red"
     },
     {
-      "id": "piste_29153424_4",
+      "id": "piste_29153424_5",
       "name": "Zoncolan 2",
       "type": "slope",
-      "from": "node_60",
-      "to": "node_61",
+      "from": "node_36",
+      "to": "node_37",
       "distance": 0.11,
       "duration": 1,
-      "elevation": -17,
+      "elevation": -47,
       "geometry": [
         [
           46.506979,
@@ -2806,14 +2185,14 @@
       "difficulty": "red"
     },
     {
-      "id": "piste_29153424_6",
+      "id": "piste_29153424_7",
       "name": "Zoncolan 2",
       "type": "slope",
-      "from": "node_61",
-      "to": "node_34",
+      "from": "node_37",
+      "to": "node_5",
       "distance": 0.44,
       "duration": 1,
-      "elevation": -70,
+      "elevation": -135,
       "geometry": [
         [
           46.507173,
@@ -2851,14 +2230,14 @@
       "difficulty": "red"
     },
     {
-      "id": "piste_29153424_7",
+      "id": "piste_29153424_8",
       "name": "Zoncolan 2",
       "type": "slope",
-      "from": "node_34",
-      "to": "node_36",
+      "from": "node_5",
+      "to": "node_7",
       "distance": 0.18,
       "duration": 1,
-      "elevation": -28,
+      "elevation": -47,
       "geometry": [
         [
           46.509689,
@@ -2876,14 +2255,14 @@
       "difficulty": "red"
     },
     {
-      "id": "piste_29153424_8",
+      "id": "piste_29153424_9",
       "name": "Zoncolan 2",
       "type": "slope",
-      "from": "node_36",
-      "to": "node_48",
+      "from": "node_7",
+      "to": "node_20",
       "distance": 0.41,
       "duration": 1,
-      "elevation": -65,
+      "elevation": -67,
       "geometry": [
         [
           46.510292,
@@ -2933,14 +2312,14 @@
       "difficulty": "red"
     },
     {
-      "id": "piste_29153424_9",
+      "id": "piste_29153424_10",
       "name": "Zoncolan 2",
       "type": "slope",
-      "from": "node_48",
-      "to": "node_62",
-      "distance": 0.05,
+      "from": "node_20",
+      "to": "node_38",
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": 0,
       "geometry": [
         [
           46.510869,
@@ -2954,14 +2333,14 @@
       "difficulty": "red"
     },
     {
-      "id": "piste_29153424_11",
+      "id": "piste_29153424_12",
       "name": "Zoncolan 2",
       "type": "slope",
-      "from": "node_62",
-      "to": "node_27",
+      "from": "node_38",
+      "to": "node_2",
       "distance": 0.1,
       "duration": 1,
-      "elevation": -16,
+      "elevation": -17,
       "geometry": [
         [
           46.511031,
@@ -2979,35 +2358,14 @@
       "difficulty": "red"
     },
     {
-      "id": "piste_32201242_0",
-      "name": "Zoncolan 1",
-      "type": "slope",
-      "from": "node_32",
-      "to": "node_63",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": -8,
-      "geometry": [
-        [
-          46.507014,
-          12.932688
-        ],
-        [
-          46.507176,
-          12.932923
-        ]
-      ],
-      "difficulty": "black"
-    },
-    {
       "id": "piste_32201242_2",
       "name": "Zoncolan 1",
       "type": "slope",
-      "from": "node_63",
-      "to": "node_33",
+      "from": "node_39",
+      "to": "node_4",
       "distance": 0.58,
       "duration": 1,
-      "elevation": -92,
+      "elevation": -222,
       "geometry": [
         [
           46.507348,
@@ -3056,11 +2414,11 @@
       "id": "piste_32201242_3",
       "name": "Zoncolan 1",
       "type": "slope",
-      "from": "node_33",
-      "to": "node_35",
+      "from": "node_4",
+      "to": "node_6",
       "distance": 0.27,
       "duration": 1,
-      "elevation": -43,
+      "elevation": -77,
       "geometry": [
         [
           46.509444,
@@ -3105,11 +2463,11 @@
       "id": "piste_32201242_5",
       "name": "Zoncolan 1",
       "type": "slope",
-      "from": "node_35",
-      "to": "node_64",
+      "from": "node_6",
+      "to": "node_40",
       "distance": 0.47,
       "duration": 1,
-      "elevation": -75,
+      "elevation": -68,
       "geometry": [
         [
           46.510556,
@@ -3166,9 +2524,9 @@
       "id": "piste_32201242_7",
       "name": "Zoncolan 1",
       "type": "slope",
-      "from": "node_64",
-      "to": "node_62",
-      "distance": 0.05,
+      "from": "node_40",
+      "to": "node_38",
+      "distance": 0.04,
       "duration": 1,
       "elevation": -8,
       "geometry": [
@@ -3184,35 +2542,14 @@
       "difficulty": "black"
     },
     {
-      "id": "piste_32201243_0",
-      "name": "Piste 32201243",
-      "type": "slope",
-      "from": "node_11",
-      "to": "node_32",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": -8,
-      "geometry": [
-        [
-          46.507188,
-          12.932449
-        ],
-        [
-          46.50699,
-          12.93258
-        ]
-      ],
-      "difficulty": "red"
-    },
-    {
       "id": "piste_32201245_3",
       "name": "Tamai",
       "type": "slope",
-      "from": "node_13",
-      "to": "node_65",
+      "from": "node_41",
+      "to": "node_42",
       "distance": 0.79,
       "duration": 1,
-      "elevation": -126,
+      "elevation": -222,
       "geometry": [
         [
           46.490576,
@@ -3373,11 +2710,11 @@
       "id": "piste_32201245_5",
       "name": "Tamai",
       "type": "slope",
-      "from": "node_65",
-      "to": "node_66",
+      "from": "node_42",
+      "to": "node_43",
       "distance": 0.16,
       "duration": 1,
-      "elevation": -25,
+      "elevation": -3,
       "geometry": [
         [
           46.494917,
@@ -3418,11 +2755,11 @@
       "id": "piste_32201245_7",
       "name": "Tamai",
       "type": "slope",
-      "from": "node_66",
-      "to": "node_67",
-      "distance": 0.05,
+      "from": "node_43",
+      "to": "node_44",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -5,
       "geometry": [
         [
           46.496368,
@@ -3436,14 +2773,299 @@
       "difficulty": "red"
     },
     {
+      "id": "lift_79596437",
+      "name": "Seggiovia Cuel d'Ajar",
+      "type": "lift",
+      "from": "node_45",
+      "to": "node_8",
+      "distance": 1.1,
+      "duration": 4,
+      "elevation": 222,
+      "geometry": [
+        [
+          46.510661,
+          12.95061
+        ],
+        [
+          46.510408,
+          12.950434
+        ],
+        [
+          46.509592,
+          12.949864
+        ],
+        [
+          46.509108,
+          12.949525
+        ],
+        [
+          46.508162,
+          12.948857
+        ],
+        [
+          46.507006,
+          12.948047
+        ],
+        [
+          46.506671,
+          12.947815
+        ],
+        [
+          46.505747,
+          12.947159
+        ],
+        [
+          46.505053,
+          12.946682
+        ],
+        [
+          46.504345,
+          12.946188
+        ],
+        [
+          46.503501,
+          12.945595
+        ],
+        [
+          46.502979,
+          12.94523
+        ],
+        [
+          46.502812,
+          12.945113
+        ],
+        [
+          46.502057,
+          12.944587
+        ],
+        [
+          46.501997,
+          12.944543
+        ],
+        [
+          46.501749,
+          12.944372
+        ]
+      ],
+      "subtype": "chair_lift",
+      "operatingHours": "08:45-16:45"
+    },
+    {
+      "id": "lift_79596581",
+      "name": "Seggiovia Tamai 2000",
+      "type": "lift",
+      "from": "node_46",
+      "to": "node_47",
+      "distance": 1.09,
+      "duration": 4,
+      "elevation": 292,
+      "geometry": [
+        [
+          46.501153,
+          12.941983
+        ],
+        [
+          46.501021,
+          12.941828
+        ],
+        [
+          46.50098,
+          12.941779
+        ],
+        [
+          46.500846,
+          12.941621
+        ],
+        [
+          46.500118,
+          12.940766
+        ],
+        [
+          46.499501,
+          12.940038
+        ],
+        [
+          46.498583,
+          12.938954
+        ],
+        [
+          46.49798,
+          12.938252
+        ],
+        [
+          46.497426,
+          12.937585
+        ],
+        [
+          46.496497,
+          12.936499
+        ],
+        [
+          46.496133,
+          12.936069
+        ],
+        [
+          46.495045,
+          12.934786
+        ],
+        [
+          46.494377,
+          12.93401
+        ],
+        [
+          46.494332,
+          12.93395
+        ],
+        [
+          46.493832,
+          12.933365
+        ],
+        [
+          46.493788,
+          12.933309
+        ],
+        [
+          46.49357,
+          12.933053
+        ]
+      ],
+      "subtype": "chair_lift",
+      "operatingHours": "08:45-16:45"
+    },
+    {
+      "id": "lift_79596639",
+      "name": "Seggiovia Valvan",
+      "type": "lift",
+      "from": "node_2",
+      "to": "node_33",
+      "distance": 1.54,
+      "duration": 6,
+      "elevation": 395,
+      "geometry": [
+        [
+          46.511597,
+          12.950972
+        ],
+        [
+          46.511529,
+          12.950704
+        ],
+        [
+          46.511374,
+          12.950131
+        ],
+        [
+          46.510979,
+          12.948662
+        ],
+        [
+          46.510472,
+          12.946784
+        ],
+        [
+          46.510017,
+          12.945078
+        ],
+        [
+          46.509693,
+          12.943874
+        ],
+        [
+          46.509509,
+          12.943184
+        ],
+        [
+          46.509156,
+          12.941868
+        ],
+        [
+          46.508649,
+          12.939984
+        ],
+        [
+          46.508402,
+          12.939057
+        ],
+        [
+          46.508256,
+          12.938525
+        ],
+        [
+          46.508102,
+          12.93794
+        ],
+        [
+          46.507957,
+          12.937407
+        ],
+        [
+          46.507691,
+          12.936425
+        ],
+        [
+          46.507495,
+          12.935705
+        ],
+        [
+          46.507134,
+          12.934361
+        ],
+        [
+          46.507115,
+          12.934295
+        ],
+        [
+          46.506888,
+          12.933436
+        ],
+        [
+          46.506684,
+          12.932668
+        ],
+        [
+          46.506563,
+          12.932201
+        ]
+      ],
+      "subtype": "chair_lift",
+      "operatingHours": "08:45-16:45"
+    },
+    {
+      "id": "lift_79596762",
+      "name": "Funivia Funifor Monte Zoncolan",
+      "type": "lift",
+      "from": "node_48",
+      "to": "node_49",
+      "distance": 1.85,
+      "duration": 5,
+      "elevation": 823,
+      "geometry": [
+        [
+          46.521537,
+          12.919839
+        ],
+        [
+          46.514492,
+          12.925972
+        ],
+        [
+          46.507249,
+          12.932278
+        ]
+      ],
+      "subtype": "cable_car",
+      "bidirectional": true,
+      "operatingHours": "08:30-17:00"
+    },
+    {
       "id": "piste_249172667_2",
       "name": "Canalone",
       "type": "slope",
-      "from": "node_68",
-      "to": "node_69",
+      "from": "node_50",
+      "to": "node_51",
       "distance": 0.19,
       "duration": 1,
-      "elevation": -30,
+      "elevation": -79,
       "geometry": [
         [
           46.511921,
@@ -3516,9 +3138,9 @@
       "id": "piste_249172667_4",
       "name": "Canalone",
       "type": "slope",
-      "from": "node_69",
-      "to": "node_70",
-      "distance": 0.05,
+      "from": "node_51",
+      "to": "node_52",
+      "distance": 0.02,
       "duration": 1,
       "elevation": -8,
       "geometry": [
@@ -3537,11 +3159,11 @@
       "id": "piste_249172667_5",
       "name": "Canalone",
       "type": "slope",
-      "from": "node_70",
-      "to": "node_29",
+      "from": "node_52",
+      "to": "node_53",
       "distance": 1.6,
-      "duration": 2,
-      "elevation": -256,
+      "duration": 3,
+      "elevation": -362,
       "geometry": [
         [
           46.512807,
@@ -3726,11 +3348,11 @@
       "id": "piste_249172667_6",
       "name": "Canalone",
       "type": "slope",
-      "from": "node_29",
-      "to": "node_16",
+      "from": "node_53",
+      "to": "node_54",
       "distance": 0.26,
       "duration": 1,
-      "elevation": -41,
+      "elevation": -16,
       "geometry": [
         [
           46.519461,
@@ -3755,11 +3377,11 @@
       "id": "piste_249172667_7",
       "name": "Canalone",
       "type": "slope",
-      "from": "node_16",
-      "to": "node_14",
+      "from": "node_54",
+      "to": "node_55",
       "distance": 0.05,
       "duration": 1,
-      "elevation": -8,
+      "elevation": 3,
       "geometry": [
         [
           46.520602,
@@ -3776,11 +3398,11 @@
       "id": "piste_249172669_0",
       "name": "Lavet",
       "type": "slope",
-      "from": "node_58",
-      "to": "node_68",
+      "from": "node_33",
+      "to": "node_50",
       "distance": 1.46,
-      "duration": 2,
-      "elevation": -233,
+      "duration": 3,
+      "elevation": -355,
       "geometry": [
         [
           46.506239,
@@ -4042,14 +3664,68 @@
       "difficulty": "red"
     },
     {
+      "id": "lift_249172671",
+      "name": "Seggiovia Cima Tamai",
+      "type": "lift",
+      "from": "node_56",
+      "to": "node_41",
+      "distance": 0.51,
+      "duration": 2,
+      "elevation": 224,
+      "geometry": [
+        [
+          46.495003,
+          12.935257
+        ],
+        [
+          46.494891,
+          12.93528
+        ],
+        [
+          46.494573,
+          12.935352
+        ],
+        [
+          46.493582,
+          12.935571
+        ],
+        [
+          46.49297,
+          12.935708
+        ],
+        [
+          46.492451,
+          12.935824
+        ],
+        [
+          46.49135,
+          12.93607
+        ],
+        [
+          46.490761,
+          12.936202
+        ],
+        [
+          46.490705,
+          12.936215
+        ],
+        [
+          46.490485,
+          12.936263
+        ]
+      ],
+      "subtype": "chair_lift",
+      "operatingHours": "08:45-16:45"
+    },
+    {
       "id": "piste_249172704_3",
       "name": "8 A - Variante Tamai 2",
       "type": "slope",
-      "from": "node_7",
-      "to": "node_71",
+      "from": "node_47",
+      "to": "node_57",
       "distance": 0.06,
       "duration": 1,
-      "elevation": -9,
+      "elevation": -15,
       "geometry": [
         [
           46.493758,
@@ -4074,11 +3750,11 @@
       "id": "piste_249172704_5",
       "name": "8 A - Variante Tamai 2",
       "type": "slope",
-      "from": "node_71",
-      "to": "node_72",
+      "from": "node_57",
+      "to": "node_58",
       "distance": 0.06,
       "duration": 1,
-      "elevation": -9,
+      "elevation": -23,
       "geometry": [
         [
           46.494268,
@@ -4099,11 +3775,11 @@
       "id": "piste_249172704_7",
       "name": "8 A - Variante Tamai 2",
       "type": "slope",
-      "from": "node_72",
-      "to": "node_22",
-      "distance": 0.21,
+      "from": "node_58",
+      "to": "node_59",
+      "distance": 0.14,
       "duration": 1,
-      "elevation": -33,
+      "elevation": -11,
       "geometry": [
         [
           46.494884,
@@ -4132,6 +3808,23 @@
         [
           46.495774,
           12.933646
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
+      "id": "piste_249172704_8",
+      "name": "8 A - Variante Tamai 2",
+      "type": "slope",
+      "from": "node_59",
+      "to": "node_60",
+      "distance": 0.07,
+      "duration": 1,
+      "elevation": -4,
+      "geometry": [
+        [
+          46.495774,
+          12.933646
         ],
         [
           46.495815,
@@ -4148,11 +3841,32 @@
       "id": "piste_249172704_9",
       "name": "8 A - Variante Tamai 2",
       "type": "slope",
-      "from": "node_22",
-      "to": "node_66",
-      "distance": 0.05,
+      "from": "node_60",
+      "to": "node_61",
+      "distance": 0.04,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -5,
+      "geometry": [
+        [
+          46.495913,
+          12.934472
+        ],
+        [
+          46.496056,
+          12.934962
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
+      "id": "piste_249172704_10",
+      "name": "8 A - Variante Tamai 2",
+      "type": "slope",
+      "from": "node_61",
+      "to": "node_43",
+      "distance": 0.04,
+      "duration": 1,
+      "elevation": -6,
       "geometry": [
         [
           46.496056,
@@ -4166,14 +3880,14 @@
       "difficulty": "red"
     },
     {
-      "id": "piste_249172704_11",
+      "id": "piste_249172704_12",
       "name": "8 A - Variante Tamai 2",
       "type": "slope",
-      "from": "node_66",
-      "to": "node_67",
-      "distance": 0.05,
+      "from": "node_43",
+      "to": "node_44",
+      "distance": 0.04,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -5,
       "geometry": [
         [
           46.496399,
@@ -4187,14 +3901,14 @@
       "difficulty": "red"
     },
     {
-      "id": "piste_249172704_12",
+      "id": "piste_249172704_13",
       "name": "8 A - Variante Tamai 2",
       "type": "slope",
-      "from": "node_67",
-      "to": "node_73",
+      "from": "node_44",
+      "to": "node_62",
       "distance": 0.07,
       "duration": 1,
-      "elevation": -11,
+      "elevation": -8,
       "geometry": [
         [
           46.496587,
@@ -4208,14 +3922,14 @@
       "difficulty": "red"
     },
     {
-      "id": "piste_249172704_15",
+      "id": "piste_249172704_16",
       "name": "8 A - Variante Tamai 2",
       "type": "slope",
-      "from": "node_73",
-      "to": "node_74",
+      "from": "node_62",
+      "to": "node_63",
       "distance": 0.06,
       "duration": 1,
-      "elevation": -9,
+      "elevation": -20,
       "geometry": [
         [
           46.497331,
@@ -4233,14 +3947,14 @@
       "difficulty": "red"
     },
     {
-      "id": "piste_249172704_18",
+      "id": "piste_249172704_19",
       "name": "8 A - Variante Tamai 2",
       "type": "slope",
-      "from": "node_74",
-      "to": "node_75",
+      "from": "node_63",
+      "to": "node_64",
       "distance": 0.06,
       "duration": 1,
-      "elevation": -9,
+      "elevation": -16,
       "geometry": [
         [
           46.497831,
@@ -4261,11 +3975,11 @@
       "id": "piste_249172708_2",
       "name": "Area Freestyle",
       "type": "slope",
-      "from": "node_76",
-      "to": "node_67",
-      "distance": 0.05,
+      "from": "node_65",
+      "to": "node_44",
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -6,
       "geometry": [
         [
           46.496627,
@@ -4282,11 +3996,11 @@
       "id": "piste_249172708_4",
       "name": "Area Freestyle",
       "type": "slope",
-      "from": "node_67",
-      "to": "node_77",
-      "distance": 0.05,
+      "from": "node_44",
+      "to": "node_66",
+      "distance": 0.04,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -9,
       "geometry": [
         [
           46.496863,
@@ -4307,11 +4021,11 @@
       "id": "piste_249172708_7",
       "name": "Area Freestyle",
       "type": "slope",
-      "from": "node_77",
-      "to": "node_78",
+      "from": "node_66",
+      "to": "node_67",
       "distance": 0.27,
       "duration": 1,
-      "elevation": -43,
+      "elevation": -55,
       "geometry": [
         [
           46.497421,
@@ -4346,13 +4060,13 @@
     },
     {
       "id": "piste_323095126_1",
-      "name": "Piste 323095126",
+      "name": "",
       "type": "slope",
-      "from": "node_37",
-      "to": "node_6",
+      "from": "node_9",
+      "to": "node_46",
       "distance": 0.05,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -4,
       "geometry": [
         [
           46.50113,
@@ -4371,13 +4085,13 @@
     },
     {
       "id": "piste_323095126_5",
-      "name": "Piste 323095126",
+      "name": "",
       "type": "slope",
-      "from": "node_6",
-      "to": "node_38",
+      "from": "node_46",
+      "to": "node_10",
       "distance": 0.05,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -9,
       "geometry": [
         [
           46.501604,
@@ -4391,14 +4105,156 @@
       "difficulty": "blue"
     },
     {
+      "id": "lift_325097748",
+      "name": "Madessa 1",
+      "type": "lift",
+      "from": "node_55",
+      "to": "node_68",
+      "distance": 0.13,
+      "duration": 2,
+      "elevation": 23,
+      "geometry": [
+        [
+          46.520648,
+          12.92045
+        ],
+        [
+          46.519951,
+          12.92175
+        ]
+      ],
+      "subtype": "magic_carpet",
+      "operatingHours": "08:45-16:45"
+    },
+    {
+      "id": "lift_325097749",
+      "name": "Madessa 1",
+      "type": "lift",
+      "from": "node_54",
+      "to": "node_69",
+      "distance": 0.1,
+      "duration": 2,
+      "elevation": 19,
+      "geometry": [
+        [
+          46.52035,
+          12.919689
+        ],
+        [
+          46.519724,
+          12.920658
+        ]
+      ],
+      "subtype": "magic_carpet",
+      "operatingHours": "08:45-16:45"
+    },
+    {
+      "id": "lift_325098147",
+      "name": "Tappeto Lausc",
+      "type": "lift",
+      "from": "node_70",
+      "to": "node_71",
+      "distance": 0.16,
+      "duration": 2,
+      "elevation": 18,
+      "geometry": [
+        [
+          46.512053,
+          12.950663
+        ],
+        [
+          46.511451,
+          12.948826
+        ]
+      ],
+      "subtype": "magic_carpet",
+      "operatingHours": "08:45-16:45"
+    },
+    {
+      "id": "lift_325098299",
+      "name": "Tappeto Cjalcenal",
+      "type": "lift",
+      "from": "node_72",
+      "to": "node_45",
+      "distance": 0.1,
+      "duration": 2,
+      "elevation": 11,
+      "geometry": [
+        [
+          46.510543,
+          12.952288
+        ],
+        [
+          46.510587,
+          12.951037
+        ]
+      ],
+      "subtype": "magic_carpet",
+      "operatingHours": "08:45-16:45"
+    },
+    {
+      "id": "lift_325098813",
+      "name": "Skilift Arvenis",
+      "type": "lift",
+      "from": "node_73",
+      "to": "node_60",
+      "distance": 0.46,
+      "duration": 2,
+      "elevation": 80,
+      "geometry": [
+        [
+          46.500244,
+          12.93568
+        ],
+        [
+          46.500229,
+          12.935677
+        ],
+        [
+          46.499864,
+          12.935584
+        ],
+        [
+          46.499432,
+          12.935472
+        ],
+        [
+          46.498809,
+          12.935311
+        ],
+        [
+          46.497785,
+          12.935047
+        ],
+        [
+          46.497078,
+          12.93486
+        ],
+        [
+          46.496623,
+          12.934745
+        ],
+        [
+          46.496487,
+          12.93471
+        ],
+        [
+          46.496144,
+          12.93462
+        ]
+      ],
+      "subtype": "platter",
+      "operatingHours": "08:45-16:45"
+    },
+    {
       "id": "piste_397785397_2",
       "name": "Skiweg Pozza",
       "type": "slope",
-      "from": "node_72",
-      "to": "node_65",
+      "from": "node_58",
+      "to": "node_42",
       "distance": 0.17,
       "duration": 1,
-      "elevation": -27,
+      "elevation": -23,
       "geometry": [
         [
           46.494897,
@@ -4439,9 +4295,9 @@
       "id": "piste_722692151_5",
       "name": "Collegamento Valvan - Parcheggi",
       "type": "slope",
-      "from": "node_26",
-      "to": "node_79",
-      "distance": 0.05,
+      "from": "node_74",
+      "to": "node_75",
+      "distance": 0.04,
       "duration": 1,
       "elevation": -8,
       "geometry": [
@@ -4468,11 +4324,11 @@
       "id": "piste_802237707_3",
       "name": "Campo Scuola Lausc",
       "type": "slope",
-      "from": "node_19",
-      "to": "node_62",
-      "distance": 0.05,
+      "from": "node_71",
+      "to": "node_38",
+      "distance": 0.01,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -1,
       "geometry": [
         [
           46.511329,
@@ -4489,11 +4345,11 @@
       "id": "piste_802237707_6",
       "name": "Campo Scuola Lausc",
       "type": "slope",
-      "from": "node_62",
-      "to": "node_18",
+      "from": "node_38",
+      "to": "node_70",
       "distance": 0.12,
       "duration": 1,
-      "elevation": -19,
+      "elevation": -17,
       "geometry": [
         [
           46.511414,
@@ -4516,11 +4372,11 @@
     },
     {
       "id": "piste_802237711_4",
-      "name": "Piste 802237711",
+      "name": "",
       "type": "slope",
-      "from": "node_64",
-      "to": "node_62",
-      "distance": 0.05,
+      "from": "node_40",
+      "to": "node_38",
+      "distance": 0.01,
       "duration": 1,
       "elevation": -8,
       "geometry": [
@@ -4537,13 +4393,13 @@
     },
     {
       "id": "piste_802237712_1",
-      "name": "Piste 802237712",
+      "name": "",
       "type": "slope",
-      "from": "node_62",
-      "to": "node_19",
-      "distance": 0.05,
+      "from": "node_38",
+      "to": "node_71",
+      "distance": 0.01,
       "duration": 1,
-      "elevation": -8,
+      "elevation": 1,
       "geometry": [
         [
           46.511494,
@@ -4558,13 +4414,13 @@
     },
     {
       "id": "piste_802237712_2",
-      "name": "Piste 802237712",
+      "name": "",
       "type": "slope",
-      "from": "node_19",
-      "to": "node_80",
+      "from": "node_71",
+      "to": "node_76",
       "distance": 0.12,
       "duration": 1,
-      "elevation": -19,
+      "elevation": -27,
       "geometry": [
         [
           46.511542,
@@ -4585,11 +4441,11 @@
       "id": "piste_904586283_3",
       "name": "Skiweb Cuel Picciul",
       "type": "slope",
-      "from": "node_5",
-      "to": "node_69",
+      "from": "node_77",
+      "to": "node_51",
       "distance": 0.24,
       "duration": 1,
-      "elevation": -38,
+      "elevation": -44,
       "geometry": [
         [
           46.514247,
@@ -4642,9 +4498,9 @@
       "id": "piste_904586283_5",
       "name": "Skiweb Cuel Picciul",
       "type": "slope",
-      "from": "node_69",
-      "to": "node_70",
-      "distance": 0.05,
+      "from": "node_51",
+      "to": "node_52",
+      "distance": 0.01,
       "duration": 1,
       "elevation": -8,
       "geometry": [
@@ -4660,35 +4516,76 @@
       "difficulty": "red"
     },
     {
-      "id": "piste_907030844_5",
-      "name": "Collegamento Valvan - Parcheggi",
-      "type": "slope",
-      "from": "node_27",
-      "to": "node_8",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": -8,
+      "id": "lift_948139049",
+      "name": "Seggiovia Giro d'Italia",
+      "type": "lift",
+      "from": "node_34",
+      "to": "node_21",
+      "distance": 1.11,
+      "duration": 4,
+      "elevation": 298,
       "geometry": [
         [
-          46.511727,
-          12.951343
+          46.504565,
+          12.941549
         ],
         [
-          46.511773,
-          12.951345
+          46.504514,
+          12.94139
+        ],
+        [
+          46.504223,
+          12.940544
+        ],
+        [
+          46.503779,
+          12.93924
+        ],
+        [
+          46.503464,
+          12.9383
+        ],
+        [
+          46.502937,
+          12.93659
+        ],
+        [
+          46.502325,
+          12.934743
+        ],
+        [
+          46.501835,
+          12.933245
+        ],
+        [
+          46.501492,
+          12.932188
+        ],
+        [
+          46.500715,
+          12.92982
+        ],
+        [
+          46.500338,
+          12.928688
+        ],
+        [
+          46.500273,
+          12.928491
         ]
       ],
-      "difficulty": "blue"
+      "subtype": "chair_lift",
+      "operatingHours": "08:45-16:45"
     },
     {
       "id": "piste_948141727_0",
       "name": "Skiweg Zoncolan 4",
       "type": "slope",
-      "from": "node_42",
-      "to": "node_43",
+      "from": "node_14",
+      "to": "node_15",
       "distance": 0.34,
       "duration": 1,
-      "elevation": -54,
+      "elevation": -35,
       "geometry": [
         [
           46.50634,
@@ -4753,11 +4650,11 @@
       "id": "piste_1040623874_0",
       "name": "8b - Vecchia Tamai",
       "type": "slope",
-      "from": "node_81",
-      "to": "node_56",
+      "from": "node_78",
+      "to": "node_30",
       "distance": 0.34,
       "duration": 1,
-      "elevation": -54,
+      "elevation": -125,
       "geometry": [
         [
           46.498725,
@@ -4798,11 +4695,11 @@
       "id": "piste_1040623875_0",
       "name": "3 A - Zoncolan 3 - Alta",
       "type": "slope",
-      "from": "node_51",
-      "to": "node_82",
+      "from": "node_24",
+      "to": "node_79",
       "distance": 0.46,
       "duration": 1,
-      "elevation": -73,
+      "elevation": -83,
       "geometry": [
         [
           46.504009,
@@ -4863,11 +4760,11 @@
       "id": "piste_1040623876_1",
       "name": "3 A - Zoncolan 3 - Alta",
       "type": "slope",
-      "from": "node_83",
-      "to": "node_82",
+      "from": "node_80",
+      "to": "node_79",
       "distance": 0.24,
       "duration": 1,
-      "elevation": -38,
+      "elevation": -39,
       "geometry": [
         [
           46.502572,
@@ -4908,11 +4805,11 @@
       "id": "piste_1040623876_3",
       "name": "3 A - Zoncolan 3 - Alta",
       "type": "slope",
-      "from": "node_82",
-      "to": "node_39",
+      "from": "node_79",
+      "to": "node_11",
       "distance": 0.24,
       "duration": 1,
-      "elevation": -38,
+      "elevation": -63,
       "geometry": [
         [
           46.503291,
@@ -4945,11 +4842,11 @@
       "id": "piste_1041698671_1",
       "name": "C - Skiweg Arvenis 2",
       "type": "slope",
-      "from": "node_71",
-      "to": "node_52",
-      "distance": 0.98,
-      "duration": 2,
-      "elevation": -156,
+      "from": "node_57",
+      "to": "node_59",
+      "distance": 0.27,
+      "duration": 1,
+      "elevation": -34,
       "geometry": [
         [
           46.494405,
@@ -5010,6 +4907,23 @@
         [
           46.495774,
           12.933646
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_1041698671_2",
+      "name": "C - Skiweg Arvenis 2",
+      "type": "slope",
+      "from": "node_59",
+      "to": "node_81",
+      "distance": 0.13,
+      "duration": 1,
+      "elevation": -11,
+      "geometry": [
+        [
+          46.495774,
+          12.933646
         ],
         [
           46.495986,
@@ -5023,6 +4937,23 @@
           46.496485,
           12.934177
         ],
+        [
+          46.496832,
+          12.934177
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_1041698671_3",
+      "name": "C - Skiweg Arvenis 2",
+      "type": "slope",
+      "from": "node_81",
+      "to": "node_26",
+      "distance": 0.58,
+      "duration": 1,
+      "elevation": -34,
+      "geometry": [
         [
           46.496832,
           12.934177
@@ -5110,11 +5041,11 @@
       "id": "piste_1154918635_1",
       "name": "Campo Scuola Cjalcenal",
       "type": "slope",
-      "from": "node_2",
-      "to": "node_84",
-      "distance": 0.05,
+      "from": "node_45",
+      "to": "node_82",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -6,
       "geometry": [
         [
           46.510681,
@@ -5131,11 +5062,11 @@
       "id": "piste_1154918635_3",
       "name": "Campo Scuola Cjalcenal",
       "type": "slope",
-      "from": "node_84",
-      "to": "node_20",
-      "distance": 0.05,
+      "from": "node_82",
+      "to": "node_72",
+      "distance": 0.01,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -5,
       "geometry": [
         [
           46.510672,
@@ -5152,11 +5083,11 @@
       "id": "piste_1356791814_0",
       "name": "2 C - Variante Laugiane",
       "type": "slope",
-      "from": "node_61",
-      "to": "node_85",
+      "from": "node_37",
+      "to": "node_83",
       "distance": 0.21,
       "duration": 1,
-      "elevation": -33,
+      "elevation": -69,
       "geometry": [
         [
           46.507173,
@@ -5193,11 +5124,11 @@
       "id": "piste_1356791814_2",
       "name": "2 C - Variante Laugiane",
       "type": "slope",
-      "from": "node_85",
-      "to": "node_47",
+      "from": "node_83",
+      "to": "node_19",
       "distance": 0.23,
       "duration": 1,
-      "elevation": -36,
+      "elevation": -76,
       "geometry": [
         [
           46.507368,
@@ -5238,11 +5169,11 @@
       "id": "piste_1356791815_0",
       "name": "2 B - Laugiane",
       "type": "slope",
-      "from": "node_85",
-      "to": "node_45",
+      "from": "node_83",
+      "to": "node_17",
       "distance": 0.56,
       "duration": 1,
-      "elevation": -89,
+      "elevation": -165,
       "geometry": [
         [
           46.50741,
@@ -5291,11 +5222,11 @@
       "id": "piste_1462800880_3",
       "name": "Collegamento Valvan - Parcheggi",
       "type": "slope",
-      "from": "node_26",
-      "to": "node_25",
-      "distance": 0.05,
+      "from": "node_74",
+      "to": "node_84",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -9,
       "geometry": [
         [
           46.51242,
@@ -5309,14 +5240,36 @@
       "difficulty": "blue"
     },
     {
+      "id": "lift_1462800881",
+      "name": "Tappeto Collegamento Parcheggi - Casse Skipass",
+      "type": "lift",
+      "from": "node_84",
+      "to": "node_74",
+      "distance": 0.06,
+      "duration": 2,
+      "elevation": 9,
+      "geometry": [
+        [
+          46.512695,
+          12.950947
+        ],
+        [
+          46.512162,
+          12.951213
+        ]
+      ],
+      "subtype": "magic_carpet",
+      "operatingHours": "08:45-16:45"
+    },
+    {
       "id": "piste_1462807364_1",
       "name": "2 A - Variante Zoncolan 2",
       "type": "slope",
-      "from": "node_63",
-      "to": "node_60",
+      "from": "node_39",
+      "to": "node_36",
       "distance": 0.16,
       "duration": 1,
-      "elevation": -25,
+      "elevation": -79,
       "geometry": [
         [
           46.507127,
@@ -5351,13 +5304,13 @@
     },
     {
       "id": "piste_1462812539_0",
-      "name": "Piste 1462812539",
+      "name": "",
       "type": "slope",
-      "from": "node_18",
-      "to": "node_8",
-      "distance": 0.05,
+      "from": "node_70",
+      "to": "node_2",
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": 0,
       "geometry": [
         [
           46.511911,
@@ -5371,35 +5324,14 @@
       "difficulty": "blue"
     },
     {
-      "id": "piste_1462812539_1",
-      "name": "Piste 1462812539",
-      "type": "slope",
-      "from": "node_27",
-      "to": "node_8",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": -8,
-      "geometry": [
-        [
-          46.511751,
-          12.951069
-        ],
-        [
-          46.511816,
-          12.950954
-        ]
-      ],
-      "difficulty": "blue"
-    },
-    {
       "id": "piste_1462826671_0",
-      "name": "Piste 1462826671",
+      "name": "",
       "type": "slope",
-      "from": "node_56",
-      "to": "node_6",
-      "distance": 0.05,
+      "from": "node_30",
+      "to": "node_46",
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -1,
       "geometry": [
         [
           46.50158,
@@ -5416,11 +5348,11 @@
       "id": "piste_1462847169_1",
       "name": "Tamai",
       "type": "slope",
-      "from": "node_73",
-      "to": "node_75",
+      "from": "node_62",
+      "to": "node_64",
       "distance": 0.13,
       "duration": 1,
-      "elevation": -20,
+      "elevation": -36,
       "geometry": [
         [
           46.497164,
@@ -5453,11 +5385,11 @@
       "id": "piste_1462847169_3",
       "name": "Tamai",
       "type": "slope",
-      "from": "node_75",
-      "to": "node_81",
+      "from": "node_64",
+      "to": "node_78",
       "distance": 0.12,
       "duration": 1,
-      "elevation": -19,
+      "elevation": -53,
       "geometry": [
         [
           46.497917,
@@ -5482,11 +5414,11 @@
       "id": "piste_1462847169_5",
       "name": "Tamai",
       "type": "slope",
-      "from": "node_81",
-      "to": "node_6",
+      "from": "node_78",
+      "to": "node_46",
       "distance": 0.38,
       "duration": 1,
-      "elevation": -60,
+      "elevation": -126,
       "geometry": [
         [
           46.498806,
@@ -5547,11 +5479,11 @@
       "id": "piste_1462853274_1",
       "name": "Skiweg Tamai",
       "type": "slope",
-      "from": "node_74",
-      "to": "node_78",
+      "from": "node_63",
+      "to": "node_67",
       "distance": 0.26,
       "duration": 1,
-      "elevation": -41,
+      "elevation": -36,
       "geometry": [
         [
           46.497995,
@@ -5586,13 +5518,13 @@
     },
     {
       "id": "piste_1462853277_1",
-      "name": "Piste 1462853277",
+      "name": "",
       "type": "slope",
-      "from": "node_86",
-      "to": "node_76",
-      "distance": 0.05,
+      "from": "node_85",
+      "to": "node_65",
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -5,
       "geometry": [
         [
           46.496398,
@@ -5609,11 +5541,11 @@
       "id": "piste_1462855305_0",
       "name": "6 A - Arvenis",
       "type": "slope",
-      "from": "node_86",
-      "to": "node_87",
-      "distance": 0.05,
+      "from": "node_85",
+      "to": "node_86",
+      "distance": 0.01,
       "duration": 1,
-      "elevation": -8,
+      "elevation": 2,
       "geometry": [
         [
           46.496487,
@@ -5627,19 +5559,36 @@
       "difficulty": "blue"
     },
     {
-      "id": "piste_1462855305_2",
+      "id": "piste_1462855305_1",
       "name": "6 A - Arvenis",
       "type": "slope",
-      "from": "node_87",
-      "to": "node_54",
-      "distance": 0.39,
+      "from": "node_86",
+      "to": "node_81",
+      "distance": 0.01,
       "duration": 1,
-      "elevation": -62,
+      "elevation": -4,
       "geometry": [
+        [
+          46.496548,
+          12.934551
+        ],
         [
           46.49662,
           12.934443
-        ],
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_1462855305_3",
+      "name": "6 A - Arvenis",
+      "type": "slope",
+      "from": "node_81",
+      "to": "node_28",
+      "distance": 0.36,
+      "duration": 1,
+      "elevation": -69,
+      "geometry": [
         [
           46.496832,
           12.934177
@@ -5672,14 +5621,14 @@
       "difficulty": "blue"
     },
     {
-      "id": "piste_1462855305_5",
+      "id": "piste_1462855305_6",
       "name": "6 A - Arvenis",
       "type": "slope",
-      "from": "node_54",
-      "to": "node_78",
-      "distance": 0.05,
+      "from": "node_28",
+      "to": "node_67",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -4,
       "geometry": [
         [
           46.500133,
@@ -5694,13 +5643,13 @@
     },
     {
       "id": "piste_1462855306_0",
-      "name": "Piste 1462855306",
+      "name": "",
       "type": "slope",
-      "from": "node_78",
-      "to": "node_54",
-      "distance": 0.05,
+      "from": "node_67",
+      "to": "node_28",
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": 4,
       "geometry": [
         [
           46.500366,
@@ -5715,13 +5664,13 @@
     },
     {
       "id": "piste_1462855306_3",
-      "name": "Piste 1462855306",
+      "name": "",
       "type": "slope",
-      "from": "node_54",
-      "to": "node_55",
-      "distance": 0.05,
+      "from": "node_28",
+      "to": "node_29",
+      "distance": 0.01,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -7,
       "geometry": [
         [
           46.500397,
@@ -5735,14 +5684,35 @@
       "difficulty": "red"
     },
     {
-      "id": "piste_1462856150_3",
-      "name": "Piste 1462856150",
+      "id": "piste_1462856150_0",
+      "name": "",
       "type": "slope",
-      "from": "node_88",
-      "to": "node_32",
-      "distance": 0.05,
+      "from": "node_33",
+      "to": "node_87",
+      "distance": 0.01,
       "duration": 1,
-      "elevation": -8,
+      "elevation": 3,
+      "geometry": [
+        [
+          46.506519,
+          12.93204
+        ],
+        [
+          46.506636,
+          12.932043
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
+      "id": "piste_1462856150_3",
+      "name": "",
+      "type": "slope",
+      "from": "node_87",
+      "to": "node_0",
+      "distance": 0.03,
+      "duration": 1,
+      "elevation": -4,
       "geometry": [
         [
           46.506731,
@@ -5759,11 +5729,11 @@
       "id": "piste_1462858570_4",
       "name": "Zoncolan 4",
       "type": "slope",
-      "from": "node_58",
-      "to": "node_51",
-      "distance": 0.55,
+      "from": "node_33",
+      "to": "node_35",
+      "distance": 0.27,
       "duration": 1,
-      "elevation": -88,
+      "elevation": -44,
       "geometry": [
         [
           46.506096,
@@ -5832,6 +5802,23 @@
         [
           46.506228,
           12.934019
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_1462858570_5",
+      "name": "Zoncolan 4",
+      "type": "slope",
+      "from": "node_35",
+      "to": "node_24",
+      "distance": 0.28,
+      "duration": 1,
+      "elevation": -42,
+      "geometry": [
+        [
+          46.506228,
+          12.934019
         ],
         [
           46.506209,
@@ -5885,14 +5872,14 @@
       "difficulty": "blue"
     },
     {
-      "id": "piste_1462858570_5",
+      "id": "piste_1462858570_6",
       "name": "Zoncolan 4",
       "type": "slope",
-      "from": "node_51",
-      "to": "node_53",
+      "from": "node_24",
+      "to": "node_27",
       "distance": 0.14,
       "duration": 1,
-      "elevation": -22,
+      "elevation": -16,
       "geometry": [
         [
           46.504009,
@@ -5914,14 +5901,14 @@
       "difficulty": "blue"
     },
     {
-      "id": "piste_1462858570_6",
+      "id": "piste_1462858570_7",
       "name": "Zoncolan 4",
       "type": "slope",
-      "from": "node_53",
-      "to": "node_83",
+      "from": "node_27",
+      "to": "node_80",
       "distance": 0.13,
       "duration": 1,
-      "elevation": -20,
+      "elevation": -28,
       "geometry": [
         [
           46.502848,
@@ -5947,14 +5934,14 @@
       "difficulty": "blue"
     },
     {
-      "id": "piste_1462858570_8",
+      "id": "piste_1462858570_9",
       "name": "Zoncolan 4",
       "type": "slope",
-      "from": "node_83",
-      "to": "node_56",
+      "from": "node_80",
+      "to": "node_30",
       "distance": 0.42,
       "duration": 1,
-      "elevation": -67,
+      "elevation": -68,
       "geometry": [
         [
           46.502339,
@@ -6028,14 +6015,14 @@
       "difficulty": "blue"
     },
     {
-      "id": "piste_1462858570_10",
+      "id": "piste_1462858570_11",
       "name": "Zoncolan 4",
       "type": "slope",
-      "from": "node_56",
-      "to": "node_38",
+      "from": "node_30",
+      "to": "node_10",
       "distance": 0.06,
       "duration": 1,
-      "elevation": -9,
+      "elevation": -10,
       "geometry": [
         [
           46.50158,
@@ -6052,11 +6039,11 @@
       "id": "piste_1465030440_1",
       "name": "Arena Freestyle",
       "type": "slope",
-      "from": "node_77",
-      "to": "node_89",
+      "from": "node_66",
+      "to": "node_88",
       "distance": 0.24,
       "duration": 1,
-      "elevation": -38,
+      "elevation": -50,
       "geometry": [
         [
           46.497583,
@@ -6093,11 +6080,11 @@
       "id": "piste_1465030440_2",
       "name": "Arena Freestyle",
       "type": "slope",
-      "from": "node_89",
-      "to": "node_78",
-      "distance": 0.05,
+      "from": "node_88",
+      "to": "node_67",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -5,
       "geometry": [
         [
           46.499727,
@@ -6111,56 +6098,14 @@
       "difficulty": "red"
     },
     {
-      "id": "piste_1465033689_0",
-      "name": "Piste 1465033689",
-      "type": "slope",
-      "from": "node_90",
-      "to": "node_27",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": -8,
-      "geometry": [
-        [
-          46.511072,
-          12.951188
-        ],
-        [
-          46.511215,
-          12.951124
-        ]
-      ],
-      "difficulty": "green"
-    },
-    {
-      "id": "piste_1465033691_0",
-      "name": "Piste 1465033691",
-      "type": "slope",
-      "from": "node_27",
-      "to": "node_90",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": -8,
-      "geometry": [
-        [
-          46.511215,
-          12.951124
-        ],
-        [
-          46.511086,
-          12.951281
-        ]
-      ],
-      "difficulty": "green"
-    },
-    {
       "id": "piste_1465033691_1",
-      "name": "Piste 1465033691",
+      "name": "",
       "type": "slope",
-      "from": "node_90",
-      "to": "node_2",
+      "from": "node_3",
+      "to": "node_45",
       "distance": 0.05,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -3,
       "geometry": [
         [
           46.511086,
@@ -6174,14 +6119,36 @@
       "difficulty": "green"
     },
     {
+      "id": "lift_1465033692",
+      "name": "Tappeto Collegamento Cjalcenal",
+      "type": "lift",
+      "from": "node_45",
+      "to": "node_3",
+      "distance": 0.05,
+      "duration": 2,
+      "elevation": 3,
+      "geometry": [
+        [
+          46.510655,
+          12.950995
+        ],
+        [
+          46.511072,
+          12.951188
+        ]
+      ],
+      "subtype": "magic_carpet",
+      "operatingHours": "08:45-16:45"
+    },
+    {
       "id": "piste_1465073708_4",
       "name": "Campo Scuola Madessa 3",
       "type": "slope",
-      "from": "node_29",
-      "to": "node_28",
+      "from": "node_53",
+      "to": "node_89",
       "distance": 0.08,
       "duration": 1,
-      "elevation": -12,
+      "elevation": -13,
       "geometry": [
         [
           46.51984,
@@ -6195,14 +6162,36 @@
       "difficulty": "green"
     },
     {
+      "id": "lift_1465073710",
+      "name": "Madessa 3",
+      "type": "lift",
+      "from": "node_89",
+      "to": "node_53",
+      "distance": 0.1,
+      "duration": 2,
+      "elevation": 13,
+      "geometry": [
+        [
+          46.520571,
+          12.916965
+        ],
+        [
+          46.519674,
+          12.916556
+        ]
+      ],
+      "subtype": "magic_carpet",
+      "operatingHours": "08:45-16:45"
+    },
+    {
       "id": "piste_1465073712_1",
       "name": "Skiweb Stella Alpina",
       "type": "slope",
-      "from": "node_68",
-      "to": "node_91",
+      "from": "node_50",
+      "to": "node_90",
       "distance": 0.4,
       "duration": 1,
-      "elevation": -64,
+      "elevation": -27,
       "geometry": [
         [
           46.51217,
@@ -6252,14 +6241,35 @@
       "difficulty": "red"
     },
     {
+      "id": "piste_1465073712_2",
+      "name": "Skiweb Stella Alpina",
+      "type": "slope",
+      "from": "node_90",
+      "to": "node_77",
+      "distance": 0.02,
+      "duration": 1,
+      "elevation": -8,
+      "geometry": [
+        [
+          46.514463,
+          12.927515
+        ],
+        [
+          46.51448,
+          12.927278
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
       "id": "piste_1465075686_4",
       "name": "Campo Scuola Madessa 1",
       "type": "slope",
-      "from": "node_15",
-      "to": "node_14",
+      "from": "node_68",
+      "to": "node_55",
       "distance": 0.11,
       "duration": 1,
-      "elevation": -17,
+      "elevation": -23,
       "geometry": [
         [
           46.519852,
@@ -6276,11 +6286,11 @@
       "id": "piste_1465075688_4",
       "name": "Campo Scuola Madessa 1",
       "type": "slope",
-      "from": "node_17",
-      "to": "node_16",
+      "from": "node_69",
+      "to": "node_54",
       "distance": 0.09,
       "duration": 1,
-      "elevation": -14,
+      "elevation": -19,
       "geometry": [
         [
           46.519872,
@@ -6297,11 +6307,11 @@
       "id": "piste_1465075690_4",
       "name": "Campo Scuola Madessa 2",
       "type": "slope",
-      "from": "node_31",
-      "to": "node_30",
+      "from": "node_91",
+      "to": "node_92",
       "distance": 0.05,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -9,
       "geometry": [
         [
           46.51934,
@@ -6315,103 +6325,167 @@
       "difficulty": "green"
     },
     {
-      "id": "walk_node_0_node_1",
-      "name": "Walk: Tappeto Cima Zoncolan (Base) ↔ Tappeto Cima Zoncolan (Summit / Top)",
+      "id": "lift_1465075691",
+      "name": "Madessa 2",
+      "type": "lift",
+      "from": "node_92",
+      "to": "node_91",
+      "distance": 0.07,
+      "duration": 2,
+      "elevation": 9,
+      "geometry": [
+        [
+          46.519808,
+          12.919051
+        ],
+        [
+          46.519232,
+          12.918682
+        ]
+      ],
+      "subtype": "magic_carpet",
+      "operatingHours": "08:45-16:45"
+    },
+    {
+      "id": "walk_node_0_node_33",
+      "name": "Walk: Junction: 2 A -Variante Zoncolan 2 ↔ Seggiovia Valvan (Summit / Top)",
       "type": "walk",
       "from": "node_0",
-      "to": "node_1",
-      "distance": 0.11,
+      "to": "node_33",
+      "distance": 0.05,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 1,
       "bidirectional": true,
       "geometry": [
         [
-          46.505823,
-          12.931552
+          46.506729,
+          12.932597
         ],
         [
-          46.505321,
-          12.930361
+          46.50633,
+          12.932223
         ]
       ]
     },
     {
-      "id": "walk_node_0_node_9",
-      "name": "Walk: Tappeto Cima Zoncolan (Base) ↔ Seggiovia Valvan (Summit / Top)",
+      "id": "walk_node_0_node_39",
+      "name": "Walk: Junction: 2 A -Variante Zoncolan 2 ↔ Junction: Zoncolan 1",
       "type": "walk",
       "from": "node_0",
-      "to": "node_9",
-      "distance": 0.1,
+      "to": "node_39",
+      "distance": 0.05,
       "duration": 1,
-      "elevation": 0,
+      "elevation": -2,
       "bidirectional": true,
       "geometry": [
         [
-          46.505823,
-          12.931552
+          46.506729,
+          12.932597
         ],
         [
-          46.506439,
-          12.932566
+          46.507167,
+          12.932883
         ]
       ]
     },
     {
-      "id": "walk_node_2_node_8",
-      "name": "Walk: Seggiovia Cuel d'Ajar (Mid-Station / Hub) ↔ Seggiovia Valvan (Base)",
+      "id": "walk_node_0_node_49",
+      "name": "Walk: Junction: 2 A -Variante Zoncolan 2 ↔ Funivia Funifor Monte Zoncolan (Summit / Top)",
+      "type": "walk",
+      "from": "node_0",
+      "to": "node_49",
+      "distance": 0.06,
+      "duration": 1,
+      "elevation": 5,
+      "bidirectional": true,
+      "geometry": [
+        [
+          46.506729,
+          12.932597
+        ],
+        [
+          46.507249,
+          12.932278
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_1_node_33",
+      "name": "Walk: Junction: 2 A -Variante Zoncolan 2 ↔ Seggiovia Valvan (Summit / Top)",
+      "type": "walk",
+      "from": "node_1",
+      "to": "node_33",
+      "distance": 0.04,
+      "duration": 1,
+      "elevation": 10,
+      "bidirectional": true,
+      "geometry": [
+        [
+          46.506281,
+          12.932698
+        ],
+        [
+          46.50633,
+          12.932223
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_1_node_87",
+      "name": "Walk: Junction: 2 A -Variante Zoncolan 2 ↔ Junction #88",
+      "type": "walk",
+      "from": "node_1",
+      "to": "node_87",
+      "distance": 0.07,
+      "duration": 1,
+      "elevation": 13,
+      "bidirectional": true,
+      "geometry": [
+        [
+          46.506281,
+          12.932698
+        ],
+        [
+          46.506687,
+          12.932079
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_2_node_45",
+      "name": "Walk: Seggiovia Valvan (Base) ↔ Seggiovia Cuel d'Ajar (Mid-Station / Hub)",
       "type": "walk",
       "from": "node_2",
-      "to": "node_8",
+      "to": "node_45",
       "distance": 0.11,
       "duration": 1,
-      "elevation": 0,
+      "elevation": -3,
       "bidirectional": true,
       "geometry": [
         [
-          46.510723,
-          12.950905
+          46.511621,
+          12.951155
         ],
         [
-          46.511683,
-          12.951112
+          46.510667,
+          12.950914
         ]
       ]
     },
     {
-      "id": "walk_node_2_node_18",
-      "name": "Walk: Seggiovia Cuel d'Ajar (Mid-Station / Hub) ↔ Tappeto Lausc (Base)",
+      "id": "walk_node_2_node_72",
+      "name": "Walk: Seggiovia Valvan (Base) ↔ Tappeto Cjalcenal (Base)",
       "type": "walk",
       "from": "node_2",
-      "to": "node_18",
+      "to": "node_72",
       "distance": 0.14,
       "duration": 2,
-      "elevation": 0,
+      "elevation": -14,
       "bidirectional": true,
       "geometry": [
         [
-          46.510723,
-          12.950905
-        ],
-        [
-          46.511967,
-          12.950738
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_2_node_20",
-      "name": "Walk: Seggiovia Cuel d'Ajar (Mid-Station / Hub) ↔ Tappeto Cjalcenal (Base)",
-      "type": "walk",
-      "from": "node_2",
-      "to": "node_20",
-      "distance": 0.1,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.510723,
-          12.950905
+          46.511621,
+          12.951155
         ],
         [
           46.510621,
@@ -6420,208 +6494,40 @@
       ]
     },
     {
-      "id": "walk_node_2_node_27",
-      "name": "Walk: Seggiovia Cuel d'Ajar (Mid-Station / Hub) ↔ Tappeto Collegamento Cjalcenal (Summit / Top)",
+      "id": "walk_node_2_node_74",
+      "name": "Walk: Seggiovia Valvan (Base) ↔ Tappeto Collegamento Parcheggi - Casse Skipass (Summit / Top)",
       "type": "walk",
       "from": "node_2",
-      "to": "node_27",
-      "distance": 0.08,
+      "to": "node_74",
+      "distance": 0.07,
       "duration": 1,
-      "elevation": 0,
+      "elevation": -4,
       "bidirectional": true,
       "geometry": [
         [
-          46.510723,
-          12.950905
+          46.511621,
+          12.951155
         ],
         [
-          46.511457,
-          12.951167
+          46.512213,
+          12.951282
         ]
       ]
     },
     {
       "id": "walk_node_2_node_84",
-      "name": "Walk: Seggiovia Cuel d'Ajar (Mid-Station / Hub) ↔ Junction: Campo Scuola Cjalcenal",
+      "name": "Walk: Seggiovia Valvan (Base) ↔ Tappeto Collegamento Parcheggi - Casse Skipass (Base)",
       "type": "walk",
       "from": "node_2",
       "to": "node_84",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.510723,
-          12.950905
-        ],
-        [
-          46.510675,
-          12.951688
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_2_node_90",
-      "name": "Walk: Seggiovia Cuel d'Ajar (Mid-Station / Hub) ↔ Junction #91",
-      "type": "walk",
-      "from": "node_2",
-      "to": "node_90",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.510723,
-          12.950905
-        ],
-        [
-          46.511081,
-          12.95125
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_4_node_10",
-      "name": "Walk: Lavet (Base) ↔ Funivia Funifor Monte Zoncolan (Base)",
-      "type": "walk",
-      "from": "node_4",
-      "to": "node_10",
-      "distance": 0.13,
+      "distance": 0.12,
       "duration": 2,
-      "elevation": 0,
+      "elevation": -13,
       "bidirectional": true,
       "geometry": [
         [
-          46.521052,
-          12.921372
-        ],
-        [
-          46.521537,
-          12.919839
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_4_node_14",
-      "name": "Walk: Lavet (Base) ↔ Madessa 1 (Base)",
-      "type": "walk",
-      "from": "node_4",
-      "to": "node_14",
-      "distance": 0.08,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.521052,
-          12.921372
-        ],
-        [
-          46.520636,
-          12.920482
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_4_node_15",
-      "name": "Walk: Lavet (Base) ↔ Madessa 1 (Summit / Top)",
-      "type": "walk",
-      "from": "node_4",
-      "to": "node_15",
-      "distance": 0.13,
-      "duration": 2,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.521052,
-          12.921372
-        ],
-        [
-          46.519953,
-          12.921745
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_5_node_91",
-      "name": "Walk: Lavet (Summit / Top) ↔ Junction: Skiweb Stella Alpina",
-      "type": "walk",
-      "from": "node_5",
-      "to": "node_91",
-      "distance": 0.03,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.514394,
-          12.926937
-        ],
-        [
-          46.51447,
-          12.927342
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_6_node_56",
-      "name": "Walk: Seggiovia Tamai 2000 (Base) ↔ Junction: Tamai 1",
-      "type": "walk",
-      "from": "node_6",
-      "to": "node_56",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.501306,
-          12.942045
-        ],
-        [
-          46.501574,
-          12.941503
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_8_node_18",
-      "name": "Walk: Seggiovia Valvan (Base) ↔ Tappeto Lausc (Base)",
-      "type": "walk",
-      "from": "node_8",
-      "to": "node_18",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.511683,
-          12.951112
-        ],
-        [
-          46.511967,
-          12.950738
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_8_node_25",
-      "name": "Walk: Seggiovia Valvan (Base) ↔ Tappeto Collegamento Parcheggi - Casse Skipass (Base)",
-      "type": "walk",
-      "from": "node_8",
-      "to": "node_25",
-      "distance": 0.11,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.511683,
-          12.951112
+          46.511621,
+          12.951155
         ],
         [
           46.51271,
@@ -6630,19 +6536,82 @@
       ]
     },
     {
-      "id": "walk_node_8_node_26",
-      "name": "Walk: Seggiovia Valvan (Base) ↔ Tappeto Collegamento Parcheggi - Casse Skipass (Summit / Top)",
+      "id": "walk_node_3_node_70",
+      "name": "Walk: Tappeto Collegamento Cjalcenal (Summit / Top) ↔ Tappeto Lausc (Base)",
       "type": "walk",
-      "from": "node_8",
-      "to": "node_26",
-      "distance": 0.06,
+      "from": "node_3",
+      "to": "node_70",
+      "distance": 0.1,
       "duration": 1,
       "elevation": 0,
       "bidirectional": true,
       "geometry": [
         [
-          46.511683,
-          12.951112
+          46.511076,
+          12.951081
+        ],
+        [
+          46.511967,
+          12.950738
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_3_node_72",
+      "name": "Walk: Tappeto Collegamento Cjalcenal (Summit / Top) ↔ Tappeto Cjalcenal (Base)",
+      "type": "walk",
+      "from": "node_3",
+      "to": "node_72",
+      "distance": 0.1,
+      "duration": 1,
+      "elevation": -14,
+      "bidirectional": true,
+      "geometry": [
+        [
+          46.511076,
+          12.951081
+        ],
+        [
+          46.510621,
+          12.952208
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_3_node_82",
+      "name": "Walk: Tappeto Collegamento Cjalcenal (Summit / Top) ↔ Junction: Campo Scuola Cjalcenal",
+      "type": "walk",
+      "from": "node_3",
+      "to": "node_82",
+      "distance": 0.06,
+      "duration": 1,
+      "elevation": -9,
+      "bidirectional": true,
+      "geometry": [
+        [
+          46.511076,
+          12.951081
+        ],
+        [
+          46.510675,
+          12.951688
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_3_node_74",
+      "name": "Walk: Tappeto Collegamento Cjalcenal (Summit / Top) ↔ Tappeto Collegamento Parcheggi - Casse Skipass (Summit / Top)",
+      "type": "walk",
+      "from": "node_3",
+      "to": "node_74",
+      "distance": 0.13,
+      "duration": 2,
+      "elevation": -4,
+      "bidirectional": true,
+      "geometry": [
+        [
+          46.511076,
+          12.951081
         ],
         [
           46.512213,
@@ -6651,712 +6620,208 @@
       ]
     },
     {
-      "id": "walk_node_8_node_27",
-      "name": "Walk: Seggiovia Valvan (Base) ↔ Tappeto Collegamento Cjalcenal (Summit / Top)",
+      "id": "walk_node_20_node_40",
+      "name": "Walk: Junction: Zoncolan 3 - Bassa ↔ Junction: Zoncolan 1",
       "type": "walk",
-      "from": "node_8",
-      "to": "node_27",
-      "distance": 0.03,
+      "from": "node_20",
+      "to": "node_40",
+      "distance": 0.06,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 8,
       "bidirectional": true,
       "geometry": [
         [
-          46.511683,
-          12.951112
+          46.5108,
+          12.948694
         ],
         [
-          46.511457,
-          12.951167
+          46.511316,
+          12.948352
         ]
       ]
     },
     {
-      "id": "walk_node_8_node_90",
-      "name": "Walk: Seggiovia Valvan (Base) ↔ Junction #91",
+      "id": "walk_node_20_node_71",
+      "name": "Walk: Junction: Zoncolan 3 - Bassa ↔ Tappeto Lausc (Summit / Top)",
       "type": "walk",
-      "from": "node_8",
-      "to": "node_90",
+      "from": "node_20",
+      "to": "node_71",
       "distance": 0.07,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 1,
       "bidirectional": true,
       "geometry": [
         [
-          46.511683,
-          12.951112
+          46.5108,
+          12.948694
         ],
         [
-          46.511081,
-          12.95125
+          46.511411,
+          12.948856
         ]
       ]
     },
     {
-      "id": "walk_node_9_node_11",
-      "name": "Walk: Seggiovia Valvan (Summit / Top) ↔ Funivia Funifor Monte Zoncolan (Summit / Top)",
+      "id": "walk_node_28_node_73",
+      "name": "Walk: Junction: Tamai 1 ↔ Skilift Arvenis (Base)",
       "type": "walk",
-      "from": "node_9",
-      "to": "node_11",
-      "distance": 0.09,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.506439,
-          12.932566
-        ],
-        [
-          46.507218,
-          12.932363
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_9_node_32",
-      "name": "Walk: Seggiovia Valvan (Summit / Top) ↔ Junction: 2 A -Variante Zoncolan 2",
-      "type": "walk",
-      "from": "node_9",
-      "to": "node_32",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.506439,
-          12.932566
-        ],
-        [
-          46.506889,
-          12.932599
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_9_node_58",
-      "name": "Walk: Seggiovia Valvan (Summit / Top) ↔ Junction: Zoncolan 2",
-      "type": "walk",
-      "from": "node_9",
-      "to": "node_58",
-      "distance": 0.03,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.506439,
-          12.932566
-        ],
-        [
-          46.506304,
-          12.932236
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_9_node_88",
-      "name": "Walk: Seggiovia Valvan (Summit / Top) ↔ Junction #89",
-      "type": "walk",
-      "from": "node_9",
-      "to": "node_88",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.506439,
-          12.932566
-        ],
-        [
-          46.506663,
-          12.932074
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_10_node_14",
-      "name": "Walk: Funivia Funifor Monte Zoncolan (Base) ↔ Madessa 1 (Base)",
-      "type": "walk",
-      "from": "node_10",
-      "to": "node_14",
-      "distance": 0.11,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.521537,
-          12.919839
-        ],
-        [
-          46.520636,
-          12.920482
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_10_node_16",
-      "name": "Walk: Funivia Funifor Monte Zoncolan (Base) ↔ Madessa 1 (Base)",
-      "type": "walk",
-      "from": "node_10",
-      "to": "node_16",
-      "distance": 0.13,
-      "duration": 2,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.521537,
-          12.919839
-        ],
-        [
-          46.520371,
-          12.919721
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_11_node_32",
-      "name": "Walk: Funivia Funifor Monte Zoncolan (Summit / Top) ↔ Junction: 2 A -Variante Zoncolan 2",
-      "type": "walk",
-      "from": "node_11",
-      "to": "node_32",
+      "from": "node_28",
+      "to": "node_73",
       "distance": 0.04,
       "duration": 1,
-      "elevation": 0,
+      "elevation": -4,
       "bidirectional": true,
       "geometry": [
         [
-          46.507218,
-          12.932363
+          46.500179,
+          12.935104
         ],
         [
-          46.506889,
-          12.932599
+          46.500244,
+          12.93568
         ]
       ]
     },
     {
-      "id": "walk_node_11_node_63",
-      "name": "Walk: Funivia Funifor Monte Zoncolan (Summit / Top) ↔ Junction: Zoncolan 1",
+      "id": "walk_node_29_node_73",
+      "name": "Walk: Junction: Tamai 1 ↔ Skilift Arvenis (Base)",
       "type": "walk",
-      "from": "node_11",
-      "to": "node_63",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.507218,
-          12.932363
-        ],
-        [
-          46.507211,
-          12.933016
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_11_node_88",
-      "name": "Walk: Funivia Funifor Monte Zoncolan (Summit / Top) ↔ Junction #89",
-      "type": "walk",
-      "from": "node_11",
-      "to": "node_88",
+      "from": "node_29",
+      "to": "node_73",
       "distance": 0.07,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 3,
       "bidirectional": true,
       "geometry": [
         [
-          46.507218,
-          12.932363
+          46.500596,
+          12.934927
         ],
         [
-          46.506663,
-          12.932074
+          46.500244,
+          12.93568
         ]
       ]
     },
     {
-      "id": "walk_node_12_node_22",
-      "name": "Walk: Seggiovia Cima Tamai (Base) ↔ Skilift Arvenis (Summit / Top)",
+      "id": "walk_node_33_node_49",
+      "name": "Walk: Seggiovia Valvan (Summit / Top) ↔ Funivia Funifor Monte Zoncolan (Summit / Top)",
       "type": "walk",
-      "from": "node_12",
-      "to": "node_22",
-      "distance": 0.12,
-      "duration": 2,
-      "elevation": 0,
+      "from": "node_33",
+      "to": "node_49",
+      "distance": 0.1,
+      "duration": 1,
+      "elevation": 4,
       "bidirectional": true,
       "geometry": [
         [
-          46.495003,
-          12.935257
+          46.50633,
+          12.932223
         ],
         [
-          46.496017,
-          12.934698
+          46.507249,
+          12.932278
         ]
       ]
     },
     {
-      "id": "walk_node_12_node_65",
-      "name": "Walk: Seggiovia Cima Tamai (Base) ↔ Junction: Tamai",
+      "id": "walk_node_39_node_49",
+      "name": "Walk: Junction: Zoncolan 1 ↔ Funivia Funifor Monte Zoncolan (Summit / Top)",
       "type": "walk",
-      "from": "node_12",
-      "to": "node_65",
+      "from": "node_39",
+      "to": "node_49",
+      "distance": 0.05,
+      "duration": 1,
+      "elevation": 7,
+      "bidirectional": true,
+      "geometry": [
+        [
+          46.507167,
+          12.932883
+        ],
+        [
+          46.507249,
+          12.932278
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_40_node_71",
+      "name": "Walk: Junction: Zoncolan 1 ↔ Tappeto Lausc (Summit / Top)",
+      "type": "walk",
+      "from": "node_40",
+      "to": "node_71",
+      "distance": 0.04,
+      "duration": 1,
+      "elevation": -7,
+      "bidirectional": true,
+      "geometry": [
+        [
+          46.511316,
+          12.948352
+        ],
+        [
+          46.511411,
+          12.948856
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_42_node_56",
+      "name": "Walk: Junction: Tamai ↔ Seggiovia Cima Tamai (Base)",
+      "type": "walk",
+      "from": "node_42",
+      "to": "node_56",
       "distance": 0.02,
       "duration": 1,
-      "elevation": 0,
+      "elevation": -2,
       "bidirectional": true,
       "geometry": [
-        [
-          46.495003,
-          12.935257
-        ],
         [
           46.494975,
           12.935009
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_14_node_15",
-      "name": "Walk: Madessa 1 (Base) ↔ Madessa 1 (Summit / Top)",
-      "type": "walk",
-      "from": "node_14",
-      "to": "node_15",
-      "distance": 0.12,
-      "duration": 2,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.520636,
-          12.920482
         ],
         [
-          46.519953,
-          12.921745
+          46.495003,
+          12.935257
         ]
       ]
     },
     {
-      "id": "walk_node_14_node_16",
-      "name": "Walk: Madessa 1 (Base) ↔ Madessa 1 (Base)",
+      "id": "walk_node_43_node_65",
+      "name": "Walk: Junction: Tamai ↔ Junction: Area Freestyle",
       "type": "walk",
-      "from": "node_14",
-      "to": "node_16",
-      "distance": 0.07,
+      "from": "node_43",
+      "to": "node_65",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 1,
       "bidirectional": true,
       "geometry": [
         [
-          46.520636,
-          12.920482
+          46.496299,
+          12.935729
         ],
         [
-          46.520371,
-          12.919721
+          46.49652,
+          12.935617
         ]
       ]
     },
     {
-      "id": "walk_node_14_node_17",
-      "name": "Walk: Madessa 1 (Base) ↔ Madessa 1 (Summit / Top)",
+      "id": "walk_node_43_node_85",
+      "name": "Walk: Junction: Tamai ↔ Junction: 6 A - Arvenis",
       "type": "walk",
-      "from": "node_14",
-      "to": "node_17",
-      "distance": 0.1,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.520636,
-          12.920482
-        ],
-        [
-          46.519725,
-          12.920654
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_15_node_17",
-      "name": "Walk: Madessa 1 (Summit / Top) ↔ Madessa 1 (Summit / Top)",
-      "type": "walk",
-      "from": "node_15",
-      "to": "node_17",
-      "distance": 0.09,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.519953,
-          12.921745
-        ],
-        [
-          46.519725,
-          12.920654
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_16_node_17",
-      "name": "Walk: Madessa 1 (Base) ↔ Madessa 1 (Summit / Top)",
-      "type": "walk",
-      "from": "node_16",
-      "to": "node_17",
-      "distance": 0.1,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.520371,
-          12.919721
-        ],
-        [
-          46.519725,
-          12.920654
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_16_node_30",
-      "name": "Walk: Madessa 1 (Base) ↔ Madessa 2 (Base)",
-      "type": "walk",
-      "from": "node_16",
-      "to": "node_30",
-      "distance": 0.09,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.520371,
-          12.919721
-        ],
-        [
-          46.519811,
-          12.918905
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_17_node_30",
-      "name": "Walk: Madessa 1 (Summit / Top) ↔ Madessa 2 (Base)",
-      "type": "walk",
-      "from": "node_17",
-      "to": "node_30",
-      "distance": 0.13,
-      "duration": 2,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.519725,
-          12.920654
-        ],
-        [
-          46.519811,
-          12.918905
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_18_node_25",
-      "name": "Walk: Tappeto Lausc (Base) ↔ Tappeto Collegamento Parcheggi - Casse Skipass (Base)",
-      "type": "walk",
-      "from": "node_18",
-      "to": "node_25",
-      "distance": 0.09,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.511967,
-          12.950738
-        ],
-        [
-          46.51271,
-          12.951049
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_18_node_26",
-      "name": "Walk: Tappeto Lausc (Base) ↔ Tappeto Collegamento Parcheggi - Casse Skipass (Summit / Top)",
-      "type": "walk",
-      "from": "node_18",
-      "to": "node_26",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.511967,
-          12.950738
-        ],
-        [
-          46.512213,
-          12.951282
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_18_node_27",
-      "name": "Walk: Tappeto Lausc (Base) ↔ Tappeto Collegamento Cjalcenal (Summit / Top)",
-      "type": "walk",
-      "from": "node_18",
-      "to": "node_27",
-      "distance": 0.07,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.511967,
-          12.950738
-        ],
-        [
-          46.511457,
-          12.951167
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_18_node_80",
-      "name": "Walk: Tappeto Lausc (Base) ↔ Junction #81",
-      "type": "walk",
-      "from": "node_18",
-      "to": "node_80",
+      "from": "node_43",
+      "to": "node_85",
       "distance": 0.06,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 6,
       "bidirectional": true,
       "geometry": [
         [
-          46.511967,
-          12.950738
-        ],
-        [
-          46.512371,
-          12.950145
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_19_node_48",
-      "name": "Walk: Tappeto Lausc (Summit / Top) ↔ Junction: Zoncolan 3 - Bassa",
-      "type": "walk",
-      "from": "node_19",
-      "to": "node_48",
-      "distance": 0.07,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.511411,
-          12.948856
-        ],
-        [
-          46.5108,
-          12.948694
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_19_node_62",
-      "name": "Walk: Tappeto Lausc (Summit / Top) ↔ Junction: Zoncolan 2",
-      "type": "walk",
-      "from": "node_19",
-      "to": "node_62",
-      "distance": 0.02,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.511411,
-          12.948856
-        ],
-        [
-          46.511264,
-          12.948976
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_19_node_64",
-      "name": "Walk: Tappeto Lausc (Summit / Top) ↔ Junction: Zoncolan 1",
-      "type": "walk",
-      "from": "node_19",
-      "to": "node_64",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.511411,
-          12.948856
-        ],
-        [
-          46.511316,
-          12.948352
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_20_node_27",
-      "name": "Walk: Tappeto Cjalcenal (Base) ↔ Tappeto Collegamento Cjalcenal (Summit / Top)",
-      "type": "walk",
-      "from": "node_20",
-      "to": "node_27",
-      "distance": 0.12,
-      "duration": 2,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.510621,
-          12.952208
-        ],
-        [
-          46.511457,
-          12.951167
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_20_node_84",
-      "name": "Walk: Tappeto Cjalcenal (Base) ↔ Junction: Campo Scuola Cjalcenal",
-      "type": "walk",
-      "from": "node_20",
-      "to": "node_84",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.510621,
-          12.952208
-        ],
-        [
-          46.510675,
-          12.951688
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_21_node_54",
-      "name": "Walk: Skilift Arvenis (Base) ↔ Junction: Tamai 1",
-      "type": "walk",
-      "from": "node_21",
-      "to": "node_54",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.500244,
-          12.93568
-        ],
-        [
-          46.500179,
-          12.935104
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_21_node_55",
-      "name": "Walk: Skilift Arvenis (Base) ↔ Junction: Tamai 1",
-      "type": "walk",
-      "from": "node_21",
-      "to": "node_55",
-      "distance": 0.07,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.500244,
-          12.93568
-        ],
-        [
-          46.500596,
-          12.934927
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_21_node_78",
-      "name": "Walk: Skilift Arvenis (Base) ↔ Junction: Area Freestyle",
-      "type": "walk",
-      "from": "node_21",
-      "to": "node_78",
-      "distance": 0.01,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.500244,
-          12.93568
-        ],
-        [
-          46.500178,
-          12.935742
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_21_node_89",
-      "name": "Walk: Skilift Arvenis (Base) ↔ Junction: Arena Freestyle",
-      "type": "walk",
-      "from": "node_21",
-      "to": "node_89",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.500244,
-          12.93568
-        ],
-        [
-          46.499727,
-          12.935937
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_22_node_86",
-      "name": "Walk: Skilift Arvenis (Summit / Top) ↔ Junction: 6 A - Arvenis",
-      "type": "walk",
-      "from": "node_22",
-      "to": "node_86",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.496017,
-          12.934698
+          46.496299,
+          12.935729
         ],
         [
           46.496433,
@@ -7365,523 +6830,145 @@
       ]
     },
     {
-      "id": "walk_node_22_node_87",
-      "name": "Walk: Skilift Arvenis (Summit / Top) ↔ Junction: 6 A - Arvenis",
+      "id": "walk_node_48_node_54",
+      "name": "Walk: Funivia Funifor Monte Zoncolan (Base) ↔ Madessa 1 (Base)",
       "type": "walk",
-      "from": "node_22",
+      "from": "node_48",
+      "to": "node_54",
+      "distance": 0.13,
+      "duration": 2,
+      "elevation": -1,
+      "bidirectional": true,
+      "geometry": [
+        [
+          46.521537,
+          12.919839
+        ],
+        [
+          46.520371,
+          12.919721
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_48_node_55",
+      "name": "Walk: Funivia Funifor Monte Zoncolan (Base) ↔ Madessa 1 (Base)",
+      "type": "walk",
+      "from": "node_48",
+      "to": "node_55",
+      "distance": 0.11,
+      "duration": 1,
+      "elevation": 2,
+      "bidirectional": true,
+      "geometry": [
+        [
+          46.521537,
+          12.919839
+        ],
+        [
+          46.520636,
+          12.920482
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_49_node_87",
+      "name": "Walk: Funivia Funifor Monte Zoncolan (Summit / Top) ↔ Junction #88",
+      "type": "walk",
+      "from": "node_49",
       "to": "node_87",
       "distance": 0.06,
       "duration": 1,
-      "elevation": 0,
+      "elevation": -1,
       "bidirectional": true,
       "geometry": [
         [
-          46.496017,
-          12.934698
+          46.507249,
+          12.932278
         ],
         [
-          46.496584,
-          12.934497
+          46.506687,
+          12.932079
         ]
       ]
     },
     {
-      "id": "walk_node_23_node_59",
-      "name": "Walk: Seggiovia Giro d'Italia (Base) ↔ Junction #60",
+      "id": "walk_node_54_node_92",
+      "name": "Walk: Madessa 1 (Base) ↔ Madessa 2 (Base)",
       "type": "walk",
-      "from": "node_23",
-      "to": "node_59",
-      "distance": 0.02,
+      "from": "node_54",
+      "to": "node_92",
+      "distance": 0.09,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 5,
       "bidirectional": true,
       "geometry": [
         [
-          46.504619,
-          12.941846
+          46.520371,
+          12.919721
         ],
-        [
-          46.504549,
-          12.94212
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_25_node_26",
-      "name": "Walk: Tappeto Collegamento Parcheggi - Casse Skipass (Base) ↔ Tappeto Collegamento Parcheggi - Casse Skipass (Summit / Top)",
-      "type": "walk",
-      "from": "node_25",
-      "to": "node_26",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.51271,
-          12.951049
-        ],
-        [
-          46.512213,
-          12.951282
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_25_node_27",
-      "name": "Walk: Tappeto Collegamento Parcheggi - Casse Skipass (Base) ↔ Tappeto Collegamento Cjalcenal (Summit / Top)",
-      "type": "walk",
-      "from": "node_25",
-      "to": "node_27",
-      "distance": 0.14,
-      "duration": 2,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.51271,
-          12.951049
-        ],
-        [
-          46.511457,
-          12.951167
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_25_node_79",
-      "name": "Walk: Tappeto Collegamento Parcheggi - Casse Skipass (Base) ↔ Junction: Collegamento Valvan - Parcheggi",
-      "type": "walk",
-      "from": "node_25",
-      "to": "node_79",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.51271,
-          12.951049
-        ],
-        [
-          46.512628,
-          12.951881
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_26_node_27",
-      "name": "Walk: Tappeto Collegamento Parcheggi - Casse Skipass (Summit / Top) ↔ Tappeto Collegamento Cjalcenal (Summit / Top)",
-      "type": "walk",
-      "from": "node_26",
-      "to": "node_27",
-      "distance": 0.08,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.512213,
-          12.951282
-        ],
-        [
-          46.511457,
-          12.951167
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_26_node_79",
-      "name": "Walk: Tappeto Collegamento Parcheggi - Casse Skipass (Summit / Top) ↔ Junction: Collegamento Valvan - Parcheggi",
-      "type": "walk",
-      "from": "node_26",
-      "to": "node_79",
-      "distance": 0.07,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.512213,
-          12.951282
-        ],
-        [
-          46.512628,
-          12.951881
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_27_node_90",
-      "name": "Walk: Tappeto Collegamento Cjalcenal (Summit / Top) ↔ Junction #91",
-      "type": "walk",
-      "from": "node_27",
-      "to": "node_90",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.511457,
-          12.951167
-        ],
-        [
-          46.511081,
-          12.95125
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_28_node_29",
-      "name": "Walk: Madessa 3 (Base) ↔ Madessa 3 (Summit / Top)",
-      "type": "walk",
-      "from": "node_28",
-      "to": "node_29",
-      "distance": 0.1,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.520522,
-          12.916939
-        ],
-        [
-          46.519661,
-          12.916582
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_30_node_31",
-      "name": "Walk: Madessa 2 (Base) ↔ Madessa 2 (Summit / Top)",
-      "type": "walk",
-      "from": "node_30",
-      "to": "node_31",
-      "distance": 0.07,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
         [
           46.519811,
           12.918905
-        ],
-        [
-          46.519265,
-          12.918584
         ]
       ]
     },
     {
-      "id": "walk_node_32_node_63",
-      "name": "Walk: Junction: 2 A -Variante Zoncolan 2 ↔ Junction: Zoncolan 1",
+      "id": "walk_node_55_node_69",
+      "name": "Walk: Madessa 1 (Base) ↔ Madessa 1 (Summit / Top)",
       "type": "walk",
-      "from": "node_32",
-      "to": "node_63",
-      "distance": 0.05,
+      "from": "node_55",
+      "to": "node_69",
+      "distance": 0.1,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 16,
       "bidirectional": true,
       "geometry": [
         [
-          46.506889,
-          12.932599
+          46.520636,
+          12.920482
         ],
         [
-          46.507211,
-          12.933016
+          46.519725,
+          12.920654
         ]
       ]
     },
     {
-      "id": "walk_node_32_node_88",
-      "name": "Walk: Junction: 2 A -Variante Zoncolan 2 ↔ Junction #89",
+      "id": "walk_node_56_node_60",
+      "name": "Walk: Seggiovia Cima Tamai (Base) ↔ Skilift Arvenis (Summit / Top)",
       "type": "walk",
-      "from": "node_32",
-      "to": "node_88",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
+      "from": "node_56",
+      "to": "node_60",
+      "distance": 0.12,
+      "duration": 2,
+      "elevation": 10,
       "bidirectional": true,
       "geometry": [
         [
-          46.506889,
-          12.932599
+          46.495003,
+          12.935257
         ],
         [
-          46.506663,
-          12.932074
+          46.49599,
+          12.934522
         ]
       ]
     },
     {
-      "id": "walk_node_35_node_36",
-      "name": "Walk: Junction: Zoncolan 1 ↔ Junction: Zoncolan 2",
+      "id": "walk_node_60_node_85",
+      "name": "Walk: Skilift Arvenis (Summit / Top) ↔ Junction: 6 A - Arvenis",
       "type": "walk",
-      "from": "node_35",
-      "to": "node_36",
-      "distance": 0.07,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.51055,
-          12.942731
-        ],
-        [
-          46.510292,
-          12.943524
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_38_node_56",
-      "name": "Walk: Junction: Zoncolan 4 ↔ Junction: Tamai 1",
-      "type": "walk",
-      "from": "node_38",
-      "to": "node_56",
+      "from": "node_60",
+      "to": "node_85",
       "distance": 0.06,
       "duration": 1,
-      "elevation": 0,
+      "elevation": -5,
       "bidirectional": true,
       "geometry": [
         [
-          46.501958,
-          12.942108
-        ],
-        [
-          46.501574,
-          12.941503
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_40_node_59",
-      "name": "Walk: Junction: Zoncolan 4 ↔ Junction #60",
-      "type": "walk",
-      "from": "node_40",
-      "to": "node_59",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.504005,
-          12.942381
-        ],
-        [
-          46.504549,
-          12.94212
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_48_node_62",
-      "name": "Walk: Junction: Zoncolan 3 - Bassa ↔ Junction: Zoncolan 2",
-      "type": "walk",
-      "from": "node_48",
-      "to": "node_62",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.5108,
-          12.948694
-        ],
-        [
-          46.511264,
-          12.948976
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_48_node_64",
-      "name": "Walk: Junction: Zoncolan 3 - Bassa ↔ Junction: Zoncolan 1",
-      "type": "walk",
-      "from": "node_48",
-      "to": "node_64",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.5108,
-          12.948694
-        ],
-        [
-          46.511316,
-          12.948352
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_54_node_55",
-      "name": "Walk: Junction: Tamai 1 ↔ Junction: Tamai 1",
-      "type": "walk",
-      "from": "node_54",
-      "to": "node_55",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.500179,
-          12.935104
-        ],
-        [
-          46.500596,
-          12.934927
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_54_node_57",
-      "name": "Walk: Junction: Tamai 1 ↔ Junction: B - Skiweg Arvenis 1",
-      "type": "walk",
-      "from": "node_54",
-      "to": "node_57",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.500179,
-          12.935104
-        ],
-        [
-          46.499867,
-          12.934508
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_54_node_78",
-      "name": "Walk: Junction: Tamai 1 ↔ Junction: Area Freestyle",
-      "type": "walk",
-      "from": "node_54",
-      "to": "node_78",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.500179,
-          12.935104
-        ],
-        [
-          46.500178,
-          12.935742
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_58_node_88",
-      "name": "Walk: Junction: Zoncolan 2 ↔ Junction #89",
-      "type": "walk",
-      "from": "node_58",
-      "to": "node_88",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.506304,
-          12.932236
-        ],
-        [
-          46.506663,
-          12.932074
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_62_node_64",
-      "name": "Walk: Junction: Zoncolan 2 ↔ Junction: Zoncolan 1",
-      "type": "walk",
-      "from": "node_62",
-      "to": "node_64",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.511264,
-          12.948976
-        ],
-        [
-          46.511316,
-          12.948352
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_66_node_67",
-      "name": "Walk: Junction: Tamai ↔ Junction: Tamai",
-      "type": "walk",
-      "from": "node_66",
-      "to": "node_67",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.496299,
-          12.935729
-        ],
-        [
-          46.496707,
-          12.93617
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_66_node_76",
-      "name": "Walk: Junction: Tamai ↔ Junction: Area Freestyle",
-      "type": "walk",
-      "from": "node_66",
-      "to": "node_76",
-      "distance": 0.03,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.496299,
-          12.935729
-        ],
-        [
-          46.49652,
-          12.935617
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_66_node_86",
-      "name": "Walk: Junction: Tamai ↔ Junction: 6 A - Arvenis",
-      "type": "walk",
-      "from": "node_66",
-      "to": "node_86",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.496299,
-          12.935729
+          46.49599,
+          12.934522
         ],
         [
           46.496433,
@@ -7890,56 +6977,77 @@
       ]
     },
     {
-      "id": "walk_node_67_node_76",
-      "name": "Walk: Junction: Tamai ↔ Junction: Area Freestyle",
+      "id": "walk_node_60_node_86",
+      "name": "Walk: Skilift Arvenis (Summit / Top) ↔ Junction: 6 A - Arvenis",
       "type": "walk",
-      "from": "node_67",
-      "to": "node_76",
-      "distance": 0.05,
+      "from": "node_60",
+      "to": "node_86",
+      "distance": 0.06,
+      "duration": 1,
+      "elevation": -3,
+      "bidirectional": true,
+      "geometry": [
+        [
+          46.49599,
+          12.934522
+        ],
+        [
+          46.496548,
+          12.934551
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_61_node_85",
+      "name": "Walk: Junction: 8 A - Variante Tamai 2 ↔ Junction: 6 A - Arvenis",
+      "type": "walk",
+      "from": "node_61",
+      "to": "node_85",
+      "distance": 0.04,
       "duration": 1,
       "elevation": 0,
       "bidirectional": true,
       "geometry": [
         [
-          46.496707,
-          12.93617
+          46.496056,
+          12.934962
         ],
         [
-          46.49652,
-          12.935617
+          46.496433,
+          12.935036
         ]
       ]
     },
     {
-      "id": "walk_node_69_node_70",
-      "name": "Walk: Junction: Canalone ↔ Junction: Canalone",
+      "id": "walk_node_61_node_86",
+      "name": "Walk: Junction: 8 A - Variante Tamai 2 ↔ Junction: 6 A - Arvenis",
       "type": "walk",
-      "from": "node_69",
-      "to": "node_70",
-      "distance": 0.02,
+      "from": "node_61",
+      "to": "node_86",
+      "distance": 0.06,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 2,
       "bidirectional": true,
       "geometry": [
         [
-          46.51273,
-          12.92893
+          46.496056,
+          12.934962
         ],
         [
-          46.51276,
-          12.928645
+          46.496548,
+          12.934551
         ]
       ]
     },
     {
-      "id": "walk_node_73_node_77",
+      "id": "walk_node_62_node_66",
       "name": "Walk: Junction: 8 A - Variante Tamai 2 ↔ Junction: Area Freestyle",
       "type": "walk",
-      "from": "node_73",
-      "to": "node_77",
+      "from": "node_62",
+      "to": "node_66",
       "distance": 0.05,
       "duration": 1,
-      "elevation": 0,
+      "elevation": -1,
       "bidirectional": true,
       "geometry": [
         [
@@ -7953,33 +7061,12 @@
       ]
     },
     {
-      "id": "walk_node_76_node_86",
-      "name": "Walk: Junction: Area Freestyle ↔ Junction: 6 A - Arvenis",
+      "id": "walk_node_67_node_73",
+      "name": "Walk: Junction: Area Freestyle ↔ Skilift Arvenis (Base)",
       "type": "walk",
-      "from": "node_76",
-      "to": "node_86",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.49652,
-          12.935617
-        ],
-        [
-          46.496433,
-          12.935036
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_78_node_89",
-      "name": "Walk: Junction: Area Freestyle ↔ Junction: Arena Freestyle",
-      "type": "walk",
-      "from": "node_78",
-      "to": "node_89",
-      "distance": 0.05,
+      "from": "node_67",
+      "to": "node_73",
+      "distance": 0.01,
       "duration": 1,
       "elevation": 0,
       "bidirectional": true,
@@ -7989,50 +7076,176 @@
           12.935742
         ],
         [
+          46.500244,
+          12.93568
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_68_node_69",
+      "name": "Walk: Madessa 1 (Summit / Top) ↔ Madessa 1 (Summit / Top)",
+      "type": "walk",
+      "from": "node_68",
+      "to": "node_69",
+      "distance": 0.09,
+      "duration": 1,
+      "elevation": -7,
+      "bidirectional": true,
+      "geometry": [
+        [
+          46.519953,
+          12.921745
+        ],
+        [
+          46.519725,
+          12.920654
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_69_node_92",
+      "name": "Walk: Madessa 1 (Summit / Top) ↔ Madessa 2 (Base)",
+      "type": "walk",
+      "from": "node_69",
+      "to": "node_92",
+      "distance": 0.13,
+      "duration": 2,
+      "elevation": -14,
+      "bidirectional": true,
+      "geometry": [
+        [
+          46.519725,
+          12.920654
+        ],
+        [
+          46.519811,
+          12.918905
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_70_node_76",
+      "name": "Walk: Tappeto Lausc (Base) ↔ Junction #77",
+      "type": "walk",
+      "from": "node_70",
+      "to": "node_76",
+      "distance": 0.06,
+      "duration": 1,
+      "elevation": -9,
+      "bidirectional": true,
+      "geometry": [
+        [
+          46.511967,
+          12.950738
+        ],
+        [
+          46.512371,
+          12.950145
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_70_node_74",
+      "name": "Walk: Tappeto Lausc (Base) ↔ Tappeto Collegamento Parcheggi - Casse Skipass (Summit / Top)",
+      "type": "walk",
+      "from": "node_70",
+      "to": "node_74",
+      "distance": 0.05,
+      "duration": 1,
+      "elevation": -4,
+      "bidirectional": true,
+      "geometry": [
+        [
+          46.511967,
+          12.950738
+        ],
+        [
+          46.512213,
+          12.951282
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_70_node_84",
+      "name": "Walk: Tappeto Lausc (Base) ↔ Tappeto Collegamento Parcheggi - Casse Skipass (Base)",
+      "type": "walk",
+      "from": "node_70",
+      "to": "node_84",
+      "distance": 0.09,
+      "duration": 1,
+      "elevation": -13,
+      "bidirectional": true,
+      "geometry": [
+        [
+          46.511967,
+          12.950738
+        ],
+        [
+          46.51271,
+          12.951049
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_73_node_88",
+      "name": "Walk: Skilift Arvenis (Base) ↔ Junction: Arena Freestyle",
+      "type": "walk",
+      "from": "node_73",
+      "to": "node_88",
+      "distance": 0.06,
+      "duration": 1,
+      "elevation": 5,
+      "bidirectional": true,
+      "geometry": [
+        [
+          46.500244,
+          12.93568
+        ],
+        [
           46.499727,
           12.935937
         ]
       ]
     },
     {
-      "id": "walk_node_84_node_90",
-      "name": "Walk: Junction: Campo Scuola Cjalcenal ↔ Junction #91",
+      "id": "walk_node_75_node_84",
+      "name": "Walk: Junction: Collegamento Valvan - Parcheggi ↔ Tappeto Collegamento Parcheggi - Casse Skipass (Base)",
       "type": "walk",
-      "from": "node_84",
-      "to": "node_90",
+      "from": "node_75",
+      "to": "node_84",
       "distance": 0.06,
       "duration": 1,
-      "elevation": 0,
+      "elevation": -1,
       "bidirectional": true,
       "geometry": [
         [
-          46.510675,
-          12.951688
+          46.512628,
+          12.951881
         ],
         [
-          46.511081,
-          12.95125
+          46.51271,
+          12.951049
         ]
       ]
     },
     {
-      "id": "walk_node_86_node_87",
-      "name": "Walk: Junction: 6 A - Arvenis ↔ Junction: 6 A - Arvenis",
+      "id": "walk_node_81_node_85",
+      "name": "Walk: Junction: C - Skiweg Arvenis 2 ↔ Junction: 6 A - Arvenis",
       "type": "walk",
-      "from": "node_86",
-      "to": "node_87",
-      "distance": 0.04,
+      "from": "node_81",
+      "to": "node_85",
+      "distance": 0.07,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 2,
       "bidirectional": true,
       "geometry": [
         [
-          46.496433,
-          12.935036
+          46.496762,
+          12.934266
         ],
         [
-          46.496584,
-          12.934497
+          46.496433,
+          12.935036
         ]
       ]
     }

@@ -2,7 +2,14 @@
   "id": "speikboden",
   "name": "Speikboden & Klausberg (Valle Aurina)",
   "country": "Italy",
+  "countryCode": "IT",
   "flag": "🇮🇹",
+  "timezone": "Europe/Rome",
+  "season": {
+    "start": "12-01",
+    "end": "04-15",
+    "source": "Ventana genérica del 1 de diciembre al 15 de abril, sin fechas propias de la estación"
+  },
   "bounds": [
     [
       46.9589,
@@ -14,14 +21,20 @@
     ]
   ],
   "center": [
-    46.982,
-    11.9852
+    46.9827,
+    11.9844
   ],
   "stats": {
-    "slopes": "24.9 km",
+    "slopes": "23.9 km",
     "lifts": 9,
-    "elevation": "950m - 2510m",
-    "drop": "1560m"
+    "elevation": "1036m - 2477m",
+    "drop": "1441m"
+  },
+  "sources": {
+    "osm": "2026-12-03T01:52:08Z",
+    "elevation": "Copernicus GLO-30",
+    "elevationNotice": "produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.",
+    "generated": "2026-12-03"
   },
   "nodes": [
     {
@@ -29,469 +42,520 @@
       "name": "K-Express (Base)",
       "lat": 46.993617,
       "lng": 11.978305,
-      "type": "station"
+      "type": "station",
+      "ele": 1047
     },
     {
       "id": "node_1",
       "name": "K-Express (Summit / Top)",
       "lat": 46.984749,
       "lng": 11.98521,
-      "type": "station"
+      "type": "station",
+      "ele": 1597
     },
     {
       "id": "node_2",
       "name": "Panorama (Base)",
-      "lat": 46.982824,
-      "lng": 11.982506,
-      "type": "station"
+      "lat": 46.98285,
+      "lng": 11.982478,
+      "type": "station",
+      "ele": 1558
     },
     {
       "id": "node_3",
       "name": "Panorama (Summit / Top)",
       "lat": 46.975431,
       "lng": 11.976266,
-      "type": "station"
+      "type": "station",
+      "ele": 2016
     },
     {
       "id": "node_4",
-      "name": "Klaussee 2 (Base)",
-      "lat": 46.97196,
-      "lng": 11.98985,
-      "type": "station"
-    },
-    {
-      "id": "node_5",
-      "name": "Klaussee 2 (Summit / Top)",
-      "lat": 46.963874,
-      "lng": 12.006454,
-      "type": "station"
-    },
-    {
-      "id": "node_6",
-      "name": "Klaussee 1 (Base)",
-      "lat": 46.981768,
-      "lng": 11.984002,
-      "type": "station"
-    },
-    {
-      "id": "node_7",
-      "name": "Klaussee 1 (Summit / Top)",
-      "lat": 46.971835,
-      "lng": 11.990246,
-      "type": "station"
-    },
-    {
-      "id": "node_14",
-      "name": "Almboden (Summit / Top)",
-      "lat": 46.976969,
-      "lng": 11.985165,
-      "type": "station"
-    },
-    {
-      "id": "node_22",
-      "name": "Brugger (Base)",
-      "lat": 46.993871,
-      "lng": 11.972727,
-      "type": "station"
-    },
-    {
-      "id": "node_23",
-      "name": "Brugger (Summit / Top)",
-      "lat": 46.991454,
-      "lng": 11.975395,
-      "type": "station"
-    },
-    {
-      "id": "node_24",
-      "name": "Steinhaus (Base)",
-      "lat": 46.992693,
-      "lng": 11.972022,
-      "type": "station"
-    },
-    {
-      "id": "node_25",
-      "name": "Steinhaus (Summit / Top)",
-      "lat": 46.98977,
-      "lng": 11.973739,
-      "type": "station"
-    },
-    {
-      "id": "node_26",
-      "name": "9 (Base)",
-      "lat": 46.993336,
-      "lng": 11.972251,
-      "type": "station"
-    },
-    {
-      "id": "node_27",
-      "name": "9 (Summit / Top)",
-      "lat": 46.993078,
-      "lng": 11.973251,
-      "type": "station"
-    },
-    {
-      "id": "node_32",
-      "name": "Sonnen (Base)",
-      "lat": 46.989619,
-      "lng": 11.984566,
-      "type": "station"
-    },
-    {
-      "id": "node_33",
-      "name": "Sonnen (Summit / Top)",
-      "lat": 46.979339,
-      "lng": 11.994112,
-      "type": "station"
-    },
-    {
-      "id": "node_34",
       "name": "Junction: Panorama 2",
       "lat": 46.979127,
       "lng": 11.976992,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1810
     },
     {
-      "id": "node_35",
+      "id": "node_5",
       "name": "Junction: Panorama 2",
       "lat": 46.980843,
       "lng": 11.977746,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1743
     },
     {
-      "id": "node_36",
+      "id": "node_6",
       "name": "Junction: Panorama 2",
       "lat": 46.983228,
       "lng": 11.981078,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1575
     },
     {
-      "id": "node_37",
+      "id": "node_7",
       "name": "Junction: Panorama 1",
       "lat": 46.976575,
       "lng": 11.974432,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1947
     },
     {
-      "id": "node_38",
+      "id": "node_8",
+      "name": "Klaussee 2 (Base)",
+      "lat": 46.97196,
+      "lng": 11.98985,
+      "type": "station",
+      "ele": 1890
+    },
+    {
+      "id": "node_9",
+      "name": "Klaussee 2 (Summit / Top)",
+      "lat": 46.963874,
+      "lng": 12.006454,
+      "type": "station",
+      "ele": 2477
+    },
+    {
+      "id": "node_10",
+      "name": "Klaussee 1 (Base)",
+      "lat": 46.981768,
+      "lng": 11.984002,
+      "type": "station",
+      "ele": 1569
+    },
+    {
+      "id": "node_11",
+      "name": "Klaussee 1 (Summit / Top)",
+      "lat": 46.971835,
+      "lng": 11.990246,
+      "type": "station",
+      "ele": 1893
+    },
+    {
+      "id": "node_12",
       "name": "Junction: Klaussee I (K1)",
       "lat": 46.972112,
       "lng": 11.988507,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1869
     },
     {
-      "id": "node_39",
+      "id": "node_13",
       "name": "Junction: Klaussee I (K1)",
       "lat": 46.975817,
       "lng": 11.986167,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1711
     },
     {
-      "id": "node_40",
+      "id": "node_14",
       "name": "Junction: Klaussee I (K1)",
-      "lat": 46.977118,
-      "lng": 11.985838,
-      "type": "intersection"
+      "lat": 46.97711,
+      "lng": 11.985777,
+      "type": "intersection",
+      "ele": 1665
     },
     {
-      "id": "node_41",
-      "name": "Junction: Almboden",
-      "lat": 46.982456,
-      "lng": 11.98298,
-      "type": "intersection"
+      "id": "node_15",
+      "name": "Almboden (Base)",
+      "lat": 46.982462,
+      "lng": 11.982968,
+      "type": "station",
+      "ele": 1561
     },
     {
-      "id": "node_42",
-      "name": "Junction: Dureck (K2)",
-      "lat": 46.967178,
-      "lng": 12.001106,
-      "type": "intersection"
-    },
-    {
-      "id": "node_43",
+      "id": "node_16",
       "name": "Junction: Dureck (K2)",
       "lat": 46.967219,
       "lng": 11.999753,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2261
     },
     {
-      "id": "node_50",
+      "id": "node_17",
       "name": "Junction: Brugger",
       "lat": 46.991954,
       "lng": 11.975192,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1088
     },
     {
-      "id": "node_51",
+      "id": "node_18",
+      "name": "Brugger (Base)",
+      "lat": 46.993871,
+      "lng": 11.972727,
+      "type": "station",
+      "ele": 1038
+    },
+    {
+      "id": "node_19",
+      "name": "Almboden (Summit / Top)",
+      "lat": 46.976961,
+      "lng": 11.985135,
+      "type": "station",
+      "ele": 1670
+    },
+    {
+      "id": "node_20",
       "name": "Junction: Klaussee II (K2)",
       "lat": 46.9667,
       "lng": 11.995094,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2162
     },
     {
-      "id": "node_52",
+      "id": "node_21",
       "name": "Junction: Klaussee II (K2)",
       "lat": 46.966712,
       "lng": 11.994624,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2159
     },
     {
-      "id": "node_53",
+      "id": "node_22",
       "name": "Junction: Klaussee II (K2)",
       "lat": 46.96959,
       "lng": 11.989495,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1964
     },
     {
-      "id": "node_54",
+      "id": "node_23",
       "name": "Junction: Klaussee II (K2)",
       "lat": 46.971747,
       "lng": 11.989353,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1888
     },
     {
-      "id": "node_55",
+      "id": "node_24",
       "name": "Junction: Sattelhorn (K2)",
       "lat": 46.97078,
       "lng": 11.991456,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1919
     },
     {
-      "id": "node_56",
-      "name": "Junction: Snowpark K2 - LOWER PARK",
-      "lat": 46.967421,
-      "lng": 12.00072,
-      "type": "intersection"
-    },
-    {
-      "id": "node_57",
+      "id": "node_25",
       "name": "Junction: Hexenschuss (K1)",
       "lat": 46.973396,
       "lng": 11.989676,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1842
     },
     {
-      "id": "node_58",
-      "name": "Junction: Snowpark K2 - UPPER PARK",
-      "lat": 46.966782,
-      "lng": 12.001306,
-      "type": "intersection"
-    },
-    {
-      "id": "node_59",
+      "id": "node_26",
       "name": "Junction: Sonnen 2",
       "lat": 46.986863,
       "lng": 11.987334,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1636
     },
     {
-      "id": "node_60",
+      "id": "node_27",
       "name": "Junction: Sonnen 2",
       "lat": 46.989099,
       "lng": 11.983716,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1432
     },
     {
-      "id": "node_66",
+      "id": "node_28",
+      "name": "Sonnen (Base)",
+      "lat": 46.989619,
+      "lng": 11.984566,
+      "type": "station",
+      "ele": 1429
+    },
+    {
+      "id": "node_29",
+      "name": "Brugger (Summit / Top)",
+      "lat": 46.991454,
+      "lng": 11.975395,
+      "type": "station",
+      "ele": 1100
+    },
+    {
+      "id": "node_30",
+      "name": "Steinhaus (Base)",
+      "lat": 46.992693,
+      "lng": 11.972022,
+      "type": "station",
+      "ele": 1037
+    },
+    {
+      "id": "node_31",
+      "name": "Steinhaus (Summit / Top)",
+      "lat": 46.98977,
+      "lng": 11.973739,
+      "type": "station",
+      "ele": 1216
+    },
+    {
+      "id": "node_32",
       "name": "Junction: Sonnenlift",
       "lat": 46.973475,
       "lng": 11.990826,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1877
     },
     {
-      "id": "node_67",
+      "id": "node_33",
       "name": "Junction: Sonnenlift",
       "lat": 46.972572,
       "lng": 11.991058,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1878
     },
     {
-      "id": "node_68",
+      "id": "node_34",
       "name": "Junction: Baurschaft (Sonnen)",
       "lat": 46.980881,
       "lng": 11.992019,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1922
     },
     {
-      "id": "node_69",
+      "id": "node_35",
       "name": "Junction: Baurschaft (Sonnen)",
       "lat": 46.977617,
       "lng": 11.991483,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1916
     },
     {
-      "id": "node_70",
+      "id": "node_36",
       "name": "Junction: Baurschaft (Sonnen)",
       "lat": 46.973748,
       "lng": 11.991055,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1883
     },
     {
-      "id": "node_71",
+      "id": "node_37",
+      "name": "Junction: [5b] Abendleite (Almboden)",
+      "lat": 46.982849,
+      "lng": 11.985642,
+      "type": "intersection",
+      "ele": 1612
+    },
+    {
+      "id": "node_38",
       "name": "Junction: [5b] Abendleite (Almboden)",
       "lat": 46.984457,
       "lng": 11.984973,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1594
     },
     {
-      "id": "node_72",
+      "id": "node_39",
       "name": "Junction: [5b] Abendleite (Almboden)",
       "lat": 46.98197,
       "lng": 11.984235,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1567
     },
     {
-      "id": "node_82",
+      "id": "node_40",
+      "name": "9 (Base)",
+      "lat": 46.993336,
+      "lng": 11.972251,
+      "type": "station",
+      "ele": 1036
+    },
+    {
+      "id": "node_41",
+      "name": "9 (Summit / Top)",
+      "lat": 46.993078,
+      "lng": 11.973251,
+      "type": "station",
+      "ele": 1050
+    },
+    {
+      "id": "node_42",
       "name": "Junction: Almboden",
       "lat": 46.978745,
       "lng": 11.984862,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1619
     },
     {
-      "id": "node_83",
+      "id": "node_43",
       "name": "Junction: Almboden",
       "lat": 46.982051,
       "lng": 11.983363,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1566
     },
     {
-      "id": "node_84",
+      "id": "node_44",
       "name": "Junction: Steinhaus",
       "lat": 46.990156,
       "lng": 11.972631,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1154
     },
     {
-      "id": "node_85",
+      "id": "node_45",
       "name": "Junction: Steinhaus",
       "lat": 46.992564,
       "lng": 11.972457,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1043
     },
     {
-      "id": "node_86",
+      "id": "node_46",
       "name": "Junction: Brugger",
       "lat": 46.992328,
       "lng": 11.972972,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1066
     },
     {
-      "id": "node_87",
+      "id": "node_47",
+      "name": "Sonnen (Summit / Top)",
+      "lat": 46.979339,
+      "lng": 11.994112,
+      "type": "station",
+      "ele": 2018
+    },
+    {
+      "id": "node_48",
       "name": "Junction: Sonnen 1",
       "lat": 46.982202,
       "lng": 11.991773,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1872
     },
     {
-      "id": "node_88",
+      "id": "node_49",
       "name": "Junction: Sonnen 1",
       "lat": 46.986526,
       "lng": 11.988957,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1683
     },
     {
-      "id": "node_89",
+      "id": "node_50",
       "name": "Junction: Sonnen 1",
       "lat": 46.986766,
       "lng": 11.988668,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1671
     },
     {
-      "id": "node_92",
+      "id": "node_51",
       "name": "Junction: [1b] Enzenberg (Talabfahrt)",
       "lat": 46.991579,
       "lng": 11.97711,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1140
     },
     {
-      "id": "node_93",
+      "id": "node_52",
       "name": "Junction: [1b] Enzenberg (Talabfahrt)",
       "lat": 46.993372,
       "lng": 11.978731,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1052
     },
     {
-      "id": "node_100",
+      "id": "node_53",
       "name": "Junction: Brugger",
       "lat": 46.992068,
       "lng": 11.9734,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1082
     },
     {
-      "id": "node_101",
+      "id": "node_54",
       "name": "Junction: [1c] Weissnbachl (Talabfahrt)",
       "lat": 46.985169,
       "lng": 11.984965,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1587
     },
     {
-      "id": "node_102",
+      "id": "node_55",
       "name": "Junction: [1c] Weissnbachl (Talabfahrt)",
       "lat": 46.988606,
       "lng": 11.985729,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1506
     },
     {
-      "id": "node_106",
-      "name": "Junction: Kleinklausen",
+      "id": "node_56",
+      "name": "Junction: Slope to the valley",
       "lat": 46.98813,
       "lng": 11.988164,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1614
     },
     {
-      "id": "node_107",
-      "name": "Junction: Kleinklausen",
+      "id": "node_57",
+      "name": "Junction: Slope to the valley",
       "lat": 46.988282,
       "lng": 11.988548,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1610
     },
     {
-      "id": "node_108",
-      "name": "Junction: Kleinklausen",
+      "id": "node_58",
+      "name": "Junction: Slope to the valley",
       "lat": 46.988772,
       "lng": 11.991726,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1574
     },
     {
-      "id": "node_109",
-      "name": "Junction: Kleinklausen",
+      "id": "node_59",
+      "name": "Junction: Slope to the valley",
       "lat": 46.988627,
       "lng": 11.992103,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1570
     },
     {
-      "id": "node_110",
-      "name": "Junction: Kleinklausen",
+      "id": "node_60",
+      "name": "Junction: Slope to the valley",
       "lat": 46.992409,
       "lng": 11.985672,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1300
     },
     {
-      "id": "node_111",
+      "id": "node_61",
       "name": "Junction: Dino Funline (Almboden)",
       "lat": 46.980495,
       "lng": 11.985097,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1590
     },
     {
-      "id": "node_112",
+      "id": "node_62",
       "name": "Junction: Talabfahrt",
       "lat": 46.989751,
       "lng": 11.985278,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1441
     },
     {
-      "id": "node_113",
+      "id": "node_63",
       "name": "Junction: Talabfahrt",
       "lat": 46.988991,
       "lng": 11.982645,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1416
     },
     {
-      "id": "node_114",
+      "id": "node_64",
       "name": "Junction: Talabfahrt",
       "lat": 46.993806,
       "lng": 11.977049,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1050
     }
   ],
   "edges": [
@@ -503,7 +567,7 @@
       "to": "node_1",
       "distance": 1.1,
       "duration": 3,
-      "elevation": 242,
+      "elevation": 550,
       "geometry": [
         [
           46.993617,
@@ -557,8 +621,8 @@
       "from": "node_2",
       "to": "node_3",
       "distance": 0.93,
-      "duration": 2,
-      "elevation": 204,
+      "duration": 4,
+      "elevation": 458,
       "geometry": [
         [
           46.982744,
@@ -598,370 +662,14 @@
       "operatingHours": "08:30-17:00"
     },
     {
-      "id": "lift_29202173",
-      "name": "Klaussee 2",
-      "type": "lift",
-      "from": "node_4",
-      "to": "node_5",
-      "distance": 1.56,
-      "duration": 4,
-      "elevation": 343,
-      "geometry": [
-        [
-          46.971779,
-          11.989554
-        ],
-        [
-          46.971328,
-          11.990496
-        ],
-        [
-          46.970175,
-          11.992907
-        ],
-        [
-          46.969585,
-          11.99414
-        ],
-        [
-          46.968955,
-          11.995458
-        ],
-        [
-          46.968717,
-          11.995954
-        ],
-        [
-          46.968188,
-          11.997061
-        ],
-        [
-          46.96777,
-          11.997935
-        ],
-        [
-          46.966613,
-          12.000354
-        ],
-        [
-          46.965385,
-          12.002921
-        ],
-        [
-          46.964356,
-          12.005072
-        ],
-        [
-          46.96428,
-          12.005231
-        ],
-        [
-          46.964048,
-          12.005693
-        ],
-        [
-          46.963717,
-          12.006354
-        ]
-      ],
-      "subtype": "gondola",
-      "bidirectional": true,
-      "operatingHours": "08:30-17:00"
-    },
-    {
-      "id": "lift_29202175",
-      "name": "Klaussee 1",
-      "type": "lift",
-      "from": "node_6",
-      "to": "node_7",
-      "distance": 1.19,
-      "duration": 4,
-      "elevation": 261,
-      "geometry": [
-        [
-          46.981572,
-          11.983944
-        ],
-        [
-          46.980032,
-          11.984974
-        ],
-        [
-          46.978777,
-          11.985812
-        ],
-        [
-          46.977446,
-          11.986702
-        ],
-        [
-          46.976679,
-          11.987214
-        ],
-        [
-          46.975421,
-          11.988055
-        ],
-        [
-          46.97495,
-          11.98837
-        ],
-        [
-          46.974076,
-          11.988954
-        ],
-        [
-          46.972889,
-          11.989747
-        ],
-        [
-          46.972374,
-          11.990092
-        ],
-        [
-          46.972295,
-          11.990144
-        ],
-        [
-          46.972149,
-          11.990242
-        ],
-        [
-          46.971872,
-          11.990427
-        ]
-      ],
-      "subtype": "chair_lift",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_50649703",
-      "name": "Almboden",
-      "type": "lift",
-      "from": "node_2",
-      "to": "node_14",
-      "distance": 0.63,
-      "duration": 2,
-      "elevation": 138,
-      "geometry": [
-        [
-          46.982535,
-          11.982813
-        ],
-        [
-          46.982036,
-          11.983015
-        ],
-        [
-          46.981439,
-          11.983256
-        ],
-        [
-          46.98068,
-          11.983563
-        ],
-        [
-          46.980203,
-          11.983756
-        ],
-        [
-          46.979605,
-          11.983998
-        ],
-        [
-          46.978937,
-          11.984268
-        ],
-        [
-          46.978028,
-          11.984635
-        ],
-        [
-          46.977173,
-          11.984981
-        ],
-        [
-          46.977047,
-          11.985032
-        ]
-      ],
-      "subtype": "chair_lift",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_327138778",
-      "name": "Brugger",
-      "type": "lift",
-      "from": "node_22",
-      "to": "node_23",
-      "distance": 0.33,
-      "duration": 2,
-      "elevation": 72,
-      "geometry": [
-        [
-          46.993793,
-          11.972616
-        ],
-        [
-          46.993709,
-          11.972706
-        ],
-        [
-          46.993461,
-          11.972972
-        ],
-        [
-          46.993074,
-          11.973387
-        ],
-        [
-          46.992531,
-          11.97397
-        ],
-        [
-          46.992018,
-          11.974521
-        ],
-        [
-          46.991485,
-          11.975092
-        ],
-        [
-          46.991372,
-          11.975213
-        ]
-      ],
-      "subtype": "chair_lift",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_327139062",
-      "name": "Steinhaus",
-      "type": "lift",
-      "from": "node_24",
-      "to": "node_25",
-      "distance": 0.35,
-      "duration": 2,
-      "elevation": 77,
-      "geometry": [
-        [
-          46.992693,
-          11.972022
-        ],
-        [
-          46.992194,
-          11.972342
-        ],
-        [
-          46.991882,
-          11.972542
-        ],
-        [
-          46.99152,
-          11.972775
-        ],
-        [
-          46.990879,
-          11.973186
-        ],
-        [
-          46.98998,
-          11.973764
-        ],
-        [
-          46.989819,
-          11.973867
-        ]
-      ],
-      "subtype": "chair_lift",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_679241490",
-      "name": "9",
-      "type": "lift",
-      "from": "node_26",
-      "to": "node_27",
-      "distance": 0.08,
-      "duration": 2,
-      "elevation": 17,
-      "geometry": [
-        [
-          46.993229,
-          11.972229
-        ],
-        [
-          46.993078,
-          11.973251
-        ]
-      ],
-      "subtype": "magic_carpet",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_1239878172",
-      "name": "Sonnen",
-      "type": "lift",
-      "from": "node_32",
-      "to": "node_33",
-      "distance": 1.36,
-      "duration": 3,
-      "elevation": 299,
-      "geometry": [
-        [
-          46.989509,
-          11.984415
-        ],
-        [
-          46.988841,
-          11.985042
-        ],
-        [
-          46.988213,
-          11.985632
-        ],
-        [
-          46.987207,
-          11.986576
-        ],
-        [
-          46.986204,
-          11.987518
-        ],
-        [
-          46.985178,
-          11.988481
-        ],
-        [
-          46.983688,
-          11.98988
-        ],
-        [
-          46.982026,
-          11.99144
-        ],
-        [
-          46.980567,
-          11.992809
-        ],
-        [
-          46.979245,
-          11.99405
-        ]
-      ],
-      "subtype": "gondola",
-      "bidirectional": true,
-      "operatingHours": "08:30-17:00"
-    },
-    {
       "id": "piste_29202171_1",
       "name": "Panorama 2",
       "type": "slope",
-      "from": "node_34",
-      "to": "node_35",
+      "from": "node_4",
+      "to": "node_5",
       "distance": 0.17,
       "duration": 1,
-      "elevation": -27,
+      "elevation": -67,
       "geometry": [
         [
           46.979309,
@@ -1018,11 +726,11 @@
       "id": "piste_29202171_4",
       "name": "Panorama 2",
       "type": "slope",
-      "from": "node_35",
-      "to": "node_36",
+      "from": "node_5",
+      "to": "node_6",
       "distance": 0.47,
       "duration": 1,
-      "elevation": -75,
+      "elevation": -168,
       "geometry": [
         [
           46.981039,
@@ -1128,10 +836,10 @@
       "name": "Panorama 1",
       "type": "slope",
       "from": "node_3",
-      "to": "node_37",
+      "to": "node_7",
       "distance": 0.16,
       "duration": 1,
-      "elevation": -25,
+      "elevation": -69,
       "geometry": [
         [
           46.97556,
@@ -1172,11 +880,11 @@
       "id": "piste_29202172_7",
       "name": "Panorama 1",
       "type": "slope",
-      "from": "node_37",
-      "to": "node_34",
+      "from": "node_7",
+      "to": "node_4",
       "distance": 0.36,
       "duration": 1,
-      "elevation": -57,
+      "elevation": -137,
       "geometry": [
         [
           46.976783,
@@ -1286,14 +994,151 @@
       "difficulty": "black"
     },
     {
+      "id": "lift_29202173",
+      "name": "Klaussee 2",
+      "type": "lift",
+      "from": "node_8",
+      "to": "node_9",
+      "distance": 1.56,
+      "duration": 4,
+      "elevation": 587,
+      "geometry": [
+        [
+          46.971779,
+          11.989554
+        ],
+        [
+          46.971328,
+          11.990496
+        ],
+        [
+          46.970175,
+          11.992907
+        ],
+        [
+          46.969585,
+          11.99414
+        ],
+        [
+          46.968955,
+          11.995458
+        ],
+        [
+          46.968717,
+          11.995954
+        ],
+        [
+          46.968188,
+          11.997061
+        ],
+        [
+          46.96777,
+          11.997935
+        ],
+        [
+          46.966613,
+          12.000354
+        ],
+        [
+          46.965385,
+          12.002921
+        ],
+        [
+          46.964356,
+          12.005072
+        ],
+        [
+          46.96428,
+          12.005231
+        ],
+        [
+          46.964048,
+          12.005693
+        ],
+        [
+          46.963717,
+          12.006354
+        ]
+      ],
+      "subtype": "gondola",
+      "bidirectional": true,
+      "operatingHours": "08:30-17:00"
+    },
+    {
+      "id": "lift_29202175",
+      "name": "Klaussee 1",
+      "type": "lift",
+      "from": "node_10",
+      "to": "node_11",
+      "distance": 1.19,
+      "duration": 5,
+      "elevation": 324,
+      "geometry": [
+        [
+          46.981572,
+          11.983944
+        ],
+        [
+          46.980032,
+          11.984974
+        ],
+        [
+          46.978777,
+          11.985812
+        ],
+        [
+          46.977446,
+          11.986702
+        ],
+        [
+          46.976679,
+          11.987214
+        ],
+        [
+          46.975421,
+          11.988055
+        ],
+        [
+          46.97495,
+          11.98837
+        ],
+        [
+          46.974076,
+          11.988954
+        ],
+        [
+          46.972889,
+          11.989747
+        ],
+        [
+          46.972374,
+          11.990092
+        ],
+        [
+          46.972295,
+          11.990144
+        ],
+        [
+          46.972149,
+          11.990242
+        ],
+        [
+          46.971872,
+          11.990427
+        ]
+      ],
+      "subtype": "chair_lift",
+      "operatingHours": "08:45-16:45"
+    },
+    {
       "id": "piste_29202176_3",
       "name": "Klaussee I (K1)",
       "type": "slope",
-      "from": "node_7",
-      "to": "node_4",
-      "distance": 0.05,
+      "from": "node_11",
+      "to": "node_8",
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -3,
       "geometry": [
         [
           46.971912,
@@ -1310,11 +1155,11 @@
       "id": "piste_29202176_5",
       "name": "Klaussee I (K1)",
       "type": "slope",
-      "from": "node_4",
-      "to": "node_38",
+      "from": "node_8",
+      "to": "node_12",
       "distance": 0.07,
       "duration": 1,
-      "elevation": -11,
+      "elevation": -21,
       "geometry": [
         [
           46.972017,
@@ -1335,11 +1180,11 @@
       "id": "piste_29202176_8",
       "name": "Klaussee I (K1)",
       "type": "slope",
-      "from": "node_38",
-      "to": "node_39",
+      "from": "node_12",
+      "to": "node_13",
       "distance": 0.47,
       "duration": 1,
-      "elevation": -75,
+      "elevation": -158,
       "geometry": [
         [
           46.972228,
@@ -1392,11 +1237,11 @@
       "id": "piste_29202176_9",
       "name": "Klaussee I (K1)",
       "type": "slope",
-      "from": "node_39",
-      "to": "node_40",
+      "from": "node_13",
+      "to": "node_14",
       "distance": 0.15,
       "duration": 1,
-      "elevation": -24,
+      "elevation": -46,
       "geometry": [
         [
           46.975817,
@@ -1425,11 +1270,11 @@
       "id": "piste_29202177_6",
       "name": "Almboden",
       "type": "slope",
-      "from": "node_41",
+      "from": "node_15",
       "to": "node_2",
-      "distance": 0.05,
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -3,
       "geometry": [
         [
           46.982535,
@@ -1446,11 +1291,11 @@
       "id": "piste_29202302_2",
       "name": "Dureck (K2)",
       "type": "slope",
-      "from": "node_5",
-      "to": "node_42",
-      "distance": 0.64,
+      "from": "node_9",
+      "to": "node_16",
+      "distance": 0.76,
       "duration": 1,
-      "elevation": -102,
+      "elevation": -216,
       "geometry": [
         [
           46.963949,
@@ -1523,23 +1368,6 @@
         [
           46.967076,
           12.001177
-        ]
-      ],
-      "difficulty": "red"
-    },
-    {
-      "id": "piste_29202302_3",
-      "name": "Dureck (K2)",
-      "type": "slope",
-      "from": "node_42",
-      "to": "node_43",
-      "distance": 0.12,
-      "duration": 1,
-      "elevation": -19,
-      "geometry": [
-        [
-          46.967076,
-          12.001177
         ],
         [
           46.967118,
@@ -1560,11 +1388,11 @@
       "id": "piste_29204216_0",
       "name": "Brugger",
       "type": "slope",
-      "from": "node_50",
-      "to": "node_22",
+      "from": "node_17",
+      "to": "node_18",
       "distance": 0.29,
       "duration": 1,
-      "elevation": -46,
+      "elevation": -50,
       "geometry": [
         [
           46.991884,
@@ -1605,11 +1433,11 @@
       "id": "piste_50648416_0",
       "name": "Kernaweg (Panorama)",
       "type": "slope",
-      "from": "node_35",
-      "to": "node_14",
+      "from": "node_5",
+      "to": "node_19",
       "distance": 0.73,
-      "duration": 1,
-      "elevation": -116,
+      "duration": 2,
+      "elevation": -73,
       "geometry": [
         [
           46.980829,
@@ -1723,14 +1551,68 @@
       "difficulty": "blue"
     },
     {
+      "id": "lift_50649703",
+      "name": "Almboden",
+      "type": "lift",
+      "from": "node_15",
+      "to": "node_19",
+      "distance": 0.63,
+      "duration": 3,
+      "elevation": 109,
+      "geometry": [
+        [
+          46.982535,
+          11.982813
+        ],
+        [
+          46.982036,
+          11.983015
+        ],
+        [
+          46.981439,
+          11.983256
+        ],
+        [
+          46.98068,
+          11.983563
+        ],
+        [
+          46.980203,
+          11.983756
+        ],
+        [
+          46.979605,
+          11.983998
+        ],
+        [
+          46.978937,
+          11.984268
+        ],
+        [
+          46.978028,
+          11.984635
+        ],
+        [
+          46.977173,
+          11.984981
+        ],
+        [
+          46.977047,
+          11.985032
+        ]
+      ],
+      "subtype": "chair_lift",
+      "operatingHours": "08:45-16:45"
+    },
+    {
       "id": "piste_50649704_2",
       "name": "Klaussee II (K2)",
       "type": "slope",
-      "from": "node_5",
-      "to": "node_43",
+      "from": "node_9",
+      "to": "node_16",
       "distance": 0.79,
       "duration": 1,
-      "elevation": -126,
+      "elevation": -216,
       "geometry": [
         [
           46.963949,
@@ -1859,11 +1741,11 @@
       "id": "piste_50649704_4",
       "name": "Klaussee II (K2)",
       "type": "slope",
-      "from": "node_43",
-      "to": "node_51",
+      "from": "node_16",
+      "to": "node_20",
       "distance": 0.36,
       "duration": 1,
-      "elevation": -57,
+      "elevation": -99,
       "geometry": [
         [
           46.967272,
@@ -1912,11 +1794,11 @@
       "id": "piste_50649704_6",
       "name": "Klaussee II (K2)",
       "type": "slope",
-      "from": "node_51",
-      "to": "node_52",
-      "distance": 0.05,
+      "from": "node_20",
+      "to": "node_21",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -3,
       "geometry": [
         [
           46.966716,
@@ -1933,11 +1815,11 @@
       "id": "piste_50649704_7",
       "name": "Klaussee II (K2)",
       "type": "slope",
-      "from": "node_52",
-      "to": "node_53",
+      "from": "node_21",
+      "to": "node_22",
       "distance": 0.62,
       "duration": 1,
-      "elevation": -99,
+      "elevation": -195,
       "geometry": [
         [
           46.966709,
@@ -2026,11 +1908,11 @@
       "id": "piste_50649704_9",
       "name": "Klaussee II (K2)",
       "type": "slope",
-      "from": "node_53",
-      "to": "node_54",
+      "from": "node_22",
+      "to": "node_23",
       "distance": 0.28,
       "duration": 1,
-      "elevation": -44,
+      "elevation": -76,
       "geometry": [
         [
           46.969679,
@@ -2091,11 +1973,11 @@
       "id": "piste_50649705_0",
       "name": "Sattelhorn (K2)",
       "type": "slope",
-      "from": "node_52",
-      "to": "node_55",
+      "from": "node_21",
+      "to": "node_24",
       "distance": 0.56,
       "duration": 1,
-      "elevation": -89,
+      "elevation": -240,
       "geometry": [
         [
           46.966716,
@@ -2168,11 +2050,11 @@
       "id": "piste_50649705_1",
       "name": "Sattelhorn (K2)",
       "type": "slope",
-      "from": "node_55",
-      "to": "node_7",
+      "from": "node_24",
+      "to": "node_11",
       "distance": 0.14,
       "duration": 1,
-      "elevation": -22,
+      "elevation": -26,
       "geometry": [
         [
           46.97078,
@@ -2201,11 +2083,11 @@
       "id": "piste_50649705_2",
       "name": "Sattelhorn (K2)",
       "type": "slope",
-      "from": "node_7",
-      "to": "node_4",
-      "distance": 0.05,
+      "from": "node_11",
+      "to": "node_8",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -3,
       "geometry": [
         [
           46.971691,
@@ -2219,35 +2101,14 @@
       "difficulty": "black"
     },
     {
-      "id": "piste_51048440_0",
-      "name": "Snowpark K2 - LOWER PARK",
-      "type": "slope",
-      "from": "node_42",
-      "to": "node_56",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": -8,
-      "geometry": [
-        [
-          46.967382,
-          12.000963
-        ],
-        [
-          46.96744,
-          12.000599
-        ]
-      ],
-      "difficulty": "red"
-    },
-    {
       "id": "piste_51048441_1",
       "name": "Hexenschuss (K1)",
       "type": "slope",
-      "from": "node_4",
-      "to": "node_57",
+      "from": "node_8",
+      "to": "node_25",
       "distance": 0.15,
       "duration": 1,
-      "elevation": -24,
+      "elevation": -48,
       "geometry": [
         [
           46.972079,
@@ -2284,11 +2145,11 @@
       "id": "piste_51048441_2",
       "name": "Hexenschuss (K1)",
       "type": "slope",
-      "from": "node_57",
-      "to": "node_39",
+      "from": "node_25",
+      "to": "node_13",
       "distance": 0.44,
       "duration": 1,
-      "elevation": -70,
+      "elevation": -131,
       "geometry": [
         [
           46.973396,
@@ -2333,11 +2194,11 @@
       "id": "piste_51048444_0",
       "name": "Sonnen 2",
       "type": "slope",
-      "from": "node_59",
-      "to": "node_60",
+      "from": "node_26",
+      "to": "node_27",
       "distance": 0.54,
       "duration": 1,
-      "elevation": -86,
+      "elevation": -204,
       "geometry": [
         [
           46.986877,
@@ -2454,11 +2315,11 @@
       "id": "piste_51048444_4",
       "name": "Sonnen 2",
       "type": "slope",
-      "from": "node_60",
-      "to": "node_32",
+      "from": "node_27",
+      "to": "node_28",
       "distance": 0.05,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -3,
       "geometry": [
         [
           46.989198,
@@ -2476,14 +2337,102 @@
       "difficulty": "black"
     },
     {
+      "id": "lift_327138778",
+      "name": "Brugger",
+      "type": "lift",
+      "from": "node_18",
+      "to": "node_29",
+      "distance": 0.33,
+      "duration": 2,
+      "elevation": 62,
+      "geometry": [
+        [
+          46.993793,
+          11.972616
+        ],
+        [
+          46.993709,
+          11.972706
+        ],
+        [
+          46.993461,
+          11.972972
+        ],
+        [
+          46.993074,
+          11.973387
+        ],
+        [
+          46.992531,
+          11.97397
+        ],
+        [
+          46.992018,
+          11.974521
+        ],
+        [
+          46.991485,
+          11.975092
+        ],
+        [
+          46.991372,
+          11.975213
+        ]
+      ],
+      "subtype": "chair_lift",
+      "operatingHours": "08:45-16:45"
+    },
+    {
+      "id": "lift_327139062",
+      "name": "Steinhaus",
+      "type": "lift",
+      "from": "node_30",
+      "to": "node_31",
+      "distance": 0.35,
+      "duration": 2,
+      "elevation": 179,
+      "geometry": [
+        [
+          46.992693,
+          11.972022
+        ],
+        [
+          46.992194,
+          11.972342
+        ],
+        [
+          46.991882,
+          11.972542
+        ],
+        [
+          46.99152,
+          11.972775
+        ],
+        [
+          46.990879,
+          11.973186
+        ],
+        [
+          46.98998,
+          11.973764
+        ],
+        [
+          46.989819,
+          11.973867
+        ]
+      ],
+      "subtype": "chair_lift",
+      "operatingHours": "08:45-16:45"
+    },
+    {
       "id": "piste_429611835_4",
       "name": "Sonnenlift",
       "type": "slope",
-      "from": "node_66",
-      "to": "node_67",
+      "from": "node_32",
+      "to": "node_33",
       "distance": 0.09,
       "duration": 1,
-      "elevation": -14,
+      "elevation": 1,
       "geometry": [
         [
           46.973321,
@@ -2536,11 +2485,11 @@
       "id": "piste_435428186_2",
       "name": "Baurschaft (Sonnen)",
       "type": "slope",
-      "from": "node_68",
-      "to": "node_69",
+      "from": "node_34",
+      "to": "node_35",
       "distance": 0.34,
       "duration": 1,
-      "elevation": -54,
+      "elevation": -6,
       "geometry": [
         [
           46.980703,
@@ -2601,11 +2550,11 @@
       "id": "piste_435428186_6",
       "name": "Baurschaft (Sonnen)",
       "type": "slope",
-      "from": "node_69",
-      "to": "node_70",
+      "from": "node_35",
+      "to": "node_36",
       "distance": 0.43,
       "duration": 1,
-      "elevation": -68,
+      "elevation": -33,
       "geometry": [
         [
           46.977495,
@@ -2710,11 +2659,11 @@
       "id": "piste_435428186_7",
       "name": "Baurschaft (Sonnen)",
       "type": "slope",
-      "from": "node_70",
-      "to": "node_66",
-      "distance": 0.05,
+      "from": "node_36",
+      "to": "node_32",
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -6,
       "geometry": [
         [
           46.973748,
@@ -2731,11 +2680,11 @@
       "id": "piste_464323333_2",
       "name": "[5b] Abendleite (Almboden)",
       "type": "slope",
-      "from": "node_40",
-      "to": "node_71",
-      "distance": 0.82,
+      "from": "node_14",
+      "to": "node_37",
+      "distance": 0.65,
       "duration": 1,
-      "elevation": -131,
+      "elevation": -53,
       "geometry": [
         [
           46.977151,
@@ -2832,6 +2781,23 @@
         [
           46.982849,
           11.985642
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_464323333_3",
+      "name": "[5b] Abendleite (Almboden)",
+      "type": "slope",
+      "from": "node_37",
+      "to": "node_38",
+      "distance": 0.17,
+      "duration": 1,
+      "elevation": -18,
+      "geometry": [
+        [
+          46.982849,
+          11.985642
         ],
         [
           46.982979,
@@ -2865,14 +2831,14 @@
       "difficulty": "blue"
     },
     {
-      "id": "piste_464323333_7",
+      "id": "piste_464323333_8",
       "name": "[5b] Abendleite (Almboden)",
       "type": "slope",
-      "from": "node_71",
-      "to": "node_72",
+      "from": "node_38",
+      "to": "node_39",
       "distance": 0.26,
       "duration": 1,
-      "elevation": -41,
+      "elevation": -27,
       "geometry": [
         [
           46.984349,
@@ -2914,14 +2880,14 @@
       "difficulty": "blue"
     },
     {
-      "id": "piste_464323333_9",
+      "id": "piste_464323333_10",
       "name": "[5b] Abendleite (Almboden)",
       "type": "slope",
-      "from": "node_72",
-      "to": "node_6",
-      "distance": 0.05,
+      "from": "node_39",
+      "to": "node_10",
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": 2,
       "geometry": [
         [
           46.981926,
@@ -2935,14 +2901,36 @@
       "difficulty": "blue"
     },
     {
+      "id": "lift_679241490",
+      "name": "9",
+      "type": "lift",
+      "from": "node_40",
+      "to": "node_41",
+      "distance": 0.08,
+      "duration": 2,
+      "elevation": 14,
+      "geometry": [
+        [
+          46.993229,
+          11.972229
+        ],
+        [
+          46.993078,
+          11.973251
+        ]
+      ],
+      "subtype": "magic_carpet",
+      "operatingHours": "08:45-16:45"
+    },
+    {
       "id": "piste_774975411_3",
       "name": "Family 3 (Panorama)",
       "type": "slope",
-      "from": "node_34",
-      "to": "node_36",
+      "from": "node_4",
+      "to": "node_6",
       "distance": 1.33,
-      "duration": 2,
-      "elevation": -212,
+      "duration": 3,
+      "elevation": -235,
       "geometry": [
         [
           46.97936,
@@ -3083,11 +3071,11 @@
       "id": "piste_774975411_10",
       "name": "Family 3 (Panorama)",
       "type": "slope",
-      "from": "node_36",
+      "from": "node_6",
       "to": "node_2",
       "distance": 0.08,
       "duration": 1,
-      "elevation": -12,
+      "elevation": -17,
       "geometry": [
         [
           46.983277,
@@ -3113,14 +3101,35 @@
       "difficulty": "blue"
     },
     {
+      "id": "piste_774975414_10",
+      "name": "Almboden",
+      "type": "slope",
+      "from": "node_19",
+      "to": "node_14",
+      "distance": 0.01,
+      "duration": 1,
+      "elevation": -5,
+      "geometry": [
+        [
+          46.977054,
+          11.985489
+        ],
+        [
+          46.977083,
+          11.985596
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
       "id": "piste_774975414_11",
       "name": "Almboden",
       "type": "slope",
       "from": "node_14",
-      "to": "node_82",
+      "to": "node_42",
       "distance": 0.19,
       "duration": 1,
-      "elevation": -30,
+      "elevation": -46,
       "geometry": [
         [
           46.977083,
@@ -3153,11 +3162,11 @@
       "id": "piste_774975414_12",
       "name": "Almboden",
       "type": "slope",
-      "from": "node_82",
-      "to": "node_83",
+      "from": "node_42",
+      "to": "node_43",
       "distance": 0.4,
       "duration": 1,
-      "elevation": -64,
+      "elevation": -53,
       "geometry": [
         [
           46.978688,
@@ -3186,11 +3195,11 @@
       "id": "piste_774983724_1",
       "name": "Steinhaus",
       "type": "slope",
-      "from": "node_25",
-      "to": "node_84",
+      "from": "node_31",
+      "to": "node_44",
       "distance": 0.08,
       "duration": 1,
-      "elevation": -12,
+      "elevation": -62,
       "geometry": [
         [
           46.989722,
@@ -3219,11 +3228,11 @@
       "id": "piste_774983724_4",
       "name": "Steinhaus",
       "type": "slope",
-      "from": "node_84",
-      "to": "node_85",
+      "from": "node_44",
+      "to": "node_45",
       "distance": 0.25,
       "duration": 1,
-      "elevation": -40,
+      "elevation": -111,
       "geometry": [
         [
           46.990317,
@@ -3268,11 +3277,11 @@
       "id": "piste_774983726_0",
       "name": "Brugger",
       "type": "slope",
-      "from": "node_86",
-      "to": "node_85",
-      "distance": 0.05,
+      "from": "node_46",
+      "to": "node_45",
+      "distance": 0.04,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -23,
       "geometry": [
         [
           46.992328,
@@ -3289,11 +3298,11 @@
       "id": "piste_774983726_1",
       "name": "Brugger",
       "type": "slope",
-      "from": "node_85",
-      "to": "node_26",
+      "from": "node_45",
+      "to": "node_40",
       "distance": 0.07,
       "duration": 1,
-      "elevation": -11,
+      "elevation": -7,
       "geometry": [
         [
           46.992664,
@@ -3314,11 +3323,11 @@
       "id": "piste_774983726_3",
       "name": "Brugger",
       "type": "slope",
-      "from": "node_26",
-      "to": "node_22",
-      "distance": 0.05,
+      "from": "node_40",
+      "to": "node_18",
+      "distance": 0.04,
       "duration": 1,
-      "elevation": -8,
+      "elevation": 2,
       "geometry": [
         [
           46.993496,
@@ -3335,11 +3344,11 @@
       "id": "piste_774983727_0",
       "name": "Klaussee II",
       "type": "slope",
-      "from": "node_53",
-      "to": "node_38",
+      "from": "node_22",
+      "to": "node_12",
       "distance": 0.29,
       "duration": 1,
-      "elevation": -46,
+      "elevation": -95,
       "geometry": [
         [
           46.96953,
@@ -3388,11 +3397,11 @@
       "id": "piste_774983756_3",
       "name": "Sonnen 1",
       "type": "slope",
-      "from": "node_33",
-      "to": "node_68",
+      "from": "node_47",
+      "to": "node_34",
       "distance": 0.2,
       "duration": 1,
-      "elevation": -32,
+      "elevation": -96,
       "geometry": [
         [
           46.979459,
@@ -3425,11 +3434,11 @@
       "id": "piste_774983756_6",
       "name": "Sonnen 1",
       "type": "slope",
-      "from": "node_68",
-      "to": "node_87",
+      "from": "node_34",
+      "to": "node_48",
       "distance": 0.14,
       "duration": 1,
-      "elevation": -22,
+      "elevation": -50,
       "geometry": [
         [
           46.981117,
@@ -3478,11 +3487,11 @@
       "id": "piste_774983756_8",
       "name": "Sonnen 1",
       "type": "slope",
-      "from": "node_87",
-      "to": "node_88",
+      "from": "node_48",
+      "to": "node_49",
       "distance": 0.56,
       "duration": 1,
-      "elevation": -89,
+      "elevation": -189,
       "geometry": [
         [
           46.982295,
@@ -3615,11 +3624,11 @@
       "id": "piste_774983756_10",
       "name": "Sonnen 1",
       "type": "slope",
-      "from": "node_88",
-      "to": "node_89",
-      "distance": 0.05,
+      "from": "node_49",
+      "to": "node_50",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -12,
       "geometry": [
         [
           46.986541,
@@ -3636,11 +3645,11 @@
       "id": "piste_774983756_12",
       "name": "Sonnen 1",
       "type": "slope",
-      "from": "node_89",
-      "to": "node_59",
+      "from": "node_50",
+      "to": "node_26",
       "distance": 0.08,
       "duration": 1,
-      "elevation": -12,
+      "elevation": -35,
       "geometry": [
         [
           46.986807,
@@ -3669,11 +3678,11 @@
       "id": "piste_818902760_5",
       "name": "[1b] Enzenberg (Talabfahrt)",
       "type": "slope",
-      "from": "node_92",
-      "to": "node_93",
+      "from": "node_51",
+      "to": "node_52",
       "distance": 0.22,
       "duration": 1,
-      "elevation": -35,
+      "elevation": -88,
       "geometry": [
         [
           46.991754,
@@ -3770,11 +3779,11 @@
       "id": "piste_824900592_0",
       "name": "Brugger",
       "type": "slope",
-      "from": "node_23",
-      "to": "node_100",
+      "from": "node_29",
+      "to": "node_53",
       "distance": 0.14,
       "duration": 1,
-      "elevation": -22,
+      "elevation": -18,
       "geometry": [
         [
           46.991372,
@@ -3799,11 +3808,11 @@
       "id": "piste_824900592_3",
       "name": "Brugger",
       "type": "slope",
-      "from": "node_100",
-      "to": "node_86",
-      "distance": 0.05,
+      "from": "node_53",
+      "to": "node_46",
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -16,
       "geometry": [
         [
           46.992223,
@@ -3818,13 +3827,13 @@
     },
     {
       "id": "piste_851859216_0",
-      "name": "Connection 851859216",
+      "name": "",
       "type": "slope",
-      "from": "node_4",
-      "to": "node_54",
-      "distance": 0.05,
+      "from": "node_8",
+      "to": "node_23",
+      "distance": 0.04,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -2,
       "geometry": [
         [
           46.971912,
@@ -3841,11 +3850,11 @@
       "id": "piste_851859217_0",
       "name": "Gamsboden (K2)",
       "type": "slope",
-      "from": "node_55",
-      "to": "node_67",
+      "from": "node_24",
+      "to": "node_33",
       "distance": 0.19,
       "duration": 1,
-      "elevation": -30,
+      "elevation": -41,
       "geometry": [
         [
           46.97078,
@@ -3882,11 +3891,11 @@
       "id": "piste_851859217_3",
       "name": "Gamsboden (K2)",
       "type": "slope",
-      "from": "node_67",
-      "to": "node_57",
+      "from": "node_33",
+      "to": "node_25",
       "distance": 0.11,
       "duration": 1,
-      "elevation": -17,
+      "elevation": -36,
       "geometry": [
         [
           46.972671,
@@ -3907,11 +3916,11 @@
       "id": "piste_851859220_1",
       "name": "Kristall (Sonnen)",
       "type": "slope",
-      "from": "node_59",
-      "to": "node_71",
+      "from": "node_26",
+      "to": "node_38",
       "distance": 0.31,
       "duration": 1,
-      "elevation": -49,
+      "elevation": -42,
       "geometry": [
         [
           46.986821,
@@ -3976,11 +3985,11 @@
       "id": "piste_851996328_5",
       "name": "Family 2 (Panorama)",
       "type": "slope",
-      "from": "node_37",
-      "to": "node_34",
+      "from": "node_7",
+      "to": "node_4",
       "distance": 0.79,
-      "duration": 1,
-      "elevation": -126,
+      "duration": 2,
+      "elevation": -137,
       "geometry": [
         [
           46.976545,
@@ -4126,10 +4135,10 @@
       "name": "Family 1 (Panorama)",
       "type": "slope",
       "from": "node_3",
-      "to": "node_37",
+      "to": "node_7",
       "distance": 0.42,
       "duration": 1,
-      "elevation": -67,
+      "elevation": -69,
       "geometry": [
         [
           46.975292,
@@ -4286,11 +4295,11 @@
       "id": "piste_878205421_1",
       "name": "[1c] Weissnbachl (Talabfahrt)",
       "type": "slope",
-      "from": "node_101",
-      "to": "node_102",
+      "from": "node_54",
+      "to": "node_55",
       "distance": 0.42,
       "duration": 1,
-      "elevation": -67,
+      "elevation": -81,
       "geometry": [
         [
           46.985245,
@@ -4347,11 +4356,11 @@
       "id": "piste_892762353_0",
       "name": "Sonnenlift",
       "type": "slope",
-      "from": "node_67",
-      "to": "node_7",
+      "from": "node_33",
+      "to": "node_11",
       "distance": 0.09,
       "duration": 1,
-      "elevation": -14,
+      "elevation": 15,
       "geometry": [
         [
           46.972541,
@@ -4370,13 +4379,13 @@
     },
     {
       "id": "piste_900742713_0",
-      "name": "Kleinklausen",
+      "name": "Slope to the valley",
       "type": "slope",
       "from": "node_1",
-      "to": "node_106",
+      "to": "node_56",
       "distance": 0.43,
       "duration": 1,
-      "elevation": -68,
+      "elevation": 17,
       "geometry": [
         [
           46.98502,
@@ -4459,13 +4468,13 @@
     },
     {
       "id": "piste_900742713_2",
-      "name": "Kleinklausen",
+      "name": "Slope to the valley",
       "type": "slope",
-      "from": "node_106",
-      "to": "node_107",
-      "distance": 0.05,
+      "from": "node_56",
+      "to": "node_57",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -4,
       "geometry": [
         [
           46.988158,
@@ -4480,10 +4489,10 @@
     },
     {
       "id": "piste_900742713_3",
-      "name": "Kleinklausen",
+      "name": "Slope to the valley",
       "type": "slope",
-      "from": "node_107",
-      "to": "node_108",
+      "from": "node_57",
+      "to": "node_58",
       "distance": 0.23,
       "duration": 1,
       "elevation": -36,
@@ -4525,13 +4534,13 @@
     },
     {
       "id": "piste_900742713_7",
-      "name": "Kleinklausen",
+      "name": "Slope to the valley",
       "type": "slope",
-      "from": "node_108",
-      "to": "node_109",
-      "distance": 0.05,
+      "from": "node_58",
+      "to": "node_59",
+      "distance": 0.01,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -4,
       "geometry": [
         [
           46.988612,
@@ -4546,13 +4555,13 @@
     },
     {
       "id": "piste_902972641_2",
-      "name": "Kleinklausen",
+      "name": "Slope to the valley",
       "type": "slope",
-      "from": "node_109",
-      "to": "node_108",
-      "distance": 0.05,
+      "from": "node_59",
+      "to": "node_58",
+      "distance": 0.01,
       "duration": 1,
-      "elevation": -8,
+      "elevation": 4,
       "geometry": [
         [
           46.988705,
@@ -4569,11 +4578,11 @@
       "id": "piste_1239872916_2",
       "name": "[5b] Abendleite (Almboden)",
       "type": "slope",
-      "from": "node_6",
-      "to": "node_83",
-      "distance": 0.05,
+      "from": "node_10",
+      "to": "node_43",
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -3,
       "geometry": [
         [
           46.981897,
@@ -4594,11 +4603,11 @@
       "id": "piste_1239876617_1",
       "name": "Dino Funline (Almboden)",
       "type": "slope",
-      "from": "node_82",
-      "to": "node_111",
+      "from": "node_42",
+      "to": "node_61",
       "distance": 0.17,
       "duration": 1,
-      "elevation": -27,
+      "elevation": -29,
       "geometry": [
         [
           46.978829,
@@ -4635,11 +4644,11 @@
       "id": "piste_1239876617_3",
       "name": "Dino Funline (Almboden)",
       "type": "slope",
-      "from": "node_111",
-      "to": "node_6",
+      "from": "node_61",
+      "to": "node_10",
       "distance": 0.15,
       "duration": 1,
-      "elevation": -24,
+      "elevation": -21,
       "geometry": [
         [
           46.980565,
@@ -4669,14 +4678,73 @@
       "difficulty": "blue"
     },
     {
+      "id": "lift_1239878172",
+      "name": "Sonnen",
+      "type": "lift",
+      "from": "node_28",
+      "to": "node_47",
+      "distance": 1.36,
+      "duration": 6,
+      "elevation": 589,
+      "geometry": [
+        [
+          46.989509,
+          11.984415
+        ],
+        [
+          46.988841,
+          11.985042
+        ],
+        [
+          46.988213,
+          11.985632
+        ],
+        [
+          46.987207,
+          11.986576
+        ],
+        [
+          46.986204,
+          11.987518
+        ],
+        [
+          46.985178,
+          11.988481
+        ],
+        [
+          46.983688,
+          11.98988
+        ],
+        [
+          46.982026,
+          11.99144
+        ],
+        [
+          46.980567,
+          11.992809
+        ],
+        [
+          46.979558,
+          11.993756
+        ],
+        [
+          46.979245,
+          11.99405
+        ]
+      ],
+      "subtype": "gondola",
+      "bidirectional": true,
+      "operatingHours": "08:30-17:00"
+    },
+    {
       "id": "piste_1239885258_1",
       "name": "Talabfahrt",
       "type": "slope",
-      "from": "node_71",
+      "from": "node_38",
       "to": "node_1",
-      "distance": 0.05,
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": 3,
       "geometry": [
         [
           46.984648,
@@ -4694,10 +4762,10 @@
       "name": "Talabfahrt",
       "type": "slope",
       "from": "node_1",
-      "to": "node_101",
-      "distance": 0.05,
+      "to": "node_54",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -10,
       "geometry": [
         [
           46.984868,
@@ -4714,11 +4782,11 @@
       "id": "piste_1239885258_3",
       "name": "Talabfahrt",
       "type": "slope",
-      "from": "node_101",
-      "to": "node_106",
+      "from": "node_54",
+      "to": "node_56",
       "distance": 0.43,
       "duration": 1,
-      "elevation": -68,
+      "elevation": 27,
       "geometry": [
         [
           46.985131,
@@ -4783,11 +4851,11 @@
       "id": "piste_1239885258_5",
       "name": "Talabfahrt",
       "type": "slope",
-      "from": "node_106",
-      "to": "node_108",
+      "from": "node_56",
+      "to": "node_58",
       "distance": 0.27,
       "duration": 1,
-      "elevation": -43,
+      "elevation": -40,
       "geometry": [
         [
           46.988203,
@@ -4824,11 +4892,11 @@
       "id": "piste_1239885258_8",
       "name": "Talabfahrt",
       "type": "slope",
-      "from": "node_108",
-      "to": "node_102",
+      "from": "node_58",
+      "to": "node_55",
       "distance": 0.47,
       "duration": 1,
-      "elevation": -75,
+      "elevation": -68,
       "geometry": [
         [
           46.988919,
@@ -4877,11 +4945,11 @@
       "id": "piste_1239885258_13",
       "name": "Talabfahrt",
       "type": "slope",
-      "from": "node_102",
-      "to": "node_112",
+      "from": "node_55",
+      "to": "node_62",
       "distance": 0.49,
       "duration": 1,
-      "elevation": -78,
+      "elevation": -65,
       "geometry": [
         [
           46.988714,
@@ -4954,11 +5022,11 @@
       "id": "piste_1239885258_15",
       "name": "Talabfahrt",
       "type": "slope",
-      "from": "node_112",
-      "to": "node_32",
-      "distance": 0.05,
+      "from": "node_62",
+      "to": "node_28",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -12,
       "geometry": [
         [
           46.989745,
@@ -4975,11 +5043,11 @@
       "id": "piste_1239885258_18",
       "name": "Talabfahrt",
       "type": "slope",
-      "from": "node_32",
-      "to": "node_113",
+      "from": "node_28",
+      "to": "node_63",
       "distance": 0.12,
       "duration": 1,
-      "elevation": -19,
+      "elevation": -13,
       "geometry": [
         [
           46.989591,
@@ -5000,11 +5068,11 @@
       "id": "piste_1239885258_21",
       "name": "Talabfahrt",
       "type": "slope",
-      "from": "node_113",
-      "to": "node_110",
+      "from": "node_63",
+      "to": "node_60",
       "distance": 0.95,
       "duration": 2,
-      "elevation": -152,
+      "elevation": -116,
       "geometry": [
         [
           46.988892,
@@ -5133,11 +5201,11 @@
       "id": "piste_1239885258_23",
       "name": "Talabfahrt",
       "type": "slope",
-      "from": "node_110",
-      "to": "node_92",
+      "from": "node_60",
+      "to": "node_51",
       "distance": 1.04,
       "duration": 2,
-      "elevation": -166,
+      "elevation": -160,
       "geometry": [
         [
           46.992362,
@@ -5266,11 +5334,11 @@
       "id": "piste_1239885258_36",
       "name": "Talabfahrt",
       "type": "slope",
-      "from": "node_92",
-      "to": "node_23",
+      "from": "node_51",
+      "to": "node_29",
       "distance": 0.15,
       "duration": 1,
-      "elevation": -24,
+      "elevation": -40,
       "geometry": [
         [
           46.991725,
@@ -5359,11 +5427,11 @@
       "id": "piste_1239885258_41",
       "name": "Talabfahrt",
       "type": "slope",
-      "from": "node_23",
-      "to": "node_50",
-      "distance": 0.05,
+      "from": "node_29",
+      "to": "node_17",
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -12,
       "geometry": [
         [
           46.991728,
@@ -5380,11 +5448,11 @@
       "id": "piste_1239885258_43",
       "name": "Talabfahrt",
       "type": "slope",
-      "from": "node_50",
-      "to": "node_114",
+      "from": "node_17",
+      "to": "node_64",
       "distance": 0.26,
       "duration": 1,
-      "elevation": -41,
+      "elevation": -38,
       "geometry": [
         [
           46.992059,
@@ -5453,11 +5521,11 @@
       "id": "piste_1239889983_4",
       "name": "Sonnen 2",
       "type": "slope",
-      "from": "node_60",
-      "to": "node_113",
+      "from": "node_27",
+      "to": "node_63",
       "distance": 0.07,
       "duration": 1,
-      "elevation": -11,
+      "elevation": -16,
       "geometry": [
         [
           46.989167,
@@ -5478,11 +5546,11 @@
       "id": "piste_1239889984_2",
       "name": "Skiweg Moaregg (Sonnen)",
       "type": "slope",
-      "from": "node_88",
-      "to": "node_89",
-      "distance": 0.05,
+      "from": "node_49",
+      "to": "node_50",
+      "distance": 0.01,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -12,
       "geometry": [
         [
           46.986542,
@@ -5499,11 +5567,11 @@
       "id": "piste_1239889984_3",
       "name": "Skiweg Moaregg (Sonnen)",
       "type": "slope",
-      "from": "node_89",
-      "to": "node_111",
-      "distance": 0.76,
+      "from": "node_50",
+      "to": "node_37",
+      "distance": 0.48,
       "duration": 1,
-      "elevation": -121,
+      "elevation": -59,
       "geometry": [
         [
           46.986503,
@@ -5588,6 +5656,23 @@
         [
           46.982849,
           11.985642
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
+      "id": "piste_1239889984_4",
+      "name": "Skiweg Moaregg (Sonnen)",
+      "type": "slope",
+      "from": "node_37",
+      "to": "node_61",
+      "distance": 0.27,
+      "duration": 1,
+      "elevation": -22,
+      "geometry": [
+        [
+          46.982849,
+          11.985642
         ],
         [
           46.982826,
@@ -5656,11 +5741,11 @@
       "id": "piste_1312797177_1",
       "name": "Lärchen",
       "type": "slope",
-      "from": "node_33",
-      "to": "node_87",
+      "from": "node_47",
+      "to": "node_48",
       "distance": 0.75,
       "duration": 1,
-      "elevation": -120,
+      "elevation": -146,
       "geometry": [
         [
           46.979301,
@@ -5817,11 +5902,11 @@
       "id": "piste_1312797190_1",
       "name": "Steinhaus",
       "type": "slope",
-      "from": "node_84",
-      "to": "node_100",
+      "from": "node_44",
+      "to": "node_53",
       "distance": 0.23,
       "duration": 1,
-      "elevation": -36,
+      "elevation": -72,
       "geometry": [
         [
           46.990227,
@@ -5866,11 +5951,11 @@
       "id": "piste_1312797191_0",
       "name": "S-Line (Sonnen)",
       "type": "slope",
-      "from": "node_88",
-      "to": "node_89",
-      "distance": 0.05,
+      "from": "node_49",
+      "to": "node_50",
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -12,
       "geometry": [
         [
           46.986703,
@@ -5887,11 +5972,11 @@
       "id": "piste_1312797191_2",
       "name": "S-Line (Sonnen)",
       "type": "slope",
-      "from": "node_89",
-      "to": "node_106",
+      "from": "node_50",
+      "to": "node_56",
       "distance": 0.3,
       "duration": 1,
-      "elevation": -48,
+      "elevation": -57,
       "geometry": [
         [
           46.986957,
@@ -5952,11 +6037,11 @@
       "id": "piste_1319729696_0",
       "name": "Baurschaft (Sonnen)",
       "type": "slope",
-      "from": "node_33",
-      "to": "node_69",
+      "from": "node_47",
+      "to": "node_35",
       "distance": 0.27,
       "duration": 1,
-      "elevation": -43,
+      "elevation": -102,
       "geometry": [
         [
           46.979245,
@@ -5978,14 +6063,14 @@
       "difficulty": "black"
     },
     {
-      "id": "walk_node_0_node_93",
+      "id": "walk_node_0_node_52",
       "name": "Walk: K-Express (Base) ↔ Junction: [1b] Enzenberg (Talabfahrt)",
       "type": "walk",
       "from": "node_0",
-      "to": "node_93",
+      "to": "node_52",
       "distance": 0.04,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 5,
       "bidirectional": true,
       "geometry": [
         [
@@ -5999,119 +6084,14 @@
       ]
     },
     {
-      "id": "walk_node_1_node_71",
-      "name": "Walk: K-Express (Summit / Top) ↔ Junction: [5b] Abendleite (Almboden)",
+      "id": "walk_node_10_node_15",
+      "name": "Walk: Klaussee 1 (Base) ↔ Almboden (Base)",
       "type": "walk",
-      "from": "node_1",
-      "to": "node_71",
-      "distance": 0.04,
+      "from": "node_10",
+      "to": "node_15",
+      "distance": 0.11,
       "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.984749,
-          11.98521
-        ],
-        [
-          46.984457,
-          11.984973
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_1_node_101",
-      "name": "Walk: K-Express (Summit / Top) ↔ Junction: [1c] Weissnbachl (Talabfahrt)",
-      "type": "walk",
-      "from": "node_1",
-      "to": "node_101",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.984749,
-          11.98521
-        ],
-        [
-          46.985169,
-          11.984965
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_2_node_41",
-      "name": "Walk: Panorama (Base) ↔ Junction: Almboden",
-      "type": "walk",
-      "from": "node_2",
-      "to": "node_41",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.982824,
-          11.982506
-        ],
-        [
-          46.982456,
-          11.98298
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_4_node_7",
-      "name": "Walk: Klaussee 2 (Base) ↔ Klaussee 1 (Summit / Top)",
-      "type": "walk",
-      "from": "node_4",
-      "to": "node_7",
-      "distance": 0.03,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.97196,
-          11.98985
-        ],
-        [
-          46.971835,
-          11.990246
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_4_node_54",
-      "name": "Walk: Klaussee 2 (Base) ↔ Junction: Klaussee II (K2)",
-      "type": "walk",
-      "from": "node_4",
-      "to": "node_54",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.97196,
-          11.98985
-        ],
-        [
-          46.971747,
-          11.989353
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_6_node_72",
-      "name": "Walk: Klaussee 1 (Base) ↔ Junction: [5b] Abendleite (Almboden)",
-      "type": "walk",
-      "from": "node_6",
-      "to": "node_72",
-      "distance": 0.03,
-      "duration": 1,
-      "elevation": 0,
+      "elevation": -8,
       "bidirectional": true,
       "geometry": [
         [
@@ -6119,41 +6099,20 @@
           11.984002
         ],
         [
-          46.98197,
-          11.984235
+          46.982462,
+          11.982968
         ]
       ]
     },
     {
-      "id": "walk_node_6_node_83",
-      "name": "Walk: Klaussee 1 (Base) ↔ Junction: Almboden",
-      "type": "walk",
-      "from": "node_6",
-      "to": "node_83",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.981768,
-          11.984002
-        ],
-        [
-          46.982051,
-          11.983363
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_7_node_54",
+      "id": "walk_node_11_node_23",
       "name": "Walk: Klaussee 1 (Summit / Top) ↔ Junction: Klaussee II (K2)",
       "type": "walk",
-      "from": "node_7",
-      "to": "node_54",
+      "from": "node_11",
+      "to": "node_23",
       "distance": 0.07,
       "duration": 1,
-      "elevation": 0,
+      "elevation": -5,
       "bidirectional": true,
       "geometry": [
         [
@@ -6167,56 +6126,35 @@
       ]
     },
     {
-      "id": "walk_node_14_node_40",
-      "name": "Walk: Almboden (Summit / Top) ↔ Junction: Klaussee I (K1)",
+      "id": "walk_node_15_node_43",
+      "name": "Walk: Almboden (Base) ↔ Junction: Almboden",
       "type": "walk",
-      "from": "node_14",
-      "to": "node_40",
+      "from": "node_15",
+      "to": "node_43",
       "distance": 0.05,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 5,
       "bidirectional": true,
       "geometry": [
         [
-          46.976969,
-          11.985165
+          46.982462,
+          11.982968
         ],
         [
-          46.977118,
-          11.985838
+          46.982051,
+          11.983363
         ]
       ]
     },
     {
-      "id": "walk_node_22_node_26",
-      "name": "Walk: Brugger (Base) ↔ 9 (Base)",
-      "type": "walk",
-      "from": "node_22",
-      "to": "node_26",
-      "distance": 0.07,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.993871,
-          11.972727
-        ],
-        [
-          46.993336,
-          11.972251
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_22_node_27",
+      "id": "walk_node_18_node_41",
       "name": "Walk: Brugger (Base) ↔ 9 (Summit / Top)",
       "type": "walk",
-      "from": "node_22",
-      "to": "node_27",
+      "from": "node_18",
+      "to": "node_41",
       "distance": 0.1,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 12,
       "bidirectional": true,
       "geometry": [
         [
@@ -6230,35 +6168,14 @@
       ]
     },
     {
-      "id": "walk_node_23_node_50",
-      "name": "Walk: Brugger (Summit / Top) ↔ Junction: Brugger",
-      "type": "walk",
-      "from": "node_23",
-      "to": "node_50",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.991454,
-          11.975395
-        ],
-        [
-          46.991954,
-          11.975192
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_24_node_26",
+      "id": "walk_node_30_node_40",
       "name": "Walk: Steinhaus (Base) ↔ 9 (Base)",
       "type": "walk",
-      "from": "node_24",
-      "to": "node_26",
+      "from": "node_30",
+      "to": "node_40",
       "distance": 0.07,
       "duration": 1,
-      "elevation": 0,
+      "elevation": -1,
       "bidirectional": true,
       "geometry": [
         [
@@ -6272,35 +6189,14 @@
       ]
     },
     {
-      "id": "walk_node_24_node_27",
-      "name": "Walk: Steinhaus (Base) ↔ 9 (Summit / Top)",
-      "type": "walk",
-      "from": "node_24",
-      "to": "node_27",
-      "distance": 0.1,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.992693,
-          11.972022
-        ],
-        [
-          46.993078,
-          11.973251
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_24_node_85",
+      "id": "walk_node_30_node_45",
       "name": "Walk: Steinhaus (Base) ↔ Junction: Steinhaus",
       "type": "walk",
-      "from": "node_24",
-      "to": "node_85",
+      "from": "node_30",
+      "to": "node_45",
       "distance": 0.04,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 6,
       "bidirectional": true,
       "geometry": [
         [
@@ -6314,19 +6210,19 @@
       ]
     },
     {
-      "id": "walk_node_26_node_27",
-      "name": "Walk: 9 (Base) ↔ 9 (Summit / Top)",
+      "id": "walk_node_30_node_41",
+      "name": "Walk: Steinhaus (Base) ↔ 9 (Summit / Top)",
       "type": "walk",
-      "from": "node_26",
-      "to": "node_27",
-      "distance": 0.08,
+      "from": "node_30",
+      "to": "node_41",
+      "distance": 0.1,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 13,
       "bidirectional": true,
       "geometry": [
         [
-          46.993336,
-          11.972251
+          46.992693,
+          11.972022
         ],
         [
           46.993078,
@@ -6335,140 +6231,14 @@
       ]
     },
     {
-      "id": "walk_node_32_node_112",
-      "name": "Walk: Sonnen (Base) ↔ Junction: Talabfahrt",
-      "type": "walk",
-      "from": "node_32",
-      "to": "node_112",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.989619,
-          11.984566
-        ],
-        [
-          46.989751,
-          11.985278
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_41_node_83",
-      "name": "Walk: Junction: Almboden ↔ Junction: Almboden",
-      "type": "walk",
-      "from": "node_41",
-      "to": "node_83",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.982456,
-          11.98298
-        ],
-        [
-          46.982051,
-          11.983363
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_42_node_56",
-      "name": "Walk: Junction: Dureck (K2) ↔ Junction: Snowpark K2 - LOWER PARK",
-      "type": "walk",
-      "from": "node_42",
-      "to": "node_56",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.967178,
-          12.001106
-        ],
-        [
-          46.967421,
-          12.00072
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_42_node_58",
-      "name": "Walk: Junction: Dureck (K2) ↔ Junction: Snowpark K2 - UPPER PARK",
-      "type": "walk",
-      "from": "node_42",
-      "to": "node_58",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.967178,
-          12.001106
-        ],
-        [
-          46.966782,
-          12.001306
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_51_node_52",
-      "name": "Walk: Junction: Klaussee II (K2) ↔ Junction: Klaussee II (K2)",
-      "type": "walk",
-      "from": "node_51",
-      "to": "node_52",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.9667,
-          11.995094
-        ],
-        [
-          46.966712,
-          11.994624
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_66_node_70",
-      "name": "Walk: Junction: Sonnenlift ↔ Junction: Baurschaft (Sonnen)",
-      "type": "walk",
-      "from": "node_66",
-      "to": "node_70",
-      "distance": 0.03,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.973475,
-          11.990826
-        ],
-        [
-          46.973748,
-          11.991055
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_72_node_83",
+      "id": "walk_node_39_node_43",
       "name": "Walk: Junction: [5b] Abendleite (Almboden) ↔ Junction: Almboden",
       "type": "walk",
-      "from": "node_72",
-      "to": "node_83",
+      "from": "node_39",
+      "to": "node_43",
       "distance": 0.07,
       "duration": 1,
-      "elevation": 0,
+      "elevation": -1,
       "bidirectional": true,
       "geometry": [
         [
@@ -6478,132 +6248,6 @@
         [
           46.982051,
           11.983363
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_85_node_86",
-      "name": "Walk: Junction: Steinhaus ↔ Junction: Brugger",
-      "type": "walk",
-      "from": "node_85",
-      "to": "node_86",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.992564,
-          11.972457
-        ],
-        [
-          46.992328,
-          11.972972
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_86_node_100",
-      "name": "Walk: Junction: Brugger ↔ Junction: Brugger",
-      "type": "walk",
-      "from": "node_86",
-      "to": "node_100",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.992328,
-          11.972972
-        ],
-        [
-          46.992068,
-          11.9734
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_88_node_89",
-      "name": "Walk: Junction: Sonnen 1 ↔ Junction: Sonnen 1",
-      "type": "walk",
-      "from": "node_88",
-      "to": "node_89",
-      "distance": 0.03,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.986526,
-          11.988957
-        ],
-        [
-          46.986766,
-          11.988668
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_106_node_107",
-      "name": "Walk: Junction: Kleinklausen ↔ Junction: Kleinklausen",
-      "type": "walk",
-      "from": "node_106",
-      "to": "node_107",
-      "distance": 0.03,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.98813,
-          11.988164
-        ],
-        [
-          46.988282,
-          11.988548
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_108_node_109",
-      "name": "Walk: Junction: Kleinklausen ↔ Junction: Kleinklausen",
-      "type": "walk",
-      "from": "node_108",
-      "to": "node_109",
-      "distance": 0.03,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.988772,
-          11.991726
-        ],
-        [
-          46.988627,
-          11.992103
-        ]
-      ]
-    },
-    {
-      "id": "slope_return_node_22_node_92",
-      "name": "Skiway: Brugger (Base) ➔ Junction: [1b] Enzenberg (Talabfahrt)",
-      "type": "slope",
-      "difficulty": "blue",
-      "from": "node_22",
-      "to": "node_92",
-      "distance": 0.42,
-      "duration": 1,
-      "elevation": -15,
-      "geometry": [
-        [
-          46.993871,
-          11.972727
-        ],
-        [
-          46.991579,
-          11.97711
         ]
       ]
     }

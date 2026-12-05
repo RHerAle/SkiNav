@@ -2,7 +2,14 @@
   "id": "javalambre",
   "name": "Aramón Javalambre",
   "country": "Spain",
+  "countryCode": "ES",
   "flag": "🇪🇸",
+  "timezone": "Europe/Madrid",
+  "season": {
+    "start": "12-01",
+    "end": "04-15",
+    "source": "Ventana genérica del 1 de diciembre al 15 de abril, sin fechas propias de la estación"
+  },
   "bounds": [
     [
       40.0999,
@@ -15,201 +22,270 @@
   ],
   "center": [
     40.1105,
-    -1.0253
+    -1.0247
   ],
   "stats": {
-    "slopes": "8.7 km",
+    "slopes": "8.0 km",
     "lifts": 9,
-    "elevation": "1650m - 2000m",
-    "drop": "350m"
+    "elevation": "1674m - 2002m",
+    "drop": "328m"
+  },
+  "sources": {
+    "osm": "2026-11-23T02:15:18Z",
+    "elevation": "Copernicus GLO-30",
+    "elevationNotice": "produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.",
+    "generated": "2026-12-03"
   },
   "nodes": [
     {
       "id": "node_0",
-      "name": "Lapiaz (Base)",
-      "lat": 40.110118,
-      "lng": -1.029248,
-      "type": "station"
+      "name": "Ventisquero (Summit / Top)",
+      "lat": 40.108106,
+      "lng": -1.018191,
+      "type": "station",
+      "ele": 1960
     },
     {
       "id": "node_1",
-      "name": "Lapiaz (Summit / Top)",
-      "lat": 40.109243,
-      "lng": -1.019134,
-      "type": "station"
+      "name": "Junction #2",
+      "lat": 40.113621,
+      "lng": -1.017748,
+      "type": "intersection",
+      "ele": 1861
     },
     {
       "id": "node_2",
-      "name": "Loma (Base)",
-      "lat": 40.111754,
-      "lng": -1.033733,
-      "type": "station"
+      "name": "Barranco (Base)",
+      "lat": 40.11431,
+      "lng": -1.017403,
+      "type": "station",
+      "ele": 1853
     },
     {
       "id": "node_3",
-      "name": "Loma (Summit / Top)",
-      "lat": 40.110718,
-      "lng": -1.034269,
-      "type": "station"
+      "name": "Lapiaz (Base)",
+      "lat": 40.110208,
+      "lng": -1.029335,
+      "type": "station",
+      "ele": 1782
     },
     {
       "id": "node_4",
-      "name": "Portillo (Summit / Top)",
-      "lat": 40.106222,
-      "lng": -1.032274,
-      "type": "station"
+      "name": "Lapiaz (Summit / Top)",
+      "lat": 40.109243,
+      "lng": -1.019134,
+      "type": "station",
+      "ele": 1959
     },
     {
       "id": "node_5",
-      "name": "Barranco (Base)",
-      "lat": 40.114296,
-      "lng": -1.01735,
-      "type": "station"
+      "name": "Portillo (Summit / Top)",
+      "lat": 40.106222,
+      "lng": -1.032274,
+      "type": "station",
+      "ele": 1830
     },
     {
       "id": "node_6",
-      "name": "Barranco (Summit / Top)",
-      "lat": 40.113241,
-      "lng": -1.017124,
-      "type": "station"
+      "name": "Loma (Summit / Top)",
+      "lat": 40.110718,
+      "lng": -1.034269,
+      "type": "station",
+      "ele": 1690
     },
     {
       "id": "node_7",
-      "name": "Sabina (Base)",
-      "lat": 40.114495,
-      "lng": -1.01809,
-      "type": "station"
+      "name": "Loma (Base)",
+      "lat": 40.11178,
+      "lng": -1.033625,
+      "type": "station",
+      "ele": 1674
     },
     {
       "id": "node_8",
-      "name": "Sabina (Summit / Top)",
-      "lat": 40.110101,
-      "lng": -1.020459,
-      "type": "station"
+      "name": "Camarena (Summit / Top)",
+      "lat": 40.104862,
+      "lng": -1.027308,
+      "type": "station",
+      "ele": 2002
     },
     {
       "id": "node_9",
-      "name": "Debutantes I (Summit / Top)",
-      "lat": 40.113528,
-      "lng": -1.019073,
-      "type": "station"
+      "name": "Junction: Amanaderos",
+      "lat": 40.105117,
+      "lng": -1.033106,
+      "type": "intersection",
+      "ele": 1852
     },
     {
       "id": "node_10",
-      "name": "Debutantes II (Summit / Top)",
-      "lat": 40.11376,
-      "lng": -1.019291,
-      "type": "station"
+      "name": "Junction: Amanaderos",
+      "lat": 40.107384,
+      "lng": -1.032641,
+      "type": "intersection",
+      "ele": 1804
     },
     {
       "id": "node_11",
       "name": "Camarena (Base)",
-      "lat": 40.111826,
-      "lng": -1.033209,
-      "type": "station"
+      "lat": 40.111592,
+      "lng": -1.03323,
+      "type": "station",
+      "ele": 1674
     },
     {
       "id": "node_12",
-      "name": "Camarena (Summit / Top)",
-      "lat": 40.104862,
-      "lng": -1.027308,
-      "type": "station"
-    },
-    {
-      "id": "node_13",
-      "name": "Ventisquero (Summit / Top)",
-      "lat": 40.108106,
-      "lng": -1.018191,
-      "type": "station"
-    },
-    {
-      "id": "node_14",
-      "name": "Junction #15",
-      "lat": 40.113621,
-      "lng": -1.017748,
-      "type": "intersection"
-    },
-    {
-      "id": "node_15",
-      "name": "Junction: Amanaderos",
-      "lat": 40.105117,
-      "lng": -1.033106,
-      "type": "intersection"
-    },
-    {
-      "id": "node_16",
-      "name": "Junction: Amanaderos",
-      "lat": 40.107384,
-      "lng": -1.032641,
-      "type": "intersection"
-    },
-    {
-      "id": "node_17",
-      "name": "Junction: Amanaderos",
-      "lat": 40.111524,
-      "lng": -1.033268,
-      "type": "intersection"
-    },
-    {
-      "id": "node_18",
       "name": "Junction: Vuelta a casa",
       "lat": 40.106221,
       "lng": -1.026052,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1966
     },
     {
-      "id": "node_19",
+      "id": "node_13",
       "name": "Junction: Vuelta a casa",
       "lat": 40.110511,
       "lng": -1.022789,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1903
     },
     {
-      "id": "node_20",
+      "id": "node_14",
       "name": "Junction: Lapiaz",
       "lat": 40.110477,
       "lng": -1.022184,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1916
     },
     {
-      "id": "node_21",
+      "id": "node_15",
       "name": "Junction: Lapiaz",
       "lat": 40.11023,
       "lng": -1.02874,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1785
+    },
+    {
+      "id": "node_16",
+      "name": "Portillo (Base)",
+      "lat": 40.109867,
+      "lng": -1.028956,
+      "type": "station",
+      "ele": 1788
+    },
+    {
+      "id": "node_17",
+      "name": "Barranco (Summit / Top)",
+      "lat": 40.113241,
+      "lng": -1.017124,
+      "type": "station",
+      "ele": 1867
+    },
+    {
+      "id": "node_18",
+      "name": "Sabina (Base)",
+      "lat": 40.114503,
+      "lng": -1.018119,
+      "type": "station",
+      "ele": 1852
+    },
+    {
+      "id": "node_19",
+      "name": "Sabina (Summit / Top)",
+      "lat": 40.110101,
+      "lng": -1.020459,
+      "type": "station",
+      "ele": 1945
+    },
+    {
+      "id": "node_20",
+      "name": "Debutantes I (Summit / Top)",
+      "lat": 40.113528,
+      "lng": -1.019073,
+      "type": "station",
+      "ele": 1865
+    },
+    {
+      "id": "node_21",
+      "name": "Debutantes II (Summit / Top)",
+      "lat": 40.11376,
+      "lng": -1.019291,
+      "type": "station",
+      "ele": 1864
     },
     {
       "id": "node_22",
-      "name": "Junction: el muro",
-      "lat": 40.110311,
-      "lng": -1.029466,
-      "type": "intersection"
-    },
-    {
-      "id": "node_23",
       "name": "Junction: Aprendices",
       "lat": 40.114852,
       "lng": -1.018193,
-      "type": "intersection"
-    },
-    {
-      "id": "node_24",
-      "name": "Junction: Chaparrosa",
-      "lat": 40.109864,
-      "lng": -1.028915,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1852
     }
   ],
   "edges": [
     {
+      "id": "piste_93891847_1",
+      "name": "",
+      "type": "slope",
+      "from": "node_0",
+      "to": "node_1",
+      "distance": 0.61,
+      "duration": 1,
+      "elevation": -99,
+      "geometry": [
+        [
+          40.10823,
+          -1.018027
+        ],
+        [
+          40.109508,
+          -1.017925
+        ],
+        [
+          40.111483,
+          -1.017609
+        ],
+        [
+          40.112969,
+          -1.017475
+        ],
+        [
+          40.113621,
+          -1.017748
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_93891847_2",
+      "name": "",
+      "type": "slope",
+      "from": "node_1",
+      "to": "node_2",
+      "distance": 0.08,
+      "duration": 1,
+      "elevation": -8,
+      "geometry": [
+        [
+          40.113621,
+          -1.017748
+        ],
+        [
+          40.114306,
+          -1.017582
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
       "id": "lift_93891848",
       "name": "Lapiaz",
       "type": "lift",
-      "from": "node_0",
-      "to": "node_1",
+      "from": "node_3",
+      "to": "node_4",
       "distance": 0.87,
-      "duration": 3,
-      "elevation": 191,
+      "duration": 6,
+      "elevation": 177,
       "geometry": [
         [
           40.110039,
@@ -272,312 +348,14 @@
       "operatingHours": "08:45-16:45"
     },
     {
-      "id": "lift_95003752",
-      "name": "Loma",
-      "type": "lift",
-      "from": "node_2",
-      "to": "node_3",
-      "distance": 0.11,
-      "duration": 2,
-      "elevation": 24,
-      "geometry": [
-        [
-          40.111716,
-          -1.033787
-        ],
-        [
-          40.110751,
-          -1.03426
-        ]
-      ],
-      "subtype": "magic_carpet",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_259264787",
-      "name": "Portillo",
-      "type": "lift",
-      "from": "node_0",
-      "to": "node_4",
-      "distance": 0.5,
-      "duration": 2,
-      "elevation": 110,
-      "geometry": [
-        [
-          40.10988,
-          -1.029121
-        ],
-        [
-          40.106003,
-          -1.032211
-        ]
-      ],
-      "subtype": "platter",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_259264950",
-      "name": "Barranco",
-      "type": "lift",
-      "from": "node_5",
-      "to": "node_6",
-      "distance": 0.13,
-      "duration": 2,
-      "elevation": 28,
-      "geometry": [
-        [
-          40.114404,
-          -1.017137
-        ],
-        [
-          40.113236,
-          -1.017033
-        ]
-      ],
-      "subtype": "magic_carpet",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_259265591",
-      "name": "Sabina",
-      "type": "lift",
-      "from": "node_7",
-      "to": "node_8",
-      "distance": 0.52,
-      "duration": 2,
-      "elevation": 114,
-      "geometry": [
-        [
-          40.114413,
-          -1.017985
-        ],
-        [
-          40.110129,
-          -1.020501
-        ]
-      ],
-      "subtype": "platter",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_259265653",
-      "name": "Debutantes I",
-      "type": "lift",
-      "from": "node_7",
-      "to": "node_9",
-      "distance": 0.15,
-      "duration": 2,
-      "elevation": 33,
-      "geometry": [
-        [
-          40.114569,
-          -1.018016
-        ],
-        [
-          40.113489,
-          -1.018992
-        ]
-      ],
-      "subtype": "drag_lift",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_259265654",
-      "name": "Debutantes II",
-      "type": "lift",
-      "from": "node_7",
-      "to": "node_10",
-      "distance": 0.15,
-      "duration": 2,
-      "elevation": 33,
-      "geometry": [
-        [
-          40.114768,
-          -1.018184
-        ],
-        [
-          40.11376,
-          -1.019291
-        ]
-      ],
-      "subtype": "platter",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_259265894",
-      "name": "Camarena",
-      "type": "lift",
-      "from": "node_11",
-      "to": "node_12",
-      "distance": 0.91,
-      "duration": 3,
-      "elevation": 200,
-      "geometry": [
-        [
-          40.111796,
-          -1.033117
-        ],
-        [
-          40.110523,
-          -1.03205
-        ],
-        [
-          40.110146,
-          -1.031734
-        ],
-        [
-          40.1095,
-          -1.031192
-        ],
-        [
-          40.108883,
-          -1.030675
-        ],
-        [
-          40.107518,
-          -1.029569
-        ],
-        [
-          40.106774,
-          -1.028946
-        ],
-        [
-          40.106212,
-          -1.028483
-        ],
-        [
-          40.105874,
-          -1.028201
-        ],
-        [
-          40.105505,
-          -1.027902
-        ],
-        [
-          40.105054,
-          -1.027547
-        ],
-        [
-          40.104866,
-          -1.027371
-        ]
-      ],
-      "subtype": "chair_lift",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_617153657",
-      "name": "Ventisquero",
-      "type": "lift",
-      "from": "node_5",
-      "to": "node_13",
-      "distance": 0.7,
-      "duration": 2,
-      "elevation": 154,
-      "geometry": [
-        [
-          40.114331,
-          -1.01741
-        ],
-        [
-          40.113903,
-          -1.017492
-        ],
-        [
-          40.113112,
-          -1.017563
-        ],
-        [
-          40.112368,
-          -1.017656
-        ],
-        [
-          40.111502,
-          -1.017764
-        ],
-        [
-          40.110705,
-          -1.017864
-        ],
-        [
-          40.109971,
-          -1.017956
-        ],
-        [
-          40.109167,
-          -1.018056
-        ],
-        [
-          40.108059,
-          -1.018195
-        ]
-      ],
-      "subtype": "chair_lift",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "piste_93891847_1",
-      "name": "Piste 93891847",
-      "type": "slope",
-      "from": "node_13",
-      "to": "node_14",
-      "distance": 0.61,
-      "duration": 1,
-      "elevation": -97,
-      "geometry": [
-        [
-          40.10823,
-          -1.018027
-        ],
-        [
-          40.109508,
-          -1.017925
-        ],
-        [
-          40.111483,
-          -1.017609
-        ],
-        [
-          40.112969,
-          -1.017475
-        ],
-        [
-          40.113621,
-          -1.017748
-        ]
-      ],
-      "difficulty": "blue"
-    },
-    {
-      "id": "piste_93891847_2",
-      "name": "Piste 93891847",
-      "type": "slope",
-      "from": "node_14",
-      "to": "node_5",
-      "distance": 0.08,
-      "duration": 1,
-      "elevation": -12,
-      "geometry": [
-        [
-          40.113621,
-          -1.017748
-        ],
-        [
-          40.114306,
-          -1.017582
-        ]
-      ],
-      "difficulty": "blue"
-    },
-    {
       "id": "piste_95003719_1",
       "name": "Portillo",
       "type": "slope",
-      "from": "node_4",
-      "to": "node_0",
+      "from": "node_5",
+      "to": "node_3",
       "distance": 0.47,
       "duration": 1,
-      "elevation": -75,
+      "elevation": -48,
       "geometry": [
         [
           40.106369,
@@ -606,11 +384,11 @@
       "id": "piste_95003720_0",
       "name": "Loma",
       "type": "slope",
-      "from": "node_3",
-      "to": "node_2",
+      "from": "node_6",
+      "to": "node_7",
       "distance": 0.13,
       "duration": 1,
-      "elevation": -20,
+      "elevation": -16,
       "geometry": [
         [
           40.110653,
@@ -627,11 +405,11 @@
       "id": "piste_95003723_0",
       "name": "Mijares",
       "type": "slope",
-      "from": "node_3",
-      "to": "node_2",
+      "from": "node_6",
+      "to": "node_7",
       "distance": 0.13,
       "duration": 1,
-      "elevation": -20,
+      "elevation": -16,
       "geometry": [
         [
           40.11075,
@@ -648,11 +426,11 @@
       "id": "piste_95003729_0",
       "name": "Amanaderos",
       "type": "slope",
-      "from": "node_12",
-      "to": "node_15",
+      "from": "node_8",
+      "to": "node_9",
       "distance": 0.77,
-      "duration": 1,
-      "elevation": -123,
+      "duration": 2,
+      "elevation": -150,
       "geometry": [
         [
           40.104866,
@@ -729,11 +507,11 @@
       "id": "piste_95003729_2",
       "name": "Amanaderos",
       "type": "slope",
-      "from": "node_15",
-      "to": "node_16",
+      "from": "node_9",
+      "to": "node_10",
       "distance": 0.25,
       "duration": 1,
-      "elevation": -40,
+      "elevation": -48,
       "geometry": [
         [
           40.105199,
@@ -766,11 +544,11 @@
       "id": "piste_95003729_3",
       "name": "Amanaderos",
       "type": "slope",
-      "from": "node_16",
-      "to": "node_17",
+      "from": "node_10",
+      "to": "node_11",
       "distance": 0.51,
       "duration": 1,
-      "elevation": -81,
+      "elevation": -130,
       "geometry": [
         [
           40.107384,
@@ -835,11 +613,11 @@
       "id": "piste_95003729_4",
       "name": "Amanaderos",
       "type": "slope",
-      "from": "node_17",
-      "to": "node_11",
+      "from": "node_11",
+      "to": "node_7",
       "distance": 0.05,
       "duration": 1,
-      "elevation": -8,
+      "elevation": 0,
       "geometry": [
         [
           40.111448,
@@ -856,11 +634,11 @@
       "id": "piste_95003750_0",
       "name": "Peñuela",
       "type": "slope",
-      "from": "node_15",
-      "to": "node_4",
+      "from": "node_9",
+      "to": "node_5",
       "distance": 0.13,
       "duration": 1,
-      "elevation": -20,
+      "elevation": -22,
       "geometry": [
         [
           40.105062,
@@ -885,11 +663,11 @@
       "id": "piste_95003750_2",
       "name": "Peñuela",
       "type": "slope",
-      "from": "node_4",
-      "to": "node_16",
+      "from": "node_5",
+      "to": "node_10",
       "distance": 0.12,
       "duration": 1,
-      "elevation": -19,
+      "elevation": -26,
       "geometry": [
         [
           40.106369,
@@ -907,14 +685,36 @@
       "difficulty": "blue"
     },
     {
+      "id": "lift_95003752",
+      "name": "Loma",
+      "type": "lift",
+      "from": "node_7",
+      "to": "node_6",
+      "distance": 0.11,
+      "duration": 4,
+      "elevation": 16,
+      "geometry": [
+        [
+          40.111716,
+          -1.033787
+        ],
+        [
+          40.110751,
+          -1.03426
+        ]
+      ],
+      "subtype": "magic_carpet",
+      "operatingHours": "08:45-16:45"
+    },
+    {
       "id": "piste_146296745_0",
       "name": "Vuelta a casa",
       "type": "slope",
-      "from": "node_12",
-      "to": "node_18",
+      "from": "node_8",
+      "to": "node_12",
       "distance": 0.18,
       "duration": 1,
-      "elevation": -28,
+      "elevation": -36,
       "geometry": [
         [
           40.104853,
@@ -955,11 +755,11 @@
       "id": "piste_146296745_1",
       "name": "Vuelta a casa",
       "type": "slope",
-      "from": "node_18",
-      "to": "node_19",
+      "from": "node_12",
+      "to": "node_13",
       "distance": 0.54,
       "duration": 1,
-      "elevation": -86,
+      "elevation": -63,
       "geometry": [
         [
           40.106221,
@@ -1012,11 +812,11 @@
       "id": "piste_146296755_1",
       "name": "Lapiaz",
       "type": "slope",
-      "from": "node_13",
-      "to": "node_1",
+      "from": "node_0",
+      "to": "node_4",
       "distance": 0.15,
       "duration": 1,
-      "elevation": -24,
+      "elevation": -1,
       "geometry": [
         [
           40.108078,
@@ -1037,11 +837,11 @@
       "id": "piste_146296755_2",
       "name": "Lapiaz",
       "type": "slope",
-      "from": "node_1",
-      "to": "node_20",
+      "from": "node_4",
+      "to": "node_14",
       "distance": 0.29,
       "duration": 1,
-      "elevation": -46,
+      "elevation": -43,
       "geometry": [
         [
           40.109293,
@@ -1070,11 +870,11 @@
       "id": "piste_146296755_3",
       "name": "Lapiaz",
       "type": "slope",
-      "from": "node_20",
-      "to": "node_19",
+      "from": "node_14",
+      "to": "node_13",
       "distance": 0.05,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -13,
       "geometry": [
         [
           40.110477,
@@ -1091,11 +891,11 @@
       "id": "piste_146296755_4",
       "name": "Lapiaz",
       "type": "slope",
-      "from": "node_19",
-      "to": "node_21",
+      "from": "node_13",
+      "to": "node_15",
       "distance": 0.5,
       "duration": 1,
-      "elevation": -80,
+      "elevation": -118,
       "geometry": [
         [
           40.110517,
@@ -1144,11 +944,11 @@
       "id": "piste_146296755_6",
       "name": "Lapiaz",
       "type": "slope",
-      "from": "node_21",
-      "to": "node_0",
-      "distance": 0.05,
+      "from": "node_15",
+      "to": "node_3",
+      "distance": 0.04,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -3,
       "geometry": [
         [
           40.110231,
@@ -1162,35 +962,14 @@
       "difficulty": "blue"
     },
     {
-      "id": "piste_146296756_0",
-      "name": "el muro",
-      "type": "slope",
-      "from": "node_0",
-      "to": "node_22",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": -8,
-      "geometry": [
-        [
-          40.110253,
-          -1.029357
-        ],
-        [
-          40.110343,
-          -1.029603
-        ]
-      ],
-      "difficulty": "red"
-    },
-    {
       "id": "piste_146296756_1",
       "name": "el muro",
       "type": "slope",
-      "from": "node_22",
-      "to": "node_17",
+      "from": "node_3",
+      "to": "node_11",
       "distance": 0.37,
       "duration": 1,
-      "elevation": -59,
+      "elevation": -108,
       "geometry": [
         [
           40.110343,
@@ -1228,47 +1007,236 @@
       "difficulty": "red"
     },
     {
-      "id": "piste_617153656_0",
-      "name": "Piste 617153656",
-      "type": "slope",
-      "from": "node_13",
-      "to": "node_14",
-      "distance": 0.63,
-      "duration": 1,
-      "elevation": -100,
+      "id": "lift_259264787",
+      "name": "Portillo",
+      "type": "lift",
+      "from": "node_16",
+      "to": "node_5",
+      "distance": 0.5,
+      "duration": 3,
+      "elevation": 42,
       "geometry": [
+        [
+          40.10988,
+          -1.029121
+        ],
+        [
+          40.106003,
+          -1.032211
+        ]
+      ],
+      "subtype": "platter",
+      "operatingHours": "08:45-16:45"
+    },
+    {
+      "id": "lift_259264950",
+      "name": "Barranco",
+      "type": "lift",
+      "from": "node_2",
+      "to": "node_17",
+      "distance": 0.13,
+      "duration": 4,
+      "elevation": 14,
+      "geometry": [
+        [
+          40.114404,
+          -1.017137
+        ],
+        [
+          40.113236,
+          -1.017033
+        ]
+      ],
+      "subtype": "magic_carpet",
+      "operatingHours": "08:45-16:45"
+    },
+    {
+      "id": "lift_259265591",
+      "name": "Sabina",
+      "type": "lift",
+      "from": "node_18",
+      "to": "node_19",
+      "distance": 0.52,
+      "duration": 3,
+      "elevation": 93,
+      "geometry": [
+        [
+          40.114413,
+          -1.017985
+        ],
+        [
+          40.110129,
+          -1.020501
+        ]
+      ],
+      "subtype": "platter",
+      "operatingHours": "08:45-16:45"
+    },
+    {
+      "id": "lift_259265653",
+      "name": "Debutantes I",
+      "type": "lift",
+      "from": "node_18",
+      "to": "node_20",
+      "distance": 0.15,
+      "duration": 2,
+      "elevation": 13,
+      "geometry": [
+        [
+          40.114569,
+          -1.018016
+        ],
+        [
+          40.113489,
+          -1.018992
+        ]
+      ],
+      "subtype": "drag_lift",
+      "operatingHours": "08:45-16:45"
+    },
+    {
+      "id": "lift_259265654",
+      "name": "Debutantes II",
+      "type": "lift",
+      "from": "node_18",
+      "to": "node_21",
+      "distance": 0.15,
+      "duration": 2,
+      "elevation": 12,
+      "geometry": [
+        [
+          40.114768,
+          -1.018184
+        ],
+        [
+          40.11376,
+          -1.019291
+        ]
+      ],
+      "subtype": "platter",
+      "operatingHours": "08:45-16:45"
+    },
+    {
+      "id": "lift_259265894",
+      "name": "Camarena",
+      "type": "lift",
+      "from": "node_11",
+      "to": "node_8",
+      "distance": 0.91,
+      "duration": 3,
+      "elevation": 328,
+      "geometry": [
+        [
+          40.111796,
+          -1.033117
+        ],
+        [
+          40.110523,
+          -1.03205
+        ],
+        [
+          40.110146,
+          -1.031734
+        ],
+        [
+          40.1095,
+          -1.031192
+        ],
+        [
+          40.108883,
+          -1.030675
+        ],
+        [
+          40.107518,
+          -1.029569
+        ],
+        [
+          40.106774,
+          -1.028946
+        ],
+        [
+          40.106212,
+          -1.028483
+        ],
+        [
+          40.105874,
+          -1.028201
+        ],
+        [
+          40.105505,
+          -1.027902
+        ],
+        [
+          40.105054,
+          -1.027547
+        ],
+        [
+          40.104866,
+          -1.027371
+        ]
+      ],
+      "subtype": "chair_lift",
+      "operatingHours": "08:45-16:45"
+    },
+    {
+      "id": "lift_617153657",
+      "name": "Ventisquero",
+      "type": "lift",
+      "from": "node_2",
+      "to": "node_0",
+      "distance": 0.7,
+      "duration": 5,
+      "elevation": 107,
+      "geometry": [
+        [
+          40.114331,
+          -1.01741
+        ],
+        [
+          40.113903,
+          -1.017492
+        ],
+        [
+          40.113112,
+          -1.017563
+        ],
+        [
+          40.112368,
+          -1.017656
+        ],
+        [
+          40.111502,
+          -1.017764
+        ],
+        [
+          40.110705,
+          -1.017864
+        ],
+        [
+          40.109971,
+          -1.017956
+        ],
+        [
+          40.109167,
+          -1.018056
+        ],
         [
           40.108059,
           -1.018195
-        ],
-        [
-          40.108644,
-          -1.018472
-        ],
-        [
-          40.11088,
-          -1.018172
-        ],
-        [
-          40.112936,
-          -1.017963
-        ],
-        [
-          40.113621,
-          -1.017748
         ]
       ],
-      "difficulty": "blue"
+      "subtype": "chair_lift",
+      "operatingHours": "08:45-16:45"
     },
     {
       "id": "piste_817339970_0",
       "name": "Sabina",
       "type": "slope",
-      "from": "node_8",
-      "to": "node_7",
+      "from": "node_19",
+      "to": "node_2",
       "distance": 0.53,
       "duration": 1,
-      "elevation": -84,
+      "elevation": -92,
       "geometry": [
         [
           40.110073,
@@ -1313,11 +1281,11 @@
       "id": "piste_817339971_0",
       "name": "Debutantes I",
       "type": "slope",
-      "from": "node_9",
-      "to": "node_7",
+      "from": "node_20",
+      "to": "node_18",
       "distance": 0.12,
       "duration": 1,
-      "elevation": -19,
+      "elevation": -13,
       "geometry": [
         [
           40.113398,
@@ -1342,11 +1310,11 @@
       "id": "piste_817339972_0",
       "name": "Debutantes II",
       "type": "slope",
-      "from": "node_9",
-      "to": "node_7",
+      "from": "node_20",
+      "to": "node_18",
       "distance": 0.12,
       "duration": 1,
-      "elevation": -19,
+      "elevation": -13,
       "geometry": [
         [
           40.113697,
@@ -1371,8 +1339,8 @@
       "id": "piste_817339973_1",
       "name": "Barranco",
       "type": "slope",
-      "from": "node_6",
-      "to": "node_5",
+      "from": "node_17",
+      "to": "node_2",
       "distance": 0.09,
       "duration": 1,
       "elevation": -14,
@@ -1400,11 +1368,11 @@
       "id": "piste_817339974_1",
       "name": "Aprendices",
       "type": "slope",
-      "from": "node_19",
-      "to": "node_23",
+      "from": "node_13",
+      "to": "node_22",
       "distance": 0.64,
-      "duration": 1,
-      "elevation": -102,
+      "duration": 2,
+      "elevation": -51,
       "geometry": [
         [
           40.1107,
@@ -1441,11 +1409,11 @@
       "id": "piste_817339976_0",
       "name": "Chaparrosa",
       "type": "slope",
-      "from": "node_18",
-      "to": "node_24",
+      "from": "node_12",
+      "to": "node_16",
       "distance": 0.52,
       "duration": 1,
-      "elevation": -83,
+      "elevation": -178,
       "geometry": [
         [
           40.106221,
@@ -1494,11 +1462,11 @@
       "id": "piste_817339976_2",
       "name": "Chaparrosa",
       "type": "slope",
-      "from": "node_24",
-      "to": "node_22",
-      "distance": 0.05,
+      "from": "node_16",
+      "to": "node_3",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -6,
       "geometry": [
         [
           40.109977,
@@ -1515,11 +1483,11 @@
       "id": "piste_817341621_0",
       "name": "Dolina",
       "type": "slope",
-      "from": "node_20",
-      "to": "node_21",
+      "from": "node_14",
+      "to": "node_15",
       "distance": 0.61,
       "duration": 1,
-      "elevation": -97,
+      "elevation": -131,
       "geometry": [
         [
           40.110477,
@@ -1573,250 +1541,103 @@
       "difficulty": "blue"
     },
     {
-      "id": "walk_node_0_node_21",
-      "name": "Walk: Lapiaz (Base) ↔ Junction: Lapiaz",
+      "id": "walk_node_1_node_17",
+      "name": "Walk: Junction #2 ↔ Barranco (Summit / Top)",
       "type": "walk",
-      "from": "node_0",
-      "to": "node_21",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          40.110118,
-          -1.029248
-        ],
-        [
-          40.11023,
-          -1.02874
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_0_node_22",
-      "name": "Walk: Lapiaz (Base) ↔ Junction: el muro",
-      "type": "walk",
-      "from": "node_0",
-      "to": "node_22",
-      "distance": 0.03,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          40.110118,
-          -1.029248
-        ],
-        [
-          40.110311,
-          -1.029466
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_0_node_24",
-      "name": "Walk: Lapiaz (Base) ↔ Junction: Chaparrosa",
-      "type": "walk",
-      "from": "node_0",
-      "to": "node_24",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          40.110118,
-          -1.029248
-        ],
-        [
-          40.109864,
-          -1.028915
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_2_node_3",
-      "name": "Walk: Loma (Base) ↔ Loma (Summit / Top)",
-      "type": "walk",
-      "from": "node_2",
-      "to": "node_3",
-      "distance": 0.12,
-      "duration": 2,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          40.111754,
-          -1.033733
-        ],
-        [
-          40.110718,
-          -1.034269
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_2_node_11",
-      "name": "Walk: Loma (Base) ↔ Camarena (Base)",
-      "type": "walk",
-      "from": "node_2",
-      "to": "node_11",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          40.111754,
-          -1.033733
-        ],
-        [
-          40.111826,
-          -1.033209
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_2_node_17",
-      "name": "Walk: Loma (Base) ↔ Junction: Amanaderos",
-      "type": "walk",
-      "from": "node_2",
+      "from": "node_1",
       "to": "node_17",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          40.111754,
-          -1.033733
-        ],
-        [
-          40.111524,
-          -1.033268
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_5_node_6",
-      "name": "Walk: Barranco (Base) ↔ Barranco (Summit / Top)",
-      "type": "walk",
-      "from": "node_5",
-      "to": "node_6",
-      "distance": 0.12,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          40.114296,
-          -1.01735
-        ],
-        [
-          40.113241,
-          -1.017124
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_5_node_7",
-      "name": "Walk: Barranco (Base) ↔ Sabina (Base)",
-      "type": "walk",
-      "from": "node_5",
-      "to": "node_7",
       "distance": 0.07,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 6,
       "bidirectional": true,
       "geometry": [
-        [
-          40.114296,
-          -1.01735
-        ],
-        [
-          40.114495,
-          -1.01809
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_6_node_14",
-      "name": "Walk: Barranco (Summit / Top) ↔ Junction #15",
-      "type": "walk",
-      "from": "node_6",
-      "to": "node_14",
-      "distance": 0.07,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          40.113241,
-          -1.017124
-        ],
         [
           40.113621,
           -1.017748
+        ],
+        [
+          40.113241,
+          -1.017124
         ]
       ]
     },
     {
-      "id": "walk_node_7_node_9",
-      "name": "Walk: Sabina (Base) ↔ Debutantes I (Summit / Top)",
+      "id": "walk_node_2_node_18",
+      "name": "Walk: Barranco (Base) ↔ Sabina (Base)",
       "type": "walk",
-      "from": "node_7",
-      "to": "node_9",
-      "distance": 0.14,
-      "duration": 2,
-      "elevation": 0,
+      "from": "node_2",
+      "to": "node_18",
+      "distance": 0.06,
+      "duration": 1,
+      "elevation": -1,
       "bidirectional": true,
       "geometry": [
         [
-          40.114495,
-          -1.01809
+          40.11431,
+          -1.017403
         ],
         [
-          40.113528,
-          -1.019073
+          40.114503,
+          -1.018119
         ]
       ]
     },
     {
-      "id": "walk_node_7_node_10",
-      "name": "Walk: Sabina (Base) ↔ Debutantes II (Summit / Top)",
+      "id": "walk_node_6_node_11",
+      "name": "Walk: Loma (Summit / Top) ↔ Camarena (Base)",
       "type": "walk",
-      "from": "node_7",
-      "to": "node_10",
+      "from": "node_6",
+      "to": "node_11",
       "distance": 0.13,
       "duration": 2,
-      "elevation": 0,
+      "elevation": -16,
       "bidirectional": true,
       "geometry": [
         [
-          40.114495,
-          -1.01809
+          40.110718,
+          -1.034269
         ],
         [
-          40.11376,
-          -1.019291
+          40.111592,
+          -1.03323
         ]
       ]
     },
     {
-      "id": "walk_node_7_node_23",
+      "id": "walk_node_15_node_16",
+      "name": "Walk: Junction: Lapiaz ↔ Portillo (Base)",
+      "type": "walk",
+      "from": "node_15",
+      "to": "node_16",
+      "distance": 0.04,
+      "duration": 1,
+      "elevation": 3,
+      "bidirectional": true,
+      "geometry": [
+        [
+          40.11023,
+          -1.02874
+        ],
+        [
+          40.109867,
+          -1.028956
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_18_node_22",
       "name": "Walk: Sabina (Base) ↔ Junction: Aprendices",
       "type": "walk",
-      "from": "node_7",
-      "to": "node_23",
+      "from": "node_18",
+      "to": "node_22",
       "distance": 0.04,
       "duration": 1,
       "elevation": 0,
       "bidirectional": true,
       "geometry": [
         [
-          40.114495,
-          -1.01809
+          40.114503,
+          -1.018119
         ],
         [
           40.114852,
@@ -1825,14 +1646,14 @@
       ]
     },
     {
-      "id": "walk_node_9_node_10",
+      "id": "walk_node_20_node_21",
       "name": "Walk: Debutantes I (Summit / Top) ↔ Debutantes II (Summit / Top)",
       "type": "walk",
-      "from": "node_9",
-      "to": "node_10",
+      "from": "node_20",
+      "to": "node_21",
       "distance": 0.03,
       "duration": 1,
-      "elevation": 0,
+      "elevation": -1,
       "bidirectional": true,
       "geometry": [
         [
@@ -1842,111 +1663,6 @@
         [
           40.11376,
           -1.019291
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_11_node_17",
-      "name": "Walk: Camarena (Base) ↔ Junction: Amanaderos",
-      "type": "walk",
-      "from": "node_11",
-      "to": "node_17",
-      "distance": 0.03,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          40.111826,
-          -1.033209
-        ],
-        [
-          40.111524,
-          -1.033268
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_19_node_20",
-      "name": "Walk: Junction: Vuelta a casa ↔ Junction: Lapiaz",
-      "type": "walk",
-      "from": "node_19",
-      "to": "node_20",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          40.110511,
-          -1.022789
-        ],
-        [
-          40.110477,
-          -1.022184
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_21_node_22",
-      "name": "Walk: Junction: Lapiaz ↔ Junction: el muro",
-      "type": "walk",
-      "from": "node_21",
-      "to": "node_22",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          40.11023,
-          -1.02874
-        ],
-        [
-          40.110311,
-          -1.029466
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_21_node_24",
-      "name": "Walk: Junction: Lapiaz ↔ Junction: Chaparrosa",
-      "type": "walk",
-      "from": "node_21",
-      "to": "node_24",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          40.11023,
-          -1.02874
-        ],
-        [
-          40.109864,
-          -1.028915
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_22_node_24",
-      "name": "Walk: Junction: el muro ↔ Junction: Chaparrosa",
-      "type": "walk",
-      "from": "node_22",
-      "to": "node_24",
-      "distance": 0.07,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          40.110311,
-          -1.029466
-        ],
-        [
-          40.109864,
-          -1.028915
         ]
       ]
     }

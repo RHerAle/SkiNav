@@ -2,7 +2,14 @@
   "id": "valdesqui",
   "name": "Valdesquí",
   "country": "Spain",
+  "countryCode": "ES",
   "flag": "🇪🇸",
+  "timezone": "Europe/Madrid",
+  "season": {
+    "start": "12-01",
+    "end": "04-15",
+    "source": "Ventana genérica del 1 de diciembre al 15 de abril, sin fechas propias de la estación"
+  },
   "bounds": [
     [
       40.7836,
@@ -14,470 +21,469 @@
     ]
   ],
   "center": [
-    40.798,
-    -3.9725
+    40.7983,
+    -3.9716
   ],
   "stats": {
-    "slopes": "36.0 km",
+    "slopes": "18.9 km",
     "lifts": 15,
-    "elevation": "1860m - 2280m",
-    "drop": "420m"
+    "elevation": "1871m - 2261m",
+    "drop": "390m"
+  },
+  "sources": {
+    "osm": "2026-12-03T02:28:35Z",
+    "elevation": "Copernicus GLO-30",
+    "elevationNotice": "produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.",
+    "generated": "2026-12-03"
   },
   "nodes": [
     {
       "id": "node_0",
       "name": "Del Arroyo (Base)",
-      "lat": 40.804202,
-      "lng": -3.97079,
-      "type": "station"
+      "lat": 40.804087,
+      "lng": -3.970874,
+      "type": "station",
+      "ele": 1874
     },
     {
       "id": "node_1",
       "name": "Del Arroyo (Summit / Top)",
-      "lat": 40.796186,
-      "lng": -3.971697,
-      "type": "station"
+      "lat": 40.796173,
+      "lng": -3.971696,
+      "type": "station",
+      "ele": 1982
     },
     {
       "id": "node_2",
       "name": "Pepe Arias (Base)",
-      "lat": 40.803483,
-      "lng": -3.971229,
-      "type": "station"
+      "lat": 40.803505,
+      "lng": -3.971252,
+      "type": "station",
+      "ele": 1880
     },
     {
       "id": "node_3",
       "name": "Pepe Arias (Summit / Top)",
-      "lat": 40.796107,
-      "lng": -3.972572,
-      "type": "station"
+      "lat": 40.796133,
+      "lng": -3.972544,
+      "type": "station",
+      "ele": 1980
     },
     {
       "id": "node_4",
       "name": "Valdemartín I (Base)",
-      "lat": 40.797775,
-      "lng": -3.971844,
-      "type": "station"
+      "lat": 40.797712,
+      "lng": -3.971694,
+      "type": "station",
+      "ele": 1953
     },
     {
       "id": "node_5",
       "name": "Valdemartín I (Summit / Top)",
       "lat": 40.791919,
       "lng": -3.963919,
-      "type": "station"
+      "type": "station",
+      "ele": 2261
     },
     {
       "id": "node_6",
       "name": "Loma del Noruego (Base)",
-      "lat": 40.801258,
-      "lng": -3.972645,
-      "type": "station"
+      "lat": 40.801254,
+      "lng": -3.972594,
+      "type": "station",
+      "ele": 1902
     },
     {
       "id": "node_7",
       "name": "Loma del Noruego (Summit / Top)",
-      "lat": 40.797788,
-      "lng": -3.978018,
-      "type": "station"
+      "lat": 40.797725,
+      "lng": -3.977963,
+      "type": "station",
+      "ele": 2065
     },
     {
       "id": "node_8",
       "name": "Bola del Mundo (Base)",
-      "lat": 40.797682,
-      "lng": -3.973188,
-      "type": "station"
+      "lat": 40.797624,
+      "lng": -3.973177,
+      "type": "station",
+      "ele": 1944
     },
     {
       "id": "node_9",
       "name": "Bola del Mundo (Summit / Top)",
       "lat": 40.78856,
       "lng": -3.975306,
-      "type": "station"
+      "type": "station",
+      "ele": 2210
     },
     {
       "id": "node_10",
       "name": "Tubo (Base)",
-      "lat": 40.796657,
-      "lng": -3.973739,
-      "type": "station"
+      "lat": 40.796612,
+      "lng": -3.973705,
+      "type": "station",
+      "ele": 1961
     },
     {
       "id": "node_11",
       "name": "Tubo (Summit / Top)",
-      "lat": 40.789078,
-      "lng": -3.977126,
-      "type": "station"
+      "lat": 40.789095,
+      "lng": -3.977196,
+      "type": "station",
+      "ele": 2211
     },
     {
       "id": "node_12",
       "name": "De la Fuente (Summit / Top)",
-      "lat": 40.790548,
-      "lng": -3.972169,
-      "type": "station"
+      "lat": 40.790532,
+      "lng": -3.972154,
+      "type": "station",
+      "ele": 2160
     },
     {
       "id": "node_13",
-      "name": "Peña del Águila (Base)",
-      "lat": 40.804465,
-      "lng": -3.970674,
-      "type": "station"
+      "name": "Junction: Las Zetas",
+      "lat": 40.7996,
+      "lng": -3.964957,
+      "type": "intersection",
+      "ele": 2088
     },
     {
       "id": "node_14",
-      "name": "Peña del Águila (Summit / Top)",
-      "lat": 40.803825,
-      "lng": -3.974834,
-      "type": "station"
+      "name": "Junction: Las Zetas",
+      "lat": 40.800788,
+      "lng": -3.966886,
+      "type": "intersection",
+      "ele": 2009
     },
     {
       "id": "node_15",
-      "name": "Escuela I (Base)",
-      "lat": 40.804223,
-      "lng": -3.970215,
-      "type": "station"
+      "name": "Junction: Las Zetas",
+      "lat": 40.801276,
+      "lng": -3.967713,
+      "type": "intersection",
+      "ele": 1981
     },
     {
       "id": "node_16",
-      "name": "Escuela I (Summit / Top)",
-      "lat": 40.804748,
-      "lng": -3.96916,
-      "type": "station"
+      "name": "Junction: Las Zetas",
+      "lat": 40.802189,
+      "lng": -3.969521,
+      "type": "intersection",
+      "ele": 1926
     },
     {
       "id": "node_17",
-      "name": "Collado (Mid-Station / Hub)",
-      "lat": 40.80288,
-      "lng": -3.970445,
-      "type": "station"
+      "name": "Junction: Las Zetas",
+      "lat": 40.801758,
+      "lng": -3.970944,
+      "type": "intersection",
+      "ele": 1912
     },
     {
       "id": "node_18",
-      "name": "Collado (Summit / Top)",
-      "lat": 40.798829,
-      "lng": -3.963299,
-      "type": "station"
+      "name": "Peña del Águila (Base)",
+      "lat": 40.804466,
+      "lng": -3.970769,
+      "type": "station",
+      "ele": 1873
     },
     {
       "id": "node_19",
-      "name": "Valdemartín II (Summit / Top)",
-      "lat": 40.794612,
-      "lng": -3.967821,
-      "type": "station"
+      "name": "Peña del Águila (Summit / Top)",
+      "lat": 40.803743,
+      "lng": -3.974843,
+      "type": "station",
+      "ele": 1992
     },
     {
       "id": "node_20",
-      "name": "Piornal (Base)",
-      "lat": 40.798899,
-      "lng": -3.971645,
-      "type": "station"
+      "name": "Junction: Bola II",
+      "lat": 40.796124,
+      "lng": -3.973203,
+      "type": "intersection",
+      "ele": 1974
     },
     {
       "id": "node_21",
-      "name": "Piornal (Summit / Top)",
-      "lat": 40.796527,
-      "lng": -3.966158,
-      "type": "station"
-    },
-    {
-      "id": "node_22",
-      "name": "Escuela III (Base)",
-      "lat": 40.802631,
-      "lng": -3.971617,
-      "type": "station"
-    },
-    {
-      "id": "node_23",
-      "name": "Escuela III (Summit / Top)",
-      "lat": 40.802252,
-      "lng": -3.971786,
-      "type": "station"
-    },
-    {
-      "id": "node_24",
-      "name": "Park Center (Base)",
-      "lat": 40.80176,
-      "lng": -3.972566,
-      "type": "station"
-    },
-    {
-      "id": "node_25",
-      "name": "Park Center (Summit / Top)",
-      "lat": 40.801316,
-      "lng": -3.971923,
-      "type": "station"
-    },
-    {
-      "id": "node_26",
-      "name": "Junction: Las Zetas",
-      "lat": 40.799665,
-      "lng": -3.964798,
-      "type": "intersection"
-    },
-    {
-      "id": "node_27",
-      "name": "Junction: Las Zetas",
-      "lat": 40.801839,
-      "lng": -3.970617,
-      "type": "intersection"
-    },
-    {
-      "id": "node_28",
-      "name": "Junction: Las Zetas",
-      "lat": 40.801694,
-      "lng": -3.971268,
-      "type": "intersection"
-    },
-    {
-      "id": "node_29",
-      "name": "Junction: Bola II",
-      "lat": 40.796199,
-      "lng": -3.973356,
-      "type": "intersection"
-    },
-    {
-      "id": "node_30",
       "name": "Junction: Bola II",
       "lat": 40.79684,
       "lng": -3.973353,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1956
     },
     {
-      "id": "node_31",
+      "id": "node_22",
+      "name": "Escuela I (Base)",
+      "lat": 40.804281,
+      "lng": -3.970118,
+      "type": "station",
+      "ele": 1871
+    },
+    {
+      "id": "node_23",
+      "name": "Escuela I (Summit / Top)",
+      "lat": 40.804748,
+      "lng": -3.96916,
+      "type": "station",
+      "ele": 1875
+    },
+    {
+      "id": "node_24",
+      "name": "Collado (Mid-Station / Hub)",
+      "lat": 40.80288,
+      "lng": -3.970445,
+      "type": "station",
+      "ele": 1895
+    },
+    {
+      "id": "node_25",
       "name": "Junction: Cuerda Noruego",
-      "lat": 40.800748,
-      "lng": -3.97583,
-      "type": "intersection"
+      "lat": 40.80079,
+      "lng": -3.975885,
+      "type": "intersection",
+      "ele": 1956
     },
     {
-      "id": "node_32",
+      "id": "node_26",
       "name": "Junction: Cuerda Noruego",
-      "lat": 40.800777,
-      "lng": -3.973541,
-      "type": "intersection"
+      "lat": 40.800753,
+      "lng": -3.97375,
+      "type": "intersection",
+      "ele": 1923
     },
     {
-      "id": "node_33",
+      "id": "node_27",
       "name": "Junction: Cuerda Noruego",
-      "lat": 40.799932,
-      "lng": -3.978611,
-      "type": "intersection"
+      "lat": 40.799917,
+      "lng": -3.978603,
+      "type": "intersection",
+      "ele": 2014
     },
     {
-      "id": "node_34",
+      "id": "node_28",
       "name": "Junction: Cuerda Larga",
       "lat": 40.792822,
       "lng": -3.9792,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2110
+    },
+    {
+      "id": "node_29",
+      "name": "Junction: Estadio",
+      "lat": 40.795961,
+      "lng": -3.974274,
+      "type": "intersection",
+      "ele": 1973
+    },
+    {
+      "id": "node_30",
+      "name": "Junction: Estadio",
+      "lat": 40.797279,
+      "lng": -3.973499,
+      "type": "intersection",
+      "ele": 1947
+    },
+    {
+      "id": "node_31",
+      "name": "Junction: Quinta Avenida",
+      "lat": 40.796505,
+      "lng": -3.971712,
+      "type": "intersection",
+      "ele": 1974
+    },
+    {
+      "id": "node_32",
+      "name": "Junction: Quinta Avenida",
+      "lat": 40.79764,
+      "lng": -3.972284,
+      "type": "intersection",
+      "ele": 1946
+    },
+    {
+      "id": "node_33",
+      "name": "Collado (Summit / Top)",
+      "lat": 40.798868,
+      "lng": -3.963316,
+      "type": "station",
+      "ele": 2116
+    },
+    {
+      "id": "node_34",
+      "name": "Valdemartín II (Summit / Top)",
+      "lat": 40.794629,
+      "lng": -3.967776,
+      "type": "station",
+      "ele": 2096
     },
     {
       "id": "node_35",
-      "name": "Junction: Estadio",
-      "lat": 40.795966,
-      "lng": -3.974354,
-      "type": "intersection"
+      "name": "Piornal (Base)",
+      "lat": 40.798953,
+      "lng": -3.971463,
+      "type": "station",
+      "ele": 1938
     },
     {
       "id": "node_36",
-      "name": "Junction: Estadio",
-      "lat": 40.797445,
-      "lng": -3.973342,
-      "type": "intersection"
+      "name": "Piornal (Summit / Top)",
+      "lat": 40.796527,
+      "lng": -3.966158,
+      "type": "station",
+      "ele": 2070
     },
     {
       "id": "node_37",
-      "name": "Junction: Noruego II",
-      "lat": 40.800991,
-      "lng": -3.973117,
-      "type": "intersection"
+      "name": "Escuela III (Base)",
+      "lat": 40.802629,
+      "lng": -3.971625,
+      "type": "station",
+      "ele": 1886
     },
     {
       "id": "node_38",
-      "name": "Junction: Quinta Avenida",
-      "lat": 40.796466,
-      "lng": -3.971569,
-      "type": "intersection"
+      "name": "Escuela III (Summit / Top)",
+      "lat": 40.802281,
+      "lng": -3.971933,
+      "type": "station",
+      "ele": 1889
     },
     {
       "id": "node_39",
-      "name": "Junction: Quinta Avenida",
-      "lat": 40.797509,
-      "lng": -3.972437,
-      "type": "intersection"
+      "name": "Junction: Tubo",
+      "lat": 40.788692,
+      "lng": -3.97564,
+      "type": "intersection",
+      "ele": 2208
     },
     {
       "id": "node_40",
       "name": "Junction: Tubo",
-      "lat": 40.788597,
-      "lng": -3.975505,
-      "type": "intersection"
+      "lat": 40.789161,
+      "lng": -3.976564,
+      "type": "intersection",
+      "ele": 2199
     },
     {
       "id": "node_41",
-      "name": "Junction: Tubo",
-      "lat": 40.789156,
-      "lng": -3.976533,
-      "type": "intersection"
+      "name": "Junction: Valdemartín I",
+      "lat": 40.794169,
+      "lng": -3.968612,
+      "type": "intersection",
+      "ele": 2091
     },
     {
       "id": "node_42",
       "name": "Junction: Valdemartín I",
-      "lat": 40.794169,
-      "lng": -3.968612,
-      "type": "intersection"
+      "lat": 40.794419,
+      "lng": -3.968997,
+      "type": "intersection",
+      "ele": 2075
     },
     {
       "id": "node_43",
-      "name": "Junction: Valdemartín I",
-      "lat": 40.794419,
-      "lng": -3.968997,
-      "type": "intersection"
-    },
-    {
-      "id": "node_44",
       "name": "Junction: Valdemartín II",
       "lat": 40.795528,
       "lng": -3.969226,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2042
+    },
+    {
+      "id": "node_44",
+      "name": "Junction: Solana",
+      "lat": 40.796848,
+      "lng": -3.97789,
+      "type": "intersection",
+      "ele": 2063
     },
     {
       "id": "node_45",
-      "name": "Junction: Solana",
-      "lat": 40.796942,
-      "lng": -3.977731,
-      "type": "intersection"
+      "name": "Junction: Ecologica",
+      "lat": 40.799618,
+      "lng": -3.964625,
+      "type": "intersection",
+      "ele": 2097
     },
     {
       "id": "node_46",
-      "name": "Junction: Ecologica",
-      "lat": 40.800506,
-      "lng": -3.966404,
-      "type": "intersection"
+      "name": "Junction: Las Zetas",
+      "lat": 40.801705,
+      "lng": -3.971512,
+      "type": "intersection",
+      "ele": 1906
     },
     {
       "id": "node_47",
-      "name": "Junction: Piornal",
-      "lat": 40.798521,
-      "lng": -3.970095,
-      "type": "intersection"
+      "name": "Junction: Ecologica",
+      "lat": 40.800506,
+      "lng": -3.966404,
+      "type": "intersection",
+      "ele": 2026
     },
     {
       "id": "node_48",
       "name": "Junction: Piornal",
-      "lat": 40.799316,
-      "lng": -3.971937,
-      "type": "intersection"
+      "lat": 40.798521,
+      "lng": -3.970095,
+      "type": "intersection",
+      "ele": 1963
     },
     {
       "id": "node_49",
-      "name": "Junction: Pradera I",
-      "lat": 40.799726,
-      "lng": -3.971664,
-      "type": "intersection"
+      "name": "Junction: Piornal",
+      "lat": 40.799311,
+      "lng": -3.971871,
+      "type": "intersection",
+      "ele": 1927
     },
     {
       "id": "node_50",
-      "name": "Junction: Pradera II",
-      "lat": 40.800369,
-      "lng": -3.973052,
-      "type": "intersection"
+      "name": "Junction: Pradera I",
+      "lat": 40.799735,
+      "lng": -3.971807,
+      "type": "intersection",
+      "ele": 1923
     },
     {
       "id": "node_51",
-      "name": "Junction: Pradera III",
-      "lat": 40.801222,
-      "lng": -3.973338,
-      "type": "intersection"
+      "name": "Junction: Pradera II",
+      "lat": 40.800909,
+      "lng": -3.973292,
+      "type": "intersection",
+      "ele": 1912
     },
     {
       "id": "node_52",
-      "name": "Junction: Tubo Collado",
-      "lat": 40.802486,
-      "lng": -3.970682,
-      "type": "intersection"
+      "name": "Park Center (Base)",
+      "lat": 40.80176,
+      "lng": -3.972566,
+      "type": "station",
+      "ele": 1896
     },
     {
       "id": "node_53",
-      "name": "Junction #54",
-      "lat": 40.798047,
-      "lng": -3.973331,
-      "type": "intersection"
+      "name": "Junction: Tubo Collado",
+      "lat": 40.802555,
+      "lng": -3.970632,
+      "type": "intersection",
+      "ele": 1898
     },
     {
       "id": "node_54",
-      "name": "Junction #55",
-      "lat": 40.801845,
-      "lng": -3.971818,
-      "type": "intersection"
+      "name": "Park Center (Summit / Top)",
+      "lat": 40.801362,
+      "lng": -3.971995,
+      "type": "station",
+      "ele": 1906
     },
     {
       "id": "node_55",
-      "name": "Junction #56",
-      "lat": 40.799665,
-      "lng": -3.972113,
-      "type": "intersection"
-    },
-    {
-      "id": "node_56",
-      "name": "Junction: Pradera II",
-      "lat": 40.797777,
-      "lng": -3.972568,
-      "type": "intersection"
-    },
-    {
-      "id": "node_57",
-      "name": "Junction #58",
-      "lat": 40.800717,
-      "lng": -3.974053,
-      "type": "intersection"
-    },
-    {
-      "id": "node_58",
-      "name": "Junction #59",
-      "lat": 40.797443,
-      "lng": -3.977939,
-      "type": "intersection"
-    },
-    {
-      "id": "node_59",
-      "name": "Junction #60",
-      "lat": 40.796662,
-      "lng": -3.978041,
-      "type": "intersection"
-    },
-    {
-      "id": "node_60",
-      "name": "Junction: Pradera II",
-      "lat": 40.797408,
-      "lng": -3.972894,
-      "type": "intersection"
-    },
-    {
-      "id": "node_61",
-      "name": "Junction #62",
-      "lat": 40.795947,
-      "lng": -3.972049,
-      "type": "intersection"
-    },
-    {
-      "id": "node_62",
-      "name": "Junction #63",
-      "lat": 40.788643,
-      "lng": -3.974772,
-      "type": "intersection"
-    },
-    {
-      "id": "node_63",
-      "name": "Junction #64",
-      "lat": 40.788663,
-      "lng": -3.975886,
-      "type": "intersection"
-    },
-    {
-      "id": "node_64",
-      "name": "Junction #65",
-      "lat": 40.79962,
-      "lng": -3.978743,
-      "type": "intersection"
+      "name": "Junction: La Travesía",
+      "lat": 40.794746,
+      "lng": -3.968143,
+      "type": "intersection",
+      "ele": 2085
     }
   ],
   "edges": [
@@ -489,7 +495,7 @@
       "to": "node_1",
       "distance": 0.86,
       "duration": 3,
-      "elevation": 189,
+      "elevation": 108,
       "geometry": [
         [
           40.803776,
@@ -543,7 +549,7 @@
       "to": "node_3",
       "distance": 0.83,
       "duration": 3,
-      "elevation": 182,
+      "elevation": 100,
       "geometry": [
         [
           40.803518,
@@ -592,8 +598,8 @@
       "from": "node_4",
       "to": "node_5",
       "distance": 0.92,
-      "duration": 3,
-      "elevation": 202,
+      "duration": 4,
+      "elevation": 308,
       "geometry": [
         [
           40.797748,
@@ -615,7 +621,7 @@
       "to": "node_7",
       "distance": 0.59,
       "duration": 2,
-      "elevation": 129,
+      "elevation": 163,
       "geometry": [
         [
           40.801164,
@@ -657,7 +663,7 @@
       "to": "node_9",
       "distance": 1.02,
       "duration": 4,
-      "elevation": 224,
+      "elevation": 266,
       "geometry": [
         [
           40.797555,
@@ -730,8 +736,8 @@
       "from": "node_10",
       "to": "node_11",
       "distance": 0.89,
-      "duration": 3,
-      "elevation": 195,
+      "duration": 4,
+      "elevation": 250,
       "geometry": [
         [
           40.796641,
@@ -793,7 +799,7 @@
       "to": "node_12",
       "distance": 0.76,
       "duration": 3,
-      "elevation": 167,
+      "elevation": 216,
       "geometry": [
         [
           40.79741,
@@ -844,238 +850,14 @@
       "operatingHours": "08:45-16:45"
     },
     {
-      "id": "lift_48860097",
-      "name": "Peña del Águila",
-      "type": "lift",
-      "from": "node_13",
-      "to": "node_14",
-      "distance": 0.35,
-      "duration": 2,
-      "elevation": 77,
-      "geometry": [
-        [
-          40.80443,
-          -3.970783
-        ],
-        [
-          40.804296,
-          -3.971637
-        ],
-        [
-          40.804147,
-          -3.972581
-        ],
-        [
-          40.804009,
-          -3.973456
-        ],
-        [
-          40.803886,
-          -3.974235
-        ],
-        [
-          40.803824,
-          -3.974624
-        ],
-        [
-          40.803797,
-          -3.974798
-        ]
-      ],
-      "subtype": "drag_lift",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_199923449",
-      "name": "Escuela I",
-      "type": "lift",
-      "from": "node_15",
-      "to": "node_16",
-      "distance": 0.07,
-      "duration": 2,
-      "elevation": 15,
-      "geometry": [
-        [
-          40.804244,
-          -3.969996
-        ],
-        [
-          40.804562,
-          -3.969247
-        ]
-      ],
-      "subtype": "magic_carpet",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_199923450",
-      "name": "Escuela II",
-      "type": "lift",
-      "from": "node_15",
-      "to": "node_17",
-      "distance": 0.14,
-      "duration": 2,
-      "elevation": 30,
-      "geometry": [
-        [
-          40.804205,
-          -3.970222
-        ],
-        [
-          40.802913,
-          -3.970287
-        ]
-      ],
-      "subtype": "magic_carpet",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_199923463",
-      "name": "Collado",
-      "type": "lift",
-      "from": "node_17",
-      "to": "node_18",
-      "distance": 0.74,
-      "duration": 2,
-      "elevation": 162,
-      "geometry": [
-        [
-          40.802844,
-          -3.970445
-        ],
-        [
-          40.802579,
-          -3.969938
-        ],
-        [
-          40.802131,
-          -3.96908
-        ],
-        [
-          40.80157,
-          -3.968004
-        ],
-        [
-          40.800999,
-          -3.966909
-        ],
-        [
-          40.800431,
-          -3.96582
-        ],
-        [
-          40.799914,
-          -3.96483
-        ],
-        [
-          40.799546,
-          -3.964124
-        ],
-        [
-          40.799075,
-          -3.963222
-        ]
-      ],
-      "subtype": "chair_lift",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_199923464",
-      "name": "Valdemartín II",
-      "type": "lift",
-      "from": "node_4",
-      "to": "node_19",
-      "distance": 0.48,
-      "duration": 2,
-      "elevation": 105,
-      "geometry": [
-        [
-          40.797675,
-          -3.971728
-        ],
-        [
-          40.794677,
-          -3.96764
-        ]
-      ],
-      "subtype": "drag_lift",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_199923465",
-      "name": "Piornal",
-      "type": "lift",
-      "from": "node_20",
-      "to": "node_21",
-      "distance": 0.52,
-      "duration": 2,
-      "elevation": 114,
-      "geometry": [
-        [
-          40.798953,
-          -3.971463
-        ],
-        [
-          40.79647,
-          -3.966199
-        ]
-      ],
-      "subtype": "drag_lift",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_199923466",
-      "name": "Escuela III",
-      "type": "lift",
-      "from": "node_22",
-      "to": "node_23",
-      "distance": 0.05,
-      "duration": 2,
-      "elevation": 11,
-      "geometry": [
-        [
-          40.802537,
-          -3.971653
-        ],
-        [
-          40.802148,
-          -3.971955
-        ]
-      ],
-      "subtype": "drag_lift",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_259609798",
-      "name": "Park Center",
-      "type": "lift",
-      "from": "node_24",
-      "to": "node_25",
-      "distance": 0.06,
-      "duration": 2,
-      "elevation": 13,
-      "geometry": [
-        [
-          40.801711,
-          -3.972458
-        ],
-        [
-          40.801362,
-          -3.971995
-        ]
-      ],
-      "subtype": "rope_tow",
-      "operatingHours": "08:45-16:45"
-    },
-    {
       "id": "piste_48860092_1",
       "name": "Las Zetas",
       "type": "slope",
-      "from": "node_26",
-      "to": "node_27",
-      "distance": 1.43,
-      "duration": 3,
-      "elevation": -228,
+      "from": "node_13",
+      "to": "node_14",
+      "distance": 0.7,
+      "duration": 2,
+      "elevation": -79,
       "geometry": [
         [
           40.799543,
@@ -1188,6 +970,23 @@
         [
           40.800788,
           -3.966886
+        ]
+      ],
+      "difficulty": "green"
+    },
+    {
+      "id": "piste_48860092_2",
+      "name": "Las Zetas",
+      "type": "slope",
+      "from": "node_14",
+      "to": "node_15",
+      "distance": 0.21,
+      "duration": 1,
+      "elevation": -28,
+      "geometry": [
+        [
+          40.800788,
+          -3.966886
         ],
         [
           40.80139,
@@ -1205,6 +1004,23 @@
           40.801659,
           -3.966584
         ],
+        [
+          40.801276,
+          -3.967713
+        ]
+      ],
+      "difficulty": "green"
+    },
+    {
+      "id": "piste_48860092_3",
+      "name": "Las Zetas",
+      "type": "slope",
+      "from": "node_15",
+      "to": "node_16",
+      "distance": 0.43,
+      "duration": 1,
+      "elevation": -55,
+      "geometry": [
         [
           40.801276,
           -3.967713
@@ -1244,15 +1060,20 @@
         [
           40.802135,
           -3.969429
-        ],
-        [
-          40.802204,
-          -3.969419
-        ],
-        [
-          40.802256,
-          -3.96951
-        ],
+        ]
+      ],
+      "difficulty": "green"
+    },
+    {
+      "id": "piste_48860092_5",
+      "name": "Las Zetas",
+      "type": "slope",
+      "from": "node_16",
+      "to": "node_17",
+      "distance": 0.1,
+      "duration": 1,
+      "elevation": -14,
+      "geometry": [
         [
           40.802243,
           -3.969612
@@ -1264,40 +1085,69 @@
         [
           40.801973,
           -3.970216
+        ],
+        [
+          40.801881,
+          -3.97046
+        ],
+        [
+          40.801829,
+          -3.970674
         ]
       ],
       "difficulty": "green"
     },
     {
-      "id": "piste_48860092_6",
-      "name": "Las Zetas",
-      "type": "slope",
-      "from": "node_27",
-      "to": "node_28",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": -8,
+      "id": "lift_48860097",
+      "name": "Peña del Águila",
+      "type": "lift",
+      "from": "node_18",
+      "to": "node_19",
+      "distance": 0.35,
+      "duration": 2,
+      "elevation": 119,
       "geometry": [
         [
-          40.801757,
-          -3.970918
+          40.80443,
+          -3.970783
         ],
         [
-          40.801696,
-          -3.971169
+          40.804296,
+          -3.971637
+        ],
+        [
+          40.804147,
+          -3.972581
+        ],
+        [
+          40.804009,
+          -3.973456
+        ],
+        [
+          40.803886,
+          -3.974235
+        ],
+        [
+          40.803824,
+          -3.974624
+        ],
+        [
+          40.803797,
+          -3.974798
         ]
       ],
-      "difficulty": "green"
+      "subtype": "drag_lift",
+      "operatingHours": "08:45-16:45"
     },
     {
       "id": "piste_199923447_2",
       "name": "Bola II",
       "type": "slope",
       "from": "node_9",
-      "to": "node_29",
+      "to": "node_20",
       "distance": 0.85,
-      "duration": 1,
-      "elevation": -136,
+      "duration": 2,
+      "elevation": -236,
       "geometry": [
         [
           40.788602,
@@ -1322,11 +1172,11 @@
       "id": "piste_199923447_3",
       "name": "Bola II",
       "type": "slope",
-      "from": "node_29",
-      "to": "node_30",
+      "from": "node_20",
+      "to": "node_21",
       "distance": 0.07,
       "duration": 1,
-      "elevation": -11,
+      "elevation": -18,
       "geometry": [
         [
           40.796124,
@@ -1343,11 +1193,11 @@
       "id": "piste_199923447_4",
       "name": "Bola II",
       "type": "slope",
-      "from": "node_30",
+      "from": "node_21",
       "to": "node_8",
       "distance": 0.07,
       "duration": 1,
-      "elevation": -11,
+      "elevation": -12,
       "geometry": [
         [
           40.796721,
@@ -1361,14 +1211,58 @@
       "difficulty": "blue"
     },
     {
+      "id": "lift_199923449",
+      "name": "Escuela I",
+      "type": "lift",
+      "from": "node_22",
+      "to": "node_23",
+      "distance": 0.07,
+      "duration": 2,
+      "elevation": 4,
+      "geometry": [
+        [
+          40.804244,
+          -3.969996
+        ],
+        [
+          40.804562,
+          -3.969247
+        ]
+      ],
+      "subtype": "magic_carpet",
+      "operatingHours": "08:45-16:45"
+    },
+    {
+      "id": "lift_199923450",
+      "name": "Escuela II",
+      "type": "lift",
+      "from": "node_22",
+      "to": "node_24",
+      "distance": 0.14,
+      "duration": 2,
+      "elevation": 24,
+      "geometry": [
+        [
+          40.804205,
+          -3.970222
+        ],
+        [
+          40.802913,
+          -3.970287
+        ]
+      ],
+      "subtype": "magic_carpet",
+      "operatingHours": "08:45-16:45"
+    },
+    {
       "id": "piste_199923451_0",
       "name": "Cuerda Noruego",
       "type": "slope",
-      "from": "node_31",
-      "to": "node_32",
+      "from": "node_25",
+      "to": "node_26",
       "distance": 0.18,
       "duration": 1,
-      "elevation": -28,
+      "elevation": -33,
       "geometry": [
         [
           40.800683,
@@ -1389,11 +1283,11 @@
       "id": "piste_199923451_1",
       "name": "Cuerda Noruego",
       "type": "slope",
-      "from": "node_32",
+      "from": "node_26",
       "to": "node_6",
       "distance": 0.11,
       "duration": 1,
-      "elevation": -17,
+      "elevation": -21,
       "geometry": [
         [
           40.800753,
@@ -1410,11 +1304,11 @@
       "id": "piste_199923452_1",
       "name": "Cuerda Noruego",
       "type": "slope",
-      "from": "node_33",
-      "to": "node_31",
+      "from": "node_27",
+      "to": "node_25",
       "distance": 0.23,
       "duration": 1,
-      "elevation": -36,
+      "elevation": -58,
       "geometry": [
         [
           40.800063,
@@ -1464,10 +1358,10 @@
       "name": "Cuerda Noruego",
       "type": "slope",
       "from": "node_7",
-      "to": "node_33",
+      "to": "node_27",
       "distance": 0.22,
       "duration": 1,
-      "elevation": -35,
+      "elevation": -51,
       "geometry": [
         [
           40.797919,
@@ -1517,10 +1411,10 @@
       "name": "Cuerda Larga",
       "type": "slope",
       "from": "node_11",
-      "to": "node_34",
+      "to": "node_28",
       "distance": 0.43,
       "duration": 1,
-      "elevation": -68,
+      "elevation": -101,
       "geometry": [
         [
           40.789209,
@@ -1558,10 +1452,10 @@
       "name": "De la Fuente",
       "type": "slope",
       "from": "node_12",
-      "to": "node_29",
+      "to": "node_20",
       "distance": 0.62,
       "duration": 1,
-      "elevation": -99,
+      "elevation": -186,
       "geometry": [
         [
           40.790579,
@@ -1591,10 +1485,10 @@
       "name": "Estadio",
       "type": "slope",
       "from": "node_11",
-      "to": "node_35",
+      "to": "node_29",
       "distance": 0.79,
-      "duration": 1,
-      "elevation": -126,
+      "duration": 2,
+      "elevation": -238,
       "geometry": [
         [
           40.789103,
@@ -1627,7 +1521,7 @@
       "id": "piste_199923457_2",
       "name": "Estadio",
       "type": "slope",
-      "from": "node_35",
+      "from": "node_29",
       "to": "node_10",
       "distance": 0.08,
       "duration": 1,
@@ -1649,10 +1543,10 @@
       "name": "Estadio",
       "type": "slope",
       "from": "node_10",
-      "to": "node_36",
+      "to": "node_30",
       "distance": 0.05,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -14,
       "geometry": [
         [
           40.79668,
@@ -1673,7 +1567,7 @@
       "to": "node_12",
       "distance": 0.33,
       "duration": 1,
-      "elevation": -52,
+      "elevation": -50,
       "geometry": [
         [
           40.788602,
@@ -1702,7 +1596,7 @@
       "to": "node_1",
       "distance": 0.7,
       "duration": 1,
-      "elevation": -112,
+      "elevation": -178,
       "geometry": [
         [
           40.790478,
@@ -1776,10 +1670,10 @@
       "name": "Noruego I",
       "type": "slope",
       "from": "node_7",
-      "to": "node_32",
+      "to": "node_26",
       "distance": 0.47,
       "duration": 1,
-      "elevation": -75,
+      "elevation": -142,
       "geometry": [
         [
           40.79793,
@@ -1801,10 +1695,10 @@
       "name": "Noruego II",
       "type": "slope",
       "from": "node_7",
-      "to": "node_37",
-      "distance": 0.5,
+      "to": "node_6",
+      "distance": 0.56,
       "duration": 1,
-      "elevation": -80,
+      "elevation": -163,
       "geometry": [
         [
           40.797602,
@@ -1825,23 +1719,6 @@
         [
           40.800531,
           -3.973252
-        ]
-      ],
-      "difficulty": "blue"
-    },
-    {
-      "id": "piste_199923460_3",
-      "name": "Noruego II",
-      "type": "slope",
-      "from": "node_37",
-      "to": "node_6",
-      "distance": 0.07,
-      "duration": 1,
-      "elevation": -11,
-      "geometry": [
-        [
-          40.800531,
-          -3.973252
         ],
         [
           40.801034,
@@ -1854,11 +1731,11 @@
       "id": "piste_199923461_1",
       "name": "Peña del Águila",
       "type": "slope",
-      "from": "node_14",
-      "to": "node_13",
+      "from": "node_19",
+      "to": "node_18",
       "distance": 0.33,
       "duration": 1,
-      "elevation": -52,
+      "elevation": -119,
       "geometry": [
         [
           40.804012,
@@ -1879,7 +1756,7 @@
       "to": "node_1",
       "distance": 1.08,
       "duration": 2,
-      "elevation": -172,
+      "elevation": -279,
       "geometry": [
         [
           40.791902,
@@ -1929,8 +1806,8 @@
       "name": "Quinta Avenida",
       "type": "slope",
       "from": "node_1",
-      "to": "node_38",
-      "distance": 0.05,
+      "to": "node_31",
+      "distance": 0.03,
       "duration": 1,
       "elevation": -8,
       "geometry": [
@@ -1949,11 +1826,11 @@
       "id": "piste_199923462_2",
       "name": "Quinta Avenida",
       "type": "slope",
-      "from": "node_38",
-      "to": "node_39",
+      "from": "node_31",
+      "to": "node_32",
       "distance": 0.13,
       "duration": 1,
-      "elevation": -20,
+      "elevation": -28,
       "geometry": [
         [
           40.796505,
@@ -1971,14 +1848,130 @@
       "difficulty": "blue"
     },
     {
+      "id": "lift_199923463",
+      "name": "Collado",
+      "type": "lift",
+      "from": "node_24",
+      "to": "node_33",
+      "distance": 0.74,
+      "duration": 3,
+      "elevation": 221,
+      "geometry": [
+        [
+          40.802844,
+          -3.970445
+        ],
+        [
+          40.802579,
+          -3.969938
+        ],
+        [
+          40.802131,
+          -3.96908
+        ],
+        [
+          40.80157,
+          -3.968004
+        ],
+        [
+          40.800999,
+          -3.966909
+        ],
+        [
+          40.800431,
+          -3.96582
+        ],
+        [
+          40.799914,
+          -3.96483
+        ],
+        [
+          40.799546,
+          -3.964124
+        ],
+        [
+          40.799075,
+          -3.963222
+        ]
+      ],
+      "subtype": "chair_lift",
+      "operatingHours": "08:45-16:45"
+    },
+    {
+      "id": "lift_199923464",
+      "name": "Valdemartín II",
+      "type": "lift",
+      "from": "node_4",
+      "to": "node_34",
+      "distance": 0.48,
+      "duration": 2,
+      "elevation": 143,
+      "geometry": [
+        [
+          40.797675,
+          -3.971728
+        ],
+        [
+          40.794677,
+          -3.96764
+        ]
+      ],
+      "subtype": "drag_lift",
+      "operatingHours": "08:45-16:45"
+    },
+    {
+      "id": "lift_199923465",
+      "name": "Piornal",
+      "type": "lift",
+      "from": "node_35",
+      "to": "node_36",
+      "distance": 0.52,
+      "duration": 2,
+      "elevation": 132,
+      "geometry": [
+        [
+          40.798953,
+          -3.971463
+        ],
+        [
+          40.79647,
+          -3.966199
+        ]
+      ],
+      "subtype": "drag_lift",
+      "operatingHours": "08:45-16:45"
+    },
+    {
+      "id": "lift_199923466",
+      "name": "Escuela III",
+      "type": "lift",
+      "from": "node_37",
+      "to": "node_38",
+      "distance": 0.05,
+      "duration": 2,
+      "elevation": 3,
+      "geometry": [
+        [
+          40.802537,
+          -3.971653
+        ],
+        [
+          40.802148,
+          -3.971955
+        ]
+      ],
+      "subtype": "drag_lift",
+      "operatingHours": "08:45-16:45"
+    },
+    {
       "id": "piste_199923467_1",
       "name": "Tubo",
       "type": "slope",
       "from": "node_9",
-      "to": "node_40",
-      "distance": 0.05,
+      "to": "node_39",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -2,
       "geometry": [
         [
           40.788544,
@@ -1995,11 +1988,11 @@
       "id": "piste_199923467_2",
       "name": "Tubo",
       "type": "slope",
-      "from": "node_40",
-      "to": "node_41",
+      "from": "node_39",
+      "to": "node_40",
       "distance": 0.07,
       "duration": 1,
-      "elevation": -11,
+      "elevation": -9,
       "geometry": [
         [
           40.788667,
@@ -2020,11 +2013,11 @@
       "id": "piste_199923467_4",
       "name": "Tubo",
       "type": "slope",
-      "from": "node_41",
-      "to": "node_35",
+      "from": "node_40",
+      "to": "node_29",
       "distance": 0.79,
-      "duration": 1,
-      "elevation": -126,
+      "duration": 2,
+      "elevation": -226,
       "geometry": [
         [
           40.789215,
@@ -2057,11 +2050,11 @@
       "id": "piste_199923467_5",
       "name": "Tubo",
       "type": "slope",
-      "from": "node_35",
+      "from": "node_29",
       "to": "node_10",
       "distance": 0.06,
       "duration": 1,
-      "elevation": -9,
+      "elevation": -12,
       "geometry": [
         [
           40.796035,
@@ -2082,11 +2075,11 @@
       "id": "piste_199923468_0",
       "name": "Valdemartín I",
       "type": "slope",
-      "from": "node_42",
-      "to": "node_43",
-      "distance": 0.05,
+      "from": "node_41",
+      "to": "node_42",
+      "distance": 0.04,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -16,
       "geometry": [
         [
           40.794169,
@@ -2103,11 +2096,11 @@
       "id": "piste_199923468_1",
       "name": "Valdemartín I",
       "type": "slope",
-      "from": "node_43",
+      "from": "node_42",
       "to": "node_1",
       "distance": 0.3,
       "duration": 1,
-      "elevation": -48,
+      "elevation": -93,
       "geometry": [
         [
           40.794419,
@@ -2133,10 +2126,10 @@
       "name": "Valdemartín I",
       "type": "slope",
       "from": "node_5",
-      "to": "node_42",
+      "to": "node_41",
       "distance": 0.48,
       "duration": 1,
-      "elevation": -76,
+      "elevation": -170,
       "geometry": [
         [
           40.791902,
@@ -2169,11 +2162,11 @@
       "id": "piste_199923470_0",
       "name": "Valdemartín II",
       "type": "slope",
-      "from": "node_44",
-      "to": "node_39",
+      "from": "node_43",
+      "to": "node_32",
       "distance": 0.34,
       "duration": 1,
-      "elevation": -54,
+      "elevation": -96,
       "geometry": [
         [
           40.795528,
@@ -2191,10 +2184,10 @@
       "name": "El Muro",
       "type": "slope",
       "from": "node_5",
-      "to": "node_19",
+      "to": "node_34",
       "distance": 0.45,
       "duration": 1,
-      "elevation": -72,
+      "elevation": -165,
       "geometry": [
         [
           40.791902,
@@ -2220,10 +2213,10 @@
       "name": "Solana",
       "type": "slope",
       "from": "node_7",
-      "to": "node_45",
-      "distance": 0.05,
+      "to": "node_44",
+      "distance": 0.06,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -2,
       "geometry": [
         [
           40.79748,
@@ -2232,19 +2225,27 @@
         [
           40.797243,
           -3.978034
+        ],
+        [
+          40.797092,
+          -3.978
+        ],
+        [
+          40.796925,
+          -3.977964
         ]
       ],
       "difficulty": "black"
     },
     {
-      "id": "piste_199923481_4",
+      "id": "piste_199923481_3",
       "name": "Solana",
       "type": "slope",
-      "from": "node_45",
-      "to": "node_35",
+      "from": "node_44",
+      "to": "node_29",
       "distance": 0.31,
       "duration": 1,
-      "elevation": -49,
+      "elevation": -90,
       "geometry": [
         [
           40.796797,
@@ -2289,11 +2290,11 @@
       "id": "piste_199923486_4",
       "name": "Paso Palomas",
       "type": "slope",
-      "from": "node_14",
-      "to": "node_31",
+      "from": "node_19",
+      "to": "node_25",
       "distance": 0.3,
       "duration": 1,
-      "elevation": -48,
+      "elevation": -36,
       "geometry": [
         [
           40.803514,
@@ -2354,11 +2355,11 @@
       "id": "piste_254524761_2",
       "name": "Bola I",
       "type": "slope",
-      "from": "node_40",
+      "from": "node_39",
       "to": "node_10",
       "distance": 0.89,
-      "duration": 1,
-      "elevation": -142,
+      "duration": 2,
+      "elevation": -247,
       "geometry": [
         [
           40.788802,
@@ -2400,10 +2401,10 @@
       "name": "Bola I",
       "type": "slope",
       "from": "node_10",
-      "to": "node_30",
-      "distance": 0.05,
+      "to": "node_21",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -5,
       "geometry": [
         [
           40.79666,
@@ -2420,11 +2421,11 @@
       "id": "piste_254524761_4",
       "name": "Bola I",
       "type": "slope",
-      "from": "node_30",
-      "to": "node_36",
-      "distance": 0.05,
+      "from": "node_21",
+      "to": "node_30",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -9,
       "geometry": [
         [
           40.796958,
@@ -2441,11 +2442,11 @@
       "id": "piste_254524761_7",
       "name": "Bola I",
       "type": "slope",
-      "from": "node_36",
+      "from": "node_30",
       "to": "node_8",
-      "distance": 0.05,
+      "distance": 0.01,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -3,
       "geometry": [
         [
           40.797532,
@@ -2462,11 +2463,11 @@
       "id": "piste_254524766_0",
       "name": "Cuerda Larga",
       "type": "slope",
-      "from": "node_34",
-      "to": "node_45",
+      "from": "node_28",
+      "to": "node_44",
       "distance": 0.46,
       "duration": 1,
-      "elevation": -73,
+      "elevation": -47,
       "geometry": [
         [
           40.792822,
@@ -2503,8 +2504,8 @@
       "id": "piste_254524768_0",
       "name": "Escuela II",
       "type": "slope",
-      "from": "node_17",
-      "to": "node_15",
+      "from": "node_24",
+      "to": "node_22",
       "distance": 0.15,
       "duration": 1,
       "elevation": -24,
@@ -2532,11 +2533,11 @@
       "id": "piste_254524771_8",
       "name": "Escuela I",
       "type": "slope",
-      "from": "node_16",
-      "to": "node_15",
+      "from": "node_23",
+      "to": "node_22",
       "distance": 0.05,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -4,
       "geometry": [
         [
           40.804653,
@@ -2557,11 +2558,11 @@
       "id": "piste_254524773_0",
       "name": "Ecologica",
       "type": "slope",
-      "from": "node_18",
-      "to": "node_26",
-      "distance": 0.13,
+      "from": "node_33",
+      "to": "node_45",
+      "distance": 0.1,
       "duration": 1,
-      "elevation": -20,
+      "elevation": -19,
       "geometry": [
         [
           40.798963,
@@ -2570,10 +2571,27 @@
         [
           40.799462,
           -3.964353
+        ]
+      ],
+      "difficulty": "green"
+    },
+    {
+      "id": "piste_254524775_0",
+      "name": "Las Zetas",
+      "type": "slope",
+      "from": "node_17",
+      "to": "node_46",
+      "distance": 0.02,
+      "duration": 1,
+      "elevation": -6,
+      "geometry": [
+        [
+          40.801682,
+          -3.971283
         ],
         [
-          40.799608,
-          -3.964656
+          40.801705,
+          -3.971512
         ]
       ],
       "difficulty": "green"
@@ -2582,11 +2600,11 @@
       "id": "piste_254524778_0",
       "name": "Ecologica",
       "type": "slope",
-      "from": "node_26",
-      "to": "node_46",
+      "from": "node_45",
+      "to": "node_47",
       "distance": 0.16,
       "duration": 1,
-      "elevation": -25,
+      "elevation": -71,
       "geometry": [
         [
           40.799715,
@@ -2603,11 +2621,11 @@
       "id": "piste_254524780_0",
       "name": "Ecologica",
       "type": "slope",
-      "from": "node_46",
-      "to": "node_17",
-      "distance": 0.43,
+      "from": "node_47",
+      "to": "node_14",
+      "distance": 0.05,
       "duration": 1,
-      "elevation": -68,
+      "elevation": -17,
       "geometry": [
         [
           40.800506,
@@ -2616,7 +2634,41 @@
         [
           40.800788,
           -3.966886
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_254524780_1",
+      "name": "Ecologica",
+      "type": "slope",
+      "from": "node_14",
+      "to": "node_15",
+      "distance": 0.09,
+      "duration": 1,
+      "elevation": -28,
+      "geometry": [
+        [
+          40.800788,
+          -3.966886
         ],
+        [
+          40.801276,
+          -3.967713
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_254524780_2",
+      "name": "Ecologica",
+      "type": "slope",
+      "from": "node_15",
+      "to": "node_16",
+      "distance": 0.17,
+      "duration": 1,
+      "elevation": -55,
+      "geometry": [
         [
           40.801276,
           -3.967713
@@ -2624,7 +2676,20 @@
         [
           40.802135,
           -3.969429
-        ],
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_254524780_4",
+      "name": "Ecologica",
+      "type": "slope",
+      "from": "node_16",
+      "to": "node_24",
+      "distance": 0.09,
+      "duration": 1,
+      "elevation": -31,
+      "geometry": [
         [
           40.802243,
           -3.969612
@@ -2640,11 +2705,11 @@
       "id": "piste_254524783_1",
       "name": "Piornal",
       "type": "slope",
-      "from": "node_21",
-      "to": "node_47",
+      "from": "node_36",
+      "to": "node_48",
       "distance": 0.4,
       "duration": 1,
-      "elevation": -64,
+      "elevation": -107,
       "geometry": [
         [
           40.796598,
@@ -2681,11 +2746,11 @@
       "id": "piste_254524783_3",
       "name": "Piornal",
       "type": "slope",
-      "from": "node_47",
-      "to": "node_48",
+      "from": "node_48",
+      "to": "node_49",
       "distance": 0.16,
       "duration": 1,
-      "elevation": -25,
+      "elevation": -36,
       "geometry": [
         [
           40.798583,
@@ -2702,11 +2767,11 @@
       "id": "piste_254524785_1",
       "name": "Pradera I",
       "type": "slope",
-      "from": "node_39",
-      "to": "node_48",
+      "from": "node_32",
+      "to": "node_49",
       "distance": 0.18,
       "duration": 1,
-      "elevation": -28,
+      "elevation": -19,
       "geometry": [
         [
           40.797686,
@@ -2727,11 +2792,11 @@
       "id": "piste_254524785_2",
       "name": "Pradera I",
       "type": "slope",
-      "from": "node_48",
-      "to": "node_49",
+      "from": "node_49",
+      "to": "node_50",
       "distance": 0.05,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -4,
       "geometry": [
         [
           40.799311,
@@ -2748,11 +2813,11 @@
       "id": "piste_254524785_3",
       "name": "Pradera I",
       "type": "slope",
-      "from": "node_49",
-      "to": "node_28",
+      "from": "node_50",
+      "to": "node_46",
       "distance": 0.22,
       "duration": 1,
-      "elevation": -35,
+      "elevation": -17,
       "geometry": [
         [
           40.799735,
@@ -2773,11 +2838,11 @@
       "id": "piste_254524785_4",
       "name": "Pradera I",
       "type": "slope",
-      "from": "node_28",
+      "from": "node_46",
       "to": "node_2",
       "distance": 0.18,
       "duration": 1,
-      "elevation": -28,
+      "elevation": -26,
       "geometry": [
         [
           40.801705,
@@ -2804,9 +2869,9 @@
       "type": "slope",
       "from": "node_2",
       "to": "node_0",
-      "distance": 0.05,
+      "distance": 0.01,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -6,
       "geometry": [
         [
           40.803788,
@@ -2824,10 +2889,10 @@
       "name": "Pradera II",
       "type": "slope",
       "from": "node_8",
-      "to": "node_50",
-      "distance": 0.26,
+      "to": "node_51",
+      "distance": 0.33,
       "duration": 1,
-      "elevation": -41,
+      "elevation": -32,
       "geometry": [
         [
           40.797832,
@@ -2852,20 +2917,19 @@
         [
           40.800151,
           -3.973068
-        ]
-      ],
-      "difficulty": "green"
-    },
-    {
-      "id": "piste_254524788_5",
-      "name": "Pradera II",
-      "type": "slope",
-      "from": "node_50",
-      "to": "node_37",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": -8,
-      "geometry": [
+        ],
+        [
+          40.800266,
+          -3.973065
+        ],
+        [
+          40.800365,
+          -3.973034
+        ],
+        [
+          40.800511,
+          -3.972969
+        ],
         [
           40.800596,
           -3.972991
@@ -2882,36 +2946,19 @@
       "difficulty": "green"
     },
     {
-      "id": "piste_254524791_0",
-      "name": "Pradera III",
-      "type": "slope",
-      "from": "node_37",
-      "to": "node_51",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": -8,
-      "geometry": [
-        [
-          40.800962,
-          -3.973343
-        ],
-        [
-          40.801101,
-          -3.973363
-        ]
-      ],
-      "difficulty": "green"
-    },
-    {
-      "id": "piste_254524791_2",
+      "id": "piste_254524791_1",
       "name": "Pradera III",
       "type": "slope",
       "from": "node_51",
       "to": "node_2",
-      "distance": 0.31,
+      "distance": 0.33,
       "duration": 1,
-      "elevation": -49,
+      "elevation": -32,
       "geometry": [
+        [
+          40.801101,
+          -3.973363
+        ],
         [
           40.801324,
           -3.973333
@@ -2948,14 +2995,14 @@
       "difficulty": "green"
     },
     {
-      "id": "piste_254524791_3",
+      "id": "piste_254524791_2",
       "name": "Pradera III",
       "type": "slope",
       "from": "node_2",
       "to": "node_0",
       "distance": 0.05,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -6,
       "geometry": [
         [
           40.803579,
@@ -2972,11 +3019,11 @@
       "id": "piste_254524794_0",
       "name": "Pradera IV",
       "type": "slope",
-      "from": "node_49",
+      "from": "node_50",
       "to": "node_6",
       "distance": 0.17,
       "duration": 1,
-      "elevation": -27,
+      "elevation": -21,
       "geometry": [
         [
           40.799735,
@@ -3002,10 +3049,10 @@
       "name": "Pradera IV",
       "type": "slope",
       "from": "node_6",
-      "to": "node_24",
-      "distance": 0.05,
+      "to": "node_52",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -6,
       "geometry": [
         [
           40.80151,
@@ -3022,23 +3069,23 @@
       "id": "piste_254524794_4",
       "name": "Pradera IV",
       "type": "slope",
-      "from": "node_23",
-      "to": "node_24",
+      "from": "node_52",
+      "to": "node_38",
       "distance": 0.09,
       "duration": 1,
-      "elevation": -14,
+      "elevation": -7,
       "geometry": [
         [
-          40.802348,
-          -3.971922
+          40.801785,
+          -3.97262
         ],
         [
           40.802052,
           -3.972438
         ],
         [
-          40.801785,
-          -3.97262
+          40.802348,
+          -3.971922
         ]
       ],
       "difficulty": "green"
@@ -3047,11 +3094,11 @@
       "id": "piste_254524794_5",
       "name": "Pradera IV",
       "type": "slope",
-      "from": "node_23",
-      "to": "node_22",
-      "distance": 0.05,
+      "from": "node_38",
+      "to": "node_37",
+      "distance": 0.04,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -3,
       "geometry": [
         [
           40.802348,
@@ -3068,11 +3115,11 @@
       "id": "piste_254524794_6",
       "name": "Pradera IV",
       "type": "slope",
-      "from": "node_22",
+      "from": "node_37",
       "to": "node_2",
       "distance": 0.07,
       "duration": 1,
-      "elevation": -11,
+      "elevation": -6,
       "geometry": [
         [
           40.802675,
@@ -3093,11 +3140,11 @@
       "id": "piste_254524797_0",
       "name": "Presilla",
       "type": "slope",
-      "from": "node_47",
-      "to": "node_49",
+      "from": "node_48",
+      "to": "node_50",
       "distance": 0.24,
       "duration": 1,
-      "elevation": -38,
+      "elevation": -40,
       "geometry": [
         [
           40.79848,
@@ -3130,11 +3177,11 @@
       "id": "piste_254524799_2",
       "name": "Tubo Collado",
       "type": "slope",
-      "from": "node_18",
-      "to": "node_27",
+      "from": "node_33",
+      "to": "node_17",
       "distance": 0.87,
-      "duration": 1,
-      "elevation": -139,
+      "duration": 2,
+      "elevation": -204,
       "geometry": [
         [
           40.798688,
@@ -3203,11 +3250,11 @@
       "id": "piste_254524799_3",
       "name": "Tubo Collado",
       "type": "slope",
-      "from": "node_27",
-      "to": "node_52",
+      "from": "node_17",
+      "to": "node_53",
       "distance": 0.07,
       "duration": 1,
-      "elevation": -11,
+      "elevation": -14,
       "geometry": [
         [
           40.801829,
@@ -3224,11 +3271,11 @@
       "id": "piste_254524799_5",
       "name": "Tubo Collado",
       "type": "slope",
-      "from": "node_52",
-      "to": "node_17",
-      "distance": 0.05,
+      "from": "node_53",
+      "to": "node_24",
+      "distance": 0.04,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -3,
       "geometry": [
         [
           40.802651,
@@ -3242,27 +3289,15 @@
       "difficulty": "blue"
     },
     {
-      "id": "piste_254524802_2",
+      "id": "piste_254524802_3",
       "name": "Las Zetas",
       "type": "slope",
-      "from": "node_26",
-      "to": "node_18",
-      "distance": 0.22,
+      "from": "node_45",
+      "to": "node_33",
+      "distance": 0.17,
       "duration": 1,
-      "elevation": -35,
+      "elevation": 19,
       "geometry": [
-        [
-          40.799608,
-          -3.964656
-        ],
-        [
-          40.799448,
-          -3.964601
-        ],
-        [
-          40.799353,
-          -3.96449
-        ],
         [
           40.799462,
           -3.964353
@@ -3291,18 +3326,39 @@
           40.798989,
           -3.963245
         ]
+      ]
+    },
+    {
+      "id": "lift_259609798",
+      "name": "Park Center",
+      "type": "lift",
+      "from": "node_52",
+      "to": "node_54",
+      "distance": 0.06,
+      "duration": 2,
+      "elevation": 10,
+      "geometry": [
+        [
+          40.801711,
+          -3.972458
+        ],
+        [
+          40.801362,
+          -3.971995
+        ]
       ],
-      "difficulty": "red"
+      "subtype": "rope_tow",
+      "operatingHours": "08:45-16:45"
     },
     {
       "id": "piste_343193602_0",
       "name": "La Travesía",
       "type": "slope",
-      "from": "node_18",
-      "to": "node_43",
-      "distance": 0.7,
-      "duration": 1,
-      "elevation": -112,
+      "from": "node_33",
+      "to": "node_55",
+      "distance": 0.62,
+      "duration": 2,
+      "elevation": -31,
       "geometry": [
         [
           40.798586,
@@ -3335,6 +3391,23 @@
         [
           40.794788,
           -3.9682
+        ]
+      ],
+      "difficulty": "green"
+    },
+    {
+      "id": "piste_343193602_1",
+      "name": "La Travesía",
+      "type": "slope",
+      "from": "node_55",
+      "to": "node_42",
+      "distance": 0.08,
+      "duration": 1,
+      "elevation": -10,
+      "geometry": [
+        [
+          40.794788,
+          -3.9682
         ],
         [
           40.794592,
@@ -3348,3185 +3421,14 @@
       "difficulty": "green"
     },
     {
-      "id": "piste_1358183460_1",
-      "name": "Piste 1358183460",
-      "type": "slope",
-      "from": "node_51",
-      "to": "node_37",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": -8,
-      "geometry": [
-        [
-          40.801108,
-          -3.973305
-        ],
-        [
-          40.801064,
-          -3.973467
-        ]
-      ],
-      "difficulty": "green"
-    },
-    {
-      "id": "piste_1358183460_2",
-      "name": "Piste 1358183460",
-      "type": "slope",
-      "from": "node_37",
-      "to": "node_51",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": -8,
-      "geometry": [
-        [
-          40.801064,
-          -3.973467
-        ],
-        [
-          40.801184,
-          -3.973467
-        ]
-      ],
-      "difficulty": "green"
-    },
-    {
-      "id": "piste_1358183460_4",
-      "name": "Piste 1358183460",
-      "type": "slope",
-      "from": "node_51",
-      "to": "node_2",
-      "distance": 0.29,
-      "duration": 1,
-      "elevation": -46,
-      "geometry": [
-        [
-          40.801334,
-          -3.973403
-        ],
-        [
-          40.801468,
-          -3.973365
-        ],
-        [
-          40.801634,
-          -3.973344
-        ],
-        [
-          40.80177,
-          -3.973333
-        ],
-        [
-          40.801872,
-          -3.973309
-        ],
-        [
-          40.801986,
-          -3.973231
-        ],
-        [
-          40.802162,
-          -3.973052
-        ],
-        [
-          40.802406,
-          -3.972765
-        ],
-        [
-          40.802576,
-          -3.972531
-        ],
-        [
-          40.802779,
-          -3.972266
-        ],
-        [
-          40.803118,
-          -3.971821
-        ],
-        [
-          40.803261,
-          -3.971665
-        ],
-        [
-          40.803482,
-          -3.97156
-        ]
-      ],
-      "difficulty": "green"
-    },
-    {
-      "id": "piste_1358183460_6",
-      "name": "Piste 1358183460",
-      "type": "slope",
-      "from": "node_2",
-      "to": "node_0",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": -8,
-      "geometry": [
-        [
-          40.803683,
-          -3.971437
-        ],
-        [
-          40.803928,
-          -3.971206
-        ]
-      ],
-      "difficulty": "green"
-    },
-    {
-      "id": "piste_1358183460_14",
-      "name": "Piste 1358183460",
-      "type": "slope",
-      "from": "node_0",
-      "to": "node_2",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": -8,
-      "geometry": [
-        [
-          40.803901,
-          -3.971091
-        ],
-        [
-          40.803802,
-          -3.971131
-        ]
-      ],
-      "difficulty": "green"
-    },
-    {
-      "id": "piste_1358183460_22",
-      "name": "Piste 1358183460",
-      "type": "slope",
-      "from": "node_2",
-      "to": "node_51",
-      "distance": 0.28,
-      "duration": 1,
-      "elevation": -44,
-      "geometry": [
-        [
-          40.803363,
-          -3.971476
-        ],
-        [
-          40.803232,
-          -3.971572
-        ],
-        [
-          40.803093,
-          -3.971693
-        ],
-        [
-          40.802983,
-          -3.971837
-        ],
-        [
-          40.802902,
-          -3.971983
-        ],
-        [
-          40.802748,
-          -3.972192
-        ],
-        [
-          40.802593,
-          -3.972392
-        ],
-        [
-          40.802459,
-          -3.97256
-        ],
-        [
-          40.802437,
-          -3.972588
-        ],
-        [
-          40.802236,
-          -3.972801
-        ],
-        [
-          40.802148,
-          -3.972905
-        ],
-        [
-          40.802045,
-          -3.973037
-        ],
-        [
-          40.801903,
-          -3.973167
-        ],
-        [
-          40.801754,
-          -3.973223
-        ],
-        [
-          40.801642,
-          -3.973247
-        ],
-        [
-          40.801443,
-          -3.973267
-        ],
-        [
-          40.801347,
-          -3.973274
-        ]
-      ],
-      "difficulty": "green"
-    },
-    {
-      "id": "piste_1358183461_9",
-      "name": "Piste 1358183461",
-      "type": "slope",
-      "from": "node_50",
-      "to": "node_53",
-      "distance": 0.23,
-      "duration": 1,
-      "elevation": -36,
-      "geometry": [
-        [
-          40.800061,
-          -3.97303
-        ],
-        [
-          40.799746,
-          -3.973034
-        ],
-        [
-          40.799518,
-          -3.973042
-        ],
-        [
-          40.799271,
-          -3.973057
-        ],
-        [
-          40.799169,
-          -3.973065
-        ],
-        [
-          40.79901,
-          -3.973078
-        ],
-        [
-          40.798855,
-          -3.9731
-        ],
-        [
-          40.79868,
-          -3.973129
-        ],
-        [
-          40.798526,
-          -3.973164
-        ],
-        [
-          40.798368,
-          -3.973209
-        ],
-        [
-          40.798232,
-          -3.973249
-        ],
-        [
-          40.79816,
-          -3.973261
-        ],
-        [
-          40.798031,
-          -3.973261
-        ]
-      ],
-      "difficulty": "green"
-    },
-    {
-      "id": "piste_1358183461_10",
-      "name": "Piste 1358183461",
-      "type": "slope",
-      "from": "node_53",
-      "to": "node_8",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": -8,
-      "geometry": [
-        [
-          40.798031,
-          -3.973261
-        ],
-        [
-          40.797882,
-          -3.973238
-        ]
-      ],
-      "difficulty": "green"
-    },
-    {
-      "id": "piste_1358183461_19",
-      "name": "Piste 1358183461",
-      "type": "slope",
-      "from": "node_8",
-      "to": "node_53",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": -8,
-      "geometry": [
-        [
-          40.797894,
-          -3.973443
-        ],
-        [
-          40.798064,
-          -3.973402
-        ]
-      ],
-      "difficulty": "green"
-    },
-    {
-      "id": "piste_1358183461_20",
-      "name": "Piste 1358183461",
-      "type": "slope",
-      "from": "node_53",
-      "to": "node_50",
-      "distance": 0.22,
-      "duration": 1,
-      "elevation": -35,
-      "geometry": [
-        [
-          40.798064,
-          -3.973402
-        ],
-        [
-          40.798234,
-          -3.973353
-        ],
-        [
-          40.798513,
-          -3.973276
-        ],
-        [
-          40.798773,
-          -3.973231
-        ],
-        [
-          40.79897,
-          -3.973184
-        ],
-        [
-          40.799168,
-          -3.97317
-        ],
-        [
-          40.799416,
-          -3.973158
-        ],
-        [
-          40.799604,
-          -3.973148
-        ],
-        [
-          40.799878,
-          -3.973127
-        ],
-        [
-          40.800069,
-          -3.973124
-        ]
-      ],
-      "difficulty": "green"
-    },
-    {
-      "id": "piste_1358183466_1",
-      "name": "Piste 1358183466",
-      "type": "slope",
-      "from": "node_39",
-      "to": "node_8",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": -8,
-      "geometry": [
-        [
-          40.797687,
-          -3.972767
-        ],
-        [
-          40.797691,
-          -3.972934
-        ]
-      ],
-      "difficulty": "green"
-    },
-    {
-      "id": "piste_1358183466_5",
-      "name": "Piste 1358183466",
-      "type": "slope",
-      "from": "node_8",
-      "to": "node_39",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": -8,
-      "geometry": [
-        [
-          40.797559,
-          -3.97281
-        ],
-        [
-          40.797504,
-          -3.972741
-        ]
-      ],
-      "difficulty": "green"
-    },
-    {
-      "id": "piste_1358183466_9",
-      "name": "Piste 1358183466",
-      "type": "slope",
-      "from": "node_39",
-      "to": "node_4",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": -8,
-      "geometry": [
-        [
-          40.797421,
-          -3.972126
-        ],
-        [
-          40.797628,
-          -3.971912
-        ]
-      ],
-      "difficulty": "green"
-    },
-    {
-      "id": "piste_1358183466_13",
-      "name": "Piste 1358183466",
-      "type": "slope",
-      "from": "node_4",
-      "to": "node_20",
-      "distance": 0.09,
-      "duration": 1,
-      "elevation": -14,
-      "geometry": [
-        [
-          40.797931,
-          -3.97185
-        ],
-        [
-          40.798325,
-          -3.971786
-        ],
-        [
-          40.798733,
-          -3.97167
-        ]
-      ],
-      "difficulty": "green"
-    },
-    {
-      "id": "piste_1358183466_16",
-      "name": "Piste 1358183466",
-      "type": "slope",
-      "from": "node_20",
-      "to": "node_48",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": -8,
-      "geometry": [
-        [
-          40.799045,
-          -3.971673
-        ],
-        [
-          40.799299,
-          -3.97159
-        ]
-      ],
-      "difficulty": "green"
-    },
-    {
-      "id": "piste_1358183466_17",
-      "name": "Piste 1358183466",
-      "type": "slope",
-      "from": "node_48",
-      "to": "node_49",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": -8,
-      "geometry": [
-        [
-          40.799299,
-          -3.97159
-        ],
-        [
-          40.799604,
-          -3.971528
-        ]
-      ],
-      "difficulty": "green"
-    },
-    {
-      "id": "piste_1358183466_19",
-      "name": "Piste 1358183466",
-      "type": "slope",
-      "from": "node_49",
-      "to": "node_28",
-      "distance": 0.19,
-      "duration": 1,
-      "elevation": -30,
-      "geometry": [
-        [
-          40.799831,
-          -3.971515
-        ],
-        [
-          40.800079,
-          -3.971525
-        ],
-        [
-          40.800249,
-          -3.971483
-        ],
-        [
-          40.800412,
-          -3.971359
-        ],
-        [
-          40.800552,
-          -3.971271
-        ],
-        [
-          40.800802,
-          -3.971279
-        ],
-        [
-          40.801143,
-          -3.971311
-        ],
-        [
-          40.801462,
-          -3.971343
-        ]
-      ],
-      "difficulty": "green"
-    },
-    {
-      "id": "piste_1358183466_24",
-      "name": "Piste 1358183466",
-      "type": "slope",
-      "from": "node_28",
-      "to": "node_15",
-      "distance": 0.25,
-      "duration": 1,
-      "elevation": -40,
-      "geometry": [
-        [
-          40.801896,
-          -3.971273
-        ],
-        [
-          40.802152,
-          -3.971155
-        ],
-        [
-          40.802347,
-          -3.97107
-        ],
-        [
-          40.80256,
-          -3.970997
-        ],
-        [
-          40.802785,
-          -3.97093
-        ],
-        [
-          40.803055,
-          -3.970844
-        ],
-        [
-          40.803332,
-          -3.970707
-        ],
-        [
-          40.803547,
-          -3.970595
-        ],
-        [
-          40.804042,
-          -3.970364
-        ]
-      ],
-      "difficulty": "green"
-    },
-    {
-      "id": "piste_1358183466_27",
-      "name": "Piste 1358183466",
-      "type": "slope",
-      "from": "node_15",
-      "to": "node_13",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": -8,
-      "geometry": [
-        [
-          40.804274,
-          -3.970284
-        ],
-        [
-          40.804328,
-          -3.970423
-        ]
-      ],
-      "difficulty": "green"
-    },
-    {
-      "id": "piste_1358183466_29",
-      "name": "Piste 1358183466",
-      "type": "slope",
-      "from": "node_13",
-      "to": "node_0",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": -8,
-      "geometry": [
-        [
-          40.804355,
-          -3.97051
-        ],
-        [
-          40.804314,
-          -3.970551
-        ]
-      ],
-      "difficulty": "green"
-    },
-    {
-      "id": "piste_1358183466_33",
-      "name": "Piste 1358183466",
-      "type": "slope",
-      "from": "node_0",
-      "to": "node_2",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": -8,
-      "geometry": [
-        [
-          40.803841,
-          -3.970895
-        ],
-        [
-          40.803604,
-          -3.970949
-        ]
-      ],
-      "difficulty": "green"
-    },
-    {
-      "id": "piste_1358183466_42",
-      "name": "Piste 1358183466",
-      "type": "slope",
-      "from": "node_2",
-      "to": "node_22",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": -9,
-      "geometry": [
-        [
-          40.803259,
-          -3.97139
-        ],
-        [
-          40.803231,
-          -3.971456
-        ],
-        [
-          40.803078,
-          -3.971571
-        ],
-        [
-          40.802937,
-          -3.971625
-        ],
-        [
-          40.802784,
-          -3.971631
-        ]
-      ],
-      "difficulty": "green"
-    },
-    {
-      "id": "piste_1358183466_45",
-      "name": "Piste 1358183466",
-      "type": "slope",
-      "from": "node_23",
-      "to": "node_22",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": -8,
-      "geometry": [
-        [
-          40.802329,
-          -3.971641
-        ],
-        [
-          40.802536,
-          -3.971601
-        ]
-      ],
-      "difficulty": "green"
-    },
-    {
-      "id": "piste_1358183466_47",
-      "name": "Piste 1358183466",
-      "type": "slope",
-      "from": "node_23",
-      "to": "node_54",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": -8,
-      "geometry": [
-        [
-          40.802132,
-          -3.971709
-        ],
-        [
-          40.801845,
-          -3.971818
-        ]
-      ],
-      "difficulty": "green"
-    },
-    {
-      "id": "piste_1358183466_48",
-      "name": "Piste 1358183466",
-      "type": "slope",
-      "from": "node_54",
-      "to": "node_25",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": -8,
-      "geometry": [
-        [
-          40.801845,
-          -3.971818
-        ],
-        [
-          40.801458,
-          -3.971968
-        ]
-      ],
-      "difficulty": "green"
-    },
-    {
-      "id": "piste_1358183466_51",
-      "name": "Piste 1358183466",
-      "type": "slope",
-      "from": "node_25",
-      "to": "node_55",
-      "distance": 0.18,
-      "duration": 1,
-      "elevation": -28,
-      "geometry": [
-        [
-          40.801159,
-          -3.971834
-        ],
-        [
-          40.801052,
-          -3.971732
-        ],
-        [
-          40.800899,
-          -3.971783
-        ],
-        [
-          40.800511,
-          -3.971828
-        ],
-        [
-          40.800383,
-          -3.97185
-        ],
-        [
-          40.80013,
-          -3.971908
-        ],
-        [
-          40.799957,
-          -3.972086
-        ],
-        [
-          40.799665,
-          -3.972113
-        ]
-      ],
-      "difficulty": "green"
-    },
-    {
-      "id": "piste_1358183466_52",
-      "name": "Piste 1358183466",
-      "type": "slope",
-      "from": "node_55",
-      "to": "node_48",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": -8,
-      "geometry": [
-        [
-          40.799665,
-          -3.972113
-        ],
-        [
-          40.799427,
-          -3.972153
-        ]
-      ],
-      "difficulty": "green"
-    },
-    {
-      "id": "piste_1358183466_54",
-      "name": "Piste 1358183466",
-      "type": "slope",
-      "from": "node_48",
-      "to": "node_56",
-      "distance": 0.15,
-      "duration": 1,
-      "elevation": -24,
-      "geometry": [
-        [
-          40.799228,
-          -3.972167
-        ],
-        [
-          40.799136,
-          -3.972179
-        ],
-        [
-          40.799039,
-          -3.972195
-        ],
-        [
-          40.798949,
-          -3.972213
-        ],
-        [
-          40.798839,
-          -3.972239
-        ],
-        [
-          40.798583,
-          -3.972306
-        ],
-        [
-          40.79813,
-          -3.972448
-        ],
-        [
-          40.798019,
-          -3.972491
-        ],
-        [
-          40.79791,
-          -3.972545
-        ]
-      ],
-      "difficulty": "green"
-    },
-    {
-      "id": "piste_1358333535_3",
-      "name": "Piste 1358333535",
-      "type": "slope",
-      "from": "node_32",
-      "to": "node_37",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": -8,
-      "geometry": [
-        [
-          40.801064,
-          -3.973467
-        ],
-        [
-          40.801108,
-          -3.973305
-        ]
-      ],
-      "difficulty": "blue"
-    },
-    {
-      "id": "piste_1358333535_8",
-      "name": "Piste 1358333535",
-      "type": "slope",
-      "from": "node_37",
-      "to": "node_6",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": -8,
-      "geometry": [
-        [
-          40.801203,
-          -3.973009
-        ],
-        [
-          40.8013,
-          -3.972846
-        ]
-      ],
-      "difficulty": "blue"
-    },
-    {
-      "id": "piste_1358333535_14",
-      "name": "Piste 1358333535",
-      "type": "slope",
-      "from": "node_6",
-      "to": "node_37",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": -8,
-      "geometry": [
-        [
-          40.801206,
-          -3.972698
-        ],
-        [
-          40.801138,
-          -3.972828
-        ]
-      ],
-      "difficulty": "blue"
-    },
-    {
-      "id": "piste_1358333535_17",
-      "name": "Piste 1358333535",
-      "type": "slope",
-      "from": "node_37",
-      "to": "node_32",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": -8,
-      "geometry": [
-        [
-          40.8009,
-          -3.973196
-        ],
-        [
-          40.80081,
-          -3.973337
-        ]
-      ],
-      "difficulty": "blue"
-    },
-    {
-      "id": "piste_1358333535_19",
-      "name": "Piste 1358333535",
-      "type": "slope",
-      "from": "node_32",
-      "to": "node_7",
-      "distance": 0.45,
-      "duration": 1,
-      "elevation": -72,
-      "geometry": [
-        [
-          40.800537,
-          -3.97375
-        ],
-        [
-          40.800135,
-          -3.974355
-        ],
-        [
-          40.79989,
-          -3.974759
-        ],
-        [
-          40.799496,
-          -3.975342
-        ],
-        [
-          40.799361,
-          -3.975546
-        ],
-        [
-          40.798811,
-          -3.976359
-        ],
-        [
-          40.798176,
-          -3.977308
-        ],
-        [
-          40.797895,
-          -3.977748
-        ]
-      ],
-      "difficulty": "blue"
-    },
-    {
-      "id": "piste_1358333535_27",
-      "name": "Piste 1358333535",
-      "type": "slope",
-      "from": "node_7",
-      "to": "node_57",
-      "distance": 0.45,
-      "duration": 1,
-      "elevation": -72,
-      "geometry": [
-        [
-          40.797925,
-          -3.978101
-        ],
-        [
-          40.798241,
-          -3.977685
-        ],
-        [
-          40.798568,
-          -3.97719
-        ],
-        [
-          40.799048,
-          -3.976462
-        ],
-        [
-          40.799428,
-          -3.975904
-        ],
-        [
-          40.799856,
-          -3.975268
-        ],
-        [
-          40.800079,
-          -3.974925
-        ],
-        [
-          40.800547,
-          -3.974229
-        ],
-        [
-          40.800646,
-          -3.974079
-        ]
-      ],
-      "difficulty": "blue"
-    },
-    {
-      "id": "piste_1358333541_4",
-      "name": "Piste 1358333541",
-      "type": "slope",
-      "from": "node_31",
-      "to": "node_57",
-      "distance": 0.11,
-      "duration": 1,
-      "elevation": -17,
-      "geometry": [
-        [
-          40.800766,
-          -3.975448
-        ],
-        [
-          40.800771,
-          -3.975138
-        ],
-        [
-          40.800779,
-          -3.974753
-        ],
-        [
-          40.800779,
-          -3.974165
-        ]
-      ],
-      "difficulty": "red"
-    },
-    {
-      "id": "piste_1358333541_9",
-      "name": "Piste 1358333541",
-      "type": "slope",
-      "from": "node_57",
-      "to": "node_31",
-      "distance": 0.13,
-      "duration": 1,
-      "elevation": -20,
-      "geometry": [
-        [
-          40.800664,
-          -3.974146
-        ],
-        [
-          40.800661,
-          -3.974294
-        ],
-        [
-          40.800643,
-          -3.974959
-        ],
-        [
-          40.800625,
-          -3.975639
-        ]
-      ],
-      "difficulty": "red"
-    },
-    {
-      "id": "piste_1358333542_3",
-      "name": "Piste 1358333542",
-      "type": "slope",
-      "from": "node_14",
-      "to": "node_31",
-      "distance": 0.31,
-      "duration": 1,
-      "elevation": -49,
-      "geometry": [
-        [
-          40.803604,
-          -3.97476
-        ],
-        [
-          40.80345,
-          -3.97477
-        ],
-        [
-          40.803333,
-          -3.9748
-        ],
-        [
-          40.803106,
-          -3.974937
-        ],
-        [
-          40.80273,
-          -3.975166
-        ],
-        [
-          40.80228,
-          -3.975429
-        ],
-        [
-          40.802096,
-          -3.975553
-        ],
-        [
-          40.801989,
-          -3.9756
-        ],
-        [
-          40.801901,
-          -3.97564
-        ],
-        [
-          40.801764,
-          -3.975694
-        ],
-        [
-          40.801626,
-          -3.975723
-        ],
-        [
-          40.801326,
-          -3.975775
-        ],
-        [
-          40.801254,
-          -3.975791
-        ],
-        [
-          40.801145,
-          -3.975802
-        ],
-        [
-          40.800991,
-          -3.97582
-        ]
-      ],
-      "difficulty": "green"
-    },
-    {
-      "id": "piste_1358333542_8",
-      "name": "Piste 1358333542",
-      "type": "slope",
-      "from": "node_31",
-      "to": "node_14",
-      "distance": 0.3,
-      "duration": 1,
-      "elevation": -48,
-      "geometry": [
-        [
-          40.800991,
-          -3.975942
-        ],
-        [
-          40.801218,
-          -3.975912
-        ],
-        [
-          40.801558,
-          -3.975863
-        ],
-        [
-          40.801767,
-          -3.975822
-        ],
-        [
-          40.801994,
-          -3.975761
-        ],
-        [
-          40.802183,
-          -3.975667
-        ],
-        [
-          40.802412,
-          -3.975525
-        ],
-        [
-          40.802791,
-          -3.975301
-        ],
-        [
-          40.803029,
-          -3.97516
-        ],
-        [
-          40.803276,
-          -3.975004
-        ],
-        [
-          40.803434,
-          -3.974932
-        ],
-        [
-          40.803585,
-          -3.974912
-        ]
-      ],
-      "difficulty": "green"
-    },
-    {
-      "id": "piste_1358333546_7",
-      "name": "Piste 1358333546",
-      "type": "slope",
-      "from": "node_14",
-      "to": "node_13",
-      "distance": 0.33,
-      "duration": 1,
-      "elevation": -52,
-      "geometry": [
-        [
-          40.804111,
-          -3.974745
-        ],
-        [
-          40.804163,
-          -3.974398
-        ],
-        [
-          40.804275,
-          -3.973624
-        ],
-        [
-          40.804377,
-          -3.972895
-        ],
-        [
-          40.804465,
-          -3.972302
-        ],
-        [
-          40.804594,
-          -3.971391
-        ],
-        [
-          40.804626,
-          -3.971158
-        ],
-        [
-          40.804672,
-          -3.970998
-        ],
-        [
-          40.80462,
-          -3.970874
-        ]
-      ],
-      "difficulty": "red"
-    },
-    {
-      "id": "piste_1358333546_10",
-      "name": "Piste 1358333546",
-      "type": "slope",
-      "from": "node_13",
-      "to": "node_0",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": -8,
-      "geometry": [
-        [
-          40.8045,
-          -3.970623
-        ],
-        [
-          40.804406,
-          -3.970597
-        ]
-      ],
-      "difficulty": "red"
-    },
-    {
-      "id": "piste_1358333546_20",
-      "name": "Piste 1358333546",
-      "type": "slope",
-      "from": "node_14",
-      "to": "node_0",
-      "distance": 0.3,
-      "duration": 1,
-      "elevation": -48,
-      "geometry": [
-        [
-          40.803929,
-          -3.974512
-        ],
-        [
-          40.803975,
-          -3.97413
-        ],
-        [
-          40.804251,
-          -3.972272
-        ],
-        [
-          40.804446,
-          -3.971016
-        ]
-      ],
-      "difficulty": "red"
-    },
-    {
-      "id": "piste_1358390134_1",
-      "name": "Piste 1358390134",
-      "type": "slope",
-      "from": "node_58",
-      "to": "node_45",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": -8,
-      "geometry": [
-        [
-          40.797306,
-          -3.97776
-        ],
-        [
-          40.797205,
-          -3.977717
-        ]
-      ],
-      "difficulty": "blue"
-    },
-    {
-      "id": "piste_1358390134_6",
-      "name": "Piste 1358390134",
-      "type": "slope",
-      "from": "node_45",
-      "to": "node_35",
-      "distance": 0.26,
-      "duration": 1,
-      "elevation": -41,
-      "geometry": [
-        [
-          40.79676,
-          -3.977505
-        ],
-        [
-          40.796727,
-          -3.977453
-        ],
-        [
-          40.796668,
-          -3.977311
-        ],
-        [
-          40.796605,
-          -3.977143
-        ],
-        [
-          40.796533,
-          -3.976923
-        ],
-        [
-          40.796477,
-          -3.976697
-        ],
-        [
-          40.796426,
-          -3.976502
-        ],
-        [
-          40.796344,
-          -3.976156
-        ],
-        [
-          40.79631,
-          -3.975924
-        ],
-        [
-          40.796258,
-          -3.975629
-        ],
-        [
-          40.796186,
-          -3.975154
-        ],
-        [
-          40.796121,
-          -3.974709
-        ],
-        [
-          40.796104,
-          -3.974539
-        ]
-      ],
-      "difficulty": "blue"
-    },
-    {
-      "id": "piste_1358390134_8",
-      "name": "Piste 1358390134",
-      "type": "slope",
-      "from": "node_35",
-      "to": "node_59",
-      "distance": 0.28,
-      "duration": 1,
-      "elevation": -44,
-      "geometry": [
-        [
-          40.795826,
-          -3.97467
-        ],
-        [
-          40.79585,
-          -3.974819
-        ],
-        [
-          40.795887,
-          -3.97516
-        ],
-        [
-          40.795936,
-          -3.975522
-        ],
-        [
-          40.795999,
-          -3.976011
-        ],
-        [
-          40.796022,
-          -3.976195
-        ],
-        [
-          40.796059,
-          -3.976365
-        ],
-        [
-          40.796118,
-          -3.976596
-        ],
-        [
-          40.796177,
-          -3.976793
-        ],
-        [
-          40.796241,
-          -3.977052
-        ],
-        [
-          40.796338,
-          -3.977312
-        ],
-        [
-          40.796409,
-          -3.9775
-        ],
-        [
-          40.79651,
-          -3.977764
-        ],
-        [
-          40.796554,
-          -3.977857
-        ]
-      ],
-      "difficulty": "blue"
-    },
-    {
-      "id": "piste_1358390134_11",
-      "name": "Piste 1358390134",
-      "type": "slope",
-      "from": "node_59",
-      "to": "node_58",
-      "distance": 0.07,
-      "duration": 1,
-      "elevation": -11,
-      "geometry": [
-        [
-          40.796748,
-          -3.978168
-        ],
-        [
-          40.796947,
-          -3.978173
-        ],
-        [
-          40.797241,
-          -3.978173
-        ],
-        [
-          40.797347,
-          -3.97818
-        ],
-        [
-          40.797308,
-          -3.978122
-        ]
-      ],
-      "difficulty": "blue"
-    },
-    {
-      "id": "piste_1358390138_1",
-      "name": "Piste 1358390138",
-      "type": "slope",
-      "from": "node_6",
-      "to": "node_37",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": -8,
-      "geometry": [
-        [
-          40.801181,
-          -3.972699
-        ],
-        [
-          40.801088,
-          -3.972793
-        ]
-      ],
-      "difficulty": "blue"
-    },
-    {
-      "id": "piste_1358390138_7",
-      "name": "Piste 1358390138",
-      "type": "slope",
-      "from": "node_37",
-      "to": "node_32",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": -8,
-      "geometry": [
-        [
-          40.8009,
-          -3.973196
-        ],
-        [
-          40.80081,
-          -3.973337
-        ]
-      ],
-      "difficulty": "blue"
-    },
-    {
-      "id": "piste_1358390138_11",
-      "name": "Piste 1358390138",
-      "type": "slope",
-      "from": "node_32",
-      "to": "node_7",
-      "distance": 0.46,
-      "duration": 1,
-      "elevation": -73,
-      "geometry": [
-        [
-          40.800524,
-          -3.973553
-        ],
-        [
-          40.800336,
-          -3.973827
-        ],
-        [
-          40.80005,
-          -3.974263
-        ],
-        [
-          40.799754,
-          -3.974715
-        ],
-        [
-          40.799481,
-          -3.975124
-        ],
-        [
-          40.799174,
-          -3.97559
-        ],
-        [
-          40.798789,
-          -3.97617
-        ],
-        [
-          40.79856,
-          -3.97652
-        ],
-        [
-          40.798154,
-          -3.977134
-        ],
-        [
-          40.797859,
-          -3.977579
-        ],
-        [
-          40.797809,
-          -3.977649
-        ]
-      ],
-      "difficulty": "blue"
-    },
-    {
-      "id": "piste_1358390138_12",
-      "name": "Piste 1358390138",
-      "type": "slope",
-      "from": "node_7",
-      "to": "node_58",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": -8,
-      "geometry": [
-        [
-          40.797809,
-          -3.977649
-        ],
-        [
-          40.797658,
-          -3.977825
-        ]
-      ],
-      "difficulty": "blue"
-    },
-    {
-      "id": "piste_1358390138_21",
-      "name": "Piste 1358390138",
-      "type": "slope",
-      "from": "node_58",
-      "to": "node_50",
-      "distance": 0.51,
-      "duration": 1,
-      "elevation": -81,
-      "geometry": [
-        [
-          40.797381,
-          -3.977778
-        ],
-        [
-          40.797576,
-          -3.977468
-        ],
-        [
-          40.797735,
-          -3.977209
-        ],
-        [
-          40.797984,
-          -3.976824
-        ],
-        [
-          40.798269,
-          -3.976373
-        ],
-        [
-          40.79842,
-          -3.976147
-        ],
-        [
-          40.798665,
-          -3.975774
-        ],
-        [
-          40.798942,
-          -3.97538
-        ],
-        [
-          40.799187,
-          -3.975011
-        ],
-        [
-          40.799419,
-          -3.974664
-        ],
-        [
-          40.799732,
-          -3.974197
-        ],
-        [
-          40.799979,
-          -3.973831
-        ],
-        [
-          40.800175,
-          -3.973541
-        ],
-        [
-          40.800421,
-          -3.973172
-        ]
-      ],
-      "difficulty": "blue"
-    },
-    {
-      "id": "piste_1358390138_24",
-      "name": "Piste 1358390138",
-      "type": "slope",
-      "from": "node_50",
-      "to": "node_37",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": -8,
-      "geometry": [
-        [
-          40.800558,
-          -3.973057
-        ],
-        [
-          40.800751,
-          -3.972934
-        ],
-        [
-          40.800875,
-          -3.972866
-        ],
-        [
-          40.800942,
-          -3.972829
-        ]
-      ],
-      "difficulty": "blue"
-    },
-    {
-      "id": "piste_1358390138_26",
-      "name": "Piste 1358390138",
-      "type": "slope",
-      "from": "node_37",
-      "to": "node_6",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": -8,
-      "geometry": [
-        [
-          40.801038,
-          -3.972745
-        ],
-        [
-          40.801111,
-          -3.972656
-        ]
-      ],
-      "difficulty": "blue"
-    },
-    {
-      "id": "piste_1358391326_3",
-      "name": "Piste 1358391326",
-      "type": "slope",
-      "from": "node_52",
-      "to": "node_27",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": -8,
-      "geometry": [
-        [
-          40.802305,
-          -3.970758
-        ],
-        [
-          40.801834,
-          -3.970778
-        ]
-      ],
-      "difficulty": "blue"
-    },
-    {
-      "id": "piste_1358391326_6",
-      "name": "Piste 1358391326",
-      "type": "slope",
-      "from": "node_27",
-      "to": "node_18",
-      "distance": 0.88,
-      "duration": 1,
-      "elevation": -140,
-      "geometry": [
-        [
-          40.801701,
-          -3.97078
-        ],
-        [
-          40.80155,
-          -3.970788
-        ],
-        [
-          40.801358,
-          -3.970804
-        ],
-        [
-          40.800897,
-          -3.970773
-        ],
-        [
-          40.800758,
-          -3.97076
-        ],
-        [
-          40.80049,
-          -3.970721
-        ],
-        [
-          40.800273,
-          -3.970693
-        ],
-        [
-          40.800081,
-          -3.970644
-        ],
-        [
-          40.799951,
-          -3.970592
-        ],
-        [
-          40.799721,
-          -3.970418
-        ],
-        [
-          40.799403,
-          -3.970127
-        ],
-        [
-          40.799209,
-          -3.969907
-        ],
-        [
-          40.799089,
-          -3.969724
-        ],
-        [
-          40.798971,
-          -3.969526
-        ],
-        [
-          40.798809,
-          -3.969227
-        ],
-        [
-          40.798667,
-          -3.968941
-        ],
-        [
-          40.798581,
-          -3.968774
-        ],
-        [
-          40.798536,
-          -3.968638
-        ],
-        [
-          40.798469,
-          -3.968472
-        ],
-        [
-          40.798379,
-          -3.968301
-        ],
-        [
-          40.798347,
-          -3.968123
-        ],
-        [
-          40.798322,
-          -3.967945
-        ],
-        [
-          40.798285,
-          -3.967711
-        ],
-        [
-          40.79826,
-          -3.967513
-        ],
-        [
-          40.798223,
-          -3.967277
-        ],
-        [
-          40.798197,
-          -3.967132
-        ],
-        [
-          40.798171,
-          -3.966888
-        ],
-        [
-          40.798157,
-          -3.966689
-        ],
-        [
-          40.798135,
-          -3.966453
-        ],
-        [
-          40.79812,
-          -3.966248
-        ],
-        [
-          40.798119,
-          -3.965936
-        ],
-        [
-          40.798147,
-          -3.965606
-        ],
-        [
-          40.798181,
-          -3.965292
-        ],
-        [
-          40.798243,
-          -3.964959
-        ],
-        [
-          40.79834,
-          -3.964541
-        ],
-        [
-          40.798439,
-          -3.964157
-        ],
-        [
-          40.798528,
-          -3.963735
-        ],
-        [
-          40.798602,
-          -3.963434
-        ]
-      ],
-      "difficulty": "blue"
-    },
-    {
-      "id": "piste_1358391326_13",
-      "name": "Piste 1358391326",
-      "type": "slope",
-      "from": "node_18",
-      "to": "node_27",
-      "distance": 0.86,
-      "duration": 1,
-      "elevation": -137,
-      "geometry": [
-        [
-          40.798804,
-          -3.963514
-        ],
-        [
-          40.798719,
-          -3.963806
-        ],
-        [
-          40.798597,
-          -3.964251
-        ],
-        [
-          40.798469,
-          -3.964621
-        ],
-        [
-          40.798426,
-          -3.964863
-        ],
-        [
-          40.798345,
-          -3.965378
-        ],
-        [
-          40.798302,
-          -3.965778
-        ],
-        [
-          40.7983,
-          -3.966113
-        ],
-        [
-          40.7983,
-          -3.966362
-        ],
-        [
-          40.798316,
-          -3.966504
-        ],
-        [
-          40.798337,
-          -3.96662
-        ],
-        [
-          40.798327,
-          -3.966738
-        ],
-        [
-          40.798323,
-          -3.966936
-        ],
-        [
-          40.798351,
-          -3.967202
-        ],
-        [
-          40.798396,
-          -3.967336
-        ],
-        [
-          40.798432,
-          -3.967497
-        ],
-        [
-          40.798436,
-          -3.967711
-        ],
-        [
-          40.798459,
-          -3.967824
-        ],
-        [
-          40.798473,
-          -3.968014
-        ],
-        [
-          40.798503,
-          -3.968183
-        ],
-        [
-          40.798601,
-          -3.968436
-        ],
-        [
-          40.798737,
-          -3.96876
-        ],
-        [
-          40.798891,
-          -3.969069
-        ],
-        [
-          40.799096,
-          -3.969398
-        ],
-        [
-          40.799326,
-          -3.969712
-        ],
-        [
-          40.799496,
-          -3.969932
-        ],
-        [
-          40.79958,
-          -3.970015
-        ],
-        [
-          40.799734,
-          -3.97015
-        ],
-        [
-          40.799951,
-          -3.970286
-        ],
-        [
-          40.80016,
-          -3.970388
-        ],
-        [
-          40.800347,
-          -3.970447
-        ],
-        [
-          40.800601,
-          -3.970477
-        ],
-        [
-          40.80096,
-          -3.970538
-        ],
-        [
-          40.801181,
-          -3.970554
-        ],
-        [
-          40.801456,
-          -3.970565
-        ],
-        [
-          40.801786,
-          -3.970556
-        ]
-      ],
-      "difficulty": "blue"
-    },
-    {
-      "id": "piste_1358391326_15",
-      "name": "Piste 1358391326",
-      "type": "slope",
-      "from": "node_27",
-      "to": "node_52",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": -9,
-      "geometry": [
-        [
-          40.801906,
-          -3.970557
-        ],
-        [
-          40.802197,
-          -3.970554
-        ],
-        [
-          40.802487,
-          -3.970556
-        ]
-      ],
-      "difficulty": "blue"
-    },
-    {
-      "id": "piste_1358391328_2",
-      "name": "Piste 1358391328",
-      "type": "slope",
-      "from": "node_28",
-      "to": "node_27",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": -8,
-      "geometry": [
-        [
-          40.801743,
-          -3.971115
-        ],
-        [
-          40.801803,
-          -3.970859
-        ]
-      ],
-      "difficulty": "green"
-    },
-    {
-      "id": "piste_1358391328_5",
-      "name": "Piste 1358391328",
-      "type": "slope",
-      "from": "node_27",
-      "to": "node_28",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": -8,
-      "geometry": [
-        [
-          40.801776,
-          -3.970776
-        ],
-        [
-          40.801724,
-          -3.970931
-        ]
-      ],
-      "difficulty": "green"
-    },
-    {
-      "id": "piste_1358559826_0",
-      "name": "Piste 1358559826",
-      "type": "slope",
-      "from": "node_8",
-      "to": "node_60",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": -8,
-      "geometry": [
-        [
-          40.797588,
-          -3.973038
-        ],
-        [
-          40.797368,
-          -3.972985
-        ]
-      ],
-      "difficulty": "blue"
-    },
-    {
-      "id": "piste_1358559826_2",
-      "name": "Piste 1358559826",
-      "type": "slope",
-      "from": "node_60",
-      "to": "node_3",
-      "distance": 0.09,
-      "duration": 1,
-      "elevation": -14,
-      "geometry": [
-        [
-          40.797114,
-          -3.972896
-        ],
-        [
-          40.796871,
-          -3.97284
-        ],
-        [
-          40.796641,
-          -3.972765
-        ],
-        [
-          40.796359,
-          -3.972684
-        ]
-      ],
-      "difficulty": "blue"
-    },
-    {
-      "id": "piste_1358559826_13",
-      "name": "Piste 1358559826",
-      "type": "slope",
-      "from": "node_3",
-      "to": "node_29",
-      "distance": 0.19,
-      "duration": 1,
-      "elevation": -30,
-      "geometry": [
-        [
-          40.795895,
-          -3.972583
-        ],
-        [
-          40.795783,
-          -3.972605
-        ],
-        [
-          40.795506,
-          -3.972638
-        ],
-        [
-          40.795502,
-          -3.972669
-        ],
-        [
-          40.795479,
-          -3.972856
-        ],
-        [
-          40.795449,
-          -3.973044
-        ],
-        [
-          40.795455,
-          -3.97308
-        ],
-        [
-          40.795516,
-          -3.97351
-        ],
-        [
-          40.796128,
-          -3.973349
-        ]
-      ],
-      "difficulty": "blue"
-    },
-    {
-      "id": "piste_1358559826_15",
-      "name": "Piste 1358559826",
-      "type": "slope",
-      "from": "node_29",
-      "to": "node_10",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": -8,
-      "geometry": [
-        [
-          40.796193,
-          -3.97338
-        ],
-        [
-          40.796465,
-          -3.973508
-        ]
-      ],
-      "difficulty": "blue"
-    },
-    {
-      "id": "piste_1358559826_17",
-      "name": "Piste 1358559826",
-      "type": "slope",
-      "from": "node_10",
-      "to": "node_36",
-      "distance": 0.08,
-      "duration": 1,
-      "elevation": -12,
-      "geometry": [
-        [
-          40.796761,
-          -3.973432
-        ],
-        [
-          40.797476,
-          -3.973312
-        ]
-      ],
-      "difficulty": "blue"
-    },
-    {
-      "id": "piste_1358559827_0",
-      "name": "Piste 1358559827",
-      "type": "slope",
-      "from": "node_60",
-      "to": "node_3",
-      "distance": 0.11,
-      "duration": 1,
-      "elevation": -17,
-      "geometry": [
-        [
-          40.797356,
-          -3.972738
-        ],
-        [
-          40.797058,
-          -3.972754
-        ],
-        [
-          40.796812,
-          -3.972748
-        ],
-        [
-          40.796641,
-          -3.972765
-        ],
-        [
-          40.796359,
-          -3.972684
-        ]
-      ],
-      "difficulty": "blue"
-    },
-    {
-      "id": "piste_1358559827_9",
-      "name": "Piste 1358559827",
-      "type": "slope",
-      "from": "node_3",
-      "to": "node_61",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": -8,
-      "geometry": [
-        [
-          40.796065,
-          -3.972289
-        ],
-        [
-          40.795883,
-          -3.972215
-        ]
-      ],
-      "difficulty": "blue"
-    },
-    {
-      "id": "piste_1358559827_13",
-      "name": "Piste 1358559827",
-      "type": "slope",
-      "from": "node_61",
-      "to": "node_1",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": -8,
-      "geometry": [
-        [
-          40.796101,
-          -3.971853
-        ],
-        [
-          40.796229,
-          -3.971703
-        ]
-      ],
-      "difficulty": "blue"
-    },
-    {
-      "id": "piste_1358559827_14",
-      "name": "Piste 1358559827",
-      "type": "slope",
-      "from": "node_1",
-      "to": "node_38",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": -8,
-      "geometry": [
-        [
-          40.796229,
-          -3.971703
-        ],
-        [
-          40.796426,
-          -3.971426
-        ]
-      ],
-      "difficulty": "blue"
-    },
-    {
-      "id": "piste_1358559827_15",
-      "name": "Piste 1358559827",
-      "type": "slope",
-      "from": "node_38",
-      "to": "node_39",
-      "distance": 0.14,
-      "duration": 1,
-      "elevation": -22,
-      "geometry": [
-        [
-          40.796426,
-          -3.971426
-        ],
-        [
-          40.796674,
-          -3.971255
-        ],
-        [
-          40.796767,
-          -3.971362
-        ],
-        [
-          40.797035,
-          -3.971686
-        ],
-        [
-          40.797177,
-          -3.971839
-        ],
-        [
-          40.797316,
-          -3.972003
-        ],
-        [
-          40.797421,
-          -3.972126
-        ]
-      ],
-      "difficulty": "blue"
-    },
-    {
-      "id": "piste_1358559827_17",
-      "name": "Piste 1358559827",
-      "type": "slope",
-      "from": "node_39",
-      "to": "node_60",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": -8,
-      "geometry": [
-        [
-          40.79736,
-          -3.972443
-        ],
-        [
-          40.797356,
-          -3.972738
-        ]
-      ],
-      "difficulty": "blue"
-    },
-    {
-      "id": "piste_1359146858_7",
-      "name": "Piste 1359146858",
-      "type": "slope",
-      "from": "node_40",
-      "to": "node_29",
-      "distance": 0.82,
-      "duration": 1,
-      "elevation": -131,
-      "geometry": [
-        [
-          40.788897,
-          -3.975288
-        ],
-        [
-          40.789248,
-          -3.975191
-        ],
-        [
-          40.790256,
-          -3.974929
-        ],
-        [
-          40.790315,
-          -3.974882
-        ],
-        [
-          40.791016,
-          -3.974722
-        ],
-        [
-          40.791839,
-          -3.974521
-        ],
-        [
-          40.792638,
-          -3.97431
-        ],
-        [
-          40.793541,
-          -3.974073
-        ],
-        [
-          40.794562,
-          -3.973817
-        ],
-        [
-          40.795161,
-          -3.973645
-        ],
-        [
-          40.79533,
-          -3.9736
-        ],
-        [
-          40.795439,
-          -3.973578
-        ],
-        [
-          40.796133,
-          -3.973391
-        ]
-      ],
-      "difficulty": "blue"
-    },
-    {
-      "id": "piste_1359146858_10",
-      "name": "Piste 1359146858",
-      "type": "slope",
-      "from": "node_29",
-      "to": "node_10",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": -8,
-      "geometry": [
-        [
-          40.796465,
-          -3.973508
-        ],
-        [
-          40.796761,
-          -3.973432
-        ]
-      ],
-      "difficulty": "blue"
-    },
-    {
-      "id": "piste_1359146858_11",
-      "name": "Piste 1359146858",
-      "type": "slope",
-      "from": "node_10",
-      "to": "node_36",
-      "distance": 0.08,
-      "duration": 1,
-      "elevation": -12,
-      "geometry": [
-        [
-          40.796761,
-          -3.973432
-        ],
-        [
-          40.797476,
-          -3.973312
-        ]
-      ],
-      "difficulty": "blue"
-    },
-    {
-      "id": "piste_1359146858_14",
-      "name": "Piste 1359146858",
-      "type": "slope",
-      "from": "node_36",
-      "to": "node_10",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": -8,
-      "geometry": [
-        [
-          40.79722,
-          -3.973523
-        ],
-        [
-          40.79678,
-          -3.9736
-        ]
-      ],
-      "difficulty": "blue"
-    },
-    {
-      "id": "piste_1359146858_16",
-      "name": "Piste 1359146858",
-      "type": "slope",
-      "from": "node_10",
-      "to": "node_40",
-      "distance": 0.9,
-      "duration": 1,
-      "elevation": -144,
-      "geometry": [
-        [
-          40.796719,
-          -3.973617
-        ],
-        [
-          40.796139,
-          -3.973775
-        ],
-        [
-          40.796019,
-          -3.973807
-        ],
-        [
-          40.795895,
-          -3.973852
-        ],
-        [
-          40.795837,
-          -3.973894
-        ],
-        [
-          40.795448,
-          -3.974024
-        ],
-        [
-          40.795112,
-          -3.974138
-        ],
-        [
-          40.794278,
-          -3.974318
-        ],
-        [
-          40.793903,
-          -3.974434
-        ],
-        [
-          40.793243,
-          -3.974621
-        ],
-        [
-          40.792629,
-          -3.974767
-        ],
-        [
-          40.791956,
-          -3.974929
-        ],
-        [
-          40.791311,
-          -3.975087
-        ],
-        [
-          40.790579,
-          -3.97527
-        ],
-        [
-          40.789893,
-          -3.97544
-        ],
-        [
-          40.789508,
-          -3.975534
-        ],
-        [
-          40.789221,
-          -3.975621
-        ],
-        [
-          40.788775,
-          -3.975736
-        ]
-      ],
-      "difficulty": "blue"
-    },
-    {
-      "id": "piste_1359146865_8",
-      "name": "Piste 1359146865",
-      "type": "slope",
-      "from": "node_40",
-      "to": "node_62",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": -8,
-      "geometry": [
-        [
-          40.788421,
-          -3.975172
-        ],
-        [
-          40.788573,
-          -3.974757
-        ]
-      ],
-      "difficulty": "blue"
-    },
-    {
-      "id": "piste_1359146865_10",
-      "name": "Piste 1359146865",
-      "type": "slope",
-      "from": "node_62",
-      "to": "node_40",
-      "distance": 1.56,
-      "duration": 3,
-      "elevation": -249,
-      "geometry": [
-        [
-          40.788714,
-          -3.974787
-        ],
-        [
-          40.789064,
-          -3.974734
-        ],
-        [
-          40.789596,
-          -3.974602
-        ],
-        [
-          40.790165,
-          -3.974452
-        ],
-        [
-          40.790617,
-          -3.974357
-        ],
-        [
-          40.790907,
-          -3.974304
-        ],
-        [
-          40.791194,
-          -3.974227
-        ],
-        [
-          40.79158,
-          -3.974146
-        ],
-        [
-          40.791973,
-          -3.974042
-        ],
-        [
-          40.792475,
-          -3.973848
-        ],
-        [
-          40.79283,
-          -3.97375
-        ],
-        [
-          40.792973,
-          -3.97371
-        ],
-        [
-          40.793168,
-          -3.973647
-        ],
-        [
-          40.793391,
-          -3.973598
-        ],
-        [
-          40.794207,
-          -3.973395
-        ],
-        [
-          40.794825,
-          -3.973239
-        ],
-        [
-          40.795455,
-          -3.97308
-        ],
-        [
-          40.795516,
-          -3.97351
-        ],
-        [
-          40.795413,
-          -3.973546
-        ],
-        [
-          40.79533,
-          -3.9736
-        ],
-        [
-          40.795161,
-          -3.973645
-        ],
-        [
-          40.794562,
-          -3.973817
-        ],
-        [
-          40.793541,
-          -3.974073
-        ],
-        [
-          40.792638,
-          -3.97431
-        ],
-        [
-          40.791839,
-          -3.974521
-        ],
-        [
-          40.791016,
-          -3.974722
-        ],
-        [
-          40.790315,
-          -3.974882
-        ],
-        [
-          40.79025,
-          -3.974896
-        ],
-        [
-          40.788786,
-          -3.97527
-        ]
-      ],
-      "difficulty": "blue"
-    },
-    {
-      "id": "piste_1359914625_0",
-      "name": "Piste 1359914625",
-      "type": "slope",
-      "from": "node_40",
-      "to": "node_63",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": -8,
-      "geometry": [
-        [
-          40.78853,
-          -3.975856
-        ],
-        [
-          40.788691,
-          -3.976115
-        ]
-      ],
-      "difficulty": "blue"
-    },
-    {
-      "id": "piste_1359914625_1",
-      "name": "Piste 1359914625",
-      "type": "slope",
-      "from": "node_63",
-      "to": "node_41",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": -8,
-      "geometry": [
-        [
-          40.788691,
-          -3.976115
-        ],
-        [
-          40.788874,
-          -3.976356
-        ],
-        [
-          40.788966,
-          -3.976479
-        ]
-      ],
-      "difficulty": "blue"
-    },
-    {
-      "id": "piste_1359914625_6",
-      "name": "Piste 1359914625",
-      "type": "slope",
-      "from": "node_41",
-      "to": "node_63",
-      "distance": 0.07,
-      "duration": 1,
-      "elevation": -11,
-      "geometry": [
-        [
-          40.789177,
-          -3.976396
-        ],
-        [
-          40.789029,
-          -3.976206
-        ],
-        [
-          40.788925,
-          -3.976013
-        ],
-        [
-          40.788821,
-          -3.975833
-        ],
-        [
-          40.788775,
-          -3.975736
-        ]
-      ],
-      "difficulty": "blue"
-    },
-    {
-      "id": "piste_1359914626_3",
-      "name": "Piste 1359914626",
-      "type": "slope",
-      "from": "node_11",
-      "to": "node_41",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": -8,
-      "geometry": [
-        [
-          40.788959,
-          -3.976906
-        ],
-        [
-          40.78898,
-          -3.976764
-        ]
-      ],
-      "difficulty": "blue"
-    },
-    {
-      "id": "piste_1359914626_11",
-      "name": "Piste 1359914626",
-      "type": "slope",
-      "from": "node_41",
-      "to": "node_10",
-      "distance": 0.85,
-      "duration": 1,
-      "elevation": -136,
-      "geometry": [
-        [
-          40.789438,
-          -3.976489
-        ],
-        [
-          40.789486,
-          -3.976479
-        ],
-        [
-          40.789577,
-          -3.976458
-        ],
-        [
-          40.789905,
-          -3.976343
-        ],
-        [
-          40.790063,
-          -3.976269
-        ],
-        [
-          40.790438,
-          -3.976119
-        ],
-        [
-          40.790696,
-          -3.976017
-        ],
-        [
-          40.791147,
-          -3.975833
-        ],
-        [
-          40.791222,
-          -3.975804
-        ],
-        [
-          40.79162,
-          -3.975637
-        ],
-        [
-          40.791811,
-          -3.975551
-        ],
-        [
-          40.792148,
-          -3.975428
-        ],
-        [
-          40.792312,
-          -3.97535
-        ],
-        [
-          40.79257,
-          -3.97524
-        ],
-        [
-          40.79323,
-          -3.974951
-        ],
-        [
-          40.793805,
-          -3.974752
-        ],
-        [
-          40.794247,
-          -3.974645
-        ],
-        [
-          40.794398,
-          -3.974597
-        ],
-        [
-          40.794601,
-          -3.974538
-        ],
-        [
-          40.794804,
-          -3.974463
-        ],
-        [
-          40.794997,
-          -3.974379
-        ],
-        [
-          40.795228,
-          -3.974277
-        ],
-        [
-          40.795724,
-          -3.974071
-        ],
-        [
-          40.79602,
-          -3.97388
-        ],
-        [
-          40.796139,
-          -3.973775
-        ],
-        [
-          40.796719,
-          -3.973617
-        ]
-      ],
-      "difficulty": "blue"
-    },
-    {
-      "id": "piste_1359914626_24",
-      "name": "Piste 1359914626",
-      "type": "slope",
-      "from": "node_10",
-      "to": "node_35",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": -9,
-      "geometry": [
-        [
-          40.796472,
-          -3.973915
-        ],
-        [
-          40.795988,
-          -3.974135
-        ]
-      ],
-      "difficulty": "blue"
-    },
-    {
-      "id": "piste_1359914626_25",
-      "name": "Piste 1359914626",
-      "type": "slope",
-      "from": "node_35",
-      "to": "node_11",
-      "distance": 0.79,
-      "duration": 1,
-      "elevation": -126,
-      "geometry": [
-        [
-          40.795988,
-          -3.974135
-        ],
-        [
-          40.794922,
-          -3.974661
-        ],
-        [
-          40.794509,
-          -3.974786
-        ],
-        [
-          40.794268,
-          -3.974897
-        ],
-        [
-          40.793855,
-          -3.975049
-        ],
-        [
-          40.793273,
-          -3.975278
-        ],
-        [
-          40.792576,
-          -3.975578
-        ],
-        [
-          40.792345,
-          -3.975685
-        ],
-        [
-          40.791874,
-          -3.975903
-        ],
-        [
-          40.791526,
-          -3.976058
-        ],
-        [
-          40.790943,
-          -3.976316
-        ],
-        [
-          40.790444,
-          -3.976541
-        ],
-        [
-          40.789944,
-          -3.976767
-        ],
-        [
-          40.789725,
-          -3.976863
-        ],
-        [
-          40.789388,
-          -3.977013
-        ],
-        [
-          40.789269,
-          -3.977027
-        ]
-      ],
-      "difficulty": "blue"
-    },
-    {
       "id": "piste_1359914627_2",
       "name": "Tubo",
       "type": "slope",
       "from": "node_11",
-      "to": "node_41",
-      "distance": 0.05,
+      "to": "node_40",
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -12,
       "geometry": [
         [
           40.789085,
@@ -6540,264 +3442,15 @@
       "difficulty": "blue"
     },
     {
-      "id": "piste_1359914640_1",
-      "name": "Piste 1359914640",
-      "type": "slope",
-      "from": "node_33",
-      "to": "node_31",
-      "distance": 0.22,
-      "duration": 1,
-      "elevation": -35,
-      "geometry": [
-        [
-          40.799963,
-          -3.978413
-        ],
-        [
-          40.800107,
-          -3.97821
-        ],
-        [
-          40.800264,
-          -3.977861
-        ],
-        [
-          40.800373,
-          -3.977547
-        ],
-        [
-          40.800444,
-          -3.977343
-        ],
-        [
-          40.800522,
-          -3.977053
-        ],
-        [
-          40.800593,
-          -3.976691
-        ],
-        [
-          40.800615,
-          -3.976493
-        ],
-        [
-          40.800625,
-          -3.976327
-        ],
-        [
-          40.800628,
-          -3.976073
-        ]
-      ],
-      "difficulty": "green"
-    },
-    {
-      "id": "piste_1359914640_5",
-      "name": "Piste 1359914640",
-      "type": "slope",
-      "from": "node_31",
-      "to": "node_33",
-      "distance": 0.23,
-      "duration": 1,
-      "elevation": -36,
-      "geometry": [
-        [
-          40.800777,
-          -3.975934
-        ],
-        [
-          40.800759,
-          -3.97649
-        ],
-        [
-          40.800729,
-          -3.976788
-        ],
-        [
-          40.800684,
-          -3.977096
-        ],
-        [
-          40.800631,
-          -3.977359
-        ],
-        [
-          40.800556,
-          -3.977609
-        ],
-        [
-          40.800446,
-          -3.97793
-        ],
-        [
-          40.800319,
-          -3.978228
-        ],
-        [
-          40.800185,
-          -3.978445
-        ]
-      ],
-      "difficulty": "green"
-    },
-    {
-      "id": "piste_1359914641_1",
-      "name": "Piste 1359914641",
-      "type": "slope",
-      "from": "node_33",
-      "to": "node_7",
-      "distance": 0.24,
-      "duration": 1,
-      "elevation": -38,
-      "geometry": [
-        [
-          40.799789,
-          -3.978861
-        ],
-        [
-          40.799671,
-          -3.978912
-        ],
-        [
-          40.799541,
-          -3.978934
-        ],
-        [
-          40.799363,
-          -3.978938
-        ],
-        [
-          40.799167,
-          -3.97891
-        ],
-        [
-          40.799029,
-          -3.978877
-        ],
-        [
-          40.79896,
-          -3.97886
-        ],
-        [
-          40.798812,
-          -3.978818
-        ],
-        [
-          40.798532,
-          -3.97869
-        ],
-        [
-          40.798399,
-          -3.97862
-        ],
-        [
-          40.798005,
-          -3.978339
-        ],
-        [
-          40.797766,
-          -3.978163
-        ]
-      ],
-      "difficulty": "blue"
-    },
-    {
-      "id": "piste_1359914641_6",
-      "name": "Piste 1359914641",
-      "type": "slope",
-      "from": "node_7",
-      "to": "node_64",
-      "distance": 0.2,
-      "duration": 1,
-      "elevation": -32,
-      "geometry": [
-        [
-          40.797949,
-          -3.978141
-        ],
-        [
-          40.798073,
-          -3.978259
-        ],
-        [
-          40.798248,
-          -3.978389
-        ],
-        [
-          40.798503,
-          -3.978547
-        ],
-        [
-          40.798661,
-          -3.978614
-        ],
-        [
-          40.798795,
-          -3.97867
-        ],
-        [
-          40.798968,
-          -3.978726
-        ],
-        [
-          40.799136,
-          -3.978771
-        ],
-        [
-          40.799274,
-          -3.978794
-        ],
-        [
-          40.799388,
-          -3.978802
-        ],
-        [
-          40.799515,
-          -3.978781
-        ],
-        [
-          40.79962,
-          -3.978743
-        ]
-      ],
-      "difficulty": "blue"
-    },
-    {
-      "id": "piste_1359914641_7",
-      "name": "Piste 1359914641",
-      "type": "slope",
-      "from": "node_64",
-      "to": "node_33",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": -8,
-      "geometry": [
-        [
-          40.79962,
-          -3.978743
-        ],
-        [
-          40.799748,
-          -3.978674
-        ]
-      ],
-      "difficulty": "blue"
-    },
-    {
-      "id": "piste_1467384414_0",
+      "id": "piste_1467384414_1",
       "name": "Valdemartín II",
       "type": "slope",
-      "from": "node_19",
-      "to": "node_44",
-      "distance": 0.15,
+      "from": "node_55",
+      "to": "node_43",
+      "distance": 0.12,
       "duration": 1,
-      "elevation": -24,
+      "elevation": -43,
       "geometry": [
-        [
-          40.794579,
-          -3.967912
-        ],
         [
           40.794788,
           -3.9682
@@ -6813,11 +3466,11 @@
       "id": "piste_1550630206_0",
       "name": "Pradera II",
       "type": "slope",
-      "from": "node_56",
-      "to": "node_60",
-      "distance": 0.05,
+      "from": "node_32",
+      "to": "node_8",
+      "distance": 0.04,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -2,
       "geometry": [
         [
           40.797595,
@@ -6831,107 +3484,65 @@
       "difficulty": "green"
     },
     {
-      "id": "piste_1550630206_2",
-      "name": "Pradera II",
-      "type": "slope",
-      "from": "node_60",
-      "to": "node_36",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": -8,
-      "geometry": [
-        [
-          40.797614,
-          -3.973009
-        ],
-        [
-          40.797651,
-          -3.973105
-        ]
-      ],
-      "difficulty": "green"
-    },
-    {
-      "id": "piste_1550630206_4",
-      "name": "Pradera II",
-      "type": "slope",
-      "from": "node_36",
-      "to": "node_8",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": -8,
-      "geometry": [
-        [
-          40.797728,
-          -3.973276
-        ],
-        [
-          40.797832,
-          -3.973367
-        ]
-      ],
-      "difficulty": "green"
-    },
-    {
-      "id": "walk_node_0_node_2",
-      "name": "Walk: Del Arroyo (Base) ↔ Pepe Arias (Base)",
+      "id": "walk_node_0_node_24",
+      "name": "Walk: Del Arroyo (Base) ↔ Collado (Mid-Station / Hub)",
       "type": "walk",
       "from": "node_0",
-      "to": "node_2",
-      "distance": 0.09,
-      "duration": 1,
-      "elevation": 0,
+      "to": "node_24",
+      "distance": 0.14,
+      "duration": 2,
+      "elevation": 21,
       "bidirectional": true,
       "geometry": [
         [
-          40.804202,
-          -3.97079
+          40.804087,
+          -3.970874
         ],
         [
-          40.803483,
-          -3.971229
+          40.80288,
+          -3.970445
         ]
       ]
     },
     {
-      "id": "walk_node_0_node_13",
+      "id": "walk_node_0_node_18",
       "name": "Walk: Del Arroyo (Base) ↔ Peña del Águila (Base)",
       "type": "walk",
       "from": "node_0",
-      "to": "node_13",
-      "distance": 0.03,
+      "to": "node_18",
+      "distance": 0.04,
       "duration": 1,
-      "elevation": 0,
+      "elevation": -1,
       "bidirectional": true,
       "geometry": [
         [
-          40.804202,
-          -3.97079
+          40.804087,
+          -3.970874
         ],
         [
-          40.804465,
-          -3.970674
+          40.804466,
+          -3.970769
         ]
       ]
     },
     {
-      "id": "walk_node_0_node_15",
+      "id": "walk_node_0_node_22",
       "name": "Walk: Del Arroyo (Base) ↔ Escuela I (Base)",
       "type": "walk",
       "from": "node_0",
-      "to": "node_15",
-      "distance": 0.05,
+      "to": "node_22",
+      "distance": 0.07,
       "duration": 1,
-      "elevation": 0,
+      "elevation": -3,
       "bidirectional": true,
       "geometry": [
         [
-          40.804202,
-          -3.97079
+          40.804087,
+          -3.970874
         ],
         [
-          40.804223,
-          -3.970215
+          40.804281,
+          -3.970118
         ]
       ]
     },
@@ -6943,117 +3554,33 @@
       "to": "node_3",
       "distance": 0.07,
       "duration": 1,
-      "elevation": 0,
+      "elevation": -2,
       "bidirectional": true,
       "geometry": [
         [
-          40.796186,
-          -3.971697
+          40.796173,
+          -3.971696
         ],
         [
-          40.796107,
-          -3.972572
+          40.796133,
+          -3.972544
         ]
       ]
     },
     {
-      "id": "walk_node_1_node_38",
-      "name": "Walk: Del Arroyo (Summit / Top) ↔ Junction: Quinta Avenida",
-      "type": "walk",
-      "from": "node_1",
-      "to": "node_38",
-      "distance": 0.03,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          40.796186,
-          -3.971697
-        ],
-        [
-          40.796466,
-          -3.971569
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_1_node_61",
-      "name": "Walk: Del Arroyo (Summit / Top) ↔ Junction #62",
-      "type": "walk",
-      "from": "node_1",
-      "to": "node_61",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          40.796186,
-          -3.971697
-        ],
-        [
-          40.795947,
-          -3.972049
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_2_node_13",
-      "name": "Walk: Pepe Arias (Base) ↔ Peña del Águila (Base)",
-      "type": "walk",
-      "from": "node_2",
-      "to": "node_13",
-      "distance": 0.12,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          40.803483,
-          -3.971229
-        ],
-        [
-          40.804465,
-          -3.970674
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_2_node_15",
-      "name": "Walk: Pepe Arias (Base) ↔ Escuela I (Base)",
-      "type": "walk",
-      "from": "node_2",
-      "to": "node_15",
-      "distance": 0.12,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          40.803483,
-          -3.971229
-        ],
-        [
-          40.804223,
-          -3.970215
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_2_node_17",
+      "id": "walk_node_2_node_24",
       "name": "Walk: Pepe Arias (Base) ↔ Collado (Mid-Station / Hub)",
       "type": "walk",
       "from": "node_2",
-      "to": "node_17",
-      "distance": 0.09,
+      "to": "node_24",
+      "distance": 0.1,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 15,
       "bidirectional": true,
       "geometry": [
         [
-          40.803483,
-          -3.971229
+          40.803505,
+          -3.971252
         ],
         [
           40.80288,
@@ -7062,23 +3589,44 @@
       ]
     },
     {
-      "id": "walk_node_2_node_22",
-      "name": "Walk: Pepe Arias (Base) ↔ Escuela III (Base)",
+      "id": "walk_node_2_node_18",
+      "name": "Walk: Pepe Arias (Base) ↔ Peña del Águila (Base)",
       "type": "walk",
       "from": "node_2",
-      "to": "node_22",
-      "distance": 0.1,
+      "to": "node_18",
+      "distance": 0.11,
       "duration": 1,
-      "elevation": 0,
+      "elevation": -7,
       "bidirectional": true,
       "geometry": [
         [
-          40.803483,
-          -3.971229
+          40.803505,
+          -3.971252
         ],
         [
-          40.802631,
-          -3.971617
+          40.804466,
+          -3.970769
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_2_node_22",
+      "name": "Walk: Pepe Arias (Base) ↔ Escuela I (Base)",
+      "type": "walk",
+      "from": "node_2",
+      "to": "node_22",
+      "distance": 0.13,
+      "duration": 2,
+      "elevation": -9,
+      "bidirectional": true,
+      "geometry": [
+        [
+          40.803505,
+          -3.971252
+        ],
+        [
+          40.804281,
+          -3.970118
         ]
       ]
     },
@@ -7088,60 +3636,39 @@
       "type": "walk",
       "from": "node_3",
       "to": "node_10",
-      "distance": 0.12,
+      "distance": 0.11,
       "duration": 1,
-      "elevation": 0,
+      "elevation": -19,
       "bidirectional": true,
       "geometry": [
         [
-          40.796107,
-          -3.972572
+          40.796133,
+          -3.972544
         ],
         [
-          40.796657,
-          -3.973739
+          40.796612,
+          -3.973705
         ]
       ]
     },
     {
-      "id": "walk_node_3_node_29",
+      "id": "walk_node_3_node_20",
       "name": "Walk: Pepe Arias (Summit / Top) ↔ Junction: Bola II",
       "type": "walk",
       "from": "node_3",
-      "to": "node_29",
-      "distance": 0.07,
+      "to": "node_20",
+      "distance": 0.06,
       "duration": 1,
-      "elevation": 0,
+      "elevation": -6,
       "bidirectional": true,
       "geometry": [
         [
-          40.796107,
-          -3.972572
+          40.796133,
+          -3.972544
         ],
         [
-          40.796199,
-          -3.973356
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_3_node_61",
-      "name": "Walk: Pepe Arias (Summit / Top) ↔ Junction #62",
-      "type": "walk",
-      "from": "node_3",
-      "to": "node_61",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          40.796107,
-          -3.972572
-        ],
-        [
-          40.795947,
-          -3.972049
+          40.796124,
+          -3.973203
         ]
       ]
     },
@@ -7151,207 +3678,102 @@
       "type": "walk",
       "from": "node_4",
       "to": "node_8",
-      "distance": 0.11,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          40.797775,
-          -3.971844
-        ],
-        [
-          40.797682,
-          -3.973188
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_4_node_20",
-      "name": "Walk: Valdemartín I (Base) ↔ Piornal (Base)",
-      "type": "walk",
-      "from": "node_4",
-      "to": "node_20",
       "distance": 0.13,
       "duration": 2,
-      "elevation": 0,
+      "elevation": -9,
       "bidirectional": true,
       "geometry": [
         [
-          40.797775,
-          -3.971844
+          40.797712,
+          -3.971694
         ],
         [
-          40.798899,
-          -3.971645
+          40.797624,
+          -3.973177
         ]
       ]
     },
     {
-      "id": "walk_node_4_node_39",
+      "id": "walk_node_4_node_32",
       "name": "Walk: Valdemartín I (Base) ↔ Junction: Quinta Avenida",
       "type": "walk",
       "from": "node_4",
-      "to": "node_39",
-      "distance": 0.06,
+      "to": "node_32",
+      "distance": 0.05,
       "duration": 1,
-      "elevation": 0,
+      "elevation": -7,
       "bidirectional": true,
       "geometry": [
         [
-          40.797775,
-          -3.971844
+          40.797712,
+          -3.971694
         ],
         [
-          40.797509,
-          -3.972437
+          40.79764,
+          -3.972284
         ]
       ]
     },
     {
-      "id": "walk_node_4_node_56",
-      "name": "Walk: Valdemartín I (Base) ↔ Junction: Pradera II",
+      "id": "walk_node_4_node_35",
+      "name": "Walk: Valdemartín I (Base) ↔ Piornal (Base)",
       "type": "walk",
       "from": "node_4",
-      "to": "node_56",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          40.797775,
-          -3.971844
-        ],
-        [
-          40.797777,
-          -3.972568
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_6_node_23",
-      "name": "Walk: Loma del Noruego (Base) ↔ Escuela III (Summit / Top)",
-      "type": "walk",
-      "from": "node_6",
-      "to": "node_23",
-      "distance": 0.13,
+      "to": "node_35",
+      "distance": 0.14,
       "duration": 2,
-      "elevation": 0,
+      "elevation": -15,
       "bidirectional": true,
       "geometry": [
         [
-          40.801258,
-          -3.972645
+          40.797712,
+          -3.971694
         ],
         [
-          40.802252,
-          -3.971786
+          40.798953,
+          -3.971463
         ]
       ]
     },
     {
-      "id": "walk_node_6_node_24",
-      "name": "Walk: Loma del Noruego (Base) ↔ Park Center (Base)",
-      "type": "walk",
-      "from": "node_6",
-      "to": "node_24",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          40.801258,
-          -3.972645
-        ],
-        [
-          40.80176,
-          -3.972566
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_6_node_25",
+      "id": "walk_node_6_node_54",
       "name": "Walk: Loma del Noruego (Base) ↔ Park Center (Summit / Top)",
       "type": "walk",
       "from": "node_6",
-      "to": "node_25",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          40.801258,
-          -3.972645
-        ],
-        [
-          40.801316,
-          -3.971923
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_6_node_37",
-      "name": "Walk: Loma del Noruego (Base) ↔ Junction: Noruego II",
-      "type": "walk",
-      "from": "node_6",
-      "to": "node_37",
+      "to": "node_54",
       "distance": 0.05,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 4,
       "bidirectional": true,
       "geometry": [
         [
-          40.801258,
-          -3.972645
+          40.801254,
+          -3.972594
         ],
         [
-          40.800991,
-          -3.973117
+          40.801362,
+          -3.971995
         ]
       ]
     },
     {
-      "id": "walk_node_6_node_51",
-      "name": "Walk: Loma del Noruego (Base) ↔ Junction: Pradera III",
+      "id": "walk_node_6_node_38",
+      "name": "Walk: Loma del Noruego (Base) ↔ Escuela III (Summit / Top)",
       "type": "walk",
       "from": "node_6",
-      "to": "node_51",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
+      "to": "node_38",
+      "distance": 0.13,
+      "duration": 2,
+      "elevation": -13,
       "bidirectional": true,
       "geometry": [
         [
-          40.801258,
-          -3.972645
+          40.801254,
+          -3.972594
         ],
         [
-          40.801222,
-          -3.973338
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_7_node_58",
-      "name": "Walk: Loma del Noruego (Summit / Top) ↔ Junction #59",
-      "type": "walk",
-      "from": "node_7",
-      "to": "node_58",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          40.797788,
-          -3.978018
-        ],
-        [
-          40.797443,
-          -3.977939
+          40.802281,
+          -3.971933
         ]
       ]
     },
@@ -7363,285 +3785,96 @@
       "to": "node_10",
       "distance": 0.12,
       "duration": 2,
-      "elevation": 0,
+      "elevation": 17,
       "bidirectional": true,
       "geometry": [
         [
-          40.797682,
-          -3.973188
+          40.797624,
+          -3.973177
         ],
         [
-          40.796657,
-          -3.973739
+          40.796612,
+          -3.973705
         ]
       ]
     },
     {
-      "id": "walk_node_8_node_36",
-      "name": "Walk: Bola del Mundo (Base) ↔ Junction: Estadio",
+      "id": "walk_node_10_node_20",
+      "name": "Walk: Tubo (Base) ↔ Junction: Bola II",
       "type": "walk",
-      "from": "node_8",
-      "to": "node_36",
-      "distance": 0.03,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          40.797682,
-          -3.973188
-        ],
-        [
-          40.797445,
-          -3.973342
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_8_node_39",
-      "name": "Walk: Bola del Mundo (Base) ↔ Junction: Quinta Avenida",
-      "type": "walk",
-      "from": "node_8",
-      "to": "node_39",
+      "from": "node_10",
+      "to": "node_20",
       "distance": 0.07,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 13,
       "bidirectional": true,
       "geometry": [
         [
-          40.797682,
-          -3.973188
+          40.796612,
+          -3.973705
         ],
         [
-          40.797509,
-          -3.972437
+          40.796124,
+          -3.973203
         ]
       ]
     },
     {
-      "id": "walk_node_8_node_53",
-      "name": "Walk: Bola del Mundo (Base) ↔ Junction #54",
+      "id": "walk_node_13_node_45",
+      "name": "Walk: Junction: Las Zetas ↔ Junction: Ecologica",
       "type": "walk",
-      "from": "node_8",
-      "to": "node_53",
-      "distance": 0.04,
+      "from": "node_13",
+      "to": "node_45",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 9,
       "bidirectional": true,
       "geometry": [
         [
-          40.797682,
-          -3.973188
+          40.7996,
+          -3.964957
         ],
         [
-          40.798047,
-          -3.973331
+          40.799618,
+          -3.964625
         ]
       ]
     },
     {
-      "id": "walk_node_8_node_56",
-      "name": "Walk: Bola del Mundo (Base) ↔ Junction: Pradera II",
-      "type": "walk",
-      "from": "node_8",
-      "to": "node_56",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          40.797682,
-          -3.973188
-        ],
-        [
-          40.797777,
-          -3.972568
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_8_node_60",
-      "name": "Walk: Bola del Mundo (Base) ↔ Junction: Pradera II",
-      "type": "walk",
-      "from": "node_8",
-      "to": "node_60",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          40.797682,
-          -3.973188
-        ],
-        [
-          40.797408,
-          -3.972894
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_9_node_40",
-      "name": "Walk: Bola del Mundo (Summit / Top) ↔ Junction: Tubo",
-      "type": "walk",
-      "from": "node_9",
-      "to": "node_40",
-      "distance": 0.02,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          40.78856,
-          -3.975306
-        ],
-        [
-          40.788597,
-          -3.975505
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_9_node_62",
-      "name": "Walk: Bola del Mundo (Summit / Top) ↔ Junction #63",
-      "type": "walk",
-      "from": "node_9",
-      "to": "node_62",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          40.78856,
-          -3.975306
-        ],
-        [
-          40.788643,
-          -3.974772
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_9_node_63",
-      "name": "Walk: Bola del Mundo (Summit / Top) ↔ Junction #64",
-      "type": "walk",
-      "from": "node_9",
-      "to": "node_63",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          40.78856,
-          -3.975306
-        ],
-        [
-          40.788663,
-          -3.975886
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_10_node_29",
-      "name": "Walk: Tubo (Base) ↔ Junction: Bola II",
-      "type": "walk",
-      "from": "node_10",
-      "to": "node_29",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          40.796657,
-          -3.973739
-        ],
-        [
-          40.796199,
-          -3.973356
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_10_node_30",
-      "name": "Walk: Tubo (Base) ↔ Junction: Bola II",
-      "type": "walk",
-      "from": "node_10",
-      "to": "node_30",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          40.796657,
-          -3.973739
-        ],
-        [
-          40.79684,
-          -3.973353
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_11_node_41",
-      "name": "Walk: Tubo (Summit / Top) ↔ Junction: Tubo",
-      "type": "walk",
-      "from": "node_11",
-      "to": "node_41",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          40.789078,
-          -3.977126
-        ],
-        [
-          40.789156,
-          -3.976533
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_13_node_15",
+      "id": "walk_node_18_node_22",
       "name": "Walk: Peña del Águila (Base) ↔ Escuela I (Base)",
       "type": "walk",
-      "from": "node_13",
-      "to": "node_15",
-      "distance": 0.05,
+      "from": "node_18",
+      "to": "node_22",
+      "distance": 0.06,
       "duration": 1,
-      "elevation": 0,
+      "elevation": -2,
       "bidirectional": true,
       "geometry": [
         [
-          40.804465,
-          -3.970674
+          40.804466,
+          -3.970769
         ],
         [
-          40.804223,
-          -3.970215
+          40.804281,
+          -3.970118
         ]
       ]
     },
     {
-      "id": "walk_node_13_node_16",
+      "id": "walk_node_18_node_23",
       "name": "Walk: Peña del Águila (Base) ↔ Escuela I (Summit / Top)",
       "type": "walk",
-      "from": "node_13",
-      "to": "node_16",
-      "distance": 0.13,
+      "from": "node_18",
+      "to": "node_23",
+      "distance": 0.14,
       "duration": 2,
-      "elevation": 0,
+      "elevation": 2,
       "bidirectional": true,
       "geometry": [
         [
-          40.804465,
-          -3.970674
+          40.804466,
+          -3.970769
         ],
         [
           40.804748,
@@ -7650,806 +3883,149 @@
       ]
     },
     {
-      "id": "walk_node_15_node_16",
-      "name": "Walk: Escuela I (Base) ↔ Escuela I (Summit / Top)",
-      "type": "walk",
-      "from": "node_15",
-      "to": "node_16",
-      "distance": 0.11,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          40.804223,
-          -3.970215
-        ],
-        [
-          40.804748,
-          -3.96916
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_17_node_22",
+      "id": "walk_node_24_node_37",
       "name": "Walk: Collado (Mid-Station / Hub) ↔ Escuela III (Base)",
       "type": "walk",
-      "from": "node_17",
-      "to": "node_22",
-      "distance": 0.1,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          40.80288,
-          -3.970445
-        ],
-        [
-          40.802631,
-          -3.971617
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_17_node_23",
-      "name": "Walk: Collado (Mid-Station / Hub) ↔ Escuela III (Summit / Top)",
-      "type": "walk",
-      "from": "node_17",
-      "to": "node_23",
-      "distance": 0.13,
-      "duration": 2,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          40.80288,
-          -3.970445
-        ],
-        [
-          40.802252,
-          -3.971786
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_17_node_52",
-      "name": "Walk: Collado (Mid-Station / Hub) ↔ Junction: Tubo Collado",
-      "type": "walk",
-      "from": "node_17",
-      "to": "node_52",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          40.80288,
-          -3.970445
-        ],
-        [
-          40.802486,
-          -3.970682
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_20_node_48",
-      "name": "Walk: Piornal (Base) ↔ Junction: Piornal",
-      "type": "walk",
-      "from": "node_20",
-      "to": "node_48",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          40.798899,
-          -3.971645
-        ],
-        [
-          40.799316,
-          -3.971937
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_22_node_23",
-      "name": "Walk: Escuela III (Base) ↔ Escuela III (Summit / Top)",
-      "type": "walk",
-      "from": "node_22",
-      "to": "node_23",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          40.802631,
-          -3.971617
-        ],
-        [
-          40.802252,
-          -3.971786
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_22_node_24",
-      "name": "Walk: Escuela III (Base) ↔ Park Center (Base)",
-      "type": "walk",
-      "from": "node_22",
-      "to": "node_24",
-      "distance": 0.13,
-      "duration": 2,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          40.802631,
-          -3.971617
-        ],
-        [
-          40.80176,
-          -3.972566
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_23_node_24",
-      "name": "Walk: Escuela III (Summit / Top) ↔ Park Center (Base)",
-      "type": "walk",
-      "from": "node_23",
-      "to": "node_24",
-      "distance": 0.09,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          40.802252,
-          -3.971786
-        ],
-        [
-          40.80176,
-          -3.972566
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_23_node_25",
-      "name": "Walk: Escuela III (Summit / Top) ↔ Park Center (Summit / Top)",
-      "type": "walk",
-      "from": "node_23",
-      "to": "node_25",
-      "distance": 0.1,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          40.802252,
-          -3.971786
-        ],
-        [
-          40.801316,
-          -3.971923
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_23_node_54",
-      "name": "Walk: Escuela III (Summit / Top) ↔ Junction #55",
-      "type": "walk",
-      "from": "node_23",
-      "to": "node_54",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          40.802252,
-          -3.971786
-        ],
-        [
-          40.801845,
-          -3.971818
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_24_node_25",
-      "name": "Walk: Park Center (Base) ↔ Park Center (Summit / Top)",
-      "type": "walk",
       "from": "node_24",
-      "to": "node_25",
-      "distance": 0.07,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          40.80176,
-          -3.972566
-        ],
-        [
-          40.801316,
-          -3.971923
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_24_node_54",
-      "name": "Walk: Park Center (Base) ↔ Junction #55",
-      "type": "walk",
-      "from": "node_24",
-      "to": "node_54",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          40.80176,
-          -3.972566
-        ],
-        [
-          40.801845,
-          -3.971818
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_25_node_28",
-      "name": "Walk: Park Center (Summit / Top) ↔ Junction: Las Zetas",
-      "type": "walk",
-      "from": "node_25",
-      "to": "node_28",
-      "distance": 0.07,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          40.801316,
-          -3.971923
-        ],
-        [
-          40.801694,
-          -3.971268
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_25_node_54",
-      "name": "Walk: Park Center (Summit / Top) ↔ Junction #55",
-      "type": "walk",
-      "from": "node_25",
-      "to": "node_54",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          40.801316,
-          -3.971923
-        ],
-        [
-          40.801845,
-          -3.971818
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_27_node_28",
-      "name": "Walk: Junction: Las Zetas ↔ Junction: Las Zetas",
-      "type": "walk",
-      "from": "node_27",
-      "to": "node_28",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          40.801839,
-          -3.970617
-        ],
-        [
-          40.801694,
-          -3.971268
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_28_node_54",
-      "name": "Walk: Junction: Las Zetas ↔ Junction #55",
-      "type": "walk",
-      "from": "node_28",
-      "to": "node_54",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          40.801694,
-          -3.971268
-        ],
-        [
-          40.801845,
-          -3.971818
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_30_node_36",
-      "name": "Walk: Junction: Bola II ↔ Junction: Estadio",
-      "type": "walk",
-      "from": "node_30",
-      "to": "node_36",
-      "distance": 0.07,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          40.79684,
-          -3.973353
-        ],
-        [
-          40.797445,
-          -3.973342
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_32_node_37",
-      "name": "Walk: Junction: Cuerda Noruego ↔ Junction: Noruego II",
-      "type": "walk",
-      "from": "node_32",
       "to": "node_37",
-      "distance": 0.04,
+      "distance": 0.1,
       "duration": 1,
-      "elevation": 0,
+      "elevation": -9,
       "bidirectional": true,
       "geometry": [
         [
-          40.800777,
-          -3.973541
+          40.80288,
+          -3.970445
         ],
         [
-          40.800991,
-          -3.973117
+          40.802629,
+          -3.971625
         ]
       ]
     },
     {
-      "id": "walk_node_32_node_50",
+      "id": "walk_node_26_node_51",
       "name": "Walk: Junction: Cuerda Noruego ↔ Junction: Pradera II",
       "type": "walk",
-      "from": "node_32",
-      "to": "node_50",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          40.800777,
-          -3.973541
-        ],
-        [
-          40.800369,
-          -3.973052
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_32_node_51",
-      "name": "Walk: Junction: Cuerda Noruego ↔ Junction: Pradera III",
-      "type": "walk",
-      "from": "node_32",
+      "from": "node_26",
       "to": "node_51",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          40.800777,
-          -3.973541
-        ],
-        [
-          40.801222,
-          -3.973338
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_32_node_57",
-      "name": "Walk: Junction: Cuerda Noruego ↔ Junction #58",
-      "type": "walk",
-      "from": "node_32",
-      "to": "node_57",
       "distance": 0.04,
       "duration": 1,
-      "elevation": 0,
+      "elevation": -11,
       "bidirectional": true,
       "geometry": [
         [
-          40.800777,
-          -3.973541
+          40.800753,
+          -3.97375
         ],
         [
-          40.800717,
-          -3.974053
+          40.800909,
+          -3.973292
         ]
       ]
     },
     {
-      "id": "walk_node_33_node_64",
-      "name": "Walk: Junction: Cuerda Noruego ↔ Junction #65",
+      "id": "walk_node_34_node_55",
+      "name": "Walk: Valdemartín II (Summit / Top) ↔ Junction: La Travesía",
       "type": "walk",
-      "from": "node_33",
-      "to": "node_64",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          40.799932,
-          -3.978611
-        ],
-        [
-          40.79962,
-          -3.978743
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_36_node_53",
-      "name": "Walk: Junction: Estadio ↔ Junction #54",
-      "type": "walk",
-      "from": "node_36",
-      "to": "node_53",
-      "distance": 0.07,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          40.797445,
-          -3.973342
-        ],
-        [
-          40.798047,
-          -3.973331
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_36_node_60",
-      "name": "Walk: Junction: Estadio ↔ Junction: Pradera II",
-      "type": "walk",
-      "from": "node_36",
-      "to": "node_60",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          40.797445,
-          -3.973342
-        ],
-        [
-          40.797408,
-          -3.972894
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_37_node_50",
-      "name": "Walk: Junction: Noruego II ↔ Junction: Pradera II",
-      "type": "walk",
-      "from": "node_37",
-      "to": "node_50",
-      "distance": 0.07,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          40.800991,
-          -3.973117
-        ],
-        [
-          40.800369,
-          -3.973052
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_37_node_51",
-      "name": "Walk: Junction: Noruego II ↔ Junction: Pradera III",
-      "type": "walk",
-      "from": "node_37",
-      "to": "node_51",
+      "from": "node_34",
+      "to": "node_55",
       "distance": 0.03,
       "duration": 1,
-      "elevation": 0,
+      "elevation": -11,
       "bidirectional": true,
       "geometry": [
         [
-          40.800991,
-          -3.973117
+          40.794629,
+          -3.967776
         ],
         [
-          40.801222,
-          -3.973338
+          40.794746,
+          -3.968143
         ]
       ]
     },
     {
-      "id": "walk_node_39_node_56",
-      "name": "Walk: Junction: Quinta Avenida ↔ Junction: Pradera II",
+      "id": "walk_node_35_node_49",
+      "name": "Walk: Piornal (Base) ↔ Junction: Piornal",
       "type": "walk",
-      "from": "node_39",
-      "to": "node_56",
-      "distance": 0.03,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          40.797509,
-          -3.972437
-        ],
-        [
-          40.797777,
-          -3.972568
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_39_node_60",
-      "name": "Walk: Junction: Quinta Avenida ↔ Junction: Pradera II",
-      "type": "walk",
-      "from": "node_39",
-      "to": "node_60",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          40.797509,
-          -3.972437
-        ],
-        [
-          40.797408,
-          -3.972894
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_40_node_62",
-      "name": "Walk: Junction: Tubo ↔ Junction #63",
-      "type": "walk",
-      "from": "node_40",
-      "to": "node_62",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          40.788597,
-          -3.975505
-        ],
-        [
-          40.788643,
-          -3.974772
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_40_node_63",
-      "name": "Walk: Junction: Tubo ↔ Junction #64",
-      "type": "walk",
-      "from": "node_40",
-      "to": "node_63",
-      "distance": 0.03,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          40.788597,
-          -3.975505
-        ],
-        [
-          40.788663,
-          -3.975886
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_42_node_43",
-      "name": "Walk: Junction: Valdemartín I ↔ Junction: Valdemartín I",
-      "type": "walk",
-      "from": "node_42",
-      "to": "node_43",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          40.794169,
-          -3.968612
-        ],
-        [
-          40.794419,
-          -3.968997
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_45_node_58",
-      "name": "Walk: Junction: Solana ↔ Junction #59",
-      "type": "walk",
-      "from": "node_45",
-      "to": "node_58",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          40.796942,
-          -3.977731
-        ],
-        [
-          40.797443,
-          -3.977939
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_45_node_59",
-      "name": "Walk: Junction: Solana ↔ Junction #60",
-      "type": "walk",
-      "from": "node_45",
-      "to": "node_59",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          40.796942,
-          -3.977731
-        ],
-        [
-          40.796662,
-          -3.978041
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_48_node_49",
-      "name": "Walk: Junction: Piornal ↔ Junction: Pradera I",
-      "type": "walk",
-      "from": "node_48",
+      "from": "node_35",
       "to": "node_49",
       "distance": 0.05,
       "duration": 1,
-      "elevation": 0,
+      "elevation": -11,
       "bidirectional": true,
       "geometry": [
         [
-          40.799316,
-          -3.971937
+          40.798953,
+          -3.971463
         ],
         [
-          40.799726,
-          -3.971664
+          40.799311,
+          -3.971871
         ]
       ]
     },
     {
-      "id": "walk_node_48_node_55",
-      "name": "Walk: Junction: Piornal ↔ Junction #56",
+      "id": "walk_node_37_node_52",
+      "name": "Walk: Escuela III (Base) ↔ Park Center (Base)",
       "type": "walk",
-      "from": "node_48",
-      "to": "node_55",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          40.799316,
-          -3.971937
-        ],
-        [
-          40.799665,
-          -3.972113
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_49_node_55",
-      "name": "Walk: Junction: Pradera I ↔ Junction #56",
-      "type": "walk",
-      "from": "node_49",
-      "to": "node_55",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          40.799726,
-          -3.971664
-        ],
-        [
-          40.799665,
-          -3.972113
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_56_node_60",
-      "name": "Walk: Junction: Pradera II ↔ Junction: Pradera II",
-      "type": "walk",
-      "from": "node_56",
-      "to": "node_60",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          40.797777,
-          -3.972568
-        ],
-        [
-          40.797408,
-          -3.972894
-        ]
-      ]
-    },
-    {
-      "id": "bus_node_0_node_4",
-      "name": "Ski Bus Lanzadera Cotos - Valdesquí",
-      "type": "bus",
-      "from": "node_0",
-      "to": "node_4",
-      "distance": 0.72,
+      "from": "node_37",
+      "to": "node_52",
+      "distance": 0.12,
       "duration": 2,
-      "elevation": 0,
+      "elevation": 10,
       "bidirectional": true,
-      "schedule": {
-        "lineName": "Ski Bus Lanzadera Cotos - Valdesquí",
-        "startTime": "08:30",
-        "endTime": "17:00",
-        "frequencyMinutes": 15
-      },
       "geometry": [
         [
-          40.804202,
-          -3.97079
+          40.802629,
+          -3.971625
         ],
         [
-          40.797775,
-          -3.971844
+          40.80176,
+          -3.972566
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_38_node_54",
+      "name": "Walk: Escuela III (Summit / Top) ↔ Park Center (Summit / Top)",
+      "type": "walk",
+      "from": "node_38",
+      "to": "node_54",
+      "distance": 0.1,
+      "duration": 1,
+      "elevation": 17,
+      "bidirectional": true,
+      "geometry": [
+        [
+          40.802281,
+          -3.971933
+        ],
+        [
+          40.801362,
+          -3.971995
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_46_node_54",
+      "name": "Walk: Junction: Las Zetas ↔ Park Center (Summit / Top)",
+      "type": "walk",
+      "from": "node_46",
+      "to": "node_54",
+      "distance": 0.06,
+      "duration": 1,
+      "elevation": 0,
+      "bidirectional": true,
+      "geometry": [
+        [
+          40.801705,
+          -3.971512
+        ],
+        [
+          40.801362,
+          -3.971995
         ]
       ]
     }

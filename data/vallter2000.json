@@ -2,7 +2,14 @@
   "id": "vallter2000",
   "name": "Vallter 2000",
   "country": "Spain",
+  "countryCode": "ES",
   "flag": "🇪🇸",
+  "timezone": "Europe/Madrid",
+  "season": {
+    "start": "12-01",
+    "end": "04-15",
+    "source": "Ventana genérica del 1 de diciembre al 15 de abril, sin fechas propias de la estación"
+  },
   "bounds": [
     [
       42.4144,
@@ -10,390 +17,441 @@
     ],
     [
       42.438,
-      2.2719
+      2.2717
     ]
   ],
   "center": [
-    42.4255,
-    2.2568
+    42.4256,
+    2.2566
   ],
   "stats": {
-    "slopes": "13.1 km",
-    "lifts": 10,
-    "elevation": "1910m - 2535m",
-    "drop": "625m"
+    "slopes": "12.7 km",
+    "lifts": 9,
+    "elevation": "2009m - 2494m",
+    "drop": "485m"
+  },
+  "sources": {
+    "osm": "2026-11-23T02:15:18Z",
+    "elevation": "Copernicus GLO-30",
+    "elevationNotice": "produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.",
+    "generated": "2026-12-03"
   },
   "nodes": [
     {
       "id": "node_0",
-      "name": "TS Jordi Pujol Planella (Mid-Station / Hub)",
-      "lat": 42.426493,
-      "lng": 2.26359,
-      "type": "station"
+      "name": "TS Jordi Pujol Planella (Base)",
+      "lat": 42.42655,
+      "lng": 2.26352,
+      "type": "station",
+      "ele": 2162
     },
     {
       "id": "node_1",
       "name": "TS Jordi Pujol Planella (Summit / Top)",
       "lat": 42.425745,
       "lng": 2.244488,
-      "type": "station"
+      "type": "station",
+      "ele": 2494
     },
     {
       "id": "node_2",
       "name": "Cinta Morens (Base)",
       "lat": 42.426998,
       "lng": 2.264369,
-      "type": "station"
+      "type": "station",
+      "ele": 2161
     },
     {
       "id": "node_3",
       "name": "Cinta Morens (Summit / Top)",
       "lat": 42.42732,
       "lng": 2.262878,
-      "type": "station"
+      "type": "station",
+      "ele": 2179
     },
     {
       "id": "node_4",
       "name": "Cinta L'Isard (Base)",
       "lat": 42.427277,
       "lng": 2.264867,
-      "type": "station"
+      "type": "station",
+      "ele": 2161
     },
     {
       "id": "node_5",
       "name": "Cinta L'Isard (Summit / Top)",
       "lat": 42.427745,
       "lng": 2.263996,
-      "type": "station"
+      "type": "station",
+      "ele": 2172
     },
     {
       "id": "node_6",
       "name": "Cinta Marmota (Base)",
       "lat": 42.427657,
       "lng": 2.265363,
-      "type": "station"
+      "type": "station",
+      "ele": 2165
     },
     {
       "id": "node_7",
       "name": "Cinta Marmota (Summit / Top)",
       "lat": 42.428277,
       "lng": 2.265146,
-      "type": "station"
+      "type": "station",
+      "ele": 2173
     },
     {
       "id": "node_8",
       "name": "TQ Morens II (Base)",
       "lat": 42.427115,
       "lng": 2.264739,
-      "type": "station"
+      "type": "station",
+      "ele": 2160
     },
     {
       "id": "node_9",
       "name": "TQ Morens II (Summit / Top)",
       "lat": 42.428543,
       "lng": 2.259623,
-      "type": "station"
+      "type": "station",
+      "ele": 2237
     },
     {
       "id": "node_10",
-      "name": "TS Enric Panella (Base)",
-      "lat": 42.421122,
-      "lng": 2.266947,
-      "type": "station"
-    },
-    {
-      "id": "node_11",
       "name": "TQ Xemeneies (Base)",
       "lat": 42.427745,
       "lng": 2.258626,
-      "type": "station"
+      "type": "station",
+      "ele": 2226
     },
     {
-      "id": "node_12",
+      "id": "node_11",
       "name": "TQ Xemeneies (Summit / Top)",
       "lat": 42.43303,
       "lng": 2.256233,
-      "type": "station"
+      "type": "station",
+      "ele": 2408
     },
     {
-      "id": "node_13",
+      "id": "node_12",
       "name": "TQ Bac Barquins II (Base)",
       "lat": 42.426391,
       "lng": 2.262742,
-      "type": "station"
+      "type": "station",
+      "ele": 2163
     },
     {
-      "id": "node_14",
+      "id": "node_13",
       "name": "TQ Bac Barquins II (Summit / Top)",
       "lat": 42.425639,
       "lng": 2.244949,
-      "type": "station"
+      "type": "station",
+      "ele": 2492
     },
     {
-      "id": "node_15",
+      "id": "node_14",
       "name": "TQ Bac Barquins I (Summit / Top)",
       "lat": 42.423914,
       "lng": 2.248066,
-      "type": "station"
+      "type": "station",
+      "ele": 2430
     },
     {
-      "id": "node_16",
+      "id": "node_15",
       "name": "TQ Morens I (Summit / Top)",
       "lat": 42.427916,
       "lng": 2.261551,
-      "type": "station"
+      "type": "station",
+      "ele": 2197
     },
     {
-      "id": "node_17",
+      "id": "node_16",
       "name": "Junction: El Xalet",
       "lat": 42.420854,
       "lng": 2.266706,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2009
+    },
+    {
+      "id": "node_17",
+      "name": "Junction: Pista de l'Estadi",
+      "lat": 42.425287,
+      "lng": 2.246821,
+      "type": "intersection",
+      "ele": 2445
     },
     {
       "id": "node_18",
       "name": "Junction: Pista de l'Estadi",
-      "lat": 42.425287,
-      "lng": 2.246821,
-      "type": "intersection"
+      "lat": 42.425499,
+      "lng": 2.248074,
+      "type": "intersection",
+      "ele": 2423
     },
     {
       "id": "node_19",
       "name": "Junction: Pista de l'Estadi",
-      "lat": 42.425499,
-      "lng": 2.248074,
-      "type": "intersection"
+      "lat": 42.425458,
+      "lng": 2.249346,
+      "type": "intersection",
+      "ele": 2386
     },
     {
       "id": "node_20",
       "name": "Junction: Pista de l'Estadi",
-      "lat": 42.425458,
-      "lng": 2.249346,
-      "type": "intersection"
+      "lat": 42.425936,
+      "lng": 2.252723,
+      "type": "intersection",
+      "ele": 2317
     },
     {
       "id": "node_21",
       "name": "Junction: Pista de l'Estadi",
-      "lat": 42.425936,
-      "lng": 2.252723,
-      "type": "intersection"
+      "lat": 42.426778,
+      "lng": 2.256711,
+      "type": "intersection",
+      "ele": 2258
     },
     {
       "id": "node_22",
       "name": "Junction: Pista de l'Estadi",
-      "lat": 42.426778,
-      "lng": 2.256711,
-      "type": "intersection"
+      "lat": 42.427377,
+      "lng": 2.257701,
+      "type": "intersection",
+      "ele": 2231
     },
     {
       "id": "node_23",
       "name": "Junction: Pista de l'Estadi",
-      "lat": 42.427377,
-      "lng": 2.257701,
-      "type": "intersection"
+      "lat": 42.427548,
+      "lng": 2.259421,
+      "type": "intersection",
+      "ele": 2215
     },
     {
       "id": "node_24",
       "name": "Junction: Pista de l'Estadi",
-      "lat": 42.427548,
-      "lng": 2.259421,
-      "type": "intersection"
+      "lat": 42.426946,
+      "lng": 2.261706,
+      "type": "intersection",
+      "ele": 2173
     },
     {
       "id": "node_25",
-      "name": "Junction: Pista de l'Estadi",
-      "lat": 42.426946,
-      "lng": 2.261706,
-      "type": "intersection"
-    },
-    {
-      "id": "node_26",
       "name": "Junction: Font de la Perdiu",
       "lat": 42.428052,
       "lng": 2.258112,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2238
     },
     {
-      "id": "node_27",
+      "id": "node_26",
       "name": "Junction: Jordi Pujol",
       "lat": 42.426098,
       "lng": 2.256827,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2267
     },
     {
-      "id": "node_28",
+      "id": "node_27",
       "name": "Junction: La Xemeneia",
       "lat": 42.427825,
       "lng": 2.259245,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2222
+    },
+    {
+      "id": "node_28",
+      "name": "Junction: Braquins",
+      "lat": 42.424172,
+      "lng": 2.253518,
+      "type": "intersection",
+      "ele": 2359
     },
     {
       "id": "node_29",
       "name": "Junction: Braquins",
-      "lat": 42.424172,
-      "lng": 2.253518,
-      "type": "intersection"
+      "lat": 42.423884,
+      "lng": 2.255148,
+      "type": "intersection",
+      "ele": 2323
     },
     {
       "id": "node_30",
       "name": "Junction: Braquins",
-      "lat": 42.423884,
-      "lng": 2.255148,
-      "type": "intersection"
+      "lat": 42.423806,
+      "lng": 2.255535,
+      "type": "intersection",
+      "ele": 2317
     },
     {
       "id": "node_31",
       "name": "Junction: Braquins",
-      "lat": 42.423806,
-      "lng": 2.255535,
-      "type": "intersection"
+      "lat": 42.424476,
+      "lng": 2.257815,
+      "type": "intersection",
+      "ele": 2274
     },
     {
       "id": "node_32",
       "name": "Junction: Braquins",
-      "lat": 42.424476,
-      "lng": 2.257815,
-      "type": "intersection"
+      "lat": 42.425415,
+      "lng": 2.25862,
+      "type": "intersection",
+      "ele": 2248
     },
     {
       "id": "node_33",
-      "name": "Junction: Braquins",
-      "lat": 42.425415,
-      "lng": 2.25862,
-      "type": "intersection"
-    },
-    {
-      "id": "node_34",
       "name": "Junction: Pla de Morens I",
       "lat": 42.42829,
       "lng": 2.261413,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2203
     },
     {
-      "id": "node_35",
+      "id": "node_34",
       "name": "Junction: Pala de Bumps",
       "lat": 42.425086,
       "lng": 2.256743,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2268
     },
     {
-      "id": "node_36",
+      "id": "node_35",
       "name": "Junction: Naixament Riu Ter",
       "lat": 42.424599,
       "lng": 2.244023,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2482
+    },
+    {
+      "id": "node_36",
+      "name": "Junction: El Xalet",
+      "lat": 42.420598,
+      "lng": 2.250883,
+      "type": "intersection",
+      "ele": 2346
     },
     {
       "id": "node_37",
       "name": "Junction: El Xalet",
-      "lat": 42.420598,
-      "lng": 2.250883,
-      "type": "intersection"
+      "lat": 42.420236,
+      "lng": 2.253346,
+      "type": "intersection",
+      "ele": 2299
     },
     {
       "id": "node_38",
       "name": "Junction: El Xalet",
-      "lat": 42.420236,
-      "lng": 2.253346,
-      "type": "intersection"
+      "lat": 42.419443,
+      "lng": 2.261145,
+      "type": "intersection",
+      "ele": 2155
     },
     {
       "id": "node_39",
-      "name": "Junction: El Xalet",
-      "lat": 42.419443,
-      "lng": 2.261145,
-      "type": "intersection"
-    },
-    {
-      "id": "node_40",
       "name": "Junction: Puig dels Lladres",
       "lat": 42.426005,
       "lng": 2.262622,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2160
     },
     {
-      "id": "node_41",
+      "id": "node_40",
       "name": "Junction: Volta a Morens",
       "lat": 42.428167,
       "lng": 2.2593,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2229
+    },
+    {
+      "id": "node_41",
+      "name": "Junction: El Xalet",
+      "lat": 42.420211,
+      "lng": 2.250995,
+      "type": "intersection",
+      "ele": 2341
     },
     {
       "id": "node_42",
       "name": "Junction: El Xalet",
-      "lat": 42.420211,
-      "lng": 2.250995,
-      "type": "intersection"
+      "lat": 42.419794,
+      "lng": 2.252581,
+      "type": "intersection",
+      "ele": 2323
     },
     {
       "id": "node_43",
       "name": "Junction: El Xalet",
-      "lat": 42.419794,
-      "lng": 2.252581,
-      "type": "intersection"
+      "lat": 42.420613,
+      "lng": 2.264261,
+      "type": "intersection",
+      "ele": 2096
     },
     {
       "id": "node_44",
-      "name": "Junction: El Xalet",
-      "lat": 42.420613,
-      "lng": 2.264261,
-      "type": "intersection"
-    },
-    {
-      "id": "node_45",
       "name": "Junction: Pista de l'Estadi",
       "lat": 42.426727,
       "lng": 2.26305,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2166
     },
     {
-      "id": "node_46",
+      "id": "node_45",
       "name": "Junction: Braquins",
       "lat": 42.424715,
       "lng": 2.245649,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2463
     },
     {
-      "id": "node_47",
+      "id": "node_46",
       "name": "Junction: Naixament Riu Ter",
       "lat": 42.424499,
       "lng": 2.244539,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2477
+    },
+    {
+      "id": "node_47",
+      "name": "Junction: Pala de la Mort",
+      "lat": 42.427225,
+      "lng": 2.249582,
+      "type": "intersection",
+      "ele": 2448
     },
     {
       "id": "node_48",
       "name": "Junction: Pala de la Mort",
-      "lat": 42.427225,
-      "lng": 2.249582,
-      "type": "intersection"
+      "lat": 42.427874,
+      "lng": 2.256206,
+      "type": "intersection",
+      "ele": 2253
     },
     {
       "id": "node_49",
       "name": "Junction: Pala de la Mort",
-      "lat": 42.427874,
-      "lng": 2.256206,
-      "type": "intersection"
+      "lat": 42.428113,
+      "lng": 2.256538,
+      "type": "intersection",
+      "ele": 2252
     },
     {
       "id": "node_50",
-      "name": "Junction: Pala de la Mort",
-      "lat": 42.428113,
-      "lng": 2.256538,
-      "type": "intersection"
-    },
-    {
-      "id": "node_51",
       "name": "Junction: Canal de la regalèssia",
       "lat": 42.426029,
       "lng": 2.245052,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2491
     },
     {
-      "id": "node_52",
+      "id": "node_51",
       "name": "Junction: El Xalet",
       "lat": 42.41962,
       "lng": 2.261555,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2143
     }
   ],
   "edges": [
@@ -405,7 +463,7 @@
       "to": "node_1",
       "distance": 1.55,
       "duration": 6,
-      "elevation": 341,
+      "elevation": 332,
       "geometry": [
         [
           42.426465,
@@ -503,7 +561,7 @@
       "to": "node_3",
       "distance": 0.13,
       "duration": 2,
-      "elevation": 28,
+      "elevation": 18,
       "geometry": [
         [
           42.426836,
@@ -525,7 +583,7 @@
       "to": "node_5",
       "distance": 0.09,
       "duration": 2,
-      "elevation": 19,
+      "elevation": 11,
       "geometry": [
         [
           42.427448,
@@ -547,7 +605,7 @@
       "to": "node_7",
       "distance": 0.07,
       "duration": 2,
-      "elevation": 15,
+      "elevation": 8,
       "geometry": [
         [
           42.427657,
@@ -569,7 +627,7 @@
       "to": "node_9",
       "distance": 0.45,
       "duration": 2,
-      "elevation": 99,
+      "elevation": 77,
       "geometry": [
         [
           42.427095,
@@ -600,60 +658,14 @@
       "operatingHours": "08:45-16:45"
     },
     {
-      "id": "lift_206009795",
-      "name": "TS Enric Panella",
-      "type": "lift",
-      "from": "node_10",
-      "to": "node_0",
-      "distance": 0.63,
-      "duration": 2,
-      "elevation": 138,
-      "geometry": [
-        [
-          42.421122,
-          2.266947
-        ],
-        [
-          42.421641,
-          2.266639
-        ],
-        [
-          42.422613,
-          2.266063
-        ],
-        [
-          42.423589,
-          2.265485
-        ],
-        [
-          42.424348,
-          2.265027
-        ],
-        [
-          42.42541,
-          2.264386
-        ],
-        [
-          42.425954,
-          2.264057
-        ],
-        [
-          42.426263,
-          2.26387
-        ]
-      ],
-      "subtype": "chair_lift",
-      "operatingHours": "08:45-16:45"
-    },
-    {
       "id": "lift_206009796",
       "name": "TQ Xemeneies",
       "type": "lift",
-      "from": "node_11",
-      "to": "node_12",
+      "from": "node_10",
+      "to": "node_11",
       "distance": 0.62,
       "duration": 2,
-      "elevation": 136,
+      "elevation": 182,
       "geometry": [
         [
           42.427888,
@@ -691,11 +703,11 @@
       "id": "lift_206009797",
       "name": "TQ Bac Barquins II",
       "type": "lift",
-      "from": "node_13",
-      "to": "node_14",
+      "from": "node_12",
+      "to": "node_13",
       "distance": 1.51,
       "duration": 6,
-      "elevation": 332,
+      "elevation": 329,
       "geometry": [
         [
           42.426345,
@@ -745,11 +757,11 @@
       "id": "lift_206009798",
       "name": "TQ Bac Barquins I",
       "type": "lift",
-      "from": "node_13",
-      "to": "node_15",
+      "from": "node_12",
+      "to": "node_14",
       "distance": 1.23,
-      "duration": 4,
-      "elevation": 270,
+      "duration": 5,
+      "elevation": 267,
       "geometry": [
         [
           42.426304,
@@ -784,10 +796,10 @@
       "name": "TQ Morens I",
       "type": "lift",
       "from": "node_8",
-      "to": "node_16",
+      "to": "node_15",
       "distance": 0.3,
       "duration": 2,
-      "elevation": 66,
+      "elevation": 37,
       "geometry": [
         [
           42.427134,
@@ -817,11 +829,11 @@
       "id": "piste_296573911_1",
       "name": "Pista de l'Estadi",
       "type": "slope",
-      "from": "node_18",
-      "to": "node_19",
+      "from": "node_17",
+      "to": "node_18",
       "distance": 0.07,
       "duration": 1,
-      "elevation": -11,
+      "elevation": -22,
       "geometry": [
         [
           42.425289,
@@ -842,11 +854,11 @@
       "id": "piste_296573911_5",
       "name": "Pista de l'Estadi",
       "type": "slope",
-      "from": "node_19",
-      "to": "node_20",
+      "from": "node_18",
+      "to": "node_19",
       "distance": 0.06,
       "duration": 1,
-      "elevation": -9,
+      "elevation": -37,
       "geometry": [
         [
           42.425591,
@@ -867,11 +879,11 @@
       "id": "piste_296573911_7",
       "name": "Pista de l'Estadi",
       "type": "slope",
-      "from": "node_20",
-      "to": "node_21",
+      "from": "node_19",
+      "to": "node_20",
       "distance": 0.27,
       "duration": 1,
-      "elevation": -43,
+      "elevation": -69,
       "geometry": [
         [
           42.425464,
@@ -908,11 +920,11 @@
       "id": "piste_296573911_8",
       "name": "Pista de l'Estadi",
       "type": "slope",
-      "from": "node_21",
-      "to": "node_22",
+      "from": "node_20",
+      "to": "node_21",
       "distance": 0.32,
       "duration": 1,
-      "elevation": -51,
+      "elevation": -59,
       "geometry": [
         [
           42.425986,
@@ -945,11 +957,11 @@
       "id": "piste_296573911_11",
       "name": "Pista de l'Estadi",
       "type": "slope",
-      "from": "node_22",
-      "to": "node_23",
+      "from": "node_21",
+      "to": "node_22",
       "distance": 0.08,
       "duration": 1,
-      "elevation": -12,
+      "elevation": -27,
       "geometry": [
         [
           42.426933,
@@ -974,11 +986,11 @@
       "id": "piste_296573914_1",
       "name": "Pista de l'Estadi",
       "type": "slope",
-      "from": "node_24",
-      "to": "node_25",
+      "from": "node_23",
+      "to": "node_24",
       "distance": 0.17,
       "duration": 1,
-      "elevation": -27,
+      "elevation": -42,
       "geometry": [
         [
           42.427437,
@@ -1023,11 +1035,11 @@
       "id": "piste_296573915_1",
       "name": "Font de la Perdiu",
       "type": "slope",
-      "from": "node_12",
-      "to": "node_26",
+      "from": "node_11",
+      "to": "node_25",
       "distance": 0.64,
       "duration": 1,
-      "elevation": -102,
+      "elevation": -170,
       "geometry": [
         [
           42.432995,
@@ -1128,11 +1140,11 @@
       "id": "piste_296573915_4",
       "name": "Font de la Perdiu",
       "type": "slope",
-      "from": "node_26",
-      "to": "node_11",
-      "distance": 0.05,
+      "from": "node_25",
+      "to": "node_10",
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -12,
       "geometry": [
         [
           42.427903,
@@ -1149,11 +1161,11 @@
       "id": "piste_296573916_1",
       "name": "Jordi Pujol",
       "type": "slope",
-      "from": "node_18",
-      "to": "node_27",
+      "from": "node_17",
+      "to": "node_26",
       "distance": 0.84,
-      "duration": 1,
-      "elevation": -134,
+      "duration": 2,
+      "elevation": -178,
       "geometry": [
         [
           42.425196,
@@ -1226,11 +1238,11 @@
       "id": "piste_296573917_1",
       "name": "La Xemeneia",
       "type": "slope",
-      "from": "node_12",
-      "to": "node_28",
+      "from": "node_11",
+      "to": "node_27",
       "distance": 0.63,
       "duration": 1,
-      "elevation": -100,
+      "elevation": -186,
       "geometry": [
         [
           42.432985,
@@ -1291,11 +1303,11 @@
       "id": "piste_296573918_0",
       "name": "Enllaç Morenç",
       "type": "slope",
-      "from": "node_23",
-      "to": "node_11",
+      "from": "node_22",
+      "to": "node_10",
       "distance": 0.05,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -5,
       "geometry": [
         [
           42.427401,
@@ -1312,11 +1324,11 @@
       "id": "piste_296573918_3",
       "name": "Enllaç Morenç",
       "type": "slope",
-      "from": "node_11",
-      "to": "node_28",
-      "distance": 0.05,
+      "from": "node_10",
+      "to": "node_27",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -4,
       "geometry": [
         [
           42.427767,
@@ -1333,11 +1345,11 @@
       "id": "piste_296573918_4",
       "name": "Enllaç Morenç",
       "type": "slope",
-      "from": "node_28",
-      "to": "node_24",
-      "distance": 0.05,
+      "from": "node_27",
+      "to": "node_23",
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -7,
       "geometry": [
         [
           42.427737,
@@ -1354,11 +1366,11 @@
       "id": "piste_296573918_5",
       "name": "Enllaç Morenç",
       "type": "slope",
-      "from": "node_24",
-      "to": "node_16",
+      "from": "node_23",
+      "to": "node_15",
       "distance": 0.17,
       "duration": 1,
-      "elevation": -27,
+      "elevation": -18,
       "geometry": [
         [
           42.42767,
@@ -1403,11 +1415,11 @@
       "id": "piste_296573920_1",
       "name": "Braquins",
       "type": "slope",
-      "from": "node_15",
-      "to": "node_29",
+      "from": "node_14",
+      "to": "node_28",
       "distance": 0.44,
       "duration": 1,
-      "elevation": -70,
+      "elevation": -71,
       "geometry": [
         [
           42.423907,
@@ -1476,11 +1488,11 @@
       "id": "piste_296573920_4",
       "name": "Braquins",
       "type": "slope",
-      "from": "node_29",
-      "to": "node_30",
+      "from": "node_28",
+      "to": "node_29",
       "distance": 0.1,
       "duration": 1,
-      "elevation": -16,
+      "elevation": -36,
       "geometry": [
         [
           42.424187,
@@ -1505,11 +1517,11 @@
       "id": "piste_296573920_6",
       "name": "Braquins",
       "type": "slope",
-      "from": "node_30",
-      "to": "node_31",
-      "distance": 0.05,
+      "from": "node_29",
+      "to": "node_30",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -6,
       "geometry": [
         [
           42.423842,
@@ -1526,11 +1538,11 @@
       "id": "piste_296573920_7",
       "name": "Braquins",
       "type": "slope",
-      "from": "node_31",
-      "to": "node_32",
+      "from": "node_30",
+      "to": "node_31",
       "distance": 0.19,
       "duration": 1,
-      "elevation": -30,
+      "elevation": -43,
       "geometry": [
         [
           42.423806,
@@ -1563,11 +1575,11 @@
       "id": "piste_296573920_9",
       "name": "Braquins",
       "type": "slope",
-      "from": "node_32",
-      "to": "node_33",
+      "from": "node_31",
+      "to": "node_32",
       "distance": 0.11,
       "duration": 1,
-      "elevation": -17,
+      "elevation": -26,
       "geometry": [
         [
           42.424505,
@@ -1592,11 +1604,11 @@
       "id": "piste_296573920_11",
       "name": "Braquins",
       "type": "slope",
-      "from": "node_33",
-      "to": "node_13",
+      "from": "node_32",
+      "to": "node_12",
       "distance": 0.33,
       "duration": 1,
-      "elevation": -52,
+      "elevation": -85,
       "geometry": [
         [
           42.425418,
@@ -1622,10 +1634,10 @@
       "name": "Pla de Morens II",
       "type": "slope",
       "from": "node_9",
-      "to": "node_16",
+      "to": "node_15",
       "distance": 0.16,
       "duration": 1,
-      "elevation": -25,
+      "elevation": -40,
       "geometry": [
         [
           42.42845,
@@ -1654,7 +1666,7 @@
       "id": "piste_296573921_3",
       "name": "Pla de Morens II",
       "type": "slope",
-      "from": "node_16",
+      "from": "node_15",
       "to": "node_2",
       "distance": 0.23,
       "duration": 1,
@@ -1680,10 +1692,10 @@
       "name": "Pla de Morens I",
       "type": "slope",
       "from": "node_9",
-      "to": "node_34",
+      "to": "node_33",
       "distance": 0.11,
       "duration": 1,
-      "elevation": -17,
+      "elevation": -34,
       "geometry": [
         [
           42.428671,
@@ -1708,11 +1720,11 @@
       "id": "piste_296573922_3",
       "name": "Pla de Morens I",
       "type": "slope",
-      "from": "node_34",
+      "from": "node_33",
       "to": "node_5",
       "distance": 0.19,
       "duration": 1,
-      "elevation": -30,
+      "elevation": -31,
       "geometry": [
         [
           42.428274,
@@ -1757,7 +1769,7 @@
       "to": "node_4",
       "distance": 0.06,
       "duration": 1,
-      "elevation": -9,
+      "elevation": -11,
       "geometry": [
         [
           42.427635,
@@ -1778,11 +1790,11 @@
       "id": "piste_296573924_0",
       "name": "Pala de Bumps",
       "type": "slope",
-      "from": "node_29",
-      "to": "node_35",
+      "from": "node_28",
+      "to": "node_34",
       "distance": 0.29,
       "duration": 1,
-      "elevation": -46,
+      "elevation": -91,
       "geometry": [
         [
           42.424191,
@@ -1819,11 +1831,11 @@
       "id": "piste_296573924_1",
       "name": "Pala de Bumps",
       "type": "slope",
-      "from": "node_35",
-      "to": "node_33",
+      "from": "node_34",
+      "to": "node_32",
       "distance": 0.15,
       "duration": 1,
-      "elevation": -24,
+      "elevation": -20,
       "geometry": [
         [
           42.425086,
@@ -1845,10 +1857,10 @@
       "name": "Naixament Riu Ter",
       "type": "slope",
       "from": "node_1",
-      "to": "node_36",
+      "to": "node_35",
       "distance": 0.14,
       "duration": 1,
-      "elevation": -22,
+      "elevation": -12,
       "geometry": [
         [
           42.425682,
@@ -1889,11 +1901,11 @@
       "id": "piste_311574766_0",
       "name": "El Xalet",
       "type": "slope",
-      "from": "node_15",
-      "to": "node_37",
+      "from": "node_14",
+      "to": "node_36",
       "distance": 0.43,
       "duration": 1,
-      "elevation": -68,
+      "elevation": -84,
       "geometry": [
         [
           42.423861,
@@ -1938,11 +1950,11 @@
       "id": "piste_311574766_2",
       "name": "El Xalet",
       "type": "slope",
-      "from": "node_37",
-      "to": "node_38",
+      "from": "node_36",
+      "to": "node_37",
       "distance": 0.18,
       "duration": 1,
-      "elevation": -28,
+      "elevation": -47,
       "geometry": [
         [
           42.420532,
@@ -1971,11 +1983,11 @@
       "id": "piste_311574766_5",
       "name": "El Xalet",
       "type": "slope",
-      "from": "node_38",
-      "to": "node_39",
+      "from": "node_37",
+      "to": "node_38",
       "distance": 0.69,
       "duration": 1,
-      "elevation": -110,
+      "elevation": -144,
       "geometry": [
         [
           42.420209,
@@ -2068,11 +2080,11 @@
       "id": "piste_311574767_0",
       "name": "Puig dels Lladres",
       "type": "slope",
-      "from": "node_32",
-      "to": "node_40",
+      "from": "node_31",
+      "to": "node_39",
       "distance": 0.43,
       "duration": 1,
-      "elevation": -68,
+      "elevation": -114,
       "geometry": [
         [
           42.424505,
@@ -2141,11 +2153,11 @@
       "id": "piste_311574768_1",
       "name": "Tub de Braquins",
       "type": "slope",
-      "from": "node_30",
-      "to": "node_35",
+      "from": "node_29",
+      "to": "node_34",
       "distance": 0.17,
       "duration": 1,
-      "elevation": -27,
+      "elevation": -55,
       "geometry": [
         [
           42.423992,
@@ -2178,11 +2190,11 @@
       "id": "piste_311968709_0",
       "name": "Enllaç Braquins",
       "type": "slope",
-      "from": "node_27",
-      "to": "node_33",
+      "from": "node_26",
+      "to": "node_32",
       "distance": 0.14,
       "duration": 1,
-      "elevation": -22,
+      "elevation": -19,
       "geometry": [
         [
           42.42604,
@@ -2208,8 +2220,8 @@
       "name": "Volta a Morens",
       "type": "slope",
       "from": "node_9",
-      "to": "node_41",
-      "distance": 0.05,
+      "to": "node_40",
+      "distance": 0.02,
       "duration": 1,
       "elevation": -8,
       "geometry": [
@@ -2228,11 +2240,11 @@
       "id": "piste_311968710_3",
       "name": "Volta a Morens",
       "type": "slope",
-      "from": "node_41",
-      "to": "node_28",
-      "distance": 0.05,
+      "from": "node_40",
+      "to": "node_27",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -7,
       "geometry": [
         [
           42.428167,
@@ -2249,11 +2261,11 @@
       "id": "piste_311968710_5",
       "name": "Volta a Morens",
       "type": "slope",
-      "from": "node_28",
-      "to": "node_24",
-      "distance": 0.05,
+      "from": "node_27",
+      "to": "node_23",
+      "distance": 0.01,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -7,
       "geometry": [
         [
           42.427789,
@@ -2270,11 +2282,11 @@
       "id": "piste_311968711_0",
       "name": "Jordi Pujol",
       "type": "slope",
-      "from": "node_27",
-      "to": "node_25",
+      "from": "node_26",
+      "to": "node_24",
       "distance": 0.38,
       "duration": 1,
-      "elevation": -60,
+      "elevation": -94,
       "geometry": [
         [
           42.42604,
@@ -2327,11 +2339,11 @@
       "id": "piste_311968711_1",
       "name": "Jordi Pujol",
       "type": "slope",
-      "from": "node_25",
-      "to": "node_13",
+      "from": "node_24",
+      "to": "node_12",
       "distance": 0.1,
       "duration": 1,
-      "elevation": -16,
+      "elevation": -10,
       "geometry": [
         [
           42.42683,
@@ -2360,11 +2372,11 @@
       "id": "piste_311968713_1",
       "name": "Variant Estadi",
       "type": "slope",
-      "from": "node_25",
-      "to": "node_13",
+      "from": "node_24",
+      "to": "node_12",
       "distance": 0.1,
       "duration": 1,
-      "elevation": -16,
+      "elevation": -10,
       "geometry": [
         [
           42.42685,
@@ -2387,13 +2399,13 @@
     },
     {
       "id": "piste_311968714_0",
-      "name": "10",
+      "name": "Variant de l'Estadi-Tartera",
       "type": "slope",
-      "from": "node_20",
-      "to": "node_21",
+      "from": "node_19",
+      "to": "node_20",
       "distance": 0.31,
       "duration": 1,
-      "elevation": -49,
+      "elevation": -69,
       "geometry": [
         [
           42.425454,
@@ -2430,11 +2442,11 @@
       "id": "piste_311979245_2",
       "name": "El Xalet",
       "type": "slope",
-      "from": "node_42",
-      "to": "node_43",
+      "from": "node_41",
+      "to": "node_42",
       "distance": 0.11,
       "duration": 1,
-      "elevation": -17,
+      "elevation": -18,
       "geometry": [
         [
           42.420073,
@@ -2463,11 +2475,11 @@
       "id": "piste_546434955_1",
       "name": "Enllaç Estadi",
       "type": "slope",
-      "from": "node_27",
-      "to": "node_22",
-      "distance": 0.05,
+      "from": "node_26",
+      "to": "node_21",
+      "distance": 0.04,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -9,
       "geometry": [
         [
           42.426256,
@@ -2488,11 +2500,11 @@
       "id": "piste_547309338_1",
       "name": "El Xalet",
       "type": "slope",
-      "from": "node_43",
-      "to": "node_38",
+      "from": "node_42",
+      "to": "node_37",
       "distance": 0.05,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -24,
       "geometry": [
         [
           42.419877,
@@ -2513,11 +2525,11 @@
       "id": "piste_547309339_0",
       "name": "El Xalet",
       "type": "slope",
-      "from": "node_37",
-      "to": "node_42",
-      "distance": 0.05,
+      "from": "node_36",
+      "to": "node_41",
+      "distance": 0.04,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -5,
       "geometry": [
         [
           42.420641,
@@ -2534,11 +2546,11 @@
       "id": "piste_547724120_1",
       "name": "El Xalet",
       "type": "slope",
-      "from": "node_44",
-      "to": "node_17",
+      "from": "node_43",
+      "to": "node_16",
       "distance": 0.32,
       "duration": 1,
-      "elevation": -51,
+      "elevation": -87,
       "geometry": [
         [
           42.420559,
@@ -2591,11 +2603,11 @@
       "id": "piste_548210213_1",
       "name": "Pista de l'Estadi",
       "type": "slope",
-      "from": "node_25",
-      "to": "node_45",
+      "from": "node_24",
+      "to": "node_44",
       "distance": 0.09,
       "duration": 1,
-      "elevation": -14,
+      "elevation": -7,
       "geometry": [
         [
           42.42697,
@@ -2624,11 +2636,11 @@
       "id": "piste_548210213_2",
       "name": "Pista de l'Estadi",
       "type": "slope",
-      "from": "node_45",
+      "from": "node_44",
       "to": "node_0",
-      "distance": 0.05,
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -4,
       "geometry": [
         [
           42.426727,
@@ -2645,11 +2657,11 @@
       "id": "piste_548210214_0",
       "name": "Pista de l'Estadi",
       "type": "slope",
-      "from": "node_23",
-      "to": "node_24",
+      "from": "node_22",
+      "to": "node_23",
       "distance": 0.11,
       "duration": 1,
-      "elevation": -17,
+      "elevation": -16,
       "geometry": [
         [
           42.427401,
@@ -2683,10 +2695,10 @@
       "name": "Jordi Pujol",
       "type": "slope",
       "from": "node_1",
-      "to": "node_14",
-      "distance": 0.05,
+      "to": "node_13",
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -2,
       "geometry": [
         [
           42.425691,
@@ -2703,11 +2715,11 @@
       "id": "piste_548210215_2",
       "name": "Jordi Pujol",
       "type": "slope",
-      "from": "node_14",
-      "to": "node_18",
+      "from": "node_13",
+      "to": "node_17",
       "distance": 0.14,
       "duration": 1,
-      "elevation": -22,
+      "elevation": -47,
       "geometry": [
         [
           42.42578,
@@ -2732,11 +2744,11 @@
       "id": "piste_548344722_0",
       "name": "Braquins",
       "type": "slope",
-      "from": "node_46",
-      "to": "node_15",
+      "from": "node_45",
+      "to": "node_14",
       "distance": 0.18,
       "duration": 1,
-      "elevation": -28,
+      "elevation": -33,
       "geometry": [
         [
           42.424735,
@@ -2762,10 +2774,10 @@
       "name": "Braquins",
       "type": "slope",
       "from": "node_1",
-      "to": "node_14",
-      "distance": 0.05,
+      "to": "node_13",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -2,
       "geometry": [
         [
           42.425642,
@@ -2782,11 +2794,11 @@
       "id": "piste_548347493_2",
       "name": "Braquins",
       "type": "slope",
-      "from": "node_14",
-      "to": "node_46",
+      "from": "node_13",
+      "to": "node_45",
       "distance": 0.11,
       "duration": 1,
-      "elevation": -17,
+      "elevation": -29,
       "geometry": [
         [
           42.425453,
@@ -2807,11 +2819,11 @@
       "id": "piste_548347495_3",
       "name": "Naixament Riu Ter",
       "type": "slope",
-      "from": "node_47",
-      "to": "node_46",
+      "from": "node_46",
+      "to": "node_45",
       "distance": 0.05,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -14,
       "geometry": [
         [
           42.424528,
@@ -2832,11 +2844,11 @@
       "id": "piste_711117135_1",
       "name": "Naixament Riu Ter",
       "type": "slope",
-      "from": "node_36",
-      "to": "node_47",
-      "distance": 0.05,
+      "from": "node_35",
+      "to": "node_46",
+      "distance": 0.01,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -5,
       "geometry": [
         [
           42.424565,
@@ -2853,11 +2865,11 @@
       "id": "piste_779364724_0",
       "name": "Pala de la Mort",
       "type": "slope",
-      "from": "node_48",
-      "to": "node_49",
+      "from": "node_47",
+      "to": "node_48",
       "distance": 0.71,
       "duration": 1,
-      "elevation": -113,
+      "elevation": -195,
       "geometry": [
         [
           42.42718,
@@ -2978,11 +2990,11 @@
       "id": "piste_779364724_2",
       "name": "Pala de la Mort",
       "type": "slope",
-      "from": "node_49",
-      "to": "node_50",
-      "distance": 0.05,
+      "from": "node_48",
+      "to": "node_49",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -1,
       "geometry": [
         [
           42.427931,
@@ -2999,11 +3011,11 @@
       "id": "piste_779364724_3",
       "name": "Pala de la Mort",
       "type": "slope",
-      "from": "node_50",
-      "to": "node_26",
+      "from": "node_49",
+      "to": "node_25",
       "distance": 0.11,
       "duration": 1,
-      "elevation": -17,
+      "elevation": -14,
       "geometry": [
         [
           42.428113,
@@ -3025,10 +3037,10 @@
       "name": "Canal de la regalèssia",
       "type": "slope",
       "from": "node_1",
-      "to": "node_51",
-      "distance": 0.05,
+      "to": "node_50",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -3,
       "geometry": [
         [
           42.425926,
@@ -3045,11 +3057,11 @@
       "id": "piste_779364725_1",
       "name": "Canal de la regalèssia",
       "type": "slope",
-      "from": "node_51",
-      "to": "node_48",
+      "from": "node_50",
+      "to": "node_47",
       "distance": 0.41,
       "duration": 1,
-      "elevation": -65,
+      "elevation": -43,
       "geometry": [
         [
           42.426029,
@@ -3126,11 +3138,11 @@
       "id": "piste_779364726_1",
       "name": "Canal de la regalèssia",
       "type": "slope",
-      "from": "node_48",
-      "to": "node_49",
+      "from": "node_47",
+      "to": "node_48",
       "distance": 0.64,
       "duration": 1,
-      "elevation": -102,
+      "elevation": -195,
       "geometry": [
         [
           42.427292,
@@ -3233,13 +3245,13 @@
     },
     {
       "id": "piste_779364727_0",
-      "name": "9A",
+      "name": "Enllaç Estadi",
       "type": "slope",
       "from": "node_1",
-      "to": "node_19",
+      "to": "node_18",
       "distance": 0.27,
       "duration": 1,
-      "elevation": -43,
+      "elevation": -71,
       "geometry": [
         [
           42.425926,
@@ -3284,11 +3296,11 @@
       "id": "piste_1342112842_0",
       "name": "El Xalet",
       "type": "slope",
-      "from": "node_39",
-      "to": "node_52",
-      "distance": 0.05,
+      "from": "node_38",
+      "to": "node_51",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -12,
       "geometry": [
         [
           42.41947,
@@ -3305,11 +3317,11 @@
       "id": "piste_1342112842_1",
       "name": "El Xalet",
       "type": "slope",
-      "from": "node_52",
-      "to": "node_44",
+      "from": "node_51",
+      "to": "node_43",
       "distance": 0.24,
       "duration": 1,
-      "elevation": -38,
+      "elevation": -47,
       "geometry": [
         [
           42.41962,
@@ -3343,40 +3355,19 @@
       "difficulty": "blue"
     },
     {
-      "id": "walk_node_0_node_2",
-      "name": "Walk: TS Jordi Pujol Planella (Mid-Station / Hub) ↔ Cinta Morens (Base)",
-      "type": "walk",
-      "from": "node_0",
-      "to": "node_2",
-      "distance": 0.09,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.426493,
-          2.26359
-        ],
-        [
-          42.426998,
-          2.264369
-        ]
-      ]
-    },
-    {
       "id": "walk_node_0_node_3",
-      "name": "Walk: TS Jordi Pujol Planella (Mid-Station / Hub) ↔ Cinta Morens (Summit / Top)",
+      "name": "Walk: TS Jordi Pujol Planella (Base) ↔ Cinta Morens (Summit / Top)",
       "type": "walk",
       "from": "node_0",
       "to": "node_3",
-      "distance": 0.11,
+      "distance": 0.1,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 17,
       "bidirectional": true,
       "geometry": [
         [
-          42.426493,
-          2.26359
+          42.42655,
+          2.26352
         ],
         [
           42.42732,
@@ -3385,19 +3376,61 @@
       ]
     },
     {
+      "id": "walk_node_0_node_12",
+      "name": "Walk: TS Jordi Pujol Planella (Base) ↔ TQ Bac Barquins II (Base)",
+      "type": "walk",
+      "from": "node_0",
+      "to": "node_12",
+      "distance": 0.07,
+      "duration": 1,
+      "elevation": 1,
+      "bidirectional": true,
+      "geometry": [
+        [
+          42.42655,
+          2.26352
+        ],
+        [
+          42.426391,
+          2.262742
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_0_node_2",
+      "name": "Walk: TS Jordi Pujol Planella (Base) ↔ Cinta Morens (Base)",
+      "type": "walk",
+      "from": "node_0",
+      "to": "node_2",
+      "distance": 0.09,
+      "duration": 1,
+      "elevation": -1,
+      "bidirectional": true,
+      "geometry": [
+        [
+          42.42655,
+          2.26352
+        ],
+        [
+          42.426998,
+          2.264369
+        ]
+      ]
+    },
+    {
       "id": "walk_node_0_node_4",
-      "name": "Walk: TS Jordi Pujol Planella (Mid-Station / Hub) ↔ Cinta L'Isard (Base)",
+      "name": "Walk: TS Jordi Pujol Planella (Base) ↔ Cinta L'Isard (Base)",
       "type": "walk",
       "from": "node_0",
       "to": "node_4",
       "distance": 0.14,
       "duration": 2,
-      "elevation": 0,
+      "elevation": -1,
       "bidirectional": true,
       "geometry": [
         [
-          42.426493,
-          2.26359
+          42.42655,
+          2.26352
         ],
         [
           42.427277,
@@ -3407,18 +3440,18 @@
     },
     {
       "id": "walk_node_0_node_8",
-      "name": "Walk: TS Jordi Pujol Planella (Mid-Station / Hub) ↔ TQ Morens II (Base)",
+      "name": "Walk: TS Jordi Pujol Planella (Base) ↔ TQ Morens II (Base)",
       "type": "walk",
       "from": "node_0",
       "to": "node_8",
       "distance": 0.12,
       "duration": 1,
-      "elevation": 0,
+      "elevation": -2,
       "bidirectional": true,
       "geometry": [
         [
-          42.426493,
-          2.26359
+          42.42655,
+          2.26352
         ],
         [
           42.427115,
@@ -3427,107 +3460,23 @@
       ]
     },
     {
-      "id": "walk_node_0_node_13",
-      "name": "Walk: TS Jordi Pujol Planella (Mid-Station / Hub) ↔ TQ Bac Barquins II (Base)",
+      "id": "walk_node_0_node_5",
+      "name": "Walk: TS Jordi Pujol Planella (Base) ↔ Cinta L'Isard (Summit / Top)",
       "type": "walk",
       "from": "node_0",
-      "to": "node_13",
-      "distance": 0.07,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.426493,
-          2.26359
-        ],
-        [
-          42.426391,
-          2.262742
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_0_node_45",
-      "name": "Walk: TS Jordi Pujol Planella (Mid-Station / Hub) ↔ Junction: Pista de l'Estadi",
-      "type": "walk",
-      "from": "node_0",
-      "to": "node_45",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.426493,
-          2.26359
-        ],
-        [
-          42.426727,
-          2.26305
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_1_node_14",
-      "name": "Walk: TS Jordi Pujol Planella (Summit / Top) ↔ TQ Bac Barquins II (Summit / Top)",
-      "type": "walk",
-      "from": "node_1",
-      "to": "node_14",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.425745,
-          2.244488
-        ],
-        [
-          42.425639,
-          2.244949
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_1_node_51",
-      "name": "Walk: TS Jordi Pujol Planella (Summit / Top) ↔ Junction: Canal de la regalèssia",
-      "type": "walk",
-      "from": "node_1",
-      "to": "node_51",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.425745,
-          2.244488
-        ],
-        [
-          42.426029,
-          2.245052
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_2_node_3",
-      "name": "Walk: Cinta Morens (Base) ↔ Cinta Morens (Summit / Top)",
-      "type": "walk",
-      "from": "node_2",
-      "to": "node_3",
-      "distance": 0.13,
+      "to": "node_5",
+      "distance": 0.14,
       "duration": 2,
-      "elevation": 0,
+      "elevation": 10,
       "bidirectional": true,
       "geometry": [
         [
-          42.426998,
-          2.264369
+          42.42655,
+          2.26352
         ],
         [
-          42.42732,
-          2.262878
+          42.427745,
+          2.263996
         ]
       ]
     },
@@ -3553,6 +3502,27 @@
       ]
     },
     {
+      "id": "walk_node_2_node_8",
+      "name": "Walk: Cinta Morens (Base) ↔ TQ Morens II (Base)",
+      "type": "walk",
+      "from": "node_2",
+      "to": "node_8",
+      "distance": 0.03,
+      "duration": 1,
+      "elevation": -1,
+      "bidirectional": true,
+      "geometry": [
+        [
+          42.426998,
+          2.264369
+        ],
+        [
+          42.427115,
+          2.264739
+        ]
+      ]
+    },
+    {
       "id": "walk_node_2_node_5",
       "name": "Walk: Cinta Morens (Base) ↔ Cinta L'Isard (Summit / Top)",
       "type": "walk",
@@ -3560,7 +3530,7 @@
       "to": "node_5",
       "distance": 0.09,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 11,
       "bidirectional": true,
       "geometry": [
         [
@@ -3581,7 +3551,7 @@
       "to": "node_6",
       "distance": 0.11,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 4,
       "bidirectional": true,
       "geometry": [
         [
@@ -3595,56 +3565,14 @@
       ]
     },
     {
-      "id": "walk_node_2_node_8",
-      "name": "Walk: Cinta Morens (Base) ↔ TQ Morens II (Base)",
-      "type": "walk",
-      "from": "node_2",
-      "to": "node_8",
-      "distance": 0.03,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.426998,
-          2.264369
-        ],
-        [
-          42.427115,
-          2.264739
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_3_node_5",
-      "name": "Walk: Cinta Morens (Summit / Top) ↔ Cinta L'Isard (Summit / Top)",
-      "type": "walk",
-      "from": "node_3",
-      "to": "node_5",
-      "distance": 0.1,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.42732,
-          2.262878
-        ],
-        [
-          42.427745,
-          2.263996
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_3_node_13",
+      "id": "walk_node_3_node_12",
       "name": "Walk: Cinta Morens (Summit / Top) ↔ TQ Bac Barquins II (Base)",
       "type": "walk",
       "from": "node_3",
-      "to": "node_13",
+      "to": "node_12",
       "distance": 0.1,
       "duration": 1,
-      "elevation": 0,
+      "elevation": -16,
       "bidirectional": true,
       "geometry": [
         [
@@ -3658,35 +3586,14 @@
       ]
     },
     {
-      "id": "walk_node_3_node_16",
-      "name": "Walk: Cinta Morens (Summit / Top) ↔ TQ Morens I (Summit / Top)",
-      "type": "walk",
-      "from": "node_3",
-      "to": "node_16",
-      "distance": 0.13,
-      "duration": 2,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.42732,
-          2.262878
-        ],
-        [
-          42.427916,
-          2.261551
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_3_node_45",
+      "id": "walk_node_3_node_44",
       "name": "Walk: Cinta Morens (Summit / Top) ↔ Junction: Pista de l'Estadi",
       "type": "walk",
       "from": "node_3",
-      "to": "node_45",
+      "to": "node_44",
       "distance": 0.07,
       "duration": 1,
-      "elevation": 0,
+      "elevation": -13,
       "bidirectional": true,
       "geometry": [
         [
@@ -3700,14 +3607,56 @@
       ]
     },
     {
-      "id": "walk_node_4_node_5",
-      "name": "Walk: Cinta L'Isard (Base) ↔ Cinta L'Isard (Summit / Top)",
+      "id": "walk_node_3_node_15",
+      "name": "Walk: Cinta Morens (Summit / Top) ↔ TQ Morens I (Summit / Top)",
+      "type": "walk",
+      "from": "node_3",
+      "to": "node_15",
+      "distance": 0.13,
+      "duration": 2,
+      "elevation": 18,
+      "bidirectional": true,
+      "geometry": [
+        [
+          42.42732,
+          2.262878
+        ],
+        [
+          42.427916,
+          2.261551
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_3_node_5",
+      "name": "Walk: Cinta Morens (Summit / Top) ↔ Cinta L'Isard (Summit / Top)",
+      "type": "walk",
+      "from": "node_3",
+      "to": "node_5",
+      "distance": 0.1,
+      "duration": 1,
+      "elevation": -7,
+      "bidirectional": true,
+      "geometry": [
+        [
+          42.42732,
+          2.262878
+        ],
+        [
+          42.427745,
+          2.263996
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_4_node_8",
+      "name": "Walk: Cinta L'Isard (Base) ↔ TQ Morens II (Base)",
       "type": "walk",
       "from": "node_4",
-      "to": "node_5",
-      "distance": 0.09,
+      "to": "node_8",
+      "distance": 0.02,
       "duration": 1,
-      "elevation": 0,
+      "elevation": -1,
       "bidirectional": true,
       "geometry": [
         [
@@ -3715,8 +3664,8 @@
           2.264867
         ],
         [
-          42.427745,
-          2.263996
+          42.427115,
+          2.264739
         ]
       ]
     },
@@ -3728,7 +3677,7 @@
       "to": "node_6",
       "distance": 0.06,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 4,
       "bidirectional": true,
       "geometry": [
         [
@@ -3749,7 +3698,7 @@
       "to": "node_7",
       "distance": 0.11,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 12,
       "bidirectional": true,
       "geometry": [
         [
@@ -3763,19 +3712,19 @@
       ]
     },
     {
-      "id": "walk_node_4_node_8",
-      "name": "Walk: Cinta L'Isard (Base) ↔ TQ Morens II (Base)",
+      "id": "walk_node_5_node_8",
+      "name": "Walk: Cinta L'Isard (Summit / Top) ↔ TQ Morens II (Base)",
       "type": "walk",
-      "from": "node_4",
+      "from": "node_5",
       "to": "node_8",
-      "distance": 0.02,
+      "distance": 0.09,
       "duration": 1,
-      "elevation": 0,
+      "elevation": -12,
       "bidirectional": true,
       "geometry": [
         [
-          42.427277,
-          2.264867
+          42.427745,
+          2.263996
         ],
         [
           42.427115,
@@ -3791,7 +3740,7 @@
       "to": "node_6",
       "distance": 0.11,
       "duration": 1,
-      "elevation": 0,
+      "elevation": -7,
       "bidirectional": true,
       "geometry": [
         [
@@ -3812,54 +3761,12 @@
       "to": "node_7",
       "distance": 0.11,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 1,
       "bidirectional": true,
       "geometry": [
         [
           42.427745,
           2.263996
-        ],
-        [
-          42.428277,
-          2.265146
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_5_node_8",
-      "name": "Walk: Cinta L'Isard (Summit / Top) ↔ TQ Morens II (Base)",
-      "type": "walk",
-      "from": "node_5",
-      "to": "node_8",
-      "distance": 0.09,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.427745,
-          2.263996
-        ],
-        [
-          42.427115,
-          2.264739
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_6_node_7",
-      "name": "Walk: Cinta Marmota (Base) ↔ Cinta Marmota (Summit / Top)",
-      "type": "walk",
-      "from": "node_6",
-      "to": "node_7",
-      "distance": 0.07,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.427657,
-          2.265363
         ],
         [
           42.428277,
@@ -3875,7 +3782,7 @@
       "to": "node_8",
       "distance": 0.08,
       "duration": 1,
-      "elevation": 0,
+      "elevation": -5,
       "bidirectional": true,
       "geometry": [
         [
@@ -3896,7 +3803,7 @@
       "to": "node_8",
       "distance": 0.13,
       "duration": 2,
-      "elevation": 0,
+      "elevation": -13,
       "bidirectional": true,
       "geometry": [
         [
@@ -3910,14 +3817,14 @@
       ]
     },
     {
-      "id": "walk_node_9_node_11",
+      "id": "walk_node_9_node_10",
       "name": "Walk: TQ Morens II (Summit / Top) ↔ TQ Xemeneies (Base)",
       "type": "walk",
       "from": "node_9",
-      "to": "node_11",
+      "to": "node_10",
       "distance": 0.12,
       "duration": 2,
-      "elevation": 0,
+      "elevation": -11,
       "bidirectional": true,
       "geometry": [
         [
@@ -3931,56 +3838,14 @@
       ]
     },
     {
-      "id": "walk_node_9_node_41",
-      "name": "Walk: TQ Morens II (Summit / Top) ↔ Junction: Volta a Morens",
-      "type": "walk",
-      "from": "node_9",
-      "to": "node_41",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.428543,
-          2.259623
-        ],
-        [
-          42.428167,
-          2.2593
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_10_node_17",
-      "name": "Walk: TS Enric Panella (Base) ↔ Junction: El Xalet",
-      "type": "walk",
-      "from": "node_10",
-      "to": "node_17",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.421122,
-          2.266947
-        ],
-        [
-          42.420854,
-          2.266706
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_11_node_24",
+      "id": "walk_node_10_node_23",
       "name": "Walk: TQ Xemeneies (Base) ↔ Junction: Pista de l'Estadi",
       "type": "walk",
-      "from": "node_11",
-      "to": "node_24",
+      "from": "node_10",
+      "to": "node_23",
       "distance": 0.07,
       "duration": 1,
-      "elevation": 0,
+      "elevation": -11,
       "bidirectional": true,
       "geometry": [
         [
@@ -3994,56 +3859,14 @@
       ]
     },
     {
-      "id": "walk_node_11_node_26",
-      "name": "Walk: TQ Xemeneies (Base) ↔ Junction: Font de la Perdiu",
-      "type": "walk",
-      "from": "node_11",
-      "to": "node_26",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.427745,
-          2.258626
-        ],
-        [
-          42.428052,
-          2.258112
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_11_node_28",
-      "name": "Walk: TQ Xemeneies (Base) ↔ Junction: La Xemeneia",
-      "type": "walk",
-      "from": "node_11",
-      "to": "node_28",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.427745,
-          2.258626
-        ],
-        [
-          42.427825,
-          2.259245
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_13_node_40",
+      "id": "walk_node_12_node_39",
       "name": "Walk: TQ Bac Barquins II (Base) ↔ Junction: Puig dels Lladres",
       "type": "walk",
-      "from": "node_13",
-      "to": "node_40",
+      "from": "node_12",
+      "to": "node_39",
       "distance": 0.04,
       "duration": 1,
-      "elevation": 0,
+      "elevation": -3,
       "bidirectional": true,
       "geometry": [
         [
@@ -4057,14 +3880,14 @@
       ]
     },
     {
-      "id": "walk_node_13_node_45",
+      "id": "walk_node_12_node_44",
       "name": "Walk: TQ Bac Barquins II (Base) ↔ Junction: Pista de l'Estadi",
       "type": "walk",
-      "from": "node_13",
-      "to": "node_45",
+      "from": "node_12",
+      "to": "node_44",
       "distance": 0.05,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 3,
       "bidirectional": true,
       "geometry": [
         [
@@ -4078,14 +3901,14 @@
       ]
     },
     {
-      "id": "walk_node_14_node_51",
+      "id": "walk_node_13_node_50",
       "name": "Walk: TQ Bac Barquins II (Summit / Top) ↔ Junction: Canal de la regalèssia",
       "type": "walk",
-      "from": "node_14",
-      "to": "node_51",
+      "from": "node_13",
+      "to": "node_50",
       "distance": 0.04,
       "duration": 1,
-      "elevation": 0,
+      "elevation": -1,
       "bidirectional": true,
       "geometry": [
         [
@@ -4099,14 +3922,14 @@
       ]
     },
     {
-      "id": "walk_node_16_node_34",
+      "id": "walk_node_15_node_33",
       "name": "Walk: TQ Morens I (Summit / Top) ↔ Junction: Pla de Morens I",
       "type": "walk",
-      "from": "node_16",
-      "to": "node_34",
+      "from": "node_15",
+      "to": "node_33",
       "distance": 0.04,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 6,
       "bidirectional": true,
       "geometry": [
         [
@@ -4120,35 +3943,14 @@
       ]
     },
     {
-      "id": "walk_node_24_node_28",
-      "name": "Walk: Junction: Pista de l'Estadi ↔ Junction: La Xemeneia",
-      "type": "walk",
-      "from": "node_24",
-      "to": "node_28",
-      "distance": 0.03,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.427548,
-          2.259421
-        ],
-        [
-          42.427825,
-          2.259245
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_24_node_41",
+      "id": "walk_node_23_node_40",
       "name": "Walk: Junction: Pista de l'Estadi ↔ Junction: Volta a Morens",
       "type": "walk",
-      "from": "node_24",
-      "to": "node_41",
+      "from": "node_23",
+      "to": "node_40",
       "distance": 0.07,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 14,
       "bidirectional": true,
       "geometry": [
         [
@@ -4158,132 +3960,6 @@
         [
           42.428167,
           2.2593
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_28_node_41",
-      "name": "Walk: Junction: La Xemeneia ↔ Junction: Volta a Morens",
-      "type": "walk",
-      "from": "node_28",
-      "to": "node_41",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.427825,
-          2.259245
-        ],
-        [
-          42.428167,
-          2.2593
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_30_node_31",
-      "name": "Walk: Junction: Braquins ↔ Junction: Braquins",
-      "type": "walk",
-      "from": "node_30",
-      "to": "node_31",
-      "distance": 0.03,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.423884,
-          2.255148
-        ],
-        [
-          42.423806,
-          2.255535
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_36_node_47",
-      "name": "Walk: Junction: Naixament Riu Ter ↔ Junction: Naixament Riu Ter",
-      "type": "walk",
-      "from": "node_36",
-      "to": "node_47",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.424599,
-          2.244023
-        ],
-        [
-          42.424499,
-          2.244539
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_37_node_42",
-      "name": "Walk: Junction: El Xalet ↔ Junction: El Xalet",
-      "type": "walk",
-      "from": "node_37",
-      "to": "node_42",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.420598,
-          2.250883
-        ],
-        [
-          42.420211,
-          2.250995
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_39_node_52",
-      "name": "Walk: Junction: El Xalet ↔ Junction: El Xalet",
-      "type": "walk",
-      "from": "node_39",
-      "to": "node_52",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.419443,
-          2.261145
-        ],
-        [
-          42.41962,
-          2.261555
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_49_node_50",
-      "name": "Walk: Junction: Pala de la Mort ↔ Junction: Pala de la Mort",
-      "type": "walk",
-      "from": "node_49",
-      "to": "node_50",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.427874,
-          2.256206
-        ],
-        [
-          42.428113,
-          2.256538
         ]
       ]
     }

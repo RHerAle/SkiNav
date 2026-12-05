@@ -2,11 +2,18 @@
   "id": "panticosa",
   "name": "Panticosa",
   "country": "Spain",
+  "countryCode": "ES",
   "flag": "🇪🇸",
+  "timezone": "Europe/Madrid",
+  "season": {
+    "start": "12-01",
+    "end": "04-15",
+    "source": "Ventana genérica del 1 de diciembre al 15 de abril, sin fechas propias de la estación"
+  },
   "bounds": [
     [
       42.6855,
-      -0.2862
+      -0.2861
     ],
     [
       42.7267,
@@ -18,10 +25,16 @@
     -0.2713
   ],
   "stats": {
-    "slopes": "18.3 km",
+    "slopes": "18.1 km",
     "lifts": 15,
-    "elevation": "1145m - 2220m",
-    "drop": "1075m"
+    "elevation": "1147m - 2200m",
+    "drop": "1053m"
+  },
+  "sources": {
+    "osm": "2026-11-23T02:15:18Z",
+    "elevation": "Copernicus GLO-30",
+    "elevationNotice": "produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.",
+    "generated": "2026-12-03"
   },
   "nodes": [
     {
@@ -29,343 +42,392 @@
       "name": "Telecabina Panticosa (Base)",
       "lat": 42.721736,
       "lng": -0.280398,
-      "type": "station"
+      "type": "station",
+      "ele": 1147
     },
     {
       "id": "node_1",
       "name": "Telecabina Panticosa (Summit / Top)",
       "lat": 42.70286,
       "lng": -0.274458,
-      "type": "station"
+      "type": "station",
+      "ele": 1851
     },
     {
       "id": "node_2",
       "name": "Petrosos (Base)",
       "lat": 42.7116,
       "lng": -0.277542,
-      "type": "station"
+      "type": "station",
+      "ele": 1525
     },
     {
       "id": "node_3",
       "name": "Telecabina C3 (Mid-Station / Hub)",
       "lat": 42.703074,
       "lng": -0.275946,
-      "type": "station"
+      "type": "station",
+      "ele": 1841
     },
     {
       "id": "node_4",
       "name": "Fobas (Base)",
       "lat": 42.707601,
       "lng": -0.268663,
-      "type": "station"
+      "type": "station",
+      "ele": 1691
     },
     {
       "id": "node_5",
       "name": "Fobas (Summit / Top)",
-      "lat": 42.703425,
-      "lng": -0.274595,
-      "type": "station"
+      "lat": 42.703471,
+      "lng": -0.274659,
+      "type": "station",
+      "ele": 1852
     },
     {
       "id": "node_6",
       "name": "Fobas II (Base)",
       "lat": 42.701277,
       "lng": -0.279354,
-      "type": "station"
+      "type": "station",
+      "ele": 1765
     },
     {
       "id": "node_7",
       "name": "Fobas II (Summit / Top)",
       "lat": 42.699257,
       "lng": -0.272721,
-      "type": "station"
+      "type": "station",
+      "ele": 1919
     },
     {
       "id": "node_8",
       "name": "Mandilar (Base)",
-      "lat": 42.70281,
-      "lng": -0.271259,
-      "type": "station"
+      "lat": 42.702828,
+      "lng": -0.271204,
+      "type": "station",
+      "ele": 1803
     },
     {
       "id": "node_9",
       "name": "Mandilar (Summit / Top)",
       "lat": 42.699596,
       "lng": -0.27228,
-      "type": "station"
+      "type": "station",
+      "ele": 1917
     },
     {
       "id": "node_10",
       "name": "Sabocos (Base)",
       "lat": 42.702293,
       "lng": -0.275458,
-      "type": "station"
+      "type": "station",
+      "ele": 1832
     },
     {
       "id": "node_11",
       "name": "O'Fonil (Mid-Station / Hub)",
       "lat": 42.695873,
       "lng": -0.263483,
-      "type": "station"
+      "type": "station",
+      "ele": 1934
     },
     {
       "id": "node_12",
       "name": "Javier Escartín (Base)",
       "lat": 42.696156,
       "lng": -0.264185,
-      "type": "station"
+      "type": "station",
+      "ele": 1930
     },
     {
       "id": "node_13",
       "name": "Javier Escartín (Summit / Top)",
       "lat": 42.693625,
       "lng": -0.272048,
-      "type": "station"
+      "type": "station",
+      "ele": 2200
     },
     {
       "id": "node_14",
       "name": "Corona de Aragón (Base)",
       "lat": 42.695559,
       "lng": -0.26371,
-      "type": "station"
+      "type": "station",
+      "ele": 1936
     },
     {
       "id": "node_15",
       "name": "Corona de Aragón (Summit / Top)",
       "lat": 42.690526,
       "lng": -0.264411,
-      "type": "station"
+      "type": "station",
+      "ele": 2106
     },
     {
       "id": "node_16",
       "name": "O'Fonil (Summit / Top)",
       "lat": 42.694502,
       "lng": -0.262354,
-      "type": "station"
+      "type": "station",
+      "ele": 1955
     },
     {
       "id": "node_17",
       "name": "Ibón de Sabocos (Base)",
       "lat": 42.693272,
       "lng": -0.260609,
-      "type": "station"
+      "type": "station",
+      "ele": 1931
     },
     {
       "id": "node_18",
-      "name": "Cinta Yanel C5 (Mid-Station / Hub)",
-      "lat": 42.702134,
-      "lng": -0.273878,
-      "type": "station"
-    },
-    {
-      "id": "node_19",
-      "name": "Selva Verde C3 (Base)",
-      "lat": 42.703854,
-      "lng": -0.273893,
-      "type": "station"
-    },
-    {
-      "id": "node_20",
-      "name": "Telecabina C3 (Summit / Top)",
-      "lat": 42.703657,
-      "lng": -0.274916,
-      "type": "station"
-    },
-    {
-      "id": "node_21",
-      "name": "Chiquitines C1 (Base)",
-      "lat": 42.70307,
-      "lng": -0.275245,
-      "type": "station"
-    },
-    {
-      "id": "node_22",
-      "name": "Alimoche C2 (Base)",
-      "lat": 42.703117,
-      "lng": -0.272801,
-      "type": "station"
-    },
-    {
-      "id": "node_23",
       "name": "Junction: Martín Belio",
       "lat": 42.692912,
       "lng": -0.265337,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2061
     },
     {
-      "id": "node_24",
+      "id": "node_19",
       "name": "Junction: Martín Belio",
       "lat": 42.693977,
       "lng": -0.265921,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2037
     },
     {
-      "id": "node_25",
+      "id": "node_20",
       "name": "Junction: Los Asnos",
       "lat": 42.694158,
       "lng": -0.267738,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2090
     },
     {
-      "id": "node_26",
+      "id": "node_21",
       "name": "Junction: Los Asnos",
       "lat": 42.69426,
       "lng": -0.266521,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2047
     },
     {
-      "id": "node_27",
+      "id": "node_22",
       "name": "Junction: Cuartalé",
       "lat": 42.694381,
       "lng": -0.266267,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2041
     },
     {
-      "id": "node_28",
+      "id": "node_23",
       "name": "Junction: Cuartalé",
       "lat": 42.69551,
       "lng": -0.266636,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2019
     },
     {
-      "id": "node_29",
+      "id": "node_24",
       "name": "Junction: Senderos",
       "lat": 42.696264,
       "lng": -0.266879,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2004
     },
     {
-      "id": "node_30",
+      "id": "node_25",
       "name": "Junction: Senderos",
       "lat": 42.697312,
       "lng": -0.265851,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1965
     },
     {
-      "id": "node_31",
+      "id": "node_26",
       "name": "Junction: Marmotas",
       "lat": 42.699091,
       "lng": -0.267946,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1979
     },
     {
-      "id": "node_32",
+      "id": "node_27",
       "name": "Junction: Marmotas",
       "lat": 42.69728,
       "lng": -0.26546,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1960
     },
     {
-      "id": "node_33",
+      "id": "node_28",
       "name": "Junction: Stadium",
       "lat": 42.699269,
       "lng": -0.271478,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1945
     },
     {
-      "id": "node_34",
-      "name": "Junction: Stadium",
-      "lat": 42.704614,
-      "lng": -0.270074,
-      "type": "intersection"
-    },
-    {
-      "id": "node_35",
+      "id": "node_29",
       "name": "Junction: Mandilar",
       "lat": 42.699166,
       "lng": -0.272506,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1926
     },
     {
-      "id": "node_36",
+      "id": "node_30",
       "name": "Junction: Mandilar",
       "lat": 42.701754,
       "lng": -0.273787,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1836
     },
     {
-      "id": "node_37",
+      "id": "node_31",
+      "name": "Junction: Mandilar",
+      "lat": 42.70315,
+      "lng": -0.27162,
+      "type": "intersection",
+      "ele": 1799
+    },
+    {
+      "id": "node_32",
       "name": "Junction: Hoz de Jaca",
       "lat": 42.699338,
       "lng": -0.270593,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1956
     },
     {
-      "id": "node_38",
+      "id": "node_33",
       "name": "Junction: Fobas del Pueyo",
       "lat": 42.699169,
       "lng": -0.273793,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1897
     },
     {
-      "id": "node_39",
+      "id": "node_34",
+      "name": "Cinta Yanel C5 (Mid-Station / Hub)",
+      "lat": 42.702134,
+      "lng": -0.273878,
+      "type": "station",
+      "ele": 1836
+    },
+    {
+      "id": "node_35",
       "name": "Junction: Fobas II",
       "lat": 42.701735,
       "lng": -0.274361,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1835
     },
     {
-      "id": "node_40",
+      "id": "node_36",
       "name": "Junction: Selva Verde",
       "lat": 42.71,
       "lng": -0.273277,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1603
+    },
+    {
+      "id": "node_37",
+      "name": "Selva Verde C3 (Base)",
+      "lat": 42.703854,
+      "lng": -0.273893,
+      "type": "station",
+      "ele": 1846
+    },
+    {
+      "id": "node_38",
+      "name": "Chiquitines C1 (Base)",
+      "lat": 42.70307,
+      "lng": -0.275245,
+      "type": "station",
+      "ele": 1846
+    },
+    {
+      "id": "node_39",
+      "name": "Junction: Mazaranuala",
+      "lat": 42.706724,
+      "lng": -0.281102,
+      "type": "intersection",
+      "ele": 1623
+    },
+    {
+      "id": "node_40",
+      "name": "Junction #41",
+      "lat": 42.694162,
+      "lng": -0.262297,
+      "type": "intersection",
+      "ele": 1953
     },
     {
       "id": "node_41",
-      "name": "Junction #42",
-      "lat": 42.694162,
-      "lng": -0.262297,
-      "type": "intersection"
+      "name": "Alimoche C2 (Base)",
+      "lat": 42.703117,
+      "lng": -0.272801,
+      "type": "station",
+      "ele": 1817
     },
     {
       "id": "node_42",
       "name": "Junction: Estrimal",
       "lat": 42.711777,
       "lng": -0.276371,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1523
     },
     {
       "id": "node_43",
       "name": "Junction: Estrimal",
       "lat": 42.717883,
       "lng": -0.276225,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1307
     },
     {
       "id": "node_44",
       "name": "Junction: Estrimal",
       "lat": 42.718248,
       "lng": -0.276281,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1298
     },
     {
       "id": "node_45",
       "name": "Junction: Estrimal",
       "lat": 42.720924,
       "lng": -0.28037,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1159
     },
     {
       "id": "node_46",
       "name": "Junction: Estrimal",
       "lat": 42.711484,
       "lng": -0.276498,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1530
     },
     {
       "id": "node_47",
-      "name": "Junction: Selva Verde",
-      "lat": 42.711801,
-      "lng": -0.276988,
-      "type": "intersection"
+      "name": "Junction: Stadium",
+      "lat": 42.704614,
+      "lng": -0.270074,
+      "type": "intersection",
+      "ele": 1747
     },
     {
       "id": "node_48",
-      "name": "Junction: Tubo del Espejo",
-      "lat": 42.706763,
-      "lng": -0.281155,
-      "type": "intersection"
+      "name": "Junction: Selva Verde",
+      "lat": 42.711801,
+      "lng": -0.276988,
+      "type": "intersection",
+      "ele": 1523
     }
   ],
   "edges": [
@@ -376,8 +438,8 @@
       "from": "node_0",
       "to": "node_1",
       "distance": 2.16,
-      "duration": 5,
-      "elevation": 475,
+      "duration": 8,
+      "elevation": 704,
       "geometry": [
         [
           42.721736,
@@ -455,8 +517,8 @@
       "from": "node_2",
       "to": "node_3",
       "distance": 0.96,
-      "duration": 3,
-      "elevation": 211,
+      "duration": 8,
+      "elevation": 316,
       "geometry": [
         [
           42.711636,
@@ -529,8 +591,8 @@
       "from": "node_4",
       "to": "node_5",
       "distance": 0.7,
-      "duration": 2,
-      "elevation": 154,
+      "duration": 5,
+      "elevation": 161,
       "geometry": [
         [
           42.707731,
@@ -579,8 +641,8 @@
       "from": "node_6",
       "to": "node_7",
       "distance": 0.56,
-      "duration": 2,
-      "elevation": 123,
+      "duration": 5,
+      "elevation": 154,
       "geometry": [
         [
           42.701323,
@@ -601,8 +663,8 @@
       "from": "node_8",
       "to": "node_9",
       "distance": 0.46,
-      "duration": 2,
-      "elevation": 101,
+      "duration": 4,
+      "elevation": 114,
       "geometry": [
         [
           42.702941,
@@ -631,8 +693,8 @@
       "from": "node_10",
       "to": "node_11",
       "distance": 1.18,
-      "duration": 4,
-      "elevation": 259,
+      "duration": 10,
+      "elevation": 102,
       "geometry": [
         [
           42.702308,
@@ -701,8 +763,8 @@
       "from": "node_12",
       "to": "node_13",
       "distance": 0.7,
-      "duration": 2,
-      "elevation": 154,
+      "duration": 5,
+      "elevation": 270,
       "geometry": [
         [
           42.696156,
@@ -751,8 +813,8 @@
       "from": "node_14",
       "to": "node_15",
       "distance": 0.52,
-      "duration": 2,
-      "elevation": 114,
+      "duration": 4,
+      "elevation": 170,
       "geometry": [
         [
           42.695217,
@@ -797,8 +859,8 @@
       "from": "node_11",
       "to": "node_16",
       "distance": 0.17,
-      "duration": 2,
-      "elevation": 37,
+      "duration": 1,
+      "elevation": 21,
       "geometry": [
         [
           42.695946,
@@ -819,8 +881,8 @@
       "from": "node_17",
       "to": "node_16",
       "distance": 0.19,
-      "duration": 2,
-      "elevation": 41,
+      "duration": 1,
+      "elevation": 24,
       "geometry": [
         [
           42.693362,
@@ -835,116 +897,6 @@
       "operatingHours": "08:45-16:45"
     },
     {
-      "id": "lift_27264909",
-      "name": "Cinta Yanel C5",
-      "type": "lift",
-      "from": "node_18",
-      "to": "node_1",
-      "distance": 0.09,
-      "duration": 2,
-      "elevation": 19,
-      "geometry": [
-        [
-          42.702083,
-          -0.274002
-        ],
-        [
-          42.702892,
-          -0.274366
-        ]
-      ],
-      "subtype": "magic_carpet",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_259234317",
-      "name": "Selva Verde C3",
-      "type": "lift",
-      "from": "node_19",
-      "to": "node_5",
-      "distance": 0.07,
-      "duration": 2,
-      "elevation": 15,
-      "geometry": [
-        [
-          42.703854,
-          -0.273893
-        ],
-        [
-          42.703409,
-          -0.274573
-        ]
-      ],
-      "subtype": "magic_carpet",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_259234319",
-      "name": "Telecabina C3",
-      "type": "lift",
-      "from": "node_3",
-      "to": "node_20",
-      "distance": 0.08,
-      "duration": 2,
-      "elevation": 17,
-      "geometry": [
-        [
-          42.703299,
-          -0.275829
-        ],
-        [
-          42.703657,
-          -0.274916
-        ]
-      ],
-      "subtype": "magic_carpet",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_259234320",
-      "name": "Chiquitines C1",
-      "type": "lift",
-      "from": "node_21",
-      "to": "node_3",
-      "distance": 0.05,
-      "duration": 2,
-      "elevation": 11,
-      "geometry": [
-        [
-          42.70307,
-          -0.275245
-        ],
-        [
-          42.703068,
-          -0.275653
-        ]
-      ],
-      "subtype": "magic_carpet",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_259656492",
-      "name": "Alimoche C2",
-      "type": "lift",
-      "from": "node_22",
-      "to": "node_18",
-      "distance": 0.12,
-      "duration": 2,
-      "elevation": 26,
-      "geometry": [
-        [
-          42.703117,
-          -0.272801
-        ],
-        [
-          42.702277,
-          -0.273661
-        ]
-      ],
-      "subtype": "magic_carpet",
-      "operatingHours": "08:45-16:45"
-    },
-    {
       "id": "piste_27263616_0",
       "name": "O'Fonil III",
       "type": "slope",
@@ -952,7 +904,7 @@
       "to": "node_11",
       "distance": 0.18,
       "duration": 1,
-      "elevation": -28,
+      "elevation": -21,
       "geometry": [
         [
           42.694576,
@@ -985,7 +937,7 @@
       "to": "node_11",
       "distance": 0.18,
       "duration": 1,
-      "elevation": -28,
+      "elevation": -21,
       "geometry": [
         [
           42.694576,
@@ -1014,7 +966,7 @@
       "to": "node_11",
       "distance": 0.17,
       "duration": 1,
-      "elevation": -27,
+      "elevation": -21,
       "geometry": [
         [
           42.694461,
@@ -1047,7 +999,7 @@
       "to": "node_17",
       "distance": 0.57,
       "duration": 1,
-      "elevation": -91,
+      "elevation": -175,
       "geometry": [
         [
           42.690566,
@@ -1110,13 +1062,13 @@
     },
     {
       "id": "piste_27263733_1",
-      "name": "Piste 27263733",
+      "name": "",
       "type": "slope",
       "from": "node_15",
-      "to": "node_23",
+      "to": "node_18",
       "distance": 0.5,
       "duration": 1,
-      "elevation": -80,
+      "elevation": -45,
       "geometry": [
         [
           42.690362,
@@ -1206,10 +1158,10 @@
       "name": "Martín Belio",
       "type": "slope",
       "from": "node_15",
-      "to": "node_23",
+      "to": "node_18",
       "distance": 0.27,
       "duration": 1,
-      "elevation": -43,
+      "elevation": -45,
       "geometry": [
         [
           42.690573,
@@ -1242,11 +1194,11 @@
       "id": "piste_27264471_2",
       "name": "Martín Belio",
       "type": "slope",
-      "from": "node_23",
-      "to": "node_24",
+      "from": "node_18",
+      "to": "node_19",
       "distance": 0.13,
       "duration": 1,
-      "elevation": -20,
+      "elevation": -24,
       "geometry": [
         [
           42.692912,
@@ -1268,10 +1220,10 @@
       "name": "Los Asnos",
       "type": "slope",
       "from": "node_13",
-      "to": "node_25",
+      "to": "node_20",
       "distance": 0.36,
       "duration": 1,
-      "elevation": -57,
+      "elevation": -110,
       "geometry": [
         [
           42.693603,
@@ -1300,11 +1252,11 @@
       "id": "piste_27264536_1",
       "name": "Los Asnos",
       "type": "slope",
-      "from": "node_25",
-      "to": "node_26",
+      "from": "node_20",
+      "to": "node_21",
       "distance": 0.09,
       "duration": 1,
-      "elevation": -14,
+      "elevation": -43,
       "geometry": [
         [
           42.694059,
@@ -1321,11 +1273,11 @@
       "id": "piste_27264536_2",
       "name": "Los Asnos",
       "type": "slope",
-      "from": "node_26",
-      "to": "node_24",
+      "from": "node_21",
+      "to": "node_19",
       "distance": 0.06,
       "duration": 1,
-      "elevation": -9,
+      "elevation": -10,
       "geometry": [
         [
           42.694122,
@@ -1342,11 +1294,11 @@
       "id": "piste_27264536_3",
       "name": "Los Asnos",
       "type": "slope",
-      "from": "node_24",
+      "from": "node_19",
       "to": "node_14",
       "distance": 0.25,
       "duration": 1,
-      "elevation": -40,
+      "elevation": -101,
       "geometry": [
         [
           42.693977,
@@ -1371,19 +1323,19 @@
       "id": "piste_27264536_5",
       "name": "Los Asnos",
       "type": "slope",
-      "from": "node_11",
-      "to": "node_14",
-      "distance": 0.05,
+      "from": "node_14",
+      "to": "node_11",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -2,
       "geometry": [
-        [
-          42.695786,
-          -0.263341
-        ],
         [
           42.695606,
           -0.263613
+        ],
+        [
+          42.695786,
+          -0.263341
         ]
       ],
       "difficulty": "red"
@@ -1393,10 +1345,10 @@
       "name": "Cuartalé",
       "type": "slope",
       "from": "node_13",
-      "to": "node_24",
+      "to": "node_19",
       "distance": 0.61,
       "duration": 1,
-      "elevation": -97,
+      "elevation": -163,
       "geometry": [
         [
           42.693587,
@@ -1441,11 +1393,11 @@
       "id": "piste_27264537_1",
       "name": "Cuartalé",
       "type": "slope",
-      "from": "node_24",
-      "to": "node_27",
+      "from": "node_19",
+      "to": "node_22",
       "distance": 0.05,
       "duration": 1,
-      "elevation": -8,
+      "elevation": 4,
       "geometry": [
         [
           42.693977,
@@ -1460,13 +1412,13 @@
     },
     {
       "id": "piste_27264616_1",
-      "name": "Piste 27264616",
+      "name": "",
       "type": "slope",
-      "from": "node_25",
-      "to": "node_26",
+      "from": "node_20",
+      "to": "node_21",
       "distance": 0.21,
       "duration": 1,
-      "elevation": -33,
+      "elevation": -43,
       "geometry": [
         [
           42.694306,
@@ -1513,13 +1465,13 @@
     },
     {
       "id": "piste_27264639_0",
-      "name": "Piste 27264639",
+      "name": "",
       "type": "slope",
-      "from": "node_27",
-      "to": "node_26",
-      "distance": 0.05,
+      "from": "node_22",
+      "to": "node_21",
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": 6,
       "geometry": [
         [
           42.694381,
@@ -1534,13 +1486,13 @@
     },
     {
       "id": "piste_27264639_1",
-      "name": "Piste 27264639",
+      "name": "",
       "type": "slope",
-      "from": "node_26",
-      "to": "node_28",
+      "from": "node_21",
+      "to": "node_23",
       "distance": 0.36,
       "duration": 1,
-      "elevation": -57,
+      "elevation": -28,
       "geometry": [
         [
           42.694407,
@@ -1605,11 +1557,11 @@
       "id": "piste_27264649_0",
       "name": "Senderos",
       "type": "slope",
-      "from": "node_29",
-      "to": "node_30",
+      "from": "node_24",
+      "to": "node_25",
       "distance": 0.13,
       "duration": 1,
-      "elevation": -20,
+      "elevation": -39,
       "geometry": [
         [
           42.696264,
@@ -1630,11 +1582,11 @@
       "id": "piste_27264650_0",
       "name": "Marmotas",
       "type": "slope",
-      "from": "node_31",
-      "to": "node_30",
+      "from": "node_26",
+      "to": "node_25",
       "distance": 0.26,
       "duration": 1,
-      "elevation": -41,
+      "elevation": -14,
       "geometry": [
         [
           42.699091,
@@ -1659,11 +1611,11 @@
       "id": "piste_27264650_1",
       "name": "Marmotas",
       "type": "slope",
-      "from": "node_30",
-      "to": "node_32",
-      "distance": 0.05,
+      "from": "node_25",
+      "to": "node_27",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -5,
       "geometry": [
         [
           42.697389,
@@ -1680,11 +1632,11 @@
       "id": "piste_27264650_2",
       "name": "Marmotas",
       "type": "slope",
-      "from": "node_32",
+      "from": "node_27",
       "to": "node_14",
       "distance": 0.24,
       "duration": 1,
-      "elevation": -38,
+      "elevation": -24,
       "geometry": [
         [
           42.69728,
@@ -1721,19 +1673,19 @@
       "id": "piste_27264650_3",
       "name": "Marmotas",
       "type": "slope",
-      "from": "node_11",
-      "to": "node_14",
-      "distance": 0.05,
+      "from": "node_14",
+      "to": "node_11",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -2,
       "geometry": [
-        [
-          42.69609,
-          -0.263645
-        ],
         [
           42.69581,
           -0.263772
+        ],
+        [
+          42.69609,
+          -0.263645
         ]
       ],
       "difficulty": "blue"
@@ -1742,11 +1694,11 @@
       "id": "piste_27264678_0",
       "name": "Stadium",
       "type": "slope",
-      "from": "node_33",
+      "from": "node_28",
       "to": "node_9",
       "distance": 0.09,
       "duration": 1,
-      "elevation": -14,
+      "elevation": -28,
       "geometry": [
         [
           42.699276,
@@ -1767,7 +1719,7 @@
       "to": "node_8",
       "distance": 0.39,
       "duration": 1,
-      "elevation": -62,
+      "elevation": -114,
       "geometry": [
         [
           42.699646,
@@ -1801,43 +1753,14 @@
       "difficulty": "red"
     },
     {
-      "id": "piste_27264678_2",
-      "name": "Stadium",
-      "type": "slope",
-      "from": "node_8",
-      "to": "node_34",
-      "distance": 0.24,
-      "duration": 1,
-      "elevation": -38,
-      "geometry": [
-        [
-          42.702745,
-          -0.271243
-        ],
-        [
-          42.703505,
-          -0.270396
-        ],
-        [
-          42.703647,
-          -0.270238
-        ],
-        [
-          42.704614,
-          -0.270074
-        ]
-      ],
-      "difficulty": "red"
-    },
-    {
       "id": "piste_27264708_0",
       "name": "Mandilar",
       "type": "slope",
-      "from": "node_35",
+      "from": "node_29",
       "to": "node_7",
-      "distance": 0.05,
+      "distance": 0.04,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -7,
       "geometry": [
         [
           42.699166,
@@ -1855,10 +1778,10 @@
       "name": "Mandilar",
       "type": "slope",
       "from": "node_7",
-      "to": "node_36",
+      "to": "node_30",
       "distance": 0.26,
       "duration": 1,
-      "elevation": -41,
+      "elevation": -83,
       "geometry": [
         [
           42.699475,
@@ -1883,11 +1806,11 @@
       "id": "piste_27264708_2",
       "name": "Mandilar",
       "type": "slope",
-      "from": "node_36",
-      "to": "node_34",
-      "distance": 0.45,
+      "from": "node_30",
+      "to": "node_31",
+      "distance": 0.24,
       "duration": 1,
-      "elevation": -72,
+      "elevation": -37,
       "geometry": [
         [
           42.701671,
@@ -1902,8 +1825,8 @@
           -0.27198
         ],
         [
-          42.704614,
-          -0.270074
+          42.70315,
+          -0.27162
         ]
       ],
       "difficulty": "red"
@@ -1916,7 +1839,7 @@
       "to": "node_4",
       "distance": 0.67,
       "duration": 1,
-      "elevation": -107,
+      "elevation": -161,
       "geometry": [
         [
           42.703499,
@@ -1952,8 +1875,8 @@
       "from": "node_5",
       "to": "node_4",
       "distance": 0.83,
-      "duration": 1,
-      "elevation": -132,
+      "duration": 2,
+      "elevation": -161,
       "geometry": [
         [
           42.703483,
@@ -1994,11 +1917,11 @@
       "id": "piste_27264906_0",
       "name": "Hoz de Jaca",
       "type": "slope",
-      "from": "node_37",
-      "to": "node_33",
-      "distance": 0.05,
+      "from": "node_32",
+      "to": "node_28",
+      "distance": 0.04,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -11,
       "geometry": [
         [
           42.699279,
@@ -2015,11 +1938,11 @@
       "id": "piste_27264907_0",
       "name": "Fobas del Pueyo",
       "type": "slope",
-      "from": "node_38",
+      "from": "node_33",
       "to": "node_6",
       "distance": 0.51,
       "duration": 1,
-      "elevation": -81,
+      "elevation": -132,
       "geometry": [
         [
           42.699169,
@@ -2049,14 +1972,36 @@
       "difficulty": "blue"
     },
     {
+      "id": "lift_27264909",
+      "name": "Cinta Yanel C5",
+      "type": "lift",
+      "from": "node_34",
+      "to": "node_1",
+      "distance": 0.09,
+      "duration": 2,
+      "elevation": 15,
+      "geometry": [
+        [
+          42.702083,
+          -0.274002
+        ],
+        [
+          42.702892,
+          -0.274366
+        ]
+      ],
+      "subtype": "magic_carpet",
+      "operatingHours": "08:45-16:45"
+    },
+    {
       "id": "piste_27264921_0",
       "name": "Fobas II",
       "type": "slope",
-      "from": "node_36",
-      "to": "node_39",
+      "from": "node_30",
+      "to": "node_35",
       "distance": 0.05,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -1,
       "geometry": [
         [
           42.701671,
@@ -2073,11 +2018,11 @@
       "id": "piste_27264921_1",
       "name": "Fobas II",
       "type": "slope",
-      "from": "node_39",
+      "from": "node_35",
       "to": "node_6",
       "distance": 0.4,
       "duration": 1,
-      "elevation": -64,
+      "elevation": -70,
       "geometry": [
         [
           42.701735,
@@ -2092,13 +2037,13 @@
     },
     {
       "id": "piste_27264927_0",
-      "name": "Piste 27264927",
+      "name": "",
       "type": "slope",
-      "from": "node_39",
+      "from": "node_35",
       "to": "node_10",
       "distance": 0.11,
       "duration": 1,
-      "elevation": -17,
+      "elevation": -3,
       "geometry": [
         [
           42.701735,
@@ -2113,25 +2058,25 @@
     },
     {
       "id": "piste_27264927_1",
-      "name": "Piste 27264927",
+      "name": "",
       "type": "slope",
-      "from": "node_3",
-      "to": "node_10",
+      "from": "node_10",
+      "to": "node_3",
       "distance": 0.08,
       "duration": 1,
-      "elevation": -12,
+      "elevation": 9,
       "geometry": [
         [
-          42.702972,
-          -0.275926
+          42.702286,
+          -0.275521
         ],
         [
           42.702678,
           -0.275706
         ],
         [
-          42.702286,
-          -0.275521
+          42.702972,
+          -0.275926
         ]
       ],
       "difficulty": "blue"
@@ -2141,10 +2086,10 @@
       "name": "Selva Verde",
       "type": "slope",
       "from": "node_4",
-      "to": "node_40",
+      "to": "node_36",
       "distance": 0.46,
       "duration": 1,
-      "elevation": -73,
+      "elevation": -88,
       "geometry": [
         [
           42.707806,
@@ -2193,7 +2138,7 @@
       "to": "node_14",
       "distance": 0.6,
       "duration": 1,
-      "elevation": -96,
+      "elevation": -170,
       "geometry": [
         [
           42.690566,
@@ -2242,7 +2187,7 @@
       "to": "node_14",
       "distance": 0.55,
       "duration": 1,
-      "elevation": -88,
+      "elevation": -170,
       "geometry": [
         [
           42.690566,
@@ -2283,11 +2228,11 @@
       "id": "piste_259234314_0",
       "name": "Yanel",
       "type": "slope",
-      "from": "node_18",
-      "to": "node_36",
-      "distance": 0.05,
+      "from": "node_34",
+      "to": "node_30",
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": 0,
       "geometry": [
         [
           42.702042,
@@ -2301,14 +2246,80 @@
       "difficulty": "green"
     },
     {
+      "id": "lift_259234317",
+      "name": "Selva Verde C3",
+      "type": "lift",
+      "from": "node_37",
+      "to": "node_5",
+      "distance": 0.07,
+      "duration": 2,
+      "elevation": 6,
+      "geometry": [
+        [
+          42.703854,
+          -0.273893
+        ],
+        [
+          42.703409,
+          -0.274573
+        ]
+      ],
+      "subtype": "magic_carpet",
+      "operatingHours": "08:45-16:45"
+    },
+    {
+      "id": "lift_259234319",
+      "name": "Telecabina C3",
+      "type": "lift",
+      "from": "node_3",
+      "to": "node_5",
+      "distance": 0.08,
+      "duration": 3,
+      "elevation": 11,
+      "geometry": [
+        [
+          42.703299,
+          -0.275829
+        ],
+        [
+          42.703657,
+          -0.274916
+        ]
+      ],
+      "subtype": "magic_carpet",
+      "operatingHours": "08:45-16:45"
+    },
+    {
+      "id": "lift_259234320",
+      "name": "Chiquitines C1",
+      "type": "lift",
+      "from": "node_38",
+      "to": "node_3",
+      "distance": 0.03,
+      "duration": 2,
+      "elevation": -5,
+      "geometry": [
+        [
+          42.70307,
+          -0.275245
+        ],
+        [
+          42.703068,
+          -0.275653
+        ]
+      ],
+      "subtype": "magic_carpet",
+      "operatingHours": "08:45-16:45"
+    },
+    {
       "id": "piste_259234321_0",
       "name": "Mazaranuala",
       "type": "slope",
       "from": "node_6",
-      "to": "node_2",
-      "distance": 1.28,
-      "duration": 2,
-      "elevation": -204,
+      "to": "node_39",
+      "distance": 0.67,
+      "duration": 1,
+      "elevation": -142,
       "geometry": [
         [
           42.701281,
@@ -2333,6 +2344,27 @@
         [
           42.705456,
           -0.281853
+        ],
+        [
+          42.706724,
+          -0.281102
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
+      "id": "piste_259234321_1",
+      "name": "Mazaranuala",
+      "type": "slope",
+      "from": "node_39",
+      "to": "node_2",
+      "distance": 0.62,
+      "duration": 1,
+      "elevation": -98,
+      "geometry": [
+        [
+          42.706724,
+          -0.281102
         ],
         [
           42.707909,
@@ -2387,13 +2419,13 @@
     },
     {
       "id": "piste_259234323_0",
-      "name": "Piste 259234323",
+      "name": "",
       "type": "slope",
       "from": "node_16",
-      "to": "node_41",
-      "distance": 0.05,
+      "to": "node_40",
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -2,
       "geometry": [
         [
           42.694337,
@@ -2408,13 +2440,13 @@
     },
     {
       "id": "piste_259234323_1",
-      "name": "Piste 259234323",
+      "name": "",
       "type": "slope",
-      "from": "node_41",
+      "from": "node_40",
       "to": "node_17",
       "distance": 0.16,
       "duration": 1,
-      "elevation": -25,
+      "elevation": -22,
       "geometry": [
         [
           42.694162,
@@ -2444,6 +2476,28 @@
       "difficulty": "blue"
     },
     {
+      "id": "lift_259656492",
+      "name": "Alimoche C2",
+      "type": "lift",
+      "from": "node_41",
+      "to": "node_34",
+      "distance": 0.12,
+      "duration": 3,
+      "elevation": 19,
+      "geometry": [
+        [
+          42.703117,
+          -0.272801
+        ],
+        [
+          42.702277,
+          -0.273661
+        ]
+      ],
+      "subtype": "magic_carpet",
+      "operatingHours": "08:45-16:45"
+    },
+    {
       "id": "piste_397340099_2",
       "name": "Estrimal",
       "type": "slope",
@@ -2451,7 +2505,7 @@
       "to": "node_43",
       "distance": 0.75,
       "duration": 1,
-      "elevation": -120,
+      "elevation": -216,
       "geometry": [
         [
           42.711868,
@@ -2576,7 +2630,7 @@
       "to": "node_45",
       "distance": 0.46,
       "duration": 1,
-      "elevation": -73,
+      "elevation": -139,
       "geometry": [
         [
           42.718248,
@@ -2657,11 +2711,11 @@
       "id": "piste_397345993_0",
       "name": "Cuartalé",
       "type": "slope",
-      "from": "node_26",
-      "to": "node_28",
+      "from": "node_21",
+      "to": "node_23",
       "distance": 0.13,
       "duration": 1,
-      "elevation": -20,
+      "elevation": -28,
       "geometry": [
         [
           42.694381,
@@ -2682,11 +2736,11 @@
       "id": "piste_397345993_1",
       "name": "Cuartalé",
       "type": "slope",
-      "from": "node_28",
-      "to": "node_29",
+      "from": "node_23",
+      "to": "node_24",
       "distance": 0.09,
       "duration": 1,
-      "elevation": -14,
+      "elevation": -15,
       "geometry": [
         [
           42.695528,
@@ -2707,11 +2761,11 @@
       "id": "piste_397345993_2",
       "name": "Cuartalé",
       "type": "slope",
-      "from": "node_29",
-      "to": "node_31",
+      "from": "node_24",
+      "to": "node_26",
       "distance": 0.33,
       "duration": 1,
-      "elevation": -52,
+      "elevation": -25,
       "geometry": [
         [
           42.696264,
@@ -2756,11 +2810,11 @@
       "id": "piste_397345993_3",
       "name": "Cuartalé",
       "type": "slope",
-      "from": "node_31",
-      "to": "node_37",
+      "from": "node_26",
+      "to": "node_32",
       "distance": 0.27,
       "duration": 1,
-      "elevation": -43,
+      "elevation": -23,
       "geometry": [
         [
           42.699091,
@@ -2801,11 +2855,11 @@
       "id": "piste_397345995_0",
       "name": "Stadium",
       "type": "slope",
-      "from": "node_34",
+      "from": "node_47",
       "to": "node_4",
       "distance": 0.34,
       "duration": 1,
-      "elevation": -54,
+      "elevation": -56,
       "geometry": [
         [
           42.704614,
@@ -2830,11 +2884,11 @@
       "id": "piste_397345997_0",
       "name": "Selva Verde",
       "type": "slope",
-      "from": "node_40",
+      "from": "node_36",
       "to": "node_46",
       "distance": 0.31,
       "duration": 1,
-      "elevation": -49,
+      "elevation": -73,
       "geometry": [
         [
           42.71,
@@ -2868,10 +2922,10 @@
       "name": "Selva Verde",
       "type": "slope",
       "from": "node_46",
-      "to": "node_47",
-      "distance": 0.05,
+      "to": "node_48",
+      "distance": 0.04,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -7,
       "geometry": [
         [
           42.711547,
@@ -2889,10 +2943,10 @@
       "name": "Valle de Tena",
       "type": "slope",
       "from": "node_13",
-      "to": "node_33",
+      "to": "node_28",
       "distance": 0.72,
       "duration": 1,
-      "elevation": -115,
+      "elevation": -255,
       "geometry": [
         [
           42.693678,
@@ -2929,11 +2983,11 @@
       "id": "piste_812520107_1",
       "name": "Hoz de Jaca",
       "type": "slope",
-      "from": "node_33",
+      "from": "node_28",
       "to": "node_7",
       "distance": 0.07,
       "duration": 1,
-      "elevation": -11,
+      "elevation": -26,
       "geometry": [
         [
           42.699259,
@@ -2951,10 +3005,10 @@
       "name": "Hoz de Jaca",
       "type": "slope",
       "from": "node_7",
-      "to": "node_38",
+      "to": "node_33",
       "distance": 0.08,
       "duration": 1,
-      "elevation": -12,
+      "elevation": -22,
       "geometry": [
         [
           42.699129,
@@ -2971,11 +3025,11 @@
       "id": "piste_812520107_4",
       "name": "Hoz de Jaca",
       "type": "slope",
-      "from": "node_38",
+      "from": "node_33",
       "to": "node_6",
       "distance": 0.7,
       "duration": 1,
-      "elevation": -112,
+      "elevation": -132,
       "geometry": [
         [
           42.699169,
@@ -3024,7 +3078,7 @@
       "to": "node_6",
       "distance": 0.34,
       "duration": 1,
-      "elevation": -54,
+      "elevation": -76,
       "geometry": [
         [
           42.702989,
@@ -3058,10 +3112,10 @@
       "name": "Tubo del Espejo",
       "type": "slope",
       "from": "node_3",
-      "to": "node_48",
+      "to": "node_39",
       "distance": 0.59,
       "duration": 1,
-      "elevation": -94,
+      "elevation": -218,
       "geometry": [
         [
           42.703017,
@@ -3112,8 +3166,8 @@
           -0.280706
         ],
         [
-          42.706763,
-          -0.281155
+          42.706724,
+          -0.281102
         ]
       ],
       "difficulty": "black"
@@ -3122,11 +3176,11 @@
       "id": "piste_812520111_0",
       "name": "Tubo del Mandilar",
       "type": "slope",
-      "from": "node_37",
+      "from": "node_32",
       "to": "node_4",
       "distance": 0.95,
-      "duration": 1,
-      "elevation": -152,
+      "duration": 2,
+      "elevation": -265,
       "geometry": [
         [
           42.699326,
@@ -3168,6 +3222,56 @@
       "difficulty": "black"
     },
     {
+      "id": "piste_1581879070_0",
+      "name": "Mandilar",
+      "type": "slope",
+      "from": "node_31",
+      "to": "node_47",
+      "distance": 0.21,
+      "duration": 1,
+      "elevation": -52,
+      "geometry": [
+        [
+          42.70315,
+          -0.27162
+        ],
+        [
+          42.704614,
+          -0.270074
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
+      "id": "piste_1581879071_0",
+      "name": "Stadium",
+      "type": "slope",
+      "from": "node_8",
+      "to": "node_47",
+      "distance": 0.22,
+      "duration": 1,
+      "elevation": -56,
+      "geometry": [
+        [
+          42.702855,
+          -0.271121
+        ],
+        [
+          42.703505,
+          -0.270396
+        ],
+        [
+          42.703647,
+          -0.270238
+        ],
+        [
+          42.704614,
+          -0.270074
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
       "id": "walk_node_1_node_3",
       "name": "Walk: Telecabina Panticosa (Summit / Top) ↔ Telecabina C3 (Mid-Station / Hub)",
       "type": "walk",
@@ -3175,7 +3279,7 @@
       "to": "node_3",
       "distance": 0.12,
       "duration": 2,
-      "elevation": 0,
+      "elevation": -10,
       "bidirectional": true,
       "geometry": [
         [
@@ -3194,9 +3298,9 @@
       "type": "walk",
       "from": "node_1",
       "to": "node_5",
-      "distance": 0.06,
+      "distance": 0.07,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 1,
       "bidirectional": true,
       "geometry": [
         [
@@ -3204,8 +3308,8 @@
           -0.274458
         ],
         [
-          42.703425,
-          -0.274595
+          42.703471,
+          -0.274659
         ]
       ]
     },
@@ -3217,7 +3321,7 @@
       "to": "node_10",
       "distance": 0.1,
       "duration": 1,
-      "elevation": 0,
+      "elevation": -19,
       "bidirectional": true,
       "geometry": [
         [
@@ -3231,77 +3335,14 @@
       ]
     },
     {
-      "id": "walk_node_1_node_18",
-      "name": "Walk: Telecabina Panticosa (Summit / Top) ↔ Cinta Yanel C5 (Mid-Station / Hub)",
-      "type": "walk",
-      "from": "node_1",
-      "to": "node_18",
-      "distance": 0.09,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.70286,
-          -0.274458
-        ],
-        [
-          42.702134,
-          -0.273878
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_1_node_19",
-      "name": "Walk: Telecabina Panticosa (Summit / Top) ↔ Selva Verde C3 (Base)",
-      "type": "walk",
-      "from": "node_1",
-      "to": "node_19",
-      "distance": 0.12,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.70286,
-          -0.274458
-        ],
-        [
-          42.703854,
-          -0.273893
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_1_node_20",
-      "name": "Walk: Telecabina Panticosa (Summit / Top) ↔ Telecabina C3 (Summit / Top)",
-      "type": "walk",
-      "from": "node_1",
-      "to": "node_20",
-      "distance": 0.1,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.70286,
-          -0.274458
-        ],
-        [
-          42.703657,
-          -0.274916
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_1_node_21",
+      "id": "walk_node_1_node_38",
       "name": "Walk: Telecabina Panticosa (Summit / Top) ↔ Chiquitines C1 (Base)",
       "type": "walk",
       "from": "node_1",
-      "to": "node_21",
+      "to": "node_38",
       "distance": 0.07,
       "duration": 1,
-      "elevation": 0,
+      "elevation": -5,
       "bidirectional": true,
       "geometry": [
         [
@@ -3315,14 +3356,14 @@
       ]
     },
     {
-      "id": "walk_node_1_node_22",
+      "id": "walk_node_1_node_41",
       "name": "Walk: Telecabina Panticosa (Summit / Top) ↔ Alimoche C2 (Base)",
       "type": "walk",
       "from": "node_1",
-      "to": "node_22",
+      "to": "node_41",
       "distance": 0.14,
       "duration": 2,
-      "elevation": 0,
+      "elevation": -34,
       "bidirectional": true,
       "geometry": [
         [
@@ -3336,14 +3377,35 @@
       ]
     },
     {
-      "id": "walk_node_2_node_47",
+      "id": "walk_node_1_node_37",
+      "name": "Walk: Telecabina Panticosa (Summit / Top) ↔ Selva Verde C3 (Base)",
+      "type": "walk",
+      "from": "node_1",
+      "to": "node_37",
+      "distance": 0.12,
+      "duration": 1,
+      "elevation": -5,
+      "bidirectional": true,
+      "geometry": [
+        [
+          42.70286,
+          -0.274458
+        ],
+        [
+          42.703854,
+          -0.273893
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_2_node_48",
       "name": "Walk: Petrosos (Base) ↔ Junction: Selva Verde",
       "type": "walk",
       "from": "node_2",
-      "to": "node_47",
+      "to": "node_48",
       "distance": 0.05,
       "duration": 1,
-      "elevation": 0,
+      "elevation": -2,
       "bidirectional": true,
       "geometry": [
         [
@@ -3357,145 +3419,19 @@
       ]
     },
     {
-      "id": "walk_node_3_node_5",
-      "name": "Walk: Telecabina C3 (Mid-Station / Hub) ↔ Fobas (Summit / Top)",
-      "type": "walk",
-      "from": "node_3",
-      "to": "node_5",
-      "distance": 0.12,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.703074,
-          -0.275946
-        ],
-        [
-          42.703425,
-          -0.274595
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_3_node_10",
-      "name": "Walk: Telecabina C3 (Mid-Station / Hub) ↔ Sabocos (Base)",
-      "type": "walk",
-      "from": "node_3",
-      "to": "node_10",
-      "distance": 0.1,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.703074,
-          -0.275946
-        ],
-        [
-          42.702293,
-          -0.275458
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_3_node_20",
-      "name": "Walk: Telecabina C3 (Mid-Station / Hub) ↔ Telecabina C3 (Summit / Top)",
-      "type": "walk",
-      "from": "node_3",
-      "to": "node_20",
-      "distance": 0.11,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.703074,
-          -0.275946
-        ],
-        [
-          42.703657,
-          -0.274916
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_3_node_21",
-      "name": "Walk: Telecabina C3 (Mid-Station / Hub) ↔ Chiquitines C1 (Base)",
-      "type": "walk",
-      "from": "node_3",
-      "to": "node_21",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.703074,
-          -0.275946
-        ],
-        [
-          42.70307,
-          -0.275245
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_5_node_19",
-      "name": "Walk: Fobas (Summit / Top) ↔ Selva Verde C3 (Base)",
-      "type": "walk",
-      "from": "node_5",
-      "to": "node_19",
-      "distance": 0.07,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.703425,
-          -0.274595
-        ],
-        [
-          42.703854,
-          -0.273893
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_5_node_20",
-      "name": "Walk: Fobas (Summit / Top) ↔ Telecabina C3 (Summit / Top)",
-      "type": "walk",
-      "from": "node_5",
-      "to": "node_20",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.703425,
-          -0.274595
-        ],
-        [
-          42.703657,
-          -0.274916
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_5_node_21",
+      "id": "walk_node_5_node_38",
       "name": "Walk: Fobas (Summit / Top) ↔ Chiquitines C1 (Base)",
       "type": "walk",
       "from": "node_5",
-      "to": "node_21",
+      "to": "node_38",
       "distance": 0.07,
       "duration": 1,
-      "elevation": 0,
+      "elevation": -6,
       "bidirectional": true,
       "geometry": [
         [
-          42.703425,
-          -0.274595
+          42.703471,
+          -0.274659
         ],
         [
           42.70307,
@@ -3511,7 +3447,7 @@
       "to": "node_9",
       "distance": 0.05,
       "duration": 1,
-      "elevation": 0,
+      "elevation": -2,
       "bidirectional": true,
       "geometry": [
         [
@@ -3525,40 +3461,40 @@
       ]
     },
     {
-      "id": "walk_node_7_node_35",
-      "name": "Walk: Fobas II (Summit / Top) ↔ Junction: Mandilar",
+      "id": "walk_node_8_node_31",
+      "name": "Walk: Mandilar (Base) ↔ Junction: Mandilar",
       "type": "walk",
-      "from": "node_7",
-      "to": "node_35",
-      "distance": 0.02,
+      "from": "node_8",
+      "to": "node_31",
+      "distance": 0.05,
       "duration": 1,
-      "elevation": 0,
+      "elevation": -4,
       "bidirectional": true,
       "geometry": [
         [
-          42.699257,
-          -0.272721
+          42.702828,
+          -0.271204
         ],
         [
-          42.699166,
-          -0.272506
+          42.70315,
+          -0.27162
         ]
       ]
     },
     {
-      "id": "walk_node_8_node_22",
+      "id": "walk_node_8_node_41",
       "name": "Walk: Mandilar (Base) ↔ Alimoche C2 (Base)",
       "type": "walk",
       "from": "node_8",
-      "to": "node_22",
+      "to": "node_41",
       "distance": 0.13,
       "duration": 2,
-      "elevation": 0,
+      "elevation": 14,
       "bidirectional": true,
       "geometry": [
         [
-          42.70281,
-          -0.271259
+          42.702828,
+          -0.271204
         ],
         [
           42.703117,
@@ -3567,14 +3503,14 @@
       ]
     },
     {
-      "id": "walk_node_9_node_35",
+      "id": "walk_node_9_node_29",
       "name": "Walk: Mandilar (Summit / Top) ↔ Junction: Mandilar",
       "type": "walk",
       "from": "node_9",
-      "to": "node_35",
+      "to": "node_29",
       "distance": 0.05,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 9,
       "bidirectional": true,
       "geometry": [
         [
@@ -3588,35 +3524,14 @@
       ]
     },
     {
-      "id": "walk_node_10_node_18",
-      "name": "Walk: Sabocos (Base) ↔ Cinta Yanel C5 (Mid-Station / Hub)",
-      "type": "walk",
-      "from": "node_10",
-      "to": "node_18",
-      "distance": 0.13,
-      "duration": 2,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.702293,
-          -0.275458
-        ],
-        [
-          42.702134,
-          -0.273878
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_10_node_21",
+      "id": "walk_node_10_node_38",
       "name": "Walk: Sabocos (Base) ↔ Chiquitines C1 (Base)",
       "type": "walk",
       "from": "node_10",
-      "to": "node_21",
+      "to": "node_38",
       "distance": 0.09,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 14,
       "bidirectional": true,
       "geometry": [
         [
@@ -3626,6 +3541,27 @@
         [
           42.70307,
           -0.275245
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_10_node_34",
+      "name": "Walk: Sabocos (Base) ↔ Cinta Yanel C5 (Mid-Station / Hub)",
+      "type": "walk",
+      "from": "node_10",
+      "to": "node_34",
+      "distance": 0.13,
+      "duration": 2,
+      "elevation": 4,
+      "bidirectional": true,
+      "geometry": [
+        [
+          42.702293,
+          -0.275458
+        ],
+        [
+          42.702134,
+          -0.273878
         ]
       ]
     },
@@ -3637,7 +3573,7 @@
       "to": "node_12",
       "distance": 0.07,
       "duration": 1,
-      "elevation": 0,
+      "elevation": -4,
       "bidirectional": true,
       "geometry": [
         [
@@ -3647,27 +3583,6 @@
         [
           42.696156,
           -0.264185
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_11_node_14",
-      "name": "Walk: O'Fonil (Mid-Station / Hub) ↔ Corona de Aragón (Base)",
-      "type": "walk",
-      "from": "node_11",
-      "to": "node_14",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.695873,
-          -0.263483
-        ],
-        [
-          42.695559,
-          -0.26371
         ]
       ]
     },
@@ -3679,7 +3594,7 @@
       "to": "node_14",
       "distance": 0.08,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 6,
       "bidirectional": true,
       "geometry": [
         [
@@ -3693,56 +3608,14 @@
       ]
     },
     {
-      "id": "walk_node_16_node_41",
-      "name": "Walk: O'Fonil (Summit / Top) ↔ Junction #42",
-      "type": "walk",
-      "from": "node_16",
-      "to": "node_41",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.694502,
-          -0.262354
-        ],
-        [
-          42.694162,
-          -0.262297
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_18_node_36",
-      "name": "Walk: Cinta Yanel C5 (Mid-Station / Hub) ↔ Junction: Mandilar",
-      "type": "walk",
-      "from": "node_18",
-      "to": "node_36",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.702134,
-          -0.273878
-        ],
-        [
-          42.701754,
-          -0.273787
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_18_node_39",
+      "id": "walk_node_34_node_35",
       "name": "Walk: Cinta Yanel C5 (Mid-Station / Hub) ↔ Junction: Fobas II",
       "type": "walk",
-      "from": "node_18",
-      "to": "node_39",
+      "from": "node_34",
+      "to": "node_35",
       "distance": 0.06,
       "duration": 1,
-      "elevation": 0,
+      "elevation": -1,
       "bidirectional": true,
       "geometry": [
         [
@@ -3756,35 +3629,14 @@
       ]
     },
     {
-      "id": "walk_node_19_node_20",
-      "name": "Walk: Selva Verde C3 (Base) ↔ Telecabina C3 (Summit / Top)",
-      "type": "walk",
-      "from": "node_19",
-      "to": "node_20",
-      "distance": 0.09,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.703854,
-          -0.273893
-        ],
-        [
-          42.703657,
-          -0.274916
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_19_node_22",
+      "id": "walk_node_37_node_41",
       "name": "Walk: Selva Verde C3 (Base) ↔ Alimoche C2 (Base)",
       "type": "walk",
-      "from": "node_19",
-      "to": "node_22",
+      "from": "node_37",
+      "to": "node_41",
       "distance": 0.12,
       "duration": 2,
-      "elevation": 0,
+      "elevation": -29,
       "bidirectional": true,
       "geometry": [
         [
@@ -3798,132 +3650,6 @@
       ]
     },
     {
-      "id": "walk_node_20_node_21",
-      "name": "Walk: Telecabina C3 (Summit / Top) ↔ Chiquitines C1 (Base)",
-      "type": "walk",
-      "from": "node_20",
-      "to": "node_21",
-      "distance": 0.07,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.703657,
-          -0.274916
-        ],
-        [
-          42.70307,
-          -0.275245
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_24_node_26",
-      "name": "Walk: Junction: Martín Belio ↔ Junction: Los Asnos",
-      "type": "walk",
-      "from": "node_24",
-      "to": "node_26",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.693977,
-          -0.265921
-        ],
-        [
-          42.69426,
-          -0.266521
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_24_node_27",
-      "name": "Walk: Junction: Martín Belio ↔ Junction: Cuartalé",
-      "type": "walk",
-      "from": "node_24",
-      "to": "node_27",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.693977,
-          -0.265921
-        ],
-        [
-          42.694381,
-          -0.266267
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_26_node_27",
-      "name": "Walk: Junction: Los Asnos ↔ Junction: Cuartalé",
-      "type": "walk",
-      "from": "node_26",
-      "to": "node_27",
-      "distance": 0.02,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.69426,
-          -0.266521
-        ],
-        [
-          42.694381,
-          -0.266267
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_30_node_32",
-      "name": "Walk: Junction: Senderos ↔ Junction: Marmotas",
-      "type": "walk",
-      "from": "node_30",
-      "to": "node_32",
-      "distance": 0.03,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.697312,
-          -0.265851
-        ],
-        [
-          42.69728,
-          -0.26546
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_36_node_39",
-      "name": "Walk: Junction: Mandilar ↔ Junction: Fobas II",
-      "type": "walk",
-      "from": "node_36",
-      "to": "node_39",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.701754,
-          -0.273787
-        ],
-        [
-          42.701735,
-          -0.274361
-        ]
-      ]
-    },
-    {
       "id": "walk_node_42_node_46",
       "name": "Walk: Junction: Estrimal ↔ Junction: Estrimal",
       "type": "walk",
@@ -3931,7 +3657,7 @@
       "to": "node_46",
       "distance": 0.03,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 7,
       "bidirectional": true,
       "geometry": [
         [
@@ -3945,11 +3671,11 @@
       ]
     },
     {
-      "id": "walk_node_42_node_47",
+      "id": "walk_node_42_node_48",
       "name": "Walk: Junction: Estrimal ↔ Junction: Selva Verde",
       "type": "walk",
       "from": "node_42",
-      "to": "node_47",
+      "to": "node_48",
       "distance": 0.05,
       "duration": 1,
       "elevation": 0,
@@ -3973,7 +3699,7 @@
       "to": "node_44",
       "distance": 0.04,
       "duration": 1,
-      "elevation": 0,
+      "elevation": -9,
       "bidirectional": true,
       "geometry": [
         [
@@ -3983,54 +3709,6 @@
         [
           42.718248,
           -0.276281
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_46_node_47",
-      "name": "Walk: Junction: Estrimal ↔ Junction: Selva Verde",
-      "type": "walk",
-      "from": "node_46",
-      "to": "node_47",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.711484,
-          -0.276498
-        ],
-        [
-          42.711801,
-          -0.276988
-        ]
-      ]
-    },
-    {
-      "id": "bus_node_0_node_2",
-      "name": "Ski Bus Panticosa Pueblo - Telecabina",
-      "type": "bus",
-      "from": "node_0",
-      "to": "node_2",
-      "distance": 1.15,
-      "duration": 3,
-      "elevation": 0,
-      "bidirectional": true,
-      "schedule": {
-        "lineName": "Ski Bus Panticosa Pueblo - Telecabina",
-        "startTime": "08:30",
-        "endTime": "17:30",
-        "frequencyMinutes": 20
-      },
-      "geometry": [
-        [
-          42.721736,
-          -0.280398
-        ],
-        [
-          42.7116,
-          -0.277542
         ]
       ]
     }

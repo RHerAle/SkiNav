@@ -7,18 +7,16 @@ import java.util.PriorityQueue
 import kotlin.math.*
 
 object ResortPathfinder {
-    private val DIFFICULTY_ORDER = listOf("green", "blue", "red", "black")
-
     private class HeapItem(val nodeId: String, val priority: Double) : Comparable<HeapItem> {
         override fun compareTo(other: HeapItem): Int = priority.compareTo(other.priority)
     }
 
+    // Una pista sin dificultad en los datos cuenta como la más difícil: el filtro solo la deja pasar sin límite
     private fun difficultyIndex(diff: String?): Int = when (diff) {
         "green" -> 0
         "blue" -> 1
         "red" -> 2
-        "black" -> 3
-        else -> 1
+        else -> 3
     }
 
     // ponytail: zero-alloc ASCII time parser
@@ -125,8 +123,8 @@ object ResortPathfinder {
         val dLng = Math.toRadians(lng2 - lng1)
         val sLat = sin(dLat * 0.5)
         val sLng = sin(dLng * 0.5)
-        val a = sLat * sLat + cos(Math.toRadians(lat1)) * cos(Math.toRadians(lat2)) * sLng * sLng
-        return 6371.0 * (2 * atan2(sqrt(a), sqrt(1 - a)))
+        val a = (sLat * sLat + cos(Math.toRadians(lat1)) * cos(Math.toRadians(lat2)) * sLng * sLng).coerceIn(0.0, 1.0)
+        return 6371.0 * (2 * atan2(sqrt(a), sqrt(1.0 - a)))
     }
 
     private fun heuristicNode(resort: SkiResort, n1Id: String, endLatRad: Double, endLngRad: Double, cosEndLat: Double): Double {
@@ -136,8 +134,8 @@ object ResortPathfinder {
         val dLng = endLngRad - Math.toRadians(n1.lng)
         val sLat = sin(dLat * 0.5)
         val sLng = sin(dLng * 0.5)
-        val a = sLat * sLat + cos(n1LatRad) * cosEndLat * sLng * sLng
-        val distKm = 6371.0 * (2 * atan2(sqrt(a), sqrt(1 - a)))
+        val a = (sLat * sLat + cos(n1LatRad) * cosEndLat * sLng * sLng).coerceIn(0.0, 1.0)
+        val distKm = 6371.0 * (2 * atan2(sqrt(a), sqrt(1.0 - a)))
         return (distKm / 20.0) * 60.0
     }
 
@@ -147,9 +145,9 @@ object ResortPathfinder {
         val penalty = when (edge.type) {
             "slope" -> when (edge.difficulty) {
                 "green" -> 0.0
+                "blue" -> 2.0
                 "red" -> 7.0
-                "black" -> 18.0
-                else -> 2.0
+                else -> 18.0
             }
             "bus" -> 6.0
             "walk" -> 2.0
@@ -247,15 +245,15 @@ object ResortPathfinder {
                 "slope" -> {
                     slopes++
                     e.difficulty?.let { difficulties.add(it) }
-                    loss += abs(e.elevation ?: (e.distance * 160.0))
                 }
-                "lift" -> {
-                    lifts++
-                    gain += abs(e.elevation ?: (e.distance * 220.0))
-                }
+                "lift" -> lifts++
                 "bus" -> buses++
                 "walk" -> walks++
             }
+            // El desnivel con su signo y en el sentido en que se recorre el tramo: bajar en telecabina no suma subida.
+            // Sin cota en los datos, el tramo no suma nada
+            val delta = (e.elevation ?: 0.0) * (if (step.reverse) -1.0 else 1.0)
+            if (delta > 0) gain += delta else loss -= delta
         }
 
         return RouteStats(

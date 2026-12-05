@@ -2,873 +2,524 @@
   "id": "plose",
   "name": "Plose (Bressanone)",
   "country": "Italy",
+  "countryCode": "IT",
   "flag": "🇮🇹",
+  "timezone": "Europe/Rome",
+  "season": {
+    "start": "12-01",
+    "end": "04-15",
+    "source": "Ventana genérica del 1 de diciembre al 15 de abril, sin fechas propias de la estación"
+  },
   "bounds": [
     [
       46.671,
-      11.6779
+      11.6754
     ],
     [
-      46.7035,
+      46.7054,
       11.7523
     ]
   ],
   "center": [
-    46.6882,
-    11.7252
+    46.6889,
+    11.7235
   ],
   "stats": {
-    "slopes": "25.0 km",
-    "lifts": 7,
-    "elevation": "1067m - 2505m",
-    "drop": "1438m"
+    "slopes": "22.1 km",
+    "lifts": 8,
+    "elevation": "1037m - 2502m",
+    "drop": "1465m"
+  },
+  "sources": {
+    "osm": "2026-12-03T01:52:08Z",
+    "elevation": "Copernicus GLO-30",
+    "elevationNotice": "produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.",
+    "generated": "2026-12-03"
   },
   "nodes": [
     {
       "id": "node_0",
-      "name": "Rifugio Cai (Base)",
-      "lat": 46.688622,
-      "lng": 11.734328,
-      "type": "station"
+      "name": "Junction #1",
+      "lat": 46.685124,
+      "lng": 11.710159,
+      "type": "intersection",
+      "ele": 2038
     },
     {
       "id": "node_1",
-      "name": "Rifugio Cai (Summit / Top)",
-      "lat": 46.69499,
-      "lng": 11.733501,
-      "type": "station"
-    },
-    {
-      "id": "node_2",
-      "name": "Schönbodenbahn (Base)",
-      "lat": 46.683924,
-      "lng": 11.709515,
-      "type": "station"
-    },
-    {
-      "id": "node_3",
-      "name": "Schönbodenbahn (Summit / Top)",
-      "lat": 46.690722,
-      "lng": 11.725833,
-      "type": "station"
-    },
-    {
-      "id": "node_4",
-      "name": "Pfannspitz - Monte Fana (Base)",
-      "lat": 46.677666,
-      "lng": 11.737868,
-      "type": "station"
-    },
-    {
-      "id": "node_5",
-      "name": "Pfannspitz - Monte Fana (Summit / Top)",
-      "lat": 46.691349,
-      "lng": 11.746597,
-      "type": "station"
-    },
-    {
-      "id": "node_6",
-      "name": "Palmschoß - Plancios (Base)",
-      "lat": 46.67599,
-      "lng": 11.713092,
-      "type": "station"
-    },
-    {
-      "id": "node_7",
-      "name": "Palmschoß - Plancios (Summit / Top)",
-      "lat": 46.68428,
-      "lng": 11.711807,
-      "type": "station"
-    },
-    {
-      "id": "node_8",
-      "name": "Rossalm (Summit / Top)",
-      "lat": 46.692328,
-      "lng": 11.747325,
-      "type": "station"
-    },
-    {
-      "id": "node_9",
-      "name": "Plosebahn II (Mid-Station / Hub)",
-      "lat": 46.692206,
-      "lng": 11.699293,
-      "type": "station"
-    },
-    {
-      "id": "node_10",
       "name": "Plosebahn II (Summit / Top)",
       "lat": 46.68585,
       "lng": 11.710323,
-      "type": "station"
+      "type": "station",
+      "ele": 2036
     },
     {
-      "id": "node_11",
-      "name": "Plosebahn I (Base)",
-      "lat": 46.698284,
-      "lng": 11.682916,
-      "type": "station"
-    },
-    {
-      "id": "node_12",
-      "name": "Junction: Brixner Höhenweg 30",
-      "lat": 46.685113,
-      "lng": 11.710131,
-      "type": "intersection"
-    },
-    {
-      "id": "node_13",
+      "id": "node_2",
       "name": "Junction: 01 Trametsch",
       "lat": 46.686535,
       "lng": 11.714055,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2110
     },
     {
-      "id": "node_14",
+      "id": "node_3",
       "name": "Junction: 01 Trametsch",
       "lat": 46.687821,
       "lng": 11.711425,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2020
     },
     {
-      "id": "node_15",
+      "id": "node_4",
       "name": "Junction: 01 Trametsch",
       "lat": 46.687829,
       "lng": 11.711052,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2010
     },
     {
-      "id": "node_16",
+      "id": "node_5",
       "name": "Junction: 01 Trametsch",
-      "lat": 46.698529,
-      "lng": 11.68309,
-      "type": "intersection"
+      "lat": 46.698606,
+      "lng": 11.682982,
+      "type": "intersection",
+      "ele": 1061
     },
     {
-      "id": "node_17",
+      "id": "node_6",
+      "name": "Rifugio Cai (Summit / Top)",
+      "lat": 46.69499,
+      "lng": 11.733501,
+      "type": "station",
+      "ele": 2451
+    },
+    {
+      "id": "node_7",
+      "name": "Junction: Plose 3",
+      "lat": 46.693862,
+      "lng": 11.730054,
+      "type": "intersection",
+      "ele": 2401
+    },
+    {
+      "id": "node_8",
       "name": "Junction: Plose 3",
       "lat": 46.691185,
       "lng": 11.724842,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2302
     },
     {
-      "id": "node_18",
+      "id": "node_9",
       "name": "Junction: Plose 3",
       "lat": 46.690791,
-      "lng": 11.723988,
-      "type": "intersection"
+      "lng": 11.723989,
+      "type": "intersection",
+      "ele": 2276
     },
     {
-      "id": "node_19",
+      "id": "node_10",
+      "name": "Rifugio Cai (Base)",
+      "lat": 46.688679,
+      "lng": 11.734308,
+      "type": "station",
+      "ele": 2184
+    },
+    {
+      "id": "node_11",
       "name": "Junction: Trainingspiste - CAI",
       "lat": 46.694608,
       "lng": 11.73249,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2436
     },
     {
-      "id": "node_20",
+      "id": "node_12",
       "name": "Junction: Trainingspiste - CAI",
-      "lat": 46.689046,
-      "lng": 11.73447,
-      "type": "intersection"
+      "lat": 46.69045,
+      "lng": 11.734476,
+      "type": "intersection",
+      "ele": 2255
     },
     {
-      "id": "node_21",
+      "id": "node_13",
+      "name": "Junction: Trainingspiste - CAI",
+      "lat": 46.689099,
+      "lng": 11.734644,
+      "type": "intersection",
+      "ele": 2195
+    },
+    {
+      "id": "node_14",
+      "name": "Schönbodenbahn (Summit / Top)",
+      "lat": 46.690709,
+      "lng": 11.725843,
+      "type": "station",
+      "ele": 2304
+    },
+    {
+      "id": "node_15",
       "name": "Junction: Querfahrt - Attraversamento",
       "lat": 46.690552,
       "lng": 11.726758,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2294
     },
     {
-      "id": "node_22",
+      "id": "node_16",
       "name": "Junction: Querfahrt - Attraversamento",
       "lat": 46.689203,
       "lng": 11.732552,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2202
     },
     {
-      "id": "node_23",
-      "name": "Junction: Schönboden - Giogo Bello",
-      "lat": 46.686178,
-      "lng": 11.712848,
-      "type": "intersection"
+      "id": "node_17",
+      "name": "Schönbodenbahn (Base)",
+      "lat": 46.68391,
+      "lng": 11.70938,
+      "type": "station",
+      "ele": 2013
     },
     {
-      "id": "node_24",
-      "name": "Junction: Schönboden - Giogo Bello",
-      "lat": 46.685467,
-      "lng": 11.710502,
-      "type": "intersection"
+      "id": "node_18",
+      "name": "Pfannspitz - Monte Fana (Base)",
+      "lat": 46.677666,
+      "lng": 11.737868,
+      "type": "station",
+      "ele": 1915
     },
     {
-      "id": "node_25",
-      "name": "Junction: Schönboden - Giogo Bello",
-      "lat": 46.684819,
-      "lng": 11.710057,
-      "type": "intersection"
+      "id": "node_19",
+      "name": "Pfannspitz - Monte Fana (Summit / Top)",
+      "lat": 46.691349,
+      "lng": 11.746597,
+      "type": "station",
+      "ele": 2469
     },
     {
-      "id": "node_26",
-      "name": "Junction: Schönboden - Giogo Bello",
-      "lat": 46.683483,
-      "lng": 11.710831,
-      "type": "intersection"
-    },
-    {
-      "id": "node_27",
-      "name": "Junction: Schönboden - Giogo Bello",
-      "lat": 46.683785,
-      "lng": 11.711503,
-      "type": "intersection"
-    },
-    {
-      "id": "node_28",
-      "name": "Junction: Schönboden - Giogo Bello",
-      "lat": 46.687502,
-      "lng": 11.717721,
-      "type": "intersection"
-    },
-    {
-      "id": "node_29",
+      "id": "node_20",
       "name": "Junction: Rossalm",
       "lat": 46.690072,
       "lng": 11.740687,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2368
     },
     {
-      "id": "node_30",
+      "id": "node_21",
       "name": "Junction: Rossalm",
       "lat": 46.689597,
       "lng": 11.740593,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2347
     },
     {
-      "id": "node_31",
+      "id": "node_22",
       "name": "Junction: Rossalm",
       "lat": 46.688807,
       "lng": 11.740418,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2320
     },
     {
-      "id": "node_32",
+      "id": "node_23",
       "name": "Junction: Rossalm",
       "lat": 46.688532,
       "lng": 11.736583,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2228
     },
     {
-      "id": "node_33",
+      "id": "node_24",
       "name": "Junction: Rossalm",
       "lat": 46.688804,
       "lng": 11.735856,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2225
     },
     {
-      "id": "node_34",
+      "id": "node_25",
+      "name": "Palmschoß - Plancios (Base)",
+      "lat": 46.676045,
+      "lng": 11.713094,
+      "type": "station",
+      "ele": 1701
+    },
+    {
+      "id": "node_26",
+      "name": "Palmschoß - Plancios (Summit / Top)",
+      "lat": 46.684198,
+      "lng": 11.711909,
+      "type": "station",
+      "ele": 2053
+    },
+    {
+      "id": "node_27",
+      "name": "Junction: Palmschoss - Plancios",
+      "lat": 46.683881,
+      "lng": 11.711408,
+      "type": "intersection",
+      "ele": 2040
+    },
+    {
+      "id": "node_28",
       "name": "Junction: Palmschoss - Plancios",
       "lat": 46.683726,
       "lng": 11.712239,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2030
     },
     {
-      "id": "node_35",
+      "id": "node_29",
+      "name": "Junction #30",
+      "lat": 46.68338,
+      "lng": 11.710935,
+      "type": "intersection",
+      "ele": 2026
+    },
+    {
+      "id": "node_30",
       "name": "Junction: Rossalmweg",
       "lat": 46.683389,
       "lng": 11.711907,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2025
     },
     {
-      "id": "node_36",
-      "name": "Junction: Skiweg",
+      "id": "node_31",
+      "name": "Junction: Plose Schoenboden",
       "lat": 46.692298,
       "lng": 11.73925,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2373
     },
     {
-      "id": "node_37",
-      "name": "Junction: Skiweg",
+      "id": "node_32",
+      "name": "Junction: Plose Schoenboden",
       "lat": 46.687955,
       "lng": 11.721054,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2179
     },
     {
-      "id": "node_38",
+      "id": "node_33",
+      "name": "Junction: Plose Schoenboden",
+      "lat": 46.687502,
+      "lng": 11.717721,
+      "type": "intersection",
+      "ele": 2139
+    },
+    {
+      "id": "node_34",
+      "name": "Rossalm (Summit / Top)",
+      "lat": 46.692328,
+      "lng": 11.747325,
+      "type": "station",
+      "ele": 2502
+    },
+    {
+      "id": "node_35",
       "name": "Junction: Rossalm",
       "lat": 46.692284,
       "lng": 11.745275,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2482
+    },
+    {
+      "id": "node_36",
+      "name": "Junction: Rossalm",
+      "lat": 46.691027,
+      "lng": 11.740429,
+      "type": "intersection",
+      "ele": 2376
+    },
+    {
+      "id": "node_37",
+      "name": "Junction: Pfannspitz Gablervariante - Variante di Monte Fana Monte Forca",
+      "lat": 46.691328,
+      "lng": 11.745922,
+      "type": "intersection",
+      "ele": 2466
+    },
+    {
+      "id": "node_38",
+      "name": "Junction: Pfannspitz Gablervariante - Variante di Monte Fana Monte Forca",
+      "lat": 46.690535,
+      "lng": 11.744424,
+      "type": "intersection",
+      "ele": 2433
     },
     {
       "id": "node_39",
       "name": "Junction: Rossalm",
-      "lat": 46.691027,
-      "lng": 11.740429,
-      "type": "intersection"
+      "lat": 46.691318,
+      "lng": 11.744444,
+      "type": "intersection",
+      "ele": 2448
     },
     {
       "id": "node_40",
-      "name": "Junction: Pfannspitz Gablervariante - Variante di Monte Fana Monte Forca",
-      "lat": 46.691328,
-      "lng": 11.745922,
-      "type": "intersection"
-    },
-    {
-      "id": "node_41",
-      "name": "Junction: Pfannspitz Gablervariante - Variante di Monte Fana Monte Forca",
-      "lat": 46.690535,
-      "lng": 11.744424,
-      "type": "intersection"
-    },
-    {
-      "id": "node_42",
-      "name": "Junction: Rossalm",
-      "lat": 46.691318,
-      "lng": 11.744444,
-      "type": "intersection"
-    },
-    {
-      "id": "node_43",
       "name": "Junction: Pfannspitz - Monte Fana",
       "lat": 46.689623,
       "lng": 11.743244,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2395
+    },
+    {
+      "id": "node_41",
+      "name": "Junction: Erler",
+      "lat": 46.688902,
+      "lng": 11.719826,
+      "type": "intersection",
+      "ele": 2207
+    },
+    {
+      "id": "node_42",
+      "name": "Junction: Erler",
+      "lat": 46.685527,
+      "lng": 11.711656,
+      "type": "intersection",
+      "ele": 2075
+    },
+    {
+      "id": "node_43",
+      "name": "Junction: Erler",
+      "lat": 46.685475,
+      "lng": 11.710489,
+      "type": "intersection",
+      "ele": 2043
     },
     {
       "id": "node_44",
-      "name": "Junction: Schönjöchel",
-      "lat": 46.688902,
-      "lng": 11.719826,
-      "type": "intersection"
+      "name": "Junction #45",
+      "lat": 46.684097,
+      "lng": 11.710356,
+      "type": "intersection",
+      "ele": 2026
     },
     {
       "id": "node_45",
-      "name": "Junction #46",
-      "lat": 46.685527,
-      "lng": 11.711656,
-      "type": "intersection"
-    },
-    {
-      "id": "node_46",
-      "name": "Junction #47",
-      "lat": 46.684097,
-      "lng": 11.710356,
-      "type": "intersection"
-    },
-    {
-      "id": "node_47",
       "name": "Junction: Funpark Plose",
       "lat": 46.690397,
       "lng": 11.726091,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2298
+    },
+    {
+      "id": "node_46",
+      "name": "Randötsch (Base)",
+      "lat": 46.700437,
+      "lng": 11.680392,
+      "type": "station",
+      "ele": 1037
+    },
+    {
+      "id": "node_47",
+      "name": "Randötsch (Summit / Top)",
+      "lat": 46.69912,
+      "lng": 11.682864,
+      "type": "station",
+      "ele": 1077
     },
     {
       "id": "node_48",
-      "name": "Junction #49",
+      "name": "Junction: Pfannspitz_1",
       "lat": 46.685294,
       "lng": 11.740751,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2217
     },
     {
       "id": "node_49",
-      "name": "Junction: Familienabfahrt",
+      "name": "Junction: Pfannspitz_1",
       "lat": 46.684577,
       "lng": 11.738685,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2171
     },
     {
       "id": "node_50",
       "name": "Junction: Familienabfahrt",
       "lat": 46.685125,
       "lng": 11.736931,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2144
     },
     {
       "id": "node_51",
       "name": "Junction: Familienabfahrt",
       "lat": 46.681057,
       "lng": 11.736708,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2054
     },
     {
       "id": "node_52",
       "name": "Junction: Familienabfahrt",
       "lat": 46.682663,
       "lng": 11.739696,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2133
     },
     {
       "id": "node_53",
       "name": "Junction: Plose 2",
       "lat": 46.691562,
       "lng": 11.727214,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2325
     },
     {
       "id": "node_54",
       "name": "Junction: Plose 2",
       "lat": 46.691116,
       "lng": 11.726422,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2315
+    },
+    {
+      "id": "node_55",
+      "name": "Plosebahn I (Base)",
+      "lat": 46.698326,
+      "lng": 11.682824,
+      "type": "station",
+      "ele": 1059
+    },
+    {
+      "id": "node_56",
+      "name": "Junction #57",
+      "lat": 46.699136,
+      "lng": 11.682165,
+      "type": "intersection",
+      "ele": 1063
+    },
+    {
+      "id": "node_57",
+      "name": "Plosebahn II (Mid-Station / Hub)",
+      "lat": 46.692206,
+      "lng": 11.699293,
+      "type": "station",
+      "ele": 1611
+    },
+    {
+      "id": "node_58",
+      "name": "Junction #59",
+      "lat": 46.683949,
+      "lng": 11.709886,
+      "type": "intersection",
+      "ele": 2017
     }
   ],
   "edges": [
     {
-      "id": "lift_48468606",
-      "name": "Rifugio Cai",
-      "type": "lift",
-      "from": "node_0",
-      "to": "node_1",
-      "distance": 0.69,
-      "duration": 2,
-      "elevation": 151,
-      "geometry": [
-        [
-          46.688688,
-          11.734293
-        ],
-        [
-          46.688864,
-          11.734273
-        ],
-        [
-          46.689523,
-          11.734185
-        ],
-        [
-          46.68961,
-          11.734176
-        ],
-        [
-          46.690242,
-          11.734092
-        ],
-        [
-          46.691124,
-          11.733979
-        ],
-        [
-          46.691808,
-          11.733895
-        ],
-        [
-          46.692819,
-          11.733762
-        ],
-        [
-          46.693903,
-          11.733625
-        ],
-        [
-          46.69471,
-          11.733522
-        ],
-        [
-          46.694763,
-          11.733514
-        ],
-        [
-          46.694889,
-          11.733496
-        ]
-      ],
-      "subtype": "chair_lift",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_48468610",
-      "name": "Schönbodenbahn",
-      "type": "lift",
-      "from": "node_2",
-      "to": "node_3",
-      "distance": 1.46,
-      "duration": 5,
-      "elevation": 321,
-      "geometry": [
-        [
-          46.683979,
-          11.709442
-        ],
-        [
-          46.684051,
-          11.709618
-        ],
-        [
-          46.684079,
-          11.709687
-        ],
-        [
-          46.684334,
-          11.710316
-        ],
-        [
-          46.684684,
-          11.71118
-        ],
-        [
-          46.684842,
-          11.711569
-        ],
-        [
-          46.685246,
-          11.712567
-        ],
-        [
-          46.685811,
-          11.713961
-        ],
-        [
-          46.686117,
-          11.714716
-        ],
-        [
-          46.686501,
-          11.715662
-        ],
-        [
-          46.686909,
-          11.716669
-        ],
-        [
-          46.686934,
-          11.716733
-        ],
-        [
-          46.687318,
-          11.717679
-        ],
-        [
-          46.687679,
-          11.71857
-        ],
-        [
-          46.688225,
-          11.719917
-        ],
-        [
-          46.688755,
-          11.721227
-        ],
-        [
-          46.688963,
-          11.721739
-        ],
-        [
-          46.689253,
-          11.722455
-        ],
-        [
-          46.689671,
-          11.723487
-        ],
-        [
-          46.690056,
-          11.724436
-        ],
-        [
-          46.690478,
-          11.725477
-        ],
-        [
-          46.6905,
-          11.725531
-        ],
-        [
-          46.690646,
-          11.725891
-        ]
-      ],
-      "subtype": "chair_lift",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_48468616",
-      "name": "Pfannspitz - Monte Fana",
-      "type": "lift",
-      "from": "node_4",
-      "to": "node_5",
-      "distance": 1.65,
-      "duration": 4,
-      "elevation": 363,
-      "geometry": [
-        [
-          46.677676,
-          11.73791
-        ],
-        [
-          46.677864,
-          11.738031
-        ],
-        [
-          46.677947,
-          11.738084
-        ],
-        [
-          46.678201,
-          11.738248
-        ],
-        [
-          46.679484,
-          11.739073
-        ],
-        [
-          46.681132,
-          11.740132
-        ],
-        [
-          46.682732,
-          11.741162
-        ],
-        [
-          46.685494,
-          11.742938
-        ],
-        [
-          46.687726,
-          11.744374
-        ],
-        [
-          46.689414,
-          11.74546
-        ],
-        [
-          46.69099,
-          11.746474
-        ],
-        [
-          46.691055,
-          11.746515
-        ],
-        [
-          46.691282,
-          11.746661
-        ]
-      ],
-      "subtype": "gondola",
-      "bidirectional": true,
-      "operatingHours": "08:30-17:00"
-    },
-    {
-      "id": "lift_50061557",
-      "name": "Palmschoß - Plancios",
-      "type": "lift",
-      "from": "node_6",
-      "to": "node_7",
-      "distance": 0.93,
-      "duration": 3,
-      "elevation": 204,
-      "geometry": [
-        [
-          46.675888,
-          11.712908
-        ],
-        [
-          46.67608,
-          11.712884
-        ],
-        [
-          46.677475,
-          11.712707
-        ],
-        [
-          46.678112,
-          11.712632
-        ],
-        [
-          46.679511,
-          11.712466
-        ],
-        [
-          46.680048,
-          11.712402
-        ],
-        [
-          46.680828,
-          11.712309
-        ],
-        [
-          46.681421,
-          11.712239
-        ],
-        [
-          46.682241,
-          11.712141
-        ],
-        [
-          46.682797,
-          11.712075
-        ],
-        [
-          46.684008,
-          11.711931
-        ],
-        [
-          46.684198,
-          11.711909
-        ]
-      ],
-      "subtype": "chair_lift",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_103429372",
-      "name": "Rossalm",
-      "type": "lift",
-      "from": "node_0",
-      "to": "node_8",
-      "distance": 1.06,
-      "duration": 4,
-      "elevation": 233,
-      "geometry": [
-        [
-          46.688573,
-          11.73446
-        ],
-        [
-          46.688639,
-          11.734681
-        ],
-        [
-          46.688667,
-          11.734774
-        ],
-        [
-          46.688921,
-          11.735624
-        ],
-        [
-          46.689433,
-          11.737343
-        ],
-        [
-          46.689831,
-          11.738681
-        ],
-        [
-          46.690168,
-          11.739811
-        ],
-        [
-          46.690649,
-          11.741424
-        ],
-        [
-          46.691254,
-          11.743453
-        ],
-        [
-          46.691748,
-          11.74511
-        ],
-        [
-          46.692226,
-          11.746731
-        ],
-        [
-          46.692371,
-          11.747234
-        ]
-      ],
-      "subtype": "chair_lift",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_1082102039",
-      "name": "Plosebahn II",
-      "type": "lift",
-      "from": "node_9",
-      "to": "node_10",
-      "distance": 1.1,
-      "duration": 3,
-      "elevation": 242,
-      "geometry": [
-        [
-          46.692206,
-          11.699293
-        ],
-        [
-          46.691597,
-          11.700334
-        ],
-        [
-          46.690762,
-          11.701761
-        ],
-        [
-          46.689433,
-          11.704031
-        ],
-        [
-          46.688266,
-          11.706024
-        ],
-        [
-          46.68716,
-          11.707914
-        ],
-        [
-          46.685811,
-          11.71022
-        ]
-      ],
-      "subtype": "gondola",
-      "bidirectional": true,
-      "operatingHours": "08:30-17:00"
-    },
-    {
-      "id": "lift_1082102040",
-      "name": "Plosebahn I",
-      "type": "lift",
-      "from": "node_11",
-      "to": "node_9",
-      "distance": 1.41,
-      "duration": 3,
-      "elevation": 310,
-      "geometry": [
-        [
-          46.698143,
-          11.682961
-        ],
-        [
-          46.697099,
-          11.685832
-        ],
-        [
-          46.696055,
-          11.688704
-        ],
-        [
-          46.695211,
-          11.691026
-        ],
-        [
-          46.694079,
-          11.694141
-        ],
-        [
-          46.693421,
-          11.695951
-        ],
-        [
-          46.69304,
-          11.697
-        ],
-        [
-          46.692206,
-          11.699293
-        ]
-      ],
-      "subtype": "gondola",
-      "bidirectional": true,
-      "operatingHours": "08:30-17:00"
-    },
-    {
       "id": "piste_37532973_0",
-      "name": "Brixner Höhenweg 30",
-      "type": "slope",
-      "from": "node_10",
-      "to": "node_12",
-      "distance": 0.05,
+      "name": "Walk: Brixner Höhenweg 30",
+      "type": "walk",
+      "from": "node_1",
+      "to": "node_0",
+      "distance": 0.04,
       "duration": 1,
-      "elevation": -8,
+      "elevation": 2,
       "geometry": [
         [
           46.685624,
@@ -879,17 +530,17 @@
           11.710216
         ]
       ],
-      "difficulty": "blue"
+      "bidirectional": true
     },
     {
       "id": "piste_48466458_0",
       "name": "01 Trametsch",
       "type": "slope",
-      "from": "node_13",
-      "to": "node_14",
+      "from": "node_2",
+      "to": "node_3",
       "distance": 0.38,
       "duration": 1,
-      "elevation": -60,
+      "elevation": -90,
       "geometry": [
         [
           46.686535,
@@ -950,11 +601,11 @@
       "id": "piste_48466458_2",
       "name": "01 Trametsch",
       "type": "slope",
-      "from": "node_14",
-      "to": "node_15",
-      "distance": 0.05,
+      "from": "node_3",
+      "to": "node_4",
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -10,
       "geometry": [
         [
           46.687813,
@@ -971,11 +622,11 @@
       "id": "piste_48466458_3",
       "name": "01 Trametsch",
       "type": "slope",
-      "from": "node_15",
-      "to": "node_16",
+      "from": "node_4",
+      "to": "node_5",
       "distance": 3.5,
       "duration": 6,
-      "elevation": -560,
+      "elevation": -949,
       "geometry": [
         [
           46.687837,
@@ -1313,35 +964,14 @@
       "difficulty": "black"
     },
     {
-      "id": "piste_48466458_4",
-      "name": "01 Trametsch",
-      "type": "slope",
-      "from": "node_16",
-      "to": "node_11",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": -8,
-      "geometry": [
-        [
-          46.698529,
-          11.68309
-        ],
-        [
-          46.698425,
-          11.68287
-        ]
-      ],
-      "difficulty": "black"
-    },
-    {
       "id": "piste_48468601_1",
       "name": "Plose 3",
       "type": "slope",
-      "from": "node_1",
-      "to": "node_17",
-      "distance": 0.81,
+      "from": "node_6",
+      "to": "node_7",
+      "distance": 0.3,
       "duration": 1,
-      "elevation": -129,
+      "elevation": -50,
       "geometry": [
         [
           46.69504,
@@ -1359,6 +989,23 @@
           46.694393,
           11.730915
         ],
+        [
+          46.693862,
+          11.730054
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_48468601_2",
+      "name": "Plose 3",
+      "type": "slope",
+      "from": "node_7",
+      "to": "node_8",
+      "distance": 0.5,
+      "duration": 1,
+      "elevation": -99,
+      "geometry": [
         [
           46.693862,
           11.730054
@@ -1391,14 +1038,14 @@
       "difficulty": "blue"
     },
     {
-      "id": "piste_48468601_2",
+      "id": "piste_48468601_3",
       "name": "Plose 3",
       "type": "slope",
-      "from": "node_17",
-      "to": "node_18",
+      "from": "node_8",
+      "to": "node_9",
       "distance": 0.08,
       "duration": 1,
-      "elevation": -12,
+      "elevation": -26,
       "geometry": [
         [
           46.691186,
@@ -1412,14 +1059,76 @@
       "difficulty": "blue"
     },
     {
+      "id": "lift_48468606",
+      "name": "Rifugio Cai",
+      "type": "lift",
+      "from": "node_10",
+      "to": "node_6",
+      "distance": 0.69,
+      "duration": 3,
+      "elevation": 267,
+      "geometry": [
+        [
+          46.688688,
+          11.734293
+        ],
+        [
+          46.688864,
+          11.734273
+        ],
+        [
+          46.689523,
+          11.734185
+        ],
+        [
+          46.68961,
+          11.734176
+        ],
+        [
+          46.690242,
+          11.734092
+        ],
+        [
+          46.691124,
+          11.733979
+        ],
+        [
+          46.691808,
+          11.733895
+        ],
+        [
+          46.692819,
+          11.733762
+        ],
+        [
+          46.693903,
+          11.733625
+        ],
+        [
+          46.69471,
+          11.733522
+        ],
+        [
+          46.694763,
+          11.733514
+        ],
+        [
+          46.694889,
+          11.733496
+        ]
+      ],
+      "subtype": "chair_lift",
+      "operatingHours": "08:45-16:45"
+    },
+    {
       "id": "piste_48468607_0",
       "name": "Trainingspiste - CAI",
       "type": "slope",
-      "from": "node_1",
-      "to": "node_19",
+      "from": "node_6",
+      "to": "node_11",
       "distance": 0.09,
       "duration": 1,
-      "elevation": -14,
+      "elevation": -15,
       "geometry": [
         [
           46.69504,
@@ -1440,11 +1149,11 @@
       "id": "piste_48468607_1",
       "name": "Trainingspiste - CAI",
       "type": "slope",
-      "from": "node_19",
-      "to": "node_20",
-      "distance": 0.68,
+      "from": "node_11",
+      "to": "node_12",
+      "distance": 0.53,
       "duration": 1,
-      "elevation": -108,
+      "elevation": -181,
       "geometry": [
         [
           46.694608,
@@ -1489,6 +1198,23 @@
         [
           46.69045,
           11.734476
+        ]
+      ],
+      "difficulty": "black"
+    },
+    {
+      "id": "piste_48468607_2",
+      "name": "Trainingspiste - CAI",
+      "type": "slope",
+      "from": "node_12",
+      "to": "node_13",
+      "distance": 0.15,
+      "duration": 1,
+      "elevation": -60,
+      "geometry": [
+        [
+          46.69045,
+          11.734476
         ],
         [
           46.689985,
@@ -1505,11 +1231,11 @@
       "id": "piste_48468609_0",
       "name": "Querfahrt - Attraversamento",
       "type": "slope",
-      "from": "node_3",
-      "to": "node_21",
+      "from": "node_14",
+      "to": "node_15",
       "distance": 0.07,
       "duration": 1,
-      "elevation": -11,
+      "elevation": -10,
       "geometry": [
         [
           46.690646,
@@ -1526,11 +1252,11 @@
       "id": "piste_48468609_1",
       "name": "Querfahrt - Attraversamento",
       "type": "slope",
-      "from": "node_21",
-      "to": "node_22",
+      "from": "node_15",
+      "to": "node_16",
       "distance": 0.49,
       "duration": 1,
-      "elevation": -78,
+      "elevation": -92,
       "geometry": [
         [
           46.690552,
@@ -1560,271 +1286,187 @@
       "difficulty": "blue"
     },
     {
-      "id": "piste_48468611_0",
-      "name": "Schönboden - Giogo Bello",
-      "type": "slope",
-      "from": "node_23",
-      "to": "node_24",
-      "distance": 0.2,
-      "duration": 1,
-      "elevation": -32,
+      "id": "lift_48468610",
+      "name": "Schönbodenbahn",
+      "type": "lift",
+      "from": "node_17",
+      "to": "node_14",
+      "distance": 1.46,
+      "duration": 6,
+      "elevation": 291,
       "geometry": [
         [
-          46.686222,
-          11.712883
-        ],
-        [
-          46.685832,
-          11.712017
-        ],
-        [
-          46.685615,
-          11.711166
-        ],
-        [
-          46.685411,
-          11.710607
-        ]
-      ],
-      "difficulty": "blue"
-    },
-    {
-      "id": "piste_48468611_2",
-      "name": "Schönboden - Giogo Bello",
-      "type": "slope",
-      "from": "node_24",
-      "to": "node_12",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": -8,
-      "geometry": [
-        [
-          46.685503,
-          11.710427
-        ],
-        [
-          46.685217,
-          11.710126
-        ]
-      ],
-      "difficulty": "blue"
-    },
-    {
-      "id": "piste_48468611_5",
-      "name": "Schönboden - Giogo Bello",
-      "type": "slope",
-      "from": "node_12",
-      "to": "node_25",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": -8,
-      "geometry": [
-        [
-          46.684943,
-          11.709896
-        ],
-        [
-          46.684741,
-          11.710028
-        ]
-      ],
-      "difficulty": "blue"
-    },
-    {
-      "id": "piste_48468611_6",
-      "name": "Schönboden - Giogo Bello",
-      "type": "slope",
-      "from": "node_25",
-      "to": "node_2",
-      "distance": 0.08,
-      "duration": 1,
-      "elevation": -12,
-      "geometry": [
-        [
-          46.684741,
-          11.710028
-        ],
-        [
-          46.684546,
-          11.710079
-        ],
-        [
-          46.684412,
-          11.710067
+          46.683979,
+          11.709442
         ],
         [
           46.684051,
-          11.709859
+          11.709618
+        ],
+        [
+          46.684079,
+          11.709687
+        ],
+        [
+          46.684334,
+          11.710316
+        ],
+        [
+          46.684684,
+          11.71118
+        ],
+        [
+          46.684842,
+          11.711569
+        ],
+        [
+          46.685246,
+          11.712567
+        ],
+        [
+          46.685811,
+          11.713961
+        ],
+        [
+          46.686117,
+          11.714716
+        ],
+        [
+          46.686501,
+          11.715662
+        ],
+        [
+          46.686909,
+          11.716669
+        ],
+        [
+          46.686934,
+          11.716733
+        ],
+        [
+          46.687318,
+          11.717679
+        ],
+        [
+          46.687679,
+          11.71857
+        ],
+        [
+          46.688225,
+          11.719917
+        ],
+        [
+          46.688755,
+          11.721227
+        ],
+        [
+          46.688963,
+          11.721739
+        ],
+        [
+          46.689253,
+          11.722455
+        ],
+        [
+          46.689671,
+          11.723487
+        ],
+        [
+          46.690056,
+          11.724436
+        ],
+        [
+          46.690478,
+          11.725477
+        ],
+        [
+          46.6905,
+          11.725531
+        ],
+        [
+          46.690646,
+          11.725891
         ]
       ],
-      "difficulty": "blue"
+      "subtype": "chair_lift",
+      "operatingHours": "08:45-16:45"
     },
     {
-      "id": "piste_48468611_8",
-      "name": "Schönboden - Giogo Bello",
-      "type": "slope",
-      "from": "node_2",
-      "to": "node_26",
-      "distance": 0.11,
-      "duration": 1,
-      "elevation": -17,
+      "id": "lift_48468616",
+      "name": "Pfannspitz - Monte Fana",
+      "type": "lift",
+      "from": "node_18",
+      "to": "node_19",
+      "distance": 1.65,
+      "duration": 5,
+      "elevation": 554,
       "geometry": [
         [
-          46.683825,
-          11.70939
+          46.677676,
+          11.73791
         ],
         [
-          46.683486,
-          11.710287
+          46.677864,
+          11.738031
         ],
         [
-          46.683553,
-          11.710631
+          46.677947,
+          11.738084
+        ],
+        [
+          46.678201,
+          11.738248
+        ],
+        [
+          46.679484,
+          11.739073
+        ],
+        [
+          46.681132,
+          11.740132
+        ],
+        [
+          46.682732,
+          11.741162
+        ],
+        [
+          46.685494,
+          11.742938
+        ],
+        [
+          46.687726,
+          11.744374
+        ],
+        [
+          46.689414,
+          11.74546
+        ],
+        [
+          46.69099,
+          11.746474
+        ],
+        [
+          46.691055,
+          11.746515
+        ],
+        [
+          46.691282,
+          11.746661
         ]
       ],
-      "difficulty": "blue"
+      "subtype": "gondola",
+      "bidirectional": true,
+      "operatingHours": "08:30-17:00"
     },
     {
-      "id": "piste_48468611_10",
+      "id": "piste_48602744_1",
       "name": "Schönboden - Giogo Bello",
       "type": "slope",
-      "from": "node_26",
-      "to": "node_27",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": -8,
-      "geometry": [
-        [
-          46.683566,
-          11.710875
-        ],
-        [
-          46.683675,
-          11.711512
-        ]
-      ],
-      "difficulty": "blue"
-    },
-    {
-      "id": "piste_48468611_12",
-      "name": "Schönboden - Giogo Bello",
-      "type": "slope",
-      "from": "node_27",
-      "to": "node_7",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": -8,
-      "geometry": [
-        [
-          46.683752,
-          11.711638
-        ],
-        [
-          46.684203,
-          11.711599
-        ]
-      ],
-      "difficulty": "blue"
-    },
-    {
-      "id": "piste_48468611_14",
-      "name": "Schönboden - Giogo Bello",
-      "type": "slope",
-      "from": "node_7",
-      "to": "node_28",
-      "distance": 0.59,
-      "duration": 1,
-      "elevation": -94,
-      "geometry": [
-        [
-          46.68444,
-          11.711915
-        ],
-        [
-          46.684636,
-          11.712062
-        ],
-        [
-          46.685367,
-          11.712363
-        ],
-        [
-          46.68558,
-          11.71262
-        ],
-        [
-          46.685816,
-          11.713046
-        ],
-        [
-          46.686196,
-          11.714003
-        ],
-        [
-          46.686493,
-          11.715247
-        ],
-        [
-          46.686791,
-          11.715962
-        ],
-        [
-          46.687112,
-          11.716756
-        ],
-        [
-          46.687502,
-          11.717721
-        ]
-      ],
-      "difficulty": "blue"
-    },
-    {
-      "id": "piste_48468611_15",
-      "name": "Schönboden - Giogo Bello",
-      "type": "slope",
-      "from": "node_28",
-      "to": "node_3",
-      "distance": 0.74,
-      "duration": 1,
-      "elevation": -118,
-      "geometry": [
-        [
-          46.687502,
-          11.717721
-        ],
-        [
-          46.687691,
-          11.719025
-        ],
-        [
-          46.688389,
-          11.719444
-        ],
-        [
-          46.690289,
-          11.724269
-        ],
-        [
-          46.690559,
-          11.724927
-        ],
-        [
-          46.690773,
-          11.725794
-        ]
-      ],
-      "difficulty": "blue"
-    },
-    {
-      "id": "piste_48468611_16",
-      "name": "Schönboden - Giogo Bello",
-      "type": "slope",
-      "from": "node_3",
-      "to": "node_18",
+      "from": "node_14",
+      "to": "node_9",
       "distance": 0.14,
       "duration": 1,
-      "elevation": -22,
+      "elevation": -28,
       "geometry": [
         [
           46.690773,
@@ -1833,47 +1475,6 @@
         [
           46.690791,
           11.723989
-        ]
-      ],
-      "difficulty": "blue"
-    },
-    {
-      "id": "piste_48468611_17",
-      "name": "Schönboden - Giogo Bello",
-      "type": "slope",
-      "from": "node_18",
-      "to": "node_23",
-      "distance": 1.03,
-      "duration": 2,
-      "elevation": -164,
-      "geometry": [
-        [
-          46.690791,
-          11.723989
-        ],
-        [
-          46.689604,
-          11.72126
-        ],
-        [
-          46.688764,
-          11.718714
-        ],
-        [
-          46.688241,
-          11.718774
-        ],
-        [
-          46.6872,
-          11.716425
-        ],
-        [
-          46.686762,
-          11.715316
-        ],
-        [
-          46.686222,
-          11.712883
         ]
       ],
       "difficulty": "blue"
@@ -1882,11 +1483,11 @@
       "id": "piste_48648578_0",
       "name": "Rossalm",
       "type": "slope",
-      "from": "node_29",
-      "to": "node_30",
+      "from": "node_20",
+      "to": "node_21",
       "distance": 0.05,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -21,
       "geometry": [
         [
           46.690072,
@@ -1903,11 +1504,11 @@
       "id": "piste_48648578_1",
       "name": "Rossalm",
       "type": "slope",
-      "from": "node_30",
-      "to": "node_31",
+      "from": "node_21",
+      "to": "node_22",
       "distance": 0.08,
       "duration": 1,
-      "elevation": -12,
+      "elevation": -27,
       "geometry": [
         [
           46.689597,
@@ -1924,11 +1525,11 @@
       "id": "piste_48648578_3",
       "name": "Rossalm",
       "type": "slope",
-      "from": "node_31",
-      "to": "node_32",
+      "from": "node_22",
+      "to": "node_23",
       "distance": 0.34,
       "duration": 1,
-      "elevation": -54,
+      "elevation": -92,
       "geometry": [
         [
           46.688751,
@@ -1961,11 +1562,11 @@
       "id": "piste_48648578_4",
       "name": "Rossalm",
       "type": "slope",
-      "from": "node_32",
-      "to": "node_33",
+      "from": "node_23",
+      "to": "node_24",
       "distance": 0.06,
       "duration": 1,
-      "elevation": -9,
+      "elevation": -3,
       "geometry": [
         [
           46.688532,
@@ -1982,11 +1583,11 @@
       "id": "piste_48648578_5",
       "name": "Rossalm",
       "type": "slope",
-      "from": "node_33",
-      "to": "node_20",
+      "from": "node_24",
+      "to": "node_13",
       "distance": 0.11,
       "duration": 1,
-      "elevation": -17,
+      "elevation": -30,
       "geometry": [
         [
           46.688804,
@@ -2004,35 +1605,35 @@
       "difficulty": "blue"
     },
     {
-      "id": "piste_48648578_7",
+      "id": "piste_48648578_6",
       "name": "Rossalm",
       "type": "slope",
-      "from": "node_20",
-      "to": "node_0",
-      "distance": 0.05,
+      "from": "node_13",
+      "to": "node_10",
+      "distance": 0.04,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -11,
       "geometry": [
+        [
+          46.689099,
+          11.734644
+        ],
         [
           46.688965,
           11.734208
-        ],
-        [
-          46.688707,
-          11.73408
         ]
       ],
       "difficulty": "blue"
     },
     {
       "id": "piste_48920076_0",
-      "name": "Piste 48920076",
+      "name": "",
       "type": "slope",
-      "from": "node_22",
-      "to": "node_0",
+      "from": "node_16",
+      "to": "node_10",
       "distance": 0.16,
       "duration": 1,
-      "elevation": -25,
+      "elevation": -18,
       "geometry": [
         [
           46.689203,
@@ -2050,14 +1651,76 @@
       "difficulty": "blue"
     },
     {
+      "id": "lift_50061557",
+      "name": "Palmschoß - Plancios",
+      "type": "lift",
+      "from": "node_25",
+      "to": "node_26",
+      "distance": 0.93,
+      "duration": 4,
+      "elevation": 352,
+      "geometry": [
+        [
+          46.675888,
+          11.712908
+        ],
+        [
+          46.67608,
+          11.712884
+        ],
+        [
+          46.677475,
+          11.712707
+        ],
+        [
+          46.678112,
+          11.712632
+        ],
+        [
+          46.679511,
+          11.712466
+        ],
+        [
+          46.680048,
+          11.712402
+        ],
+        [
+          46.680828,
+          11.712309
+        ],
+        [
+          46.681421,
+          11.712239
+        ],
+        [
+          46.682241,
+          11.712141
+        ],
+        [
+          46.682797,
+          11.712075
+        ],
+        [
+          46.684008,
+          11.711931
+        ],
+        [
+          46.684198,
+          11.711909
+        ]
+      ],
+      "subtype": "chair_lift",
+      "operatingHours": "08:45-16:45"
+    },
+    {
       "id": "piste_50061558_0",
       "name": "Palmschoss - Plancios",
       "type": "slope",
-      "from": "node_7",
+      "from": "node_26",
       "to": "node_27",
       "distance": 0.05,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -13,
       "geometry": [
         [
           46.684198,
@@ -2075,10 +1738,10 @@
       "name": "Palmschoss - Plancios",
       "type": "slope",
       "from": "node_27",
-      "to": "node_34",
+      "to": "node_28",
       "distance": 0.07,
       "duration": 1,
-      "elevation": -11,
+      "elevation": -10,
       "geometry": [
         [
           46.683881,
@@ -2099,11 +1762,11 @@
       "id": "piste_50061558_2",
       "name": "Palmschoss - Plancios",
       "type": "slope",
-      "from": "node_34",
-      "to": "node_6",
+      "from": "node_28",
+      "to": "node_25",
       "distance": 1.4,
       "duration": 2,
-      "elevation": -224,
+      "elevation": -329,
       "geometry": [
         [
           46.683752,
@@ -2254,13 +1917,13 @@
     },
     {
       "id": "piste_50061561_1",
-      "name": "Piste 50061561",
+      "name": "",
       "type": "slope",
-      "from": "node_26",
-      "to": "node_35",
+      "from": "node_29",
+      "to": "node_30",
       "distance": 0.06,
       "duration": 1,
-      "elevation": -9,
+      "elevation": -1,
       "geometry": [
         [
           46.683286,
@@ -2285,11 +1948,11 @@
       "id": "piste_50315670_1",
       "name": "Trametschzufahrt",
       "type": "slope",
-      "from": "node_10",
-      "to": "node_15",
+      "from": "node_1",
+      "to": "node_4",
       "distance": 0.21,
       "duration": 1,
-      "elevation": -33,
+      "elevation": -26,
       "geometry": [
         [
           46.686042,
@@ -2312,13 +1975,13 @@
     },
     {
       "id": "piste_103429371_0",
-      "name": "Skiweg",
+      "name": "Plose Schoenboden",
       "type": "slope",
-      "from": "node_36",
-      "to": "node_37",
+      "from": "node_31",
+      "to": "node_32",
       "distance": 1.56,
       "duration": 3,
-      "elevation": -249,
+      "elevation": -194,
       "geometry": [
         [
           46.692298,
@@ -2393,13 +2056,13 @@
     },
     {
       "id": "piste_103429371_1",
-      "name": "Skiweg",
+      "name": "Plose Schoenboden",
       "type": "slope",
-      "from": "node_37",
-      "to": "node_28",
+      "from": "node_32",
+      "to": "node_33",
       "distance": 0.26,
       "duration": 1,
-      "elevation": -41,
+      "elevation": -40,
       "geometry": [
         [
           46.687955,
@@ -2417,14 +2080,76 @@
       "difficulty": "blue"
     },
     {
+      "id": "lift_103429372",
+      "name": "Rossalm",
+      "type": "lift",
+      "from": "node_10",
+      "to": "node_34",
+      "distance": 1.06,
+      "duration": 4,
+      "elevation": 318,
+      "geometry": [
+        [
+          46.688573,
+          11.73446
+        ],
+        [
+          46.688639,
+          11.734681
+        ],
+        [
+          46.688667,
+          11.734774
+        ],
+        [
+          46.688921,
+          11.735624
+        ],
+        [
+          46.689433,
+          11.737343
+        ],
+        [
+          46.689831,
+          11.738681
+        ],
+        [
+          46.690168,
+          11.739811
+        ],
+        [
+          46.690649,
+          11.741424
+        ],
+        [
+          46.691254,
+          11.743453
+        ],
+        [
+          46.691748,
+          11.74511
+        ],
+        [
+          46.692226,
+          11.746731
+        ],
+        [
+          46.692371,
+          11.747234
+        ]
+      ],
+      "subtype": "chair_lift",
+      "operatingHours": "08:45-16:45"
+    },
+    {
       "id": "piste_103429373_0",
       "name": "Rossalm",
       "type": "slope",
-      "from": "node_38",
-      "to": "node_39",
+      "from": "node_35",
+      "to": "node_36",
       "distance": 0.4,
       "duration": 1,
-      "elevation": -64,
+      "elevation": -106,
       "geometry": [
         [
           46.692284,
@@ -2449,11 +2174,11 @@
       "id": "piste_103429373_1",
       "name": "Rossalm",
       "type": "slope",
-      "from": "node_39",
-      "to": "node_29",
+      "from": "node_36",
+      "to": "node_20",
       "distance": 0.11,
       "duration": 1,
-      "elevation": -17,
+      "elevation": -8,
       "geometry": [
         [
           46.691027,
@@ -2470,11 +2195,11 @@
       "id": "piste_103429374_2",
       "name": "Pfannspitz Gablervariante - Variante di Monte Fana Monte Forca",
       "type": "slope",
-      "from": "node_8",
-      "to": "node_40",
+      "from": "node_34",
+      "to": "node_37",
       "distance": 0.16,
       "duration": 1,
-      "elevation": -25,
+      "elevation": -36,
       "geometry": [
         [
           46.692175,
@@ -2499,11 +2224,11 @@
       "id": "piste_103429374_3",
       "name": "Pfannspitz Gablervariante - Variante di Monte Fana Monte Forca",
       "type": "slope",
-      "from": "node_40",
-      "to": "node_41",
+      "from": "node_37",
+      "to": "node_38",
       "distance": 0.15,
       "duration": 1,
-      "elevation": -24,
+      "elevation": -33,
       "geometry": [
         [
           46.691328,
@@ -2524,11 +2249,11 @@
       "id": "piste_103429375_0",
       "name": "Rossalm",
       "type": "slope",
-      "from": "node_40",
-      "to": "node_42",
+      "from": "node_37",
+      "to": "node_39",
       "distance": 0.11,
       "duration": 1,
-      "elevation": -17,
+      "elevation": -18,
       "geometry": [
         [
           46.691328,
@@ -2545,11 +2270,11 @@
       "id": "piste_103429375_1",
       "name": "Rossalm",
       "type": "slope",
-      "from": "node_42",
-      "to": "node_29",
+      "from": "node_39",
+      "to": "node_20",
       "distance": 0.32,
       "duration": 1,
-      "elevation": -51,
+      "elevation": -80,
       "geometry": [
         [
           46.691318,
@@ -2572,13 +2297,13 @@
     },
     {
       "id": "piste_103429376_0",
-      "name": "Piste 103429376",
+      "name": "",
       "type": "slope",
-      "from": "node_42",
-      "to": "node_41",
+      "from": "node_39",
+      "to": "node_38",
       "distance": 0.09,
       "duration": 1,
-      "elevation": -14,
+      "elevation": -15,
       "geometry": [
         [
           46.691318,
@@ -2595,11 +2320,11 @@
       "id": "piste_103429377_0",
       "name": "Pfannspitz - Monte Fana",
       "type": "slope",
-      "from": "node_41",
-      "to": "node_43",
+      "from": "node_38",
+      "to": "node_40",
       "distance": 0.14,
       "duration": 1,
-      "elevation": -22,
+      "elevation": -38,
       "geometry": [
         [
           46.690535,
@@ -2616,11 +2341,11 @@
       "id": "piste_103429377_1",
       "name": "Pfannspitz - Monte Fana",
       "type": "slope",
-      "from": "node_43",
-      "to": "node_31",
+      "from": "node_40",
+      "to": "node_22",
       "distance": 0.24,
       "duration": 1,
-      "elevation": -38,
+      "elevation": -75,
       "geometry": [
         [
           46.689623,
@@ -2645,11 +2370,11 @@
       "id": "piste_103429378_0",
       "name": "Rossalm 2",
       "type": "slope",
-      "from": "node_30",
-      "to": "node_33",
+      "from": "node_21",
+      "to": "node_24",
       "distance": 0.38,
       "duration": 1,
-      "elevation": -60,
+      "elevation": -122,
       "geometry": [
         [
           46.689597,
@@ -2674,11 +2399,11 @@
       "id": "piste_103429380_1",
       "name": "Trainingspiste",
       "type": "slope",
-      "from": "node_8",
-      "to": "node_38",
+      "from": "node_34",
+      "to": "node_35",
       "distance": 0.16,
       "duration": 1,
-      "elevation": -25,
+      "elevation": -20,
       "geometry": [
         [
           46.692429,
@@ -2699,11 +2424,11 @@
       "id": "piste_103429380_2",
       "name": "Trainingspiste",
       "type": "slope",
-      "from": "node_38",
-      "to": "node_36",
+      "from": "node_35",
+      "to": "node_31",
       "distance": 0.47,
       "duration": 1,
-      "elevation": -75,
+      "elevation": -109,
       "geometry": [
         [
           46.692284,
@@ -2736,11 +2461,11 @@
       "id": "piste_103429382_0",
       "name": "Plose Ost - Plose Est",
       "type": "slope",
-      "from": "node_1",
-      "to": "node_36",
+      "from": "node_6",
+      "to": "node_31",
       "distance": 0.54,
       "duration": 1,
-      "elevation": -86,
+      "elevation": -78,
       "geometry": [
         [
           46.69504,
@@ -2771,13 +2496,13 @@
     },
     {
       "id": "piste_103429722_0",
-      "name": "Piste 103429722",
+      "name": "Erler",
       "type": "slope",
-      "from": "node_3",
-      "to": "node_18",
+      "from": "node_14",
+      "to": "node_9",
       "distance": 0.14,
       "duration": 1,
-      "elevation": -22,
+      "elevation": -28,
       "geometry": [
         [
           46.690773,
@@ -2792,13 +2517,13 @@
     },
     {
       "id": "piste_103429722_1",
-      "name": "Piste 103429722",
+      "name": "Erler",
       "type": "slope",
-      "from": "node_18",
-      "to": "node_44",
+      "from": "node_9",
+      "to": "node_41",
       "distance": 0.38,
       "duration": 1,
-      "elevation": -60,
+      "elevation": -69,
       "geometry": [
         [
           46.690791,
@@ -2821,13 +2546,13 @@
     },
     {
       "id": "piste_103429722_2",
-      "name": "Piste 103429722",
+      "name": "Erler",
       "type": "slope",
-      "from": "node_44",
-      "to": "node_28",
+      "from": "node_41",
+      "to": "node_33",
       "distance": 0.23,
       "duration": 1,
-      "elevation": -36,
+      "elevation": -68,
       "geometry": [
         [
           46.688902,
@@ -2846,13 +2571,13 @@
     },
     {
       "id": "piste_103429722_3",
-      "name": "Piste 103429722",
+      "name": "Erler",
       "type": "slope",
-      "from": "node_28",
-      "to": "node_13",
+      "from": "node_33",
+      "to": "node_2",
       "distance": 0.3,
       "duration": 1,
-      "elevation": -48,
+      "elevation": -29,
       "geometry": [
         [
           46.687502,
@@ -2871,35 +2596,18 @@
     },
     {
       "id": "piste_103429722_4",
-      "name": "Piste 103429722",
+      "name": "Erler",
       "type": "slope",
-      "from": "node_13",
-      "to": "node_23",
-      "distance": 0.1,
+      "from": "node_2",
+      "to": "node_42",
+      "distance": 0.22,
       "duration": 1,
-      "elevation": -16,
+      "elevation": -35,
       "geometry": [
         [
           46.686535,
           11.714055
         ],
-        [
-          46.686135,
-          11.712812
-        ]
-      ],
-      "difficulty": "blue"
-    },
-    {
-      "id": "piste_103429722_5",
-      "name": "Piste 103429722",
-      "type": "slope",
-      "from": "node_23",
-      "to": "node_45",
-      "distance": 0.11,
-      "duration": 1,
-      "elevation": -17,
-      "geometry": [
         [
           46.686135,
           11.712812
@@ -2912,14 +2620,14 @@
       "difficulty": "blue"
     },
     {
-      "id": "piste_103429722_6",
-      "name": "Piste 103429722",
+      "id": "piste_103429722_5",
+      "name": "Erler",
       "type": "slope",
-      "from": "node_45",
-      "to": "node_24",
+      "from": "node_42",
+      "to": "node_43",
       "distance": 0.08,
       "duration": 1,
-      "elevation": -12,
+      "elevation": -32,
       "geometry": [
         [
           46.685527,
@@ -2933,14 +2641,14 @@
       "difficulty": "blue"
     },
     {
-      "id": "piste_103429722_8",
-      "name": "Piste 103429722",
+      "id": "piste_103429722_7",
+      "name": "Erler",
       "type": "slope",
-      "from": "node_24",
-      "to": "node_10",
-      "distance": 0.05,
+      "from": "node_43",
+      "to": "node_1",
+      "distance": 0.04,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -7,
       "geometry": [
         [
           46.685493,
@@ -2957,11 +2665,11 @@
       "id": "piste_103430648_0",
       "name": "Schönjöchel",
       "type": "slope",
-      "from": "node_44",
-      "to": "node_13",
+      "from": "node_41",
+      "to": "node_2",
       "distance": 0.54,
       "duration": 1,
-      "elevation": -86,
+      "elevation": -97,
       "geometry": [
         [
           46.688902,
@@ -2988,13 +2696,13 @@
     },
     {
       "id": "piste_103430792_0",
-      "name": "Piste 103430792",
+      "name": "",
       "type": "slope",
       "from": "node_27",
-      "to": "node_46",
+      "to": "node_44",
       "distance": 0.08,
       "duration": 1,
-      "elevation": -12,
+      "elevation": -14,
       "geometry": [
         [
           46.683881,
@@ -3011,11 +2719,11 @@
       "id": "piste_103430793_0",
       "name": "Funpark Plose",
       "type": "slope",
-      "from": "node_3",
-      "to": "node_47",
-      "distance": 0.05,
+      "from": "node_14",
+      "to": "node_45",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -6,
       "geometry": [
         [
           46.690646,
@@ -3032,11 +2740,11 @@
       "id": "piste_103430793_1",
       "name": "Funpark Plose",
       "type": "slope",
-      "from": "node_47",
-      "to": "node_37",
+      "from": "node_45",
+      "to": "node_32",
       "distance": 0.48,
       "duration": 1,
-      "elevation": -76,
+      "elevation": -119,
       "geometry": [
         [
           46.690397,
@@ -3058,14 +2766,48 @@
       "difficulty": "blue"
     },
     {
+      "id": "lift_325832540",
+      "name": "Randötsch",
+      "type": "lift",
+      "from": "node_46",
+      "to": "node_47",
+      "distance": 0.24,
+      "duration": 2,
+      "elevation": 40,
+      "geometry": [
+        [
+          46.700437,
+          11.680392
+        ],
+        [
+          46.700243,
+          11.680833
+        ],
+        [
+          46.699812,
+          11.681809
+        ],
+        [
+          46.699458,
+          11.682611
+        ],
+        [
+          46.699278,
+          11.683018
+        ]
+      ],
+      "subtype": "platter",
+      "operatingHours": "08:45-16:45"
+    },
+    {
       "id": "piste_466370732_2",
       "name": "Rossalmweg",
       "type": "slope",
-      "from": "node_35",
-      "to": "node_34",
-      "distance": 0.05,
+      "from": "node_30",
+      "to": "node_28",
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": 5,
       "geometry": [
         [
           46.683545,
@@ -3082,11 +2824,11 @@
       "id": "piste_674402658_0",
       "name": "Bärenloch",
       "type": "slope",
-      "from": "node_39",
-      "to": "node_22",
-      "distance": 0.72,
+      "from": "node_36",
+      "to": "node_12",
+      "distance": 0.48,
       "duration": 1,
-      "elevation": -115,
+      "elevation": -121,
       "geometry": [
         [
           46.691027,
@@ -3112,6 +2854,23 @@
           46.690503,
           11.734652
         ],
+        [
+          46.69045,
+          11.734476
+        ]
+      ],
+      "difficulty": "black"
+    },
+    {
+      "id": "piste_674402658_1",
+      "name": "Bärenloch",
+      "type": "slope",
+      "from": "node_12",
+      "to": "node_16",
+      "distance": 0.24,
+      "duration": 1,
+      "elevation": -53,
+      "geometry": [
         [
           46.69045,
           11.734476
@@ -3141,13 +2900,13 @@
     },
     {
       "id": "piste_674402659_0",
-      "name": "Piste 674402659",
+      "name": "",
       "type": "slope",
-      "from": "node_36",
-      "to": "node_39",
+      "from": "node_31",
+      "to": "node_36",
       "distance": 0.17,
       "duration": 1,
-      "elevation": -27,
+      "elevation": 3,
       "geometry": [
         [
           46.692298,
@@ -3162,13 +2921,13 @@
     },
     {
       "id": "piste_674402660_0",
-      "name": "Piste 674402660",
+      "name": "Pfannspitz_1",
       "type": "slope",
-      "from": "node_43",
+      "from": "node_40",
       "to": "node_48",
       "distance": 0.53,
       "duration": 1,
-      "elevation": -84,
+      "elevation": -178,
       "geometry": [
         [
           46.689623,
@@ -3203,13 +2962,13 @@
     },
     {
       "id": "piste_674402660_1",
-      "name": "Piste 674402660",
+      "name": "Pfannspitz_1",
       "type": "slope",
       "from": "node_48",
       "to": "node_49",
       "distance": 0.18,
       "duration": 1,
-      "elevation": -28,
+      "elevation": -46,
       "geometry": [
         [
           46.685294,
@@ -3226,11 +2985,11 @@
       "id": "piste_674402661_0",
       "name": "Familienabfahrt",
       "type": "slope",
-      "from": "node_32",
+      "from": "node_23",
       "to": "node_50",
       "distance": 0.39,
       "duration": 1,
-      "elevation": -62,
+      "elevation": -84,
       "geometry": [
         [
           46.688532,
@@ -3255,7 +3014,7 @@
       "to": "node_51",
       "distance": 0.46,
       "duration": 1,
-      "elevation": -73,
+      "elevation": -90,
       "geometry": [
         [
           46.685125,
@@ -3300,7 +3059,7 @@
       "to": "node_52",
       "distance": 0.25,
       "duration": 1,
-      "elevation": -40,
+      "elevation": -38,
       "geometry": [
         [
           46.684577,
@@ -3333,7 +3092,7 @@
       "to": "node_51",
       "distance": 0.31,
       "duration": 1,
-      "elevation": -49,
+      "elevation": -79,
       "geometry": [
         [
           46.682663,
@@ -3359,10 +3118,10 @@
       "name": "Familienabfahrt",
       "type": "slope",
       "from": "node_51",
-      "to": "node_4",
+      "to": "node_18",
       "distance": 0.44,
       "duration": 1,
-      "elevation": -70,
+      "elevation": -139,
       "geometry": [
         [
           46.681057,
@@ -3397,13 +3156,13 @@
     },
     {
       "id": "piste_678145047_0",
-      "name": "Piste 678145047",
+      "name": "",
       "type": "slope",
       "from": "node_49",
       "to": "node_50",
       "distance": 0.15,
       "duration": 1,
-      "elevation": -24,
+      "elevation": -27,
       "geometry": [
         [
           46.684577,
@@ -3422,13 +3181,13 @@
     },
     {
       "id": "piste_678145048_0",
-      "name": "Piste 678145048",
+      "name": "",
       "type": "slope",
       "from": "node_48",
       "to": "node_52",
       "distance": 0.32,
       "duration": 1,
-      "elevation": -51,
+      "elevation": -84,
       "geometry": [
         [
           46.685294,
@@ -3453,16 +3212,33 @@
       "id": "piste_678145049_0",
       "name": "Plose 2",
       "type": "slope",
-      "from": "node_19",
-      "to": "node_53",
-      "distance": 0.53,
+      "from": "node_11",
+      "to": "node_7",
+      "distance": 0.2,
       "duration": 1,
-      "elevation": -84,
+      "elevation": -35,
       "geometry": [
         [
           46.694608,
           11.73249
         ],
+        [
+          46.693862,
+          11.730054
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
+      "id": "piste_678145049_1",
+      "name": "Plose 2",
+      "type": "slope",
+      "from": "node_7",
+      "to": "node_53",
+      "distance": 0.33,
+      "duration": 1,
+      "elevation": -76,
+      "geometry": [
         [
           46.693862,
           11.730054
@@ -3479,14 +3255,14 @@
       "difficulty": "red"
     },
     {
-      "id": "piste_678145049_2",
+      "id": "piste_678145049_3",
       "name": "Plose 2",
       "type": "slope",
       "from": "node_53",
       "to": "node_54",
       "distance": 0.07,
       "duration": 1,
-      "elevation": -11,
+      "elevation": -10,
       "geometry": [
         [
           46.691491,
@@ -3500,14 +3276,14 @@
       "difficulty": "red"
     },
     {
-      "id": "piste_678145049_3",
+      "id": "piste_678145049_4",
       "name": "Plose 2",
       "type": "slope",
       "from": "node_54",
-      "to": "node_3",
+      "to": "node_14",
       "distance": 0.06,
       "duration": 1,
-      "elevation": -9,
+      "elevation": -11,
       "geometry": [
         [
           46.691116,
@@ -3522,13 +3298,13 @@
     },
     {
       "id": "piste_678145050_0",
-      "name": "Piste 678145050",
+      "name": "",
       "type": "slope",
       "from": "node_54",
-      "to": "node_21",
+      "to": "node_15",
       "distance": 0.07,
       "duration": 1,
-      "elevation": -11,
+      "elevation": -21,
       "geometry": [
         [
           46.691116,
@@ -3538,18 +3314,17 @@
           46.690552,
           11.726758
         ]
-      ],
-      "difficulty": "red"
+      ]
     },
     {
       "id": "piste_678145051_0",
-      "name": "Piste 678145051",
+      "name": "",
       "type": "slope",
       "from": "node_53",
-      "to": "node_17",
+      "to": "node_8",
       "distance": 0.19,
       "duration": 1,
-      "elevation": -30,
+      "elevation": -23,
       "geometry": [
         [
           46.691609,
@@ -3568,13 +3343,13 @@
     },
     {
       "id": "piste_771473890_0",
-      "name": "Piste 771473890",
+      "name": "",
       "type": "slope",
-      "from": "node_45",
-      "to": "node_46",
+      "from": "node_42",
+      "to": "node_44",
       "distance": 0.2,
       "duration": 1,
-      "elevation": -32,
+      "elevation": -49,
       "geometry": [
         [
           46.685527,
@@ -3593,13 +3368,13 @@
     },
     {
       "id": "piste_771473890_1",
-      "name": "Piste 771473890",
+      "name": "",
       "type": "slope",
-      "from": "node_46",
-      "to": "node_2",
+      "from": "node_44",
+      "to": "node_17",
       "distance": 0.08,
       "duration": 1,
-      "elevation": -12,
+      "elevation": -13,
       "geometry": [
         [
           46.684097,
@@ -3613,14 +3388,135 @@
       "difficulty": "blue"
     },
     {
-      "id": "piste_987721258_4",
-      "name": "Piste 987721258",
+      "id": "piste_772989524_1",
+      "name": "",
+      "type": "slope",
+      "from": "node_47",
+      "to": "node_5",
+      "distance": 0.03,
+      "duration": 1,
+      "elevation": -16,
+      "geometry": [
+        [
+          46.699081,
+          11.682889
+        ],
+        [
+          46.698813,
+          11.682924
+        ]
+      ],
+      "difficulty": "green"
+    },
+    {
+      "id": "piste_772989524_3",
+      "name": "",
       "type": "slope",
       "from": "node_5",
-      "to": "node_40",
-      "distance": 0.05,
+      "to": "node_55",
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -2,
+      "geometry": [
+        [
+          46.698568,
+          11.682989
+        ],
+        [
+          46.698425,
+          11.68287
+        ]
+      ],
+      "difficulty": "green"
+    },
+    {
+      "id": "piste_772989525_1",
+      "name": "",
+      "type": "slope",
+      "from": "node_47",
+      "to": "node_56",
+      "distance": 0.02,
+      "duration": 1,
+      "elevation": -14,
+      "geometry": [
+        [
+          46.699018,
+          11.682671
+        ],
+        [
+          46.699081,
+          11.68236
+        ]
+      ],
+      "difficulty": "green"
+    },
+    {
+      "id": "piste_772989525_3",
+      "name": "",
+      "type": "slope",
+      "from": "node_56",
+      "to": "node_46",
+      "distance": 0.19,
+      "duration": 1,
+      "elevation": -26,
+      "geometry": [
+        [
+          46.699203,
+          11.682061
+        ],
+        [
+          46.699444,
+          11.681463
+        ],
+        [
+          46.69987,
+          11.680762
+        ],
+        [
+          46.70013,
+          11.68052
+        ],
+        [
+          46.700437,
+          11.680392
+        ]
+      ],
+      "difficulty": "green"
+    },
+    {
+      "id": "piste_772989526_1",
+      "name": "",
+      "type": "slope",
+      "from": "node_55",
+      "to": "node_56",
+      "distance": 0.09,
+      "duration": 1,
+      "elevation": 4,
+      "geometry": [
+        [
+          46.698533,
+          11.682909
+        ],
+        [
+          46.698792,
+          11.682355
+        ],
+        [
+          46.699092,
+          11.682127
+        ]
+      ],
+      "difficulty": "green"
+    },
+    {
+      "id": "piste_987721258_4",
+      "name": "",
+      "type": "slope",
+      "from": "node_19",
+      "to": "node_37",
+      "distance": 0.04,
+      "duration": 1,
+      "elevation": -3,
       "geometry": [
         [
           46.691384,
@@ -3634,14 +3530,104 @@
       "difficulty": "blue"
     },
     {
+      "id": "lift_1082102039",
+      "name": "Plosebahn II",
+      "type": "lift",
+      "from": "node_57",
+      "to": "node_1",
+      "distance": 1.1,
+      "duration": 3,
+      "elevation": 425,
+      "geometry": [
+        [
+          46.692206,
+          11.699293
+        ],
+        [
+          46.691597,
+          11.700334
+        ],
+        [
+          46.690762,
+          11.701761
+        ],
+        [
+          46.689433,
+          11.704031
+        ],
+        [
+          46.688266,
+          11.706024
+        ],
+        [
+          46.68716,
+          11.707914
+        ],
+        [
+          46.685811,
+          11.71022
+        ]
+      ],
+      "subtype": "gondola",
+      "bidirectional": true,
+      "operatingHours": "08:30-17:00"
+    },
+    {
+      "id": "lift_1082102040",
+      "name": "Plosebahn I",
+      "type": "lift",
+      "from": "node_55",
+      "to": "node_57",
+      "distance": 1.41,
+      "duration": 6,
+      "elevation": 552,
+      "geometry": [
+        [
+          46.698143,
+          11.682961
+        ],
+        [
+          46.697099,
+          11.685832
+        ],
+        [
+          46.696055,
+          11.688704
+        ],
+        [
+          46.695211,
+          11.691026
+        ],
+        [
+          46.694079,
+          11.694141
+        ],
+        [
+          46.693421,
+          11.695951
+        ],
+        [
+          46.69304,
+          11.697
+        ],
+        [
+          46.692206,
+          11.699293
+        ]
+      ],
+      "subtype": "gondola",
+      "bidirectional": true,
+      "operatingHours": "08:30-17:00"
+    },
+    {
       "id": "piste_1212200080_0",
-      "name": "Piste 1212200080",
+      "name": "",
       "type": "slope",
-      "from": "node_25",
-      "to": "node_2",
+      "from": "node_0",
+      "to": "node_58",
       "distance": 0.12,
       "duration": 1,
-      "elevation": -19,
+      "elevation": -21,
       "geometry": [
         [
           46.684975,
@@ -3664,13 +3650,13 @@
     },
     {
       "id": "piste_1212200081_0",
-      "name": "Connection 1212200081",
-      "type": "slope",
-      "from": "node_10",
-      "to": "node_24",
-      "distance": 0.05,
+      "name": "",
+      "type": "walk",
+      "from": "node_1",
+      "to": "node_43",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": 7,
       "geometry": [
         [
           46.685811,
@@ -3681,64 +3667,43 @@
           11.710473
         ]
       ],
-      "difficulty": "blue"
+      "bidirectional": true
     },
     {
-      "id": "walk_node_0_node_20",
-      "name": "Walk: Rifugio Cai (Base) ↔ Junction: Trainingspiste - CAI",
+      "id": "walk_node_0_node_43",
+      "name": "Walk: Junction #1 ↔ Junction: Erler",
       "type": "walk",
       "from": "node_0",
-      "to": "node_20",
+      "to": "node_43",
       "distance": 0.05,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 5,
       "bidirectional": true,
       "geometry": [
         [
-          46.688622,
-          11.734328
+          46.685124,
+          11.710159
         ],
         [
-          46.689046,
-          11.73447
+          46.685475,
+          11.710489
         ]
       ]
     },
     {
-      "id": "walk_node_2_node_46",
-      "name": "Walk: Schönbodenbahn (Base) ↔ Junction #47",
+      "id": "walk_node_15_node_45",
+      "name": "Walk: Junction: Querfahrt - Attraversamento ↔ Junction: Funpark Plose",
       "type": "walk",
-      "from": "node_2",
-      "to": "node_46",
-      "distance": 0.07,
+      "from": "node_15",
+      "to": "node_45",
+      "distance": 0.05,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 4,
       "bidirectional": true,
       "geometry": [
         [
-          46.683924,
-          11.709515
-        ],
-        [
-          46.684097,
-          11.710356
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_3_node_47",
-      "name": "Walk: Schönbodenbahn (Summit / Top) ↔ Junction: Funpark Plose",
-      "type": "walk",
-      "from": "node_3",
-      "to": "node_47",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.690722,
-          11.725833
+          46.690552,
+          11.726758
         ],
         [
           46.690397,
@@ -3747,35 +3712,35 @@
       ]
     },
     {
-      "id": "walk_node_3_node_54",
-      "name": "Walk: Schönbodenbahn (Summit / Top) ↔ Junction: Plose 2",
+      "id": "walk_node_17_node_58",
+      "name": "Walk: Schönbodenbahn (Base) ↔ Junction #59",
       "type": "walk",
-      "from": "node_3",
-      "to": "node_54",
-      "distance": 0.06,
+      "from": "node_17",
+      "to": "node_58",
+      "distance": 0.04,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 4,
       "bidirectional": true,
       "geometry": [
         [
-          46.690722,
-          11.725833
+          46.68391,
+          11.70938
         ],
         [
-          46.691116,
-          11.726422
+          46.683949,
+          11.709886
         ]
       ]
     },
     {
-      "id": "walk_node_5_node_8",
+      "id": "walk_node_19_node_34",
       "name": "Walk: Pfannspitz - Monte Fana (Summit / Top) ↔ Rossalm (Summit / Top)",
       "type": "walk",
-      "from": "node_5",
-      "to": "node_8",
+      "from": "node_19",
+      "to": "node_34",
       "distance": 0.12,
       "duration": 2,
-      "elevation": 0,
+      "elevation": 33,
       "bidirectional": true,
       "geometry": [
         [
@@ -3789,250 +3754,19 @@
       ]
     },
     {
-      "id": "walk_node_5_node_40",
-      "name": "Walk: Pfannspitz - Monte Fana (Summit / Top) ↔ Junction: Pfannspitz Gablervariante - Variante di Monte Fana Monte Forca",
-      "type": "walk",
-      "from": "node_5",
-      "to": "node_40",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.691349,
-          11.746597
-        ],
-        [
-          46.691328,
-          11.745922
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_7_node_27",
-      "name": "Walk: Palmschoß - Plancios (Summit / Top) ↔ Junction: Schönboden - Giogo Bello",
-      "type": "walk",
-      "from": "node_7",
-      "to": "node_27",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.68428,
-          11.711807
-        ],
-        [
-          46.683785,
-          11.711503
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_7_node_34",
+      "id": "walk_node_26_node_28",
       "name": "Walk: Palmschoß - Plancios (Summit / Top) ↔ Junction: Palmschoss - Plancios",
       "type": "walk",
-      "from": "node_7",
-      "to": "node_34",
-      "distance": 0.07,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.68428,
-          11.711807
-        ],
-        [
-          46.683726,
-          11.712239
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_10_node_24",
-      "name": "Walk: Plosebahn II (Summit / Top) ↔ Junction: Schönboden - Giogo Bello",
-      "type": "walk",
-      "from": "node_10",
-      "to": "node_24",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.68585,
-          11.710323
-        ],
-        [
-          46.685467,
-          11.710502
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_11_node_16",
-      "name": "Walk: Plosebahn I (Base) ↔ Junction: 01 Trametsch",
-      "type": "walk",
-      "from": "node_11",
-      "to": "node_16",
-      "distance": 0.03,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.698284,
-          11.682916
-        ],
-        [
-          46.698529,
-          11.68309
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_12_node_24",
-      "name": "Walk: Junction: Brixner Höhenweg 30 ↔ Junction: Schönboden - Giogo Bello",
-      "type": "walk",
-      "from": "node_12",
-      "to": "node_24",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.685113,
-          11.710131
-        ],
-        [
-          46.685467,
-          11.710502
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_12_node_25",
-      "name": "Walk: Junction: Brixner Höhenweg 30 ↔ Junction: Schönboden - Giogo Bello",
-      "type": "walk",
-      "from": "node_12",
-      "to": "node_25",
-      "distance": 0.03,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.685113,
-          11.710131
-        ],
-        [
-          46.684819,
-          11.710057
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_14_node_15",
-      "name": "Walk: Junction: 01 Trametsch ↔ Junction: 01 Trametsch",
-      "type": "walk",
-      "from": "node_14",
-      "to": "node_15",
-      "distance": 0.03,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.687821,
-          11.711425
-        ],
-        [
-          46.687829,
-          11.711052
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_21_node_47",
-      "name": "Walk: Junction: Querfahrt - Attraversamento ↔ Junction: Funpark Plose",
-      "type": "walk",
-      "from": "node_21",
-      "to": "node_47",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.690552,
-          11.726758
-        ],
-        [
-          46.690397,
-          11.726091
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_21_node_54",
-      "name": "Walk: Junction: Querfahrt - Attraversamento ↔ Junction: Plose 2",
-      "type": "walk",
-      "from": "node_21",
-      "to": "node_54",
-      "distance": 0.07,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.690552,
-          11.726758
-        ],
-        [
-          46.691116,
-          11.726422
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_26_node_27",
-      "name": "Walk: Junction: Schönboden - Giogo Bello ↔ Junction: Schönboden - Giogo Bello",
-      "type": "walk",
       "from": "node_26",
-      "to": "node_27",
+      "to": "node_28",
       "distance": 0.06,
       "duration": 1,
-      "elevation": 0,
+      "elevation": -23,
       "bidirectional": true,
       "geometry": [
         [
-          46.683483,
-          11.710831
-        ],
-        [
-          46.683785,
-          11.711503
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_27_node_34",
-      "name": "Walk: Junction: Schönboden - Giogo Bello ↔ Junction: Palmschoss - Plancios",
-      "type": "walk",
-      "from": "node_27",
-      "to": "node_34",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.683785,
-          11.711503
+          46.684198,
+          11.711909
         ],
         [
           46.683726,
@@ -4041,86 +3775,86 @@
       ]
     },
     {
-      "id": "walk_node_27_node_35",
-      "name": "Walk: Junction: Schönboden - Giogo Bello ↔ Junction: Rossalmweg",
+      "id": "walk_node_27_node_29",
+      "name": "Walk: Junction: Palmschoss - Plancios ↔ Junction #30",
       "type": "walk",
       "from": "node_27",
-      "to": "node_35",
-      "distance": 0.05,
+      "to": "node_29",
+      "distance": 0.07,
       "duration": 1,
-      "elevation": 0,
+      "elevation": -14,
       "bidirectional": true,
       "geometry": [
         [
-          46.683785,
-          11.711503
+          46.683881,
+          11.711408
         ],
         [
-          46.683389,
-          11.711907
+          46.68338,
+          11.710935
         ]
       ]
     },
     {
-      "id": "walk_node_29_node_30",
-      "name": "Walk: Junction: Rossalm ↔ Junction: Rossalm",
-      "type": "walk",
-      "from": "node_29",
-      "to": "node_30",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.690072,
-          11.740687
-        ],
-        [
-          46.689597,
-          11.740593
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_32_node_33",
-      "name": "Walk: Junction: Rossalm ↔ Junction: Rossalm",
-      "type": "walk",
-      "from": "node_32",
-      "to": "node_33",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.688532,
-          11.736583
-        ],
-        [
-          46.688804,
-          11.735856
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_34_node_35",
+      "id": "walk_node_27_node_30",
       "name": "Walk: Junction: Palmschoss - Plancios ↔ Junction: Rossalmweg",
       "type": "walk",
-      "from": "node_34",
-      "to": "node_35",
-      "distance": 0.05,
+      "from": "node_27",
+      "to": "node_30",
+      "distance": 0.07,
       "duration": 1,
-      "elevation": 0,
+      "elevation": -15,
       "bidirectional": true,
       "geometry": [
         [
-          46.683726,
-          11.712239
+          46.683881,
+          11.711408
         ],
         [
           46.683389,
           11.711907
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_44_node_58",
+      "name": "Walk: Junction #45 ↔ Junction #59",
+      "type": "walk",
+      "from": "node_44",
+      "to": "node_58",
+      "distance": 0.04,
+      "duration": 1,
+      "elevation": -9,
+      "bidirectional": true,
+      "geometry": [
+        [
+          46.684097,
+          11.710356
+        ],
+        [
+          46.683949,
+          11.709886
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_47_node_55",
+      "name": "Walk: Randötsch (Summit / Top) ↔ Plosebahn I (Base)",
+      "type": "walk",
+      "from": "node_47",
+      "to": "node_55",
+      "distance": 0.09,
+      "duration": 1,
+      "elevation": -18,
+      "bidirectional": true,
+      "geometry": [
+        [
+          46.69912,
+          11.682864
+        ],
+        [
+          46.698326,
+          11.682824
         ]
       ]
     }

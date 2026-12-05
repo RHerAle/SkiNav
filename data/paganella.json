@@ -2,11 +2,18 @@
   "id": "paganella",
   "name": "Paganella Ski (Andalo)",
   "country": "Italy",
+  "countryCode": "IT",
   "flag": "🇮🇹",
+  "timezone": "Europe/Rome",
+  "season": {
+    "start": "12-01",
+    "end": "04-15",
+    "source": "Ventana genérica del 1 de diciembre al 15 de abril, sin fechas propias de la estación"
+  },
   "bounds": [
     [
       46.1321,
-      10.9913
+      10.9906
     ],
     [
       46.1803,
@@ -14,14 +21,20 @@
     ]
   ],
   "center": [
-    46.1508,
-    11.0219
+    46.1511,
+    11.0204
   ],
   "stats": {
-    "slopes": "33.1 km",
-    "lifts": 14,
-    "elevation": "1030m - 2125m",
-    "drop": "1095m"
+    "slopes": "32.9 km",
+    "lifts": 16,
+    "elevation": "1026m - 2124m",
+    "drop": "1098m"
+  },
+  "sources": {
+    "osm": "2026-12-03T01:52:08Z",
+    "elevation": "Copernicus GLO-30",
+    "elevationNotice": "produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.",
+    "generated": "2026-12-03"
   },
   "nodes": [
     {
@@ -29,658 +42,776 @@
       "name": "Rindole - Dos de Leva (Base)",
       "lat": 46.161346,
       "lng": 11.008422,
-      "type": "station"
+      "type": "station",
+      "ele": 1054
     },
     {
       "id": "node_1",
       "name": "Rindole - Dos de Leva (Summit / Top)",
       "lat": 46.160172,
       "lng": 11.009947,
-      "type": "station"
+      "type": "station",
+      "ele": 1105
     },
     {
       "id": "node_2",
       "name": "Andalo - Doss Pelà (Base)",
       "lat": 46.163574,
       "lng": 11.0056,
-      "type": "station"
+      "type": "station",
+      "ele": 1031
     },
     {
       "id": "node_3",
       "name": "Andalo - Doss Pelà (Summit / Top)",
       "lat": 46.145404,
       "lng": 11.021504,
-      "type": "station"
+      "type": "station",
+      "ele": 1779
     },
     {
       "id": "node_4",
       "name": "La Selletta - Cima Paganella (Base)",
       "lat": 46.149112,
       "lng": 11.037548,
-      "type": "station"
+      "type": "station",
+      "ele": 1973
     },
     {
       "id": "node_5",
       "name": "La Selletta - Cima Paganella (Summit / Top)",
       "lat": 46.143782,
       "lng": 11.037767,
-      "type": "station"
+      "type": "station",
+      "ele": 2124
     },
     {
       "id": "node_6",
       "name": "Albi de Mez - Cima Paganella (Base)",
       "lat": 46.147796,
       "lng": 11.023483,
-      "type": "station"
+      "type": "station",
+      "ele": 1738
     },
     {
       "id": "node_7",
       "name": "Albi de Mez - Cima Paganella (Summit / Top)",
       "lat": 46.142805,
       "lng": 11.036932,
-      "type": "station"
+      "type": "station",
+      "ele": 2118
     },
     {
       "id": "node_8",
       "name": "Meriz - La Selletta (Base)",
       "lat": 46.164758,
       "lng": 11.050213,
-      "type": "station"
+      "type": "station",
+      "ele": 1413
     },
     {
       "id": "node_9",
       "name": "Meriz - La Selletta (Summit / Top)",
       "lat": 46.149815,
       "lng": 11.037572,
-      "type": "station"
+      "type": "station",
+      "ele": 1978
     },
     {
       "id": "node_10",
       "name": "Meriz (Base)",
       "lat": 46.163507,
       "lng": 11.050459,
-      "type": "station"
+      "type": "station",
+      "ele": 1423
     },
     {
       "id": "node_11",
       "name": "Meriz (Summit / Top)",
       "lat": 46.158698,
       "lng": 11.05024,
-      "type": "station"
+      "type": "station",
+      "ele": 1522
     },
     {
       "id": "node_12",
       "name": "Santel - Meriz (Base)",
       "lat": 46.17529,
       "lng": 11.052767,
-      "type": "station"
+      "type": "station",
+      "ele": 1040
     },
     {
       "id": "node_13",
       "name": "Santel - Meriz (Summit / Top)",
       "lat": 46.163894,
       "lng": 11.049497,
-      "type": "station"
+      "type": "station",
+      "ele": 1425
     },
     {
       "id": "node_14",
-      "name": "Salare Conca (Base)",
-      "lat": 46.145063,
-      "lng": 11.015512,
-      "type": "station"
+      "name": "Teresat (Base)",
+      "lat": 46.149409,
+      "lng": 10.995911,
+      "type": "station",
+      "ele": 1334
     },
     {
       "id": "node_15",
-      "name": "Salare Conca (Summit / Top)",
-      "lat": 46.139127,
-      "lng": 11.021806,
-      "type": "station"
+      "name": "Teresat (Summit / Top)",
+      "lat": 46.147233,
+      "lng": 10.997222,
+      "type": "station",
+      "ele": 1387
     },
     {
       "id": "node_16",
-      "name": "Prati di Gaggia - Paganella 2 (Base)",
-      "lat": 46.149764,
-      "lng": 10.996984,
-      "type": "station"
+      "name": "Salare Conca (Base)",
+      "lat": 46.145063,
+      "lng": 11.015512,
+      "type": "station",
+      "ele": 1669
     },
     {
       "id": "node_17",
-      "name": "Prati di Gaggia - Paganella 2 (Summit / Top)",
-      "lat": 46.140745,
-      "lng": 11.015773,
-      "type": "station"
+      "name": "Salare Conca (Summit / Top)",
+      "lat": 46.139127,
+      "lng": 11.021806,
+      "type": "station",
+      "ele": 1859
     },
     {
       "id": "node_18",
-      "name": "Laghet - Prati di Gaggia (Base)",
-      "lat": 46.159465,
-      "lng": 11.001549,
-      "type": "station"
+      "name": "Prati di Gaggia - Paganella 2 (Base)",
+      "lat": 46.149764,
+      "lng": 10.996984,
+      "type": "station",
+      "ele": 1336
     },
     {
       "id": "node_19",
-      "name": "Laghet - Prati di Gaggia (Summit / Top)",
-      "lat": 46.150107,
-      "lng": 10.996589,
-      "type": "station"
+      "name": "Prati di Gaggia - Paganella 2 (Summit / Top)",
+      "lat": 46.140745,
+      "lng": 11.015773,
+      "type": "station",
+      "ele": 1770
     },
     {
       "id": "node_20",
-      "name": "Laghet - Doss (Base)",
-      "lat": 46.161323,
-      "lng": 11.00236,
-      "type": "station"
+      "name": "Laghet - Prati di Gaggia (Base)",
+      "lat": 46.159465,
+      "lng": 11.001549,
+      "type": "station",
+      "ele": 1032
     },
     {
       "id": "node_21",
-      "name": "Laghet - Doss (Summit / Top)",
-      "lat": 46.160711,
-      "lng": 11.004425,
-      "type": "station"
+      "name": "Laghet - Prati di Gaggia (Summit / Top)",
+      "lat": 46.150107,
+      "lng": 10.996589,
+      "type": "station",
+      "ele": 1334
     },
     {
       "id": "node_22",
-      "name": "Sant'Antonio (Base)",
-      "lat": 46.142408,
-      "lng": 11.010204,
-      "type": "station"
-    },
-    {
-      "id": "node_23",
-      "name": "Sant'Antonio (Summit / Top)",
-      "lat": 46.137112,
-      "lng": 11.023236,
-      "type": "station"
-    },
-    {
-      "id": "node_24",
-      "name": "Pian Dosson - Selletta (Base)",
-      "lat": 46.154202,
-      "lng": 11.016896,
-      "type": "station"
-    },
-    {
-      "id": "node_25",
-      "name": "Pian Dosson - Selletta (Summit / Top)",
-      "lat": 46.149925,
-      "lng": 11.036269,
-      "type": "station"
-    },
-    {
-      "id": "node_26",
-      "name": "Baby Express (Base)",
-      "lat": 46.160551,
-      "lng": 11.00209,
-      "type": "station"
-    },
-    {
-      "id": "node_27",
-      "name": "Baby Express (Summit / Top)",
-      "lat": 46.156764,
-      "lng": 11.002517,
-      "type": "station"
-    },
-    {
-      "id": "node_28",
       "name": "Junction: Cacciatori 2",
       "lat": 46.144573,
       "lng": 11.021138,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1762
     },
     {
-      "id": "node_29",
+      "id": "node_23",
       "name": "Junction: Cacciatori 2",
       "lat": 46.144167,
       "lng": 11.017495,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1708
     },
     {
-      "id": "node_30",
+      "id": "node_24",
       "name": "Junction: Cacciatori 2",
       "lat": 46.14506,
       "lng": 11.0161,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1670
     },
     {
-      "id": "node_31",
+      "id": "node_25",
       "name": "Junction: Cacciatori 2",
       "lat": 46.145548,
       "lng": 11.016352,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1665
     },
     {
-      "id": "node_32",
+      "id": "node_26",
       "name": "Junction: Cacciatori 2",
-      "lat": 46.152417,
-      "lng": 11.017051,
-      "type": "intersection"
+      "lat": 46.152459,
+      "lng": 11.016949,
+      "type": "intersection",
+      "ele": 1457
     },
     {
-      "id": "node_33",
+      "id": "node_27",
       "name": "Junction: Olimpionica 3",
       "lat": 46.146057,
       "lng": 11.025412,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1804
     },
     {
-      "id": "node_34",
+      "id": "node_28",
       "name": "Junction: Olimpionica 3",
       "lat": 46.142188,
       "lng": 11.03713,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2118
     },
     {
-      "id": "node_35",
-      "name": "Junction: Olimpionica 3",
-      "lat": 46.142176,
-      "lng": 11.035664,
-      "type": "intersection"
-    },
-    {
-      "id": "node_36",
+      "id": "node_29",
       "name": "Junction: Olimpionica 3",
       "lat": 46.144895,
       "lng": 11.030073,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1922
     },
     {
-      "id": "node_37",
+      "id": "node_30",
       "name": "Junction: Olimpionica 3",
       "lat": 46.147038,
       "lng": 11.023915,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1762
     },
     {
-      "id": "node_38",
+      "id": "node_31",
       "name": "Junction: Olimpionica 3",
       "lat": 46.146788,
       "lng": 11.023465,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1758
     },
     {
-      "id": "node_39",
+      "id": "node_32",
       "name": "Junction: Rindole",
       "lat": 46.160667,
       "lng": 11.007563,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1059
     },
     {
-      "id": "node_40",
+      "id": "node_33",
       "name": "Junction: Olimpionica 2 (H)",
       "lat": 46.146775,
       "lng": 11.022573,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1740
     },
     {
-      "id": "node_41",
+      "id": "node_34",
       "name": "Junction: Olimpionica 2 (H)",
       "lat": 46.147497,
       "lng": 11.021554,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1702
     },
     {
-      "id": "node_42",
+      "id": "node_35",
       "name": "Junction: Olimpionica 2 (H)",
       "lat": 46.152528,
       "lng": 11.018565,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1468
     },
     {
-      "id": "node_43",
+      "id": "node_36",
       "name": "Junction: Olimpionica 2 (H)",
       "lat": 46.155227,
       "lng": 11.01629,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1416
     },
     {
-      "id": "node_44",
+      "id": "node_37",
       "name": "Junction: Olimpionica 1",
       "lat": 46.152737,
       "lng": 11.016511,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1453
     },
     {
-      "id": "node_45",
+      "id": "node_38",
       "name": "Junction: Olimpionica 1",
       "lat": 46.154013,
       "lng": 11.016107,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1446
     },
     {
-      "id": "node_46",
+      "id": "node_39",
       "name": "Junction: Olimpionica 1",
       "lat": 46.156716,
       "lng": 11.00455,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1134
     },
     {
-      "id": "node_47",
+      "id": "node_40",
       "name": "Junction: Cacciatori 1",
       "lat": 46.152411,
       "lng": 11.015641,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1452
     },
     {
-      "id": "node_48",
+      "id": "node_41",
       "name": "Junction: Cacciatori 1",
       "lat": 46.151956,
       "lng": 11.013689,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1421
     },
     {
-      "id": "node_49",
+      "id": "node_42",
       "name": "Junction: Cacciatori 1",
       "lat": 46.154264,
       "lng": 11.001691,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1178
     },
     {
-      "id": "node_50",
+      "id": "node_43",
       "name": "Junction: Cacciatori 1",
       "lat": 46.155837,
       "lng": 11.003473,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1129
     },
     {
-      "id": "node_51",
+      "id": "node_44",
       "name": "Junction: Cacciatori 1",
       "lat": 46.158862,
       "lng": 11.005865,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1100
     },
     {
-      "id": "node_52",
+      "id": "node_45",
       "name": "Junction: Cacciatori 1",
       "lat": 46.160096,
       "lng": 11.00694,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1075
     },
     {
-      "id": "node_53",
+      "id": "node_46",
       "name": "Junction: Cacciatori 1",
       "lat": 46.163277,
       "lng": 11.005994,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1033
     },
     {
-      "id": "node_54",
+      "id": "node_47",
       "name": "Junction: Sant'Antonio 1",
       "lat": 46.138377,
       "lng": 11.02152,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1873
     },
     {
-      "id": "node_55",
-      "name": "Junction: Sant'Antonio 1",
-      "lat": 46.139253,
-      "lng": 11.019683,
-      "type": "intersection"
-    },
-    {
-      "id": "node_56",
+      "id": "node_48",
       "name": "Junction: Sant'Antonio 1",
       "lat": 46.140481,
       "lng": 11.015572,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1772
     },
     {
-      "id": "node_57",
+      "id": "node_49",
       "name": "Junction: Sant'Antonio 1",
       "lat": 46.140628,
       "lng": 11.014953,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1761
     },
     {
-      "id": "node_58",
+      "id": "node_50",
       "name": "Junction: Sant'Antonio 1",
       "lat": 46.140969,
       "lng": 11.014595,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1751
     },
     {
-      "id": "node_59",
+      "id": "node_51",
       "name": "Junction: Sant'Antonio 1",
       "lat": 46.14183,
       "lng": 11.012889,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1721
     },
     {
-      "id": "node_60",
+      "id": "node_52",
       "name": "Junction: Sant'Antonio 1",
       "lat": 46.142133,
       "lng": 11.009779,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1695
     },
     {
-      "id": "node_61",
+      "id": "node_53",
       "name": "Junction: Gaggia",
       "lat": 46.160291,
       "lng": 11.004849,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1057
     },
     {
-      "id": "node_62",
+      "id": "node_54",
       "name": "Junction: Gaggia",
       "lat": 46.159898,
       "lng": 11.003019,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1050
     },
     {
-      "id": "node_63",
+      "id": "node_55",
       "name": "Junction: Gaggia",
       "lat": 46.15949,
       "lng": 11.002036,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1039
     },
     {
-      "id": "node_64",
+      "id": "node_56",
+      "name": "Laghet - Doss (Base)",
+      "lat": 46.161323,
+      "lng": 11.00236,
+      "type": "station",
+      "ele": 1026
+    },
+    {
+      "id": "node_57",
+      "name": "Laghet - Doss (Summit / Top)",
+      "lat": 46.160711,
+      "lng": 11.004425,
+      "type": "station",
+      "ele": 1062
+    },
+    {
+      "id": "node_58",
       "name": "Junction: Gaggia",
-      "lat": 46.149647,
-      "lng": 10.996328,
-      "type": "intersection"
+      "lat": 46.149639,
+      "lng": 10.996362,
+      "type": "intersection",
+      "ele": 1332
     },
     {
-      "id": "node_65",
+      "id": "node_59",
       "name": "Junction: Dosso Larici",
       "lat": 46.148165,
       "lng": 11.037062,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1982
     },
     {
-      "id": "node_66",
+      "id": "node_60",
       "name": "Junction: Dosso Larici",
       "lat": 46.148734,
       "lng": 11.038081,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1958
     },
     {
-      "id": "node_67",
+      "id": "node_61",
       "name": "Junction: Dosso Larici",
       "lat": 46.148683,
       "lng": 11.038835,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1938
     },
     {
-      "id": "node_68",
+      "id": "node_62",
       "name": "Junction: Dosso Larici",
       "lat": 46.158208,
       "lng": 11.046014,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1610
     },
     {
-      "id": "node_69",
+      "id": "node_63",
       "name": "Junction: Dosso Larici",
       "lat": 46.163415,
       "lng": 11.048509,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1450
     },
     {
-      "id": "node_70",
+      "id": "node_64",
       "name": "Junction: Traliccio",
       "lat": 46.148855,
       "lng": 11.028161,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1791
     },
     {
-      "id": "node_71",
+      "id": "node_65",
       "name": "Junction: Tre-Tre (selletta)",
       "lat": 46.148639,
       "lng": 11.036269,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1962
     },
     {
-      "id": "node_72",
+      "id": "node_66",
       "name": "Junction: Tre-Tre (selletta)",
       "lat": 46.149006,
       "lng": 11.026252,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1754
     },
     {
-      "id": "node_73",
+      "id": "node_67",
       "name": "Junction: Tre-Tre (selletta)",
       "lat": 46.148978,
       "lng": 11.025303,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1743
     },
     {
-      "id": "node_74",
+      "id": "node_68",
       "name": "Junction: La Rocca",
       "lat": 46.166743,
       "lng": 11.048453,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1386
     },
     {
-      "id": "node_75",
+      "id": "node_69",
       "name": "Junction: Panoramica",
       "lat": 46.14274,
       "lng": 11.037456,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2115
     },
     {
-      "id": "node_76",
+      "id": "node_70",
       "name": "Junction: Panoramica",
       "lat": 46.143182,
       "lng": 11.038137,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2103
     },
     {
-      "id": "node_77",
+      "id": "node_71",
       "name": "Junction: Panoramica",
       "lat": 46.144783,
       "lng": 11.038129,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2086
     },
     {
-      "id": "node_78",
+      "id": "node_72",
       "name": "Junction: Nuvola Rossa",
       "lat": 46.156906,
       "lng": 11.049593,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1556
     },
     {
-      "id": "node_79",
-      "name": "Junction: Salare",
-      "lat": 46.142047,
-      "lng": 11.018566,
-      "type": "intersection"
+      "id": "node_73",
+      "name": "Sant'Antonio (Summit / Top)",
+      "lat": 46.137112,
+      "lng": 11.023236,
+      "type": "station",
+      "ele": 1924
     },
     {
-      "id": "node_80",
+      "id": "node_74",
       "name": "Junction: Skiweg conca d'argento",
       "lat": 46.13787,
       "lng": 11.021719,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1890
     },
     {
-      "id": "node_81",
-      "name": "Junction #82",
+      "id": "node_75",
+      "name": "Sant'Antonio (Base)",
+      "lat": 46.142408,
+      "lng": 11.010204,
+      "type": "station",
+      "ele": 1694
+    },
+    {
+      "id": "node_76",
+      "name": "Junction #77",
       "lat": 46.148277,
       "lng": 11.023983,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1740
     },
     {
-      "id": "node_82",
-      "name": "Junction #83",
+      "id": "node_77",
+      "name": "Junction #78",
       "lat": 46.148622,
       "lng": 11.024784,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1743
     },
     {
-      "id": "node_83",
+      "id": "node_78",
       "name": "Junction: Paganella 2",
       "lat": 46.146608,
       "lng": 11.002257,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1457
     },
     {
-      "id": "node_84",
+      "id": "node_79",
+      "name": "Junction: Paganella 2",
+      "lat": 46.147403,
+      "lng": 10.997797,
+      "type": "intersection",
+      "ele": 1389
+    },
+    {
+      "id": "node_80",
+      "name": "Junction: Paganella 2",
+      "lat": 46.147796,
+      "lng": 10.996949,
+      "type": "intersection",
+      "ele": 1371
+    },
+    {
+      "id": "node_81",
       "name": "Junction: Skiweg lo Scoiattolo",
       "lat": 46.145062,
       "lng": 11.01516,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1671
     },
     {
-      "id": "node_85",
+      "id": "node_82",
       "name": "Junction: Nuvola Rossa",
       "lat": 46.147137,
       "lng": 11.041519,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1894
     },
     {
-      "id": "node_86",
+      "id": "node_83",
+      "name": "Junction: Nuvola Rossa",
+      "lat": 46.163719,
+      "lng": 11.049961,
+      "type": "intersection",
+      "ele": 1422
+    },
+    {
+      "id": "node_84",
       "name": "Junction: Olimpionica 2",
       "lat": 46.14616,
       "lng": 11.023032,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1769
+    },
+    {
+      "id": "node_85",
+      "name": "Junction #86",
+      "lat": 46.149278,
+      "lng": 10.996759,
+      "type": "intersection",
+      "ele": 1338
+    },
+    {
+      "id": "node_86",
+      "name": "Pian Dosson - Selletta (Base)",
+      "lat": 46.154202,
+      "lng": 11.016896,
+      "type": "station",
+      "ele": 1461
     },
     {
       "id": "node_87",
-      "name": "Junction: Jana Granda (N)",
-      "lat": 46.149884,
-      "lng": 11.036948,
-      "type": "intersection"
+      "name": "Pian Dosson - Selletta (Summit / Top)",
+      "lat": 46.149925,
+      "lng": 11.036269,
+      "type": "station",
+      "ele": 1976
     },
     {
       "id": "node_88",
       "name": "Junction: Jana Granda (N)",
-      "lat": 46.152609,
-      "lng": 11.024756,
-      "type": "intersection"
+      "lat": 46.149884,
+      "lng": 11.036948,
+      "type": "intersection",
+      "ele": 1967
     },
     {
       "id": "node_89",
-      "name": "Junction #90",
-      "lat": 46.149405,
-      "lng": 11.0371,
-      "type": "intersection"
+      "name": "Junction: Jana Granda (N)",
+      "lat": 46.152609,
+      "lng": 11.024756,
+      "type": "intersection",
+      "ele": 1665
     },
     {
       "id": "node_90",
       "name": "Junction #91",
-      "lat": 46.148479,
-      "lng": 11.036705,
-      "type": "intersection"
+      "lat": 46.149405,
+      "lng": 11.0371,
+      "type": "intersection",
+      "ele": 1973
     },
     {
       "id": "node_91",
       "name": "Junction #92",
-      "lat": 46.155966,
-      "lng": 11.002556,
-      "type": "intersection"
+      "lat": 46.148479,
+      "lng": 11.036705,
+      "type": "intersection",
+      "ele": 1970
     },
     {
       "id": "node_92",
-      "name": "Junction #93",
-      "lat": 46.159927,
-      "lng": 11.002271,
-      "type": "intersection"
+      "name": "Baby Express (Base)",
+      "lat": 46.160551,
+      "lng": 11.00209,
+      "type": "station",
+      "ele": 1029
     },
     {
       "id": "node_93",
-      "name": "Junction: K",
-      "lat": 46.141849,
-      "lng": 11.035441,
-      "type": "intersection"
+      "name": "Baby Express (Summit / Top)",
+      "lat": 46.156764,
+      "lng": 11.002517,
+      "type": "station",
+      "ele": 1161
+    },
+    {
+      "id": "node_94",
+      "name": "Junction #95",
+      "lat": 46.155966,
+      "lng": 11.002556,
+      "type": "intersection",
+      "ele": 1160
+    },
+    {
+      "id": "node_95",
+      "name": "Junction #96",
+      "lat": 46.159927,
+      "lng": 11.002271,
+      "type": "intersection",
+      "ele": 1037
+    },
+    {
+      "id": "node_96",
+      "name": "Junction: Orsetto Bianco",
+      "lat": 46.149207,
+      "lng": 10.995572,
+      "type": "intersection",
+      "ele": 1336
     }
   ],
   "edges": [
@@ -692,7 +823,7 @@
       "to": "node_1",
       "distance": 0.17,
       "duration": 2,
-      "elevation": 37,
+      "elevation": 51,
       "geometry": [
         [
           46.161351,
@@ -726,7 +857,7 @@
       "to": "node_3",
       "distance": 2.34,
       "duration": 6,
-      "elevation": 514,
+      "elevation": 748,
       "geometry": [
         [
           46.163574,
@@ -785,6 +916,10 @@
           11.015409
         ],
         [
+          46.152116,
+          11.015614
+        ],
+        [
           46.150787,
           11.016776
         ],
@@ -825,7 +960,7 @@
       "to": "node_5",
       "distance": 0.57,
       "duration": 2,
-      "elevation": 125,
+      "elevation": 151,
       "geometry": [
         [
           46.149014,
@@ -878,8 +1013,8 @@
       "from": "node_6",
       "to": "node_7",
       "distance": 1.17,
-      "duration": 4,
-      "elevation": 257,
+      "duration": 5,
+      "elevation": 380,
       "geometry": [
         [
           46.147868,
@@ -964,8 +1099,8 @@
       "from": "node_8",
       "to": "node_9",
       "distance": 1.9,
-      "duration": 7,
-      "elevation": 418,
+      "duration": 8,
+      "elevation": 565,
       "geometry": [
         [
           46.164734,
@@ -1082,8 +1217,8 @@
       "from": "node_10",
       "to": "node_11",
       "distance": 0.51,
-      "duration": 2,
-      "elevation": 112,
+      "duration": 4,
+      "elevation": 99,
       "geometry": [
         [
           46.163361,
@@ -1129,7 +1264,7 @@
       "to": "node_13",
       "distance": 1.29,
       "duration": 5,
-      "elevation": 283,
+      "elevation": 385,
       "geometry": [
         [
           46.175328,
@@ -1196,14 +1331,52 @@
       "operatingHours": "08:45-16:45"
     },
     {
-      "id": "lift_90576365",
-      "name": "Salare Conca",
+      "id": "lift_71339806",
+      "name": "Teresat",
       "type": "lift",
       "from": "node_14",
       "to": "node_15",
+      "distance": 0.25,
+      "duration": 2,
+      "elevation": 53,
+      "geometry": [
+        [
+          46.14921,
+          10.995693
+        ],
+        [
+          46.149108,
+          10.995758
+        ],
+        [
+          46.148617,
+          10.996068
+        ],
+        [
+          46.148031,
+          10.996439
+        ],
+        [
+          46.147342,
+          10.996874
+        ],
+        [
+          46.147179,
+          10.996977
+        ]
+      ],
+      "subtype": "chair_lift",
+      "operatingHours": "08:45-16:45"
+    },
+    {
+      "id": "lift_90576365",
+      "name": "Salare Conca",
+      "type": "lift",
+      "from": "node_16",
+      "to": "node_17",
       "distance": 0.81,
       "duration": 3,
-      "elevation": 178,
+      "elevation": 190,
       "geometry": [
         [
           46.14502,
@@ -1253,11 +1426,11 @@
       "id": "lift_90830985",
       "name": "Prati di Gaggia - Paganella 2",
       "type": "lift",
-      "from": "node_16",
-      "to": "node_17",
+      "from": "node_18",
+      "to": "node_19",
       "distance": 1.75,
       "duration": 7,
-      "elevation": 385,
+      "elevation": 434,
       "geometry": [
         [
           46.149764,
@@ -1339,15 +1512,19 @@
       "id": "lift_90835840",
       "name": "Laghet - Prati di Gaggia",
       "type": "lift",
-      "from": "node_18",
-      "to": "node_19",
+      "from": "node_20",
+      "to": "node_21",
       "distance": 1.1,
       "duration": 3,
-      "elevation": 242,
+      "elevation": 302,
       "geometry": [
         [
           46.159414,
           11.001431
+        ],
+        [
+          46.159133,
+          11.001284
         ],
         [
           46.157722,
@@ -1391,220 +1568,14 @@
       "operatingHours": "08:30-17:00"
     },
     {
-      "id": "lift_91036486",
-      "name": "Laghet - Doss",
-      "type": "lift",
-      "from": "node_20",
-      "to": "node_21",
-      "distance": 0.15,
-      "duration": 2,
-      "elevation": 33,
-      "geometry": [
-        [
-          46.161366,
-          11.002579
-        ],
-        [
-          46.161231,
-          11.002947
-        ],
-        [
-          46.161082,
-          11.003354
-        ],
-        [
-          46.16091,
-          11.003826
-        ],
-        [
-          46.160811,
-          11.004097
-        ],
-        [
-          46.160746,
-          11.004274
-        ]
-      ],
-      "subtype": "chair_lift",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_103118867",
-      "name": "Sant'Antonio",
-      "type": "lift",
-      "from": "node_22",
-      "to": "node_23",
-      "distance": 1.17,
-      "duration": 4,
-      "elevation": 257,
-      "geometry": [
-        [
-          46.142408,
-          11.010204
-        ],
-        [
-          46.142152,
-          11.010824
-        ],
-        [
-          46.141548,
-          11.012287
-        ],
-        [
-          46.140921,
-          11.013804
-        ],
-        [
-          46.14035,
-          11.015187
-        ],
-        [
-          46.139845,
-          11.01641
-        ],
-        [
-          46.139349,
-          11.017611
-        ],
-        [
-          46.138815,
-          11.018902
-        ],
-        [
-          46.138254,
-          11.020261
-        ],
-        [
-          46.137828,
-          11.021291
-        ],
-        [
-          46.137266,
-          11.022652
-        ],
-        [
-          46.137188,
-          11.022842
-        ],
-        [
-          46.137039,
-          11.023201
-        ]
-      ],
-      "subtype": "chair_lift",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_767889369",
-      "name": "Pian Dosson - Selletta",
-      "type": "lift",
-      "from": "node_24",
-      "to": "node_25",
-      "distance": 1.55,
-      "duration": 4,
-      "elevation": 341,
-      "geometry": [
-        [
-          46.154202,
-          11.016896
-        ],
-        [
-          46.153712,
-          11.018873
-        ],
-        [
-          46.153427,
-          11.02029
-        ],
-        [
-          46.152722,
-          11.023437
-        ],
-        [
-          46.152539,
-          11.02431
-        ],
-        [
-          46.152059,
-          11.026593
-        ],
-        [
-          46.151503,
-          11.028994
-        ],
-        [
-          46.151115,
-          11.030823
-        ],
-        [
-          46.15103,
-          11.031204
-        ],
-        [
-          46.150355,
-          11.034227
-        ],
-        [
-          46.150084,
-          11.035447
-        ],
-        [
-          46.149947,
-          11.036033
-        ]
-      ],
-      "subtype": "gondola",
-      "bidirectional": true,
-      "operatingHours": "08:30-17:00"
-    },
-    {
-      "id": "lift_1252971902",
-      "name": "Baby Express",
-      "type": "lift",
-      "from": "node_26",
-      "to": "node_27",
-      "distance": 0.42,
-      "duration": 2,
-      "elevation": 92,
-      "geometry": [
-        [
-          46.160551,
-          11.00209
-        ],
-        [
-          46.160086,
-          11.002138
-        ],
-        [
-          46.157937,
-          11.002359
-        ],
-        [
-          46.157483,
-          11.00242
-        ],
-        [
-          46.157019,
-          11.002483
-        ],
-        [
-          46.156764,
-          11.002517
-        ]
-      ],
-      "subtype": "gondola",
-      "bidirectional": true,
-      "operatingHours": "08:30-17:00"
-    },
-    {
       "id": "piste_90938852_1",
       "name": "Cacciatori 2",
       "type": "slope",
       "from": "node_3",
-      "to": "node_28",
+      "to": "node_22",
       "distance": 0.06,
       "duration": 1,
-      "elevation": -9,
+      "elevation": -17,
       "geometry": [
         [
           46.145258,
@@ -1629,11 +1600,11 @@
       "id": "piste_90938852_4",
       "name": "Cacciatori 2",
       "type": "slope",
-      "from": "node_28",
-      "to": "node_29",
+      "from": "node_22",
+      "to": "node_23",
       "distance": 0.33,
       "duration": 1,
-      "elevation": -52,
+      "elevation": -54,
       "geometry": [
         [
           46.144405,
@@ -1674,11 +1645,11 @@
       "id": "piste_90938852_5",
       "name": "Cacciatori 2",
       "type": "slope",
-      "from": "node_29",
-      "to": "node_30",
+      "from": "node_23",
+      "to": "node_24",
       "distance": 0.13,
       "duration": 1,
-      "elevation": -20,
+      "elevation": -38,
       "geometry": [
         [
           46.144167,
@@ -1703,11 +1674,11 @@
       "id": "piste_90938852_8",
       "name": "Cacciatori 2",
       "type": "slope",
-      "from": "node_30",
-      "to": "node_31",
-      "distance": 0.05,
+      "from": "node_24",
+      "to": "node_25",
+      "distance": 0.04,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -5,
       "geometry": [
         [
           46.145189,
@@ -1724,11 +1695,11 @@
       "id": "piste_90938852_10",
       "name": "Cacciatori 2",
       "type": "slope",
-      "from": "node_31",
-      "to": "node_32",
+      "from": "node_25",
+      "to": "node_26",
       "distance": 0.94,
-      "duration": 1,
-      "elevation": -150,
+      "duration": 2,
+      "elevation": -208,
       "geometry": [
         [
           46.145665,
@@ -1801,11 +1772,11 @@
       "id": "piste_90938854_0",
       "name": "Olimpionica 3",
       "type": "slope",
-      "from": "node_33",
+      "from": "node_27",
       "to": "node_3",
       "distance": 0.3,
       "duration": 1,
-      "elevation": -48,
+      "elevation": -25,
       "geometry": [
         [
           46.146057,
@@ -1850,11 +1821,11 @@
       "id": "piste_90938855_0",
       "name": "Olimpionica 3",
       "type": "slope",
-      "from": "node_34",
-      "to": "node_35",
-      "distance": 0.19,
+      "from": "node_28",
+      "to": "node_29",
+      "distance": 0.72,
       "duration": 1,
-      "elevation": -30,
+      "elevation": -196,
       "geometry": [
         [
           46.142188,
@@ -1884,23 +1855,6 @@
           46.141879,
           11.035946
         ],
-        [
-          46.142176,
-          11.035664
-        ]
-      ],
-      "difficulty": "red"
-    },
-    {
-      "id": "piste_90938855_1",
-      "name": "Olimpionica 3",
-      "type": "slope",
-      "from": "node_35",
-      "to": "node_36",
-      "distance": 0.53,
-      "duration": 1,
-      "elevation": -84,
-      "geometry": [
         [
           46.142176,
           11.035664
@@ -1941,14 +1895,14 @@
       "difficulty": "red"
     },
     {
-      "id": "piste_90938855_2",
+      "id": "piste_90938855_1",
       "name": "Olimpionica 3",
       "type": "slope",
-      "from": "node_36",
-      "to": "node_33",
+      "from": "node_29",
+      "to": "node_27",
       "distance": 0.39,
       "duration": 1,
-      "elevation": -62,
+      "elevation": -118,
       "geometry": [
         [
           46.144895,
@@ -1982,14 +1936,14 @@
       "difficulty": "red"
     },
     {
-      "id": "piste_90938855_3",
+      "id": "piste_90938855_2",
       "name": "Olimpionica 3",
       "type": "slope",
-      "from": "node_33",
-      "to": "node_37",
+      "from": "node_27",
+      "to": "node_30",
       "distance": 0.14,
       "duration": 1,
-      "elevation": -22,
+      "elevation": -42,
       "geometry": [
         [
           46.146057,
@@ -2007,14 +1961,14 @@
       "difficulty": "red"
     },
     {
-      "id": "piste_90938855_4",
+      "id": "piste_90938855_3",
       "name": "Olimpionica 3",
       "type": "slope",
-      "from": "node_37",
-      "to": "node_38",
-      "distance": 0.05,
+      "from": "node_30",
+      "to": "node_31",
+      "distance": 0.04,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -4,
       "geometry": [
         [
           46.146753,
@@ -2028,10 +1982,10 @@
       "difficulty": "red"
     },
     {
-      "id": "piste_90938855_5",
+      "id": "piste_90938855_4",
       "name": "Olimpionica 3",
       "type": "slope",
-      "from": "node_38",
+      "from": "node_31",
       "to": "node_6",
       "distance": 0.13,
       "duration": 1,
@@ -2060,11 +2014,11 @@
       "id": "piste_90938856_0",
       "name": "Rindole",
       "type": "slope",
-      "from": "node_39",
+      "from": "node_32",
       "to": "node_0",
       "distance": 0.09,
       "duration": 1,
-      "elevation": -14,
+      "elevation": -5,
       "geometry": [
         [
           46.160652,
@@ -2089,11 +2043,11 @@
       "id": "piste_90938858_0",
       "name": "Olimpionica 2 (H)",
       "type": "slope",
-      "from": "node_38",
-      "to": "node_40",
+      "from": "node_31",
+      "to": "node_33",
       "distance": 0.07,
       "duration": 1,
-      "elevation": -11,
+      "elevation": -18,
       "geometry": [
         [
           46.146837,
@@ -2110,11 +2064,11 @@
       "id": "piste_90938858_1",
       "name": "Olimpionica 2 (H)",
       "type": "slope",
-      "from": "node_40",
-      "to": "node_41",
+      "from": "node_33",
+      "to": "node_34",
       "distance": 0.1,
       "duration": 1,
-      "elevation": -16,
+      "elevation": -38,
       "geometry": [
         [
           46.146845,
@@ -2135,11 +2089,11 @@
       "id": "piste_90938858_2",
       "name": "Olimpionica 2 (H)",
       "type": "slope",
-      "from": "node_41",
-      "to": "node_42",
+      "from": "node_34",
+      "to": "node_35",
       "distance": 0.64,
       "duration": 1,
-      "elevation": -102,
+      "elevation": -234,
       "geometry": [
         [
           46.147497,
@@ -2188,11 +2142,11 @@
       "id": "piste_90938858_3",
       "name": "Olimpionica 2 (H)",
       "type": "slope",
-      "from": "node_42",
-      "to": "node_43",
+      "from": "node_35",
+      "to": "node_36",
       "distance": 0.35,
       "duration": 1,
-      "elevation": -56,
+      "elevation": -52,
       "geometry": [
         [
           46.152528,
@@ -2229,11 +2183,11 @@
       "id": "piste_90938859_0",
       "name": "Olimpionica 1",
       "type": "slope",
-      "from": "node_32",
-      "to": "node_44",
+      "from": "node_26",
+      "to": "node_37",
       "distance": 0.05,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -4,
       "geometry": [
         [
           46.152459,
@@ -2250,11 +2204,11 @@
       "id": "piste_90938859_1",
       "name": "Olimpionica 1",
       "type": "slope",
-      "from": "node_44",
-      "to": "node_45",
+      "from": "node_37",
+      "to": "node_38",
       "distance": 0.14,
       "duration": 1,
-      "elevation": -22,
+      "elevation": -7,
       "geometry": [
         [
           46.152737,
@@ -2279,11 +2233,11 @@
       "id": "piste_90938859_3",
       "name": "Olimpionica 1",
       "type": "slope",
-      "from": "node_45",
-      "to": "node_43",
+      "from": "node_38",
+      "to": "node_36",
       "distance": 0.12,
       "duration": 1,
-      "elevation": -19,
+      "elevation": -30,
       "geometry": [
         [
           46.154092,
@@ -2312,11 +2266,11 @@
       "id": "piste_90938859_6",
       "name": "Olimpionica 1",
       "type": "slope",
-      "from": "node_43",
-      "to": "node_46",
+      "from": "node_36",
+      "to": "node_39",
       "distance": 1.08,
-      "duration": 1,
-      "elevation": -172,
+      "duration": 2,
+      "elevation": -282,
       "geometry": [
         [
           46.155372,
@@ -2417,11 +2371,11 @@
       "id": "piste_90938860_0",
       "name": "Cacciatori 1",
       "type": "slope",
-      "from": "node_42",
-      "to": "node_32",
+      "from": "node_35",
+      "to": "node_26",
       "distance": 0.12,
       "duration": 1,
-      "elevation": -19,
+      "elevation": -11,
       "geometry": [
         [
           46.152528,
@@ -2438,11 +2392,11 @@
       "id": "piste_90938860_1",
       "name": "Cacciatori 1",
       "type": "slope",
-      "from": "node_32",
-      "to": "node_47",
+      "from": "node_26",
+      "to": "node_40",
       "distance": 0.1,
       "duration": 1,
-      "elevation": -16,
+      "elevation": -5,
       "geometry": [
         [
           46.152459,
@@ -2459,11 +2413,11 @@
       "id": "piste_90938860_2",
       "name": "Cacciatori 1",
       "type": "slope",
-      "from": "node_47",
-      "to": "node_48",
+      "from": "node_40",
+      "to": "node_41",
       "distance": 0.17,
       "duration": 1,
-      "elevation": -27,
+      "elevation": -31,
       "geometry": [
         [
           46.152175,
@@ -2484,11 +2438,11 @@
       "id": "piste_90938860_3",
       "name": "Cacciatori 1",
       "type": "slope",
-      "from": "node_48",
-      "to": "node_49",
+      "from": "node_41",
+      "to": "node_42",
       "distance": 1.16,
       "duration": 2,
-      "elevation": -185,
+      "elevation": -243,
       "geometry": [
         [
           46.151872,
@@ -2589,11 +2543,11 @@
       "id": "piste_90938860_5",
       "name": "Cacciatori 1",
       "type": "slope",
-      "from": "node_49",
-      "to": "node_50",
+      "from": "node_42",
+      "to": "node_43",
       "distance": 0.22,
       "duration": 1,
-      "elevation": -35,
+      "elevation": -49,
       "geometry": [
         [
           46.154356,
@@ -2618,11 +2572,11 @@
       "id": "piste_90938860_6",
       "name": "Cacciatori 1",
       "type": "slope",
-      "from": "node_50",
-      "to": "node_46",
+      "from": "node_43",
+      "to": "node_39",
       "distance": 0.12,
       "duration": 1,
-      "elevation": -19,
+      "elevation": 5,
       "geometry": [
         [
           46.155854,
@@ -2643,11 +2597,11 @@
       "id": "piste_90938860_7",
       "name": "Cacciatori 1",
       "type": "slope",
-      "from": "node_46",
-      "to": "node_51",
+      "from": "node_39",
+      "to": "node_44",
       "distance": 0.24,
       "duration": 1,
-      "elevation": -38,
+      "elevation": -34,
       "geometry": [
         [
           46.156716,
@@ -2680,8 +2634,8 @@
       "id": "piste_90938860_9",
       "name": "Cacciatori 1",
       "type": "slope",
-      "from": "node_51",
-      "to": "node_52",
+      "from": "node_44",
+      "to": "node_45",
       "distance": 0.16,
       "duration": 1,
       "elevation": -25,
@@ -2705,11 +2659,11 @@
       "id": "piste_90938860_10",
       "name": "Cacciatori 1",
       "type": "slope",
-      "from": "node_52",
-      "to": "node_39",
+      "from": "node_45",
+      "to": "node_32",
       "distance": 0.05,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -16,
       "geometry": [
         [
           46.160096,
@@ -2726,11 +2680,11 @@
       "id": "piste_90938860_16",
       "name": "Cacciatori 1",
       "type": "slope",
-      "from": "node_39",
-      "to": "node_53",
+      "from": "node_32",
+      "to": "node_46",
       "distance": 0.29,
       "duration": 1,
-      "elevation": -46,
+      "elevation": -26,
       "geometry": [
         [
           46.16085,
@@ -2808,10 +2762,10 @@
       "name": "Rindole",
       "type": "slope",
       "from": "node_1",
-      "to": "node_52",
+      "to": "node_45",
       "distance": 0.32,
       "duration": 1,
-      "elevation": -51,
+      "elevation": -30,
       "geometry": [
         [
           46.160143,
@@ -2860,11 +2814,11 @@
       "id": "piste_90940506_0",
       "name": "Sant'Antonio 1",
       "type": "slope",
-      "from": "node_54",
-      "to": "node_55",
-      "distance": 0.16,
+      "from": "node_47",
+      "to": "node_48",
+      "distance": 0.51,
       "duration": 1,
-      "elevation": -25,
+      "elevation": -101,
       "geometry": [
         [
           46.138377,
@@ -2881,20 +2835,7 @@
         [
           46.139166,
           11.019875
-        ]
-      ],
-      "difficulty": "blue"
-    },
-    {
-      "id": "piste_90940506_2",
-      "name": "Sant'Antonio 1",
-      "type": "slope",
-      "from": "node_55",
-      "to": "node_56",
-      "distance": 0.32,
-      "duration": 1,
-      "elevation": -51,
-      "geometry": [
+        ],
         [
           46.139311,
           11.019555
@@ -2931,14 +2872,14 @@
       "difficulty": "blue"
     },
     {
-      "id": "piste_90940506_3",
+      "id": "piste_90940506_1",
       "name": "Sant'Antonio 1",
       "type": "slope",
-      "from": "node_56",
-      "to": "node_57",
+      "from": "node_48",
+      "to": "node_49",
       "distance": 0.08,
       "duration": 1,
-      "elevation": -12,
+      "elevation": -11,
       "geometry": [
         [
           46.140292,
@@ -2956,14 +2897,14 @@
       "difficulty": "blue"
     },
     {
-      "id": "piste_90940506_4",
+      "id": "piste_90940506_2",
       "name": "Sant'Antonio 1",
       "type": "slope",
-      "from": "node_57",
-      "to": "node_58",
+      "from": "node_49",
+      "to": "node_50",
       "distance": 0.05,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -10,
       "geometry": [
         [
           46.140628,
@@ -2977,14 +2918,14 @@
       "difficulty": "blue"
     },
     {
-      "id": "piste_90940506_6",
+      "id": "piste_90940506_4",
       "name": "Sant'Antonio 1",
       "type": "slope",
-      "from": "node_58",
-      "to": "node_59",
+      "from": "node_50",
+      "to": "node_51",
       "distance": 0.16,
       "duration": 1,
-      "elevation": -25,
+      "elevation": -30,
       "geometry": [
         [
           46.140981,
@@ -3006,14 +2947,14 @@
       "difficulty": "blue"
     },
     {
-      "id": "piste_90940506_7",
+      "id": "piste_90940506_5",
       "name": "Sant'Antonio 1",
       "type": "slope",
-      "from": "node_59",
-      "to": "node_60",
+      "from": "node_51",
+      "to": "node_52",
       "distance": 0.24,
       "duration": 1,
-      "elevation": -38,
+      "elevation": -26,
       "geometry": [
         [
           46.14183,
@@ -3038,11 +2979,11 @@
       "id": "piste_91036485_1",
       "name": "Gaggia",
       "type": "slope",
-      "from": "node_51",
-      "to": "node_61",
+      "from": "node_44",
+      "to": "node_53",
       "distance": 0.16,
       "duration": 1,
-      "elevation": -25,
+      "elevation": -43,
       "geometry": [
         [
           46.159095,
@@ -3083,11 +3024,11 @@
       "id": "piste_91036485_2",
       "name": "Gaggia",
       "type": "slope",
-      "from": "node_61",
-      "to": "node_62",
+      "from": "node_53",
+      "to": "node_54",
       "distance": 0.14,
       "duration": 1,
-      "elevation": -22,
+      "elevation": -7,
       "geometry": [
         [
           46.160291,
@@ -3108,11 +3049,11 @@
       "id": "piste_91036485_3",
       "name": "Gaggia",
       "type": "slope",
-      "from": "node_62",
-      "to": "node_63",
+      "from": "node_54",
+      "to": "node_55",
       "distance": 0.1,
       "duration": 1,
-      "elevation": -16,
+      "elevation": -11,
       "geometry": [
         [
           46.159897,
@@ -3129,11 +3070,11 @@
       "id": "piste_91036485_4",
       "name": "Gaggia",
       "type": "slope",
-      "from": "node_63",
-      "to": "node_18",
-      "distance": 0.05,
+      "from": "node_55",
+      "to": "node_20",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -7,
       "geometry": [
         [
           46.15949,
@@ -3147,14 +3088,52 @@
       "difficulty": "red"
     },
     {
+      "id": "lift_91036486",
+      "name": "Laghet - Doss",
+      "type": "lift",
+      "from": "node_56",
+      "to": "node_57",
+      "distance": 0.15,
+      "duration": 2,
+      "elevation": 36,
+      "geometry": [
+        [
+          46.161366,
+          11.002579
+        ],
+        [
+          46.161231,
+          11.002947
+        ],
+        [
+          46.161082,
+          11.003354
+        ],
+        [
+          46.16091,
+          11.003826
+        ],
+        [
+          46.160811,
+          11.004097
+        ],
+        [
+          46.160746,
+          11.004274
+        ]
+      ],
+      "subtype": "chair_lift",
+      "operatingHours": "08:45-16:45"
+    },
+    {
       "id": "piste_91036487_0",
       "name": "Laghet",
       "type": "slope",
-      "from": "node_21",
-      "to": "node_20",
+      "from": "node_57",
+      "to": "node_56",
       "distance": 0.4,
       "duration": 1,
-      "elevation": -64,
+      "elevation": -36,
       "geometry": [
         [
           46.160746,
@@ -3223,11 +3202,11 @@
       "id": "piste_91036790_0",
       "name": "Gaggia",
       "type": "slope",
-      "from": "node_64",
-      "to": "node_49",
+      "from": "node_58",
+      "to": "node_42",
       "distance": 0.77,
       "duration": 1,
-      "elevation": -123,
+      "elevation": -154,
       "geometry": [
         [
           46.149647,
@@ -3284,11 +3263,11 @@
       "id": "piste_91095431_0",
       "name": "Dosso Larici",
       "type": "slope",
-      "from": "node_65",
-      "to": "node_66",
+      "from": "node_59",
+      "to": "node_60",
       "distance": 0.1,
       "duration": 1,
-      "elevation": -16,
+      "elevation": -24,
       "geometry": [
         [
           46.148072,
@@ -3309,11 +3288,11 @@
       "id": "piste_91095431_1",
       "name": "Dosso Larici",
       "type": "slope",
-      "from": "node_66",
-      "to": "node_67",
+      "from": "node_60",
+      "to": "node_61",
       "distance": 0.06,
       "duration": 1,
-      "elevation": -9,
+      "elevation": -20,
       "geometry": [
         [
           46.148734,
@@ -3330,11 +3309,11 @@
       "id": "piste_91095431_2",
       "name": "Dosso Larici",
       "type": "slope",
-      "from": "node_67",
-      "to": "node_68",
+      "from": "node_61",
+      "to": "node_62",
       "distance": 1.52,
-      "duration": 2,
-      "elevation": -243,
+      "duration": 3,
+      "elevation": -328,
       "geometry": [
         [
           46.148683,
@@ -3447,11 +3426,11 @@
       "id": "piste_91095431_4",
       "name": "Dosso Larici",
       "type": "slope",
-      "from": "node_68",
-      "to": "node_69",
+      "from": "node_62",
+      "to": "node_63",
       "distance": 0.65,
       "duration": 1,
-      "elevation": -104,
+      "elevation": -160,
       "geometry": [
         [
           46.158268,
@@ -3496,11 +3475,11 @@
       "id": "piste_91095431_5",
       "name": "Dosso Larici",
       "type": "slope",
-      "from": "node_69",
+      "from": "node_63",
       "to": "node_8",
       "distance": 0.19,
       "duration": 1,
-      "elevation": -30,
+      "elevation": -37,
       "geometry": [
         [
           46.163415,
@@ -3525,11 +3504,11 @@
       "id": "piste_91095433_0",
       "name": "Traliccio",
       "type": "slope",
-      "from": "node_36",
-      "to": "node_70",
+      "from": "node_29",
+      "to": "node_64",
       "distance": 0.47,
       "duration": 1,
-      "elevation": -75,
+      "elevation": -131,
       "geometry": [
         [
           46.144895,
@@ -3566,11 +3545,11 @@
       "id": "piste_91095434_0",
       "name": "Tre-Tre (selletta)",
       "type": "slope",
-      "from": "node_71",
-      "to": "node_70",
+      "from": "node_65",
+      "to": "node_64",
       "distance": 0.66,
       "duration": 1,
-      "elevation": -105,
+      "elevation": -171,
       "geometry": [
         [
           46.148672,
@@ -3631,11 +3610,11 @@
       "id": "piste_91095434_1",
       "name": "Tre-Tre (selletta)",
       "type": "slope",
-      "from": "node_70",
-      "to": "node_72",
+      "from": "node_64",
+      "to": "node_66",
       "distance": 0.15,
       "duration": 1,
-      "elevation": -24,
+      "elevation": -37,
       "geometry": [
         [
           46.148855,
@@ -3652,8 +3631,8 @@
       "id": "piste_91095434_2",
       "name": "Tre-Tre (selletta)",
       "type": "slope",
-      "from": "node_72",
-      "to": "node_73",
+      "from": "node_66",
+      "to": "node_67",
       "distance": 0.07,
       "duration": 1,
       "elevation": -11,
@@ -3673,8 +3652,8 @@
       "id": "piste_91095435_0",
       "name": "La Rocca",
       "type": "slope",
-      "from": "node_69",
-      "to": "node_74",
+      "from": "node_63",
+      "to": "node_68",
       "distance": 0.4,
       "duration": 1,
       "elevation": -64,
@@ -3718,11 +3697,11 @@
       "id": "piste_91095435_1",
       "name": "La Rocca",
       "type": "slope",
-      "from": "node_74",
+      "from": "node_68",
       "to": "node_12",
       "distance": 1.33,
       "duration": 2,
-      "elevation": -212,
+      "elevation": -346,
       "geometry": [
         [
           46.166743,
@@ -3859,11 +3838,11 @@
       "id": "piste_91095437_0",
       "name": "Panoramica",
       "type": "slope",
-      "from": "node_75",
-      "to": "node_76",
+      "from": "node_69",
+      "to": "node_70",
       "distance": 0.06,
       "duration": 1,
-      "elevation": -9,
+      "elevation": -12,
       "geometry": [
         [
           46.142816,
@@ -3880,11 +3859,11 @@
       "id": "piste_91095437_1",
       "name": "Panoramica",
       "type": "slope",
-      "from": "node_76",
-      "to": "node_77",
+      "from": "node_70",
+      "to": "node_71",
       "distance": 0.18,
       "duration": 1,
-      "elevation": -28,
+      "elevation": -17,
       "geometry": [
         [
           46.143182,
@@ -3914,10 +3893,10 @@
       "name": "La Rocca",
       "type": "slope",
       "from": "node_8",
-      "to": "node_74",
+      "to": "node_68",
       "distance": 0.25,
       "duration": 1,
-      "elevation": -40,
+      "elevation": -27,
       "geometry": [
         [
           46.164765,
@@ -3946,11 +3925,11 @@
       "id": "piste_91095443_1",
       "name": "Nuvola Rossa",
       "type": "slope",
-      "from": "node_68",
-      "to": "node_78",
+      "from": "node_62",
+      "to": "node_72",
       "distance": 0.32,
       "duration": 1,
-      "elevation": -51,
+      "elevation": -54,
       "geometry": [
         [
           46.158134,
@@ -3987,11 +3966,11 @@
       "id": "piste_91097045_0",
       "name": "Salare",
       "type": "slope",
-      "from": "node_15",
-      "to": "node_79",
-      "distance": 0.6,
-      "duration": 1,
-      "elevation": -96,
+      "from": "node_17",
+      "to": "node_23",
+      "distance": 0.88,
+      "duration": 2,
+      "elevation": -151,
       "geometry": [
         [
           46.139134,
@@ -4060,20 +4039,11 @@
         [
           46.141929,
           11.018763
-        ]
-      ],
-      "difficulty": "blue"
-    },
-    {
-      "id": "piste_91097045_3",
-      "name": "Salare",
-      "type": "slope",
-      "from": "node_79",
-      "to": "node_29",
-      "distance": 0.23,
-      "duration": 1,
-      "elevation": -36,
-      "geometry": [
+        ],
+        [
+          46.142007,
+          11.018571
+        ],
         [
           46.142223,
           11.018363
@@ -4097,11 +4067,11 @@
       "id": "piste_91097052_0",
       "name": "Skiweg conca d'argento",
       "type": "slope",
-      "from": "node_23",
-      "to": "node_80",
+      "from": "node_73",
+      "to": "node_74",
       "distance": 0.13,
       "duration": 1,
-      "elevation": -20,
+      "elevation": -34,
       "geometry": [
         [
           46.137184,
@@ -4122,11 +4092,11 @@
       "id": "piste_91097052_2",
       "name": "Skiweg conca d'argento",
       "type": "slope",
-      "from": "node_80",
-      "to": "node_54",
+      "from": "node_74",
+      "to": "node_47",
       "distance": 0.05,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -17,
       "geometry": [
         [
           46.137964,
@@ -4143,8 +4113,8 @@
       "id": "piste_91097052_3",
       "name": "Skiweg conca d'argento",
       "type": "slope",
-      "from": "node_54",
-      "to": "node_15",
+      "from": "node_47",
+      "to": "node_17",
       "distance": 0.09,
       "duration": 1,
       "elevation": -14,
@@ -4168,11 +4138,11 @@
       "id": "piste_91097052_4",
       "name": "Skiweg conca d'argento",
       "type": "slope",
-      "from": "node_15",
-      "to": "node_28",
+      "from": "node_17",
+      "to": "node_22",
       "distance": 0.63,
       "duration": 1,
-      "elevation": -100,
+      "elevation": -97,
       "geometry": [
         [
           46.139134,
@@ -4214,14 +4184,80 @@
       "difficulty": "blue"
     },
     {
+      "id": "lift_103118867",
+      "name": "Sant'Antonio",
+      "type": "lift",
+      "from": "node_75",
+      "to": "node_73",
+      "distance": 1.17,
+      "duration": 5,
+      "elevation": 230,
+      "geometry": [
+        [
+          46.142408,
+          11.010204
+        ],
+        [
+          46.142152,
+          11.010824
+        ],
+        [
+          46.141548,
+          11.012287
+        ],
+        [
+          46.140921,
+          11.013804
+        ],
+        [
+          46.14035,
+          11.015187
+        ],
+        [
+          46.139845,
+          11.01641
+        ],
+        [
+          46.139349,
+          11.017611
+        ],
+        [
+          46.138815,
+          11.018902
+        ],
+        [
+          46.138254,
+          11.020261
+        ],
+        [
+          46.137828,
+          11.021291
+        ],
+        [
+          46.137266,
+          11.022652
+        ],
+        [
+          46.137188,
+          11.022842
+        ],
+        [
+          46.137039,
+          11.023201
+        ]
+      ],
+      "subtype": "chair_lift",
+      "operatingHours": "08:45-16:45"
+    },
+    {
       "id": "piste_103118871_0",
-      "name": "Piste 103118871",
+      "name": "",
       "type": "slope",
-      "from": "node_81",
-      "to": "node_41",
+      "from": "node_76",
+      "to": "node_34",
       "distance": 0.22,
       "duration": 1,
-      "elevation": -35,
+      "elevation": -38,
       "geometry": [
         [
           46.148277,
@@ -4252,13 +4288,13 @@
     },
     {
       "id": "piste_103118882_0",
-      "name": "Piste 103118882",
+      "name": "",
       "type": "slope",
-      "from": "node_73",
-      "to": "node_82",
+      "from": "node_67",
+      "to": "node_77",
       "distance": 0.05,
       "duration": 1,
-      "elevation": -8,
+      "elevation": 0,
       "geometry": [
         [
           46.148978,
@@ -4273,13 +4309,13 @@
     },
     {
       "id": "piste_103118882_1",
-      "name": "Piste 103118882",
+      "name": "",
       "type": "slope",
-      "from": "node_82",
-      "to": "node_81",
+      "from": "node_77",
+      "to": "node_76",
       "distance": 0.08,
       "duration": 1,
-      "elevation": -12,
+      "elevation": -3,
       "geometry": [
         [
           46.148735,
@@ -4298,13 +4334,13 @@
     },
     {
       "id": "piste_103118882_2",
-      "name": "Piste 103118882",
+      "name": "",
       "type": "slope",
-      "from": "node_81",
+      "from": "node_76",
       "to": "node_6",
       "distance": 0.06,
       "duration": 1,
-      "elevation": -9,
+      "elevation": -2,
       "geometry": [
         [
           46.148277,
@@ -4321,11 +4357,11 @@
       "id": "piste_103118890_0",
       "name": "Sant'Antonio 2",
       "type": "slope",
-      "from": "node_80",
-      "to": "node_56",
+      "from": "node_74",
+      "to": "node_48",
       "distance": 0.56,
       "duration": 1,
-      "elevation": -89,
+      "elevation": -118,
       "geometry": [
         [
           46.137807,
@@ -4375,10 +4411,10 @@
       "name": "Panoramica",
       "type": "slope",
       "from": "node_5",
-      "to": "node_77",
+      "to": "node_71",
       "distance": 0.12,
       "duration": 1,
-      "elevation": -19,
+      "elevation": -38,
       "geometry": [
         [
           46.143705,
@@ -4403,11 +4439,11 @@
       "id": "piste_103118896_1",
       "name": "Panoramica",
       "type": "slope",
-      "from": "node_77",
-      "to": "node_65",
+      "from": "node_71",
+      "to": "node_59",
       "distance": 0.39,
       "duration": 1,
-      "elevation": -62,
+      "elevation": -104,
       "geometry": [
         [
           46.144783,
@@ -4444,11 +4480,11 @@
       "id": "piste_103118901_1",
       "name": "Paganella 2",
       "type": "slope",
-      "from": "node_60",
-      "to": "node_83",
+      "from": "node_52",
+      "to": "node_78",
       "distance": 0.98,
-      "duration": 1,
-      "elevation": -156,
+      "duration": 2,
+      "elevation": -238,
       "geometry": [
         [
           46.142149,
@@ -4517,11 +4553,11 @@
       "id": "piste_103118901_3",
       "name": "Paganella 2",
       "type": "slope",
-      "from": "node_83",
-      "to": "node_64",
-      "distance": 0.62,
+      "from": "node_78",
+      "to": "node_79",
+      "distance": 0.32,
       "duration": 1,
-      "elevation": -99,
+      "elevation": -68,
       "geometry": [
         [
           46.146701,
@@ -4546,15 +4582,41 @@
         [
           46.147368,
           10.998071
-        ],
-        [
-          46.147397,
-          10.997896
-        ],
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
+      "id": "piste_103118901_6",
+      "name": "Paganella 2",
+      "type": "slope",
+      "from": "node_79",
+      "to": "node_80",
+      "distance": 0.04,
+      "duration": 1,
+      "elevation": -18,
+      "geometry": [
         [
           46.147507,
           10.997559
         ],
+        [
+          46.147811,
+          10.9972
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
+      "id": "piste_103118901_7",
+      "name": "Paganella 2",
+      "type": "slope",
+      "from": "node_80",
+      "to": "node_58",
+      "distance": 0.22,
+      "duration": 1,
+      "elevation": -39,
+      "geometry": [
         [
           46.147811,
           10.9972
@@ -4574,11 +4636,11 @@
       "id": "piste_198372895_0",
       "name": "Skiweg lo Scoiattolo",
       "type": "slope",
-      "from": "node_59",
-      "to": "node_84",
+      "from": "node_51",
+      "to": "node_81",
       "distance": 0.39,
       "duration": 1,
-      "elevation": -62,
+      "elevation": -50,
       "geometry": [
         [
           46.14183,
@@ -4611,11 +4673,11 @@
       "id": "piste_198372895_3",
       "name": "Skiweg lo Scoiattolo",
       "type": "slope",
-      "from": "node_84",
-      "to": "node_31",
+      "from": "node_81",
+      "to": "node_25",
       "distance": 0.08,
       "duration": 1,
-      "elevation": -12,
+      "elevation": -6,
       "geometry": [
         [
           46.145213,
@@ -4632,11 +4694,11 @@
       "id": "piste_198372896_0",
       "name": "Nuvola Rossa",
       "type": "slope",
-      "from": "node_76",
-      "to": "node_85",
+      "from": "node_70",
+      "to": "node_82",
       "distance": 0.72,
       "duration": 1,
-      "elevation": -115,
+      "elevation": -209,
       "geometry": [
         [
           46.143182,
@@ -4717,11 +4779,11 @@
       "id": "piste_198372896_1",
       "name": "Nuvola Rossa",
       "type": "slope",
-      "from": "node_85",
-      "to": "node_78",
+      "from": "node_82",
+      "to": "node_72",
       "distance": 1.47,
-      "duration": 2,
-      "elevation": -235,
+      "duration": 3,
+      "elevation": -338,
       "geometry": [
         [
           46.147084,
@@ -4806,11 +4868,11 @@
       "id": "piste_198372896_2",
       "name": "Nuvola Rossa",
       "type": "slope",
-      "from": "node_78",
+      "from": "node_72",
       "to": "node_11",
       "distance": 0.2,
       "duration": 1,
-      "elevation": -32,
+      "elevation": -34,
       "geometry": [
         [
           46.156906,
@@ -4836,10 +4898,10 @@
       "name": "Nuvola Rossa",
       "type": "slope",
       "from": "node_11",
-      "to": "node_8",
-      "distance": 0.69,
+      "to": "node_83",
+      "distance": 0.57,
       "duration": 1,
-      "elevation": -110,
+      "elevation": -100,
       "geometry": [
         [
           46.158633,
@@ -4876,6 +4938,23 @@
         [
           46.163719,
           11.049961
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
+      "id": "piste_198372896_4",
+      "name": "Nuvola Rossa",
+      "type": "slope",
+      "from": "node_83",
+      "to": "node_8",
+      "distance": 0.12,
+      "duration": 1,
+      "elevation": -9,
+      "geometry": [
+        [
+          46.163719,
+          11.049961
         ],
         [
           46.163918,
@@ -4892,11 +4971,11 @@
       "id": "piste_203774864_0",
       "name": "Olimpionica 2",
       "type": "slope",
-      "from": "node_86",
-      "to": "node_40",
+      "from": "node_84",
+      "to": "node_33",
       "distance": 0.06,
       "duration": 1,
-      "elevation": -9,
+      "elevation": -29,
       "geometry": [
         [
           46.14616,
@@ -4921,7 +5000,7 @@
       "to": "node_10",
       "distance": 0.52,
       "duration": 1,
-      "elevation": -83,
+      "elevation": -99,
       "geometry": [
         [
           46.158754,
@@ -4943,47 +5022,60 @@
       "difficulty": "blue"
     },
     {
-      "id": "piste_227347792_0",
-      "name": "N",
+      "id": "piste_227347794_0",
+      "name": "Teresat",
       "type": "slope",
-      "from": "node_55",
-      "to": "node_79",
-      "distance": 0.31,
+      "from": "node_15",
+      "to": "node_80",
+      "distance": 0.06,
       "duration": 1,
-      "elevation": -49,
+      "elevation": -16,
       "geometry": [
         [
-          46.139311,
-          11.019555
+          46.147202,
+          10.997078
         ],
         [
-          46.139979,
-          11.019282
-        ],
-        [
-          46.140763,
-          11.018902
-        ],
-        [
-          46.141351,
-          11.018725
-        ],
-        [
-          46.142007,
-          11.018571
+          46.147761,
+          10.99696
         ]
       ],
-      "difficulty": "black"
+      "difficulty": "green"
+    },
+    {
+      "id": "piste_227347794_1",
+      "name": "Teresat",
+      "type": "slope",
+      "from": "node_80",
+      "to": "node_14",
+      "distance": 0.19,
+      "duration": 1,
+      "elevation": -37,
+      "geometry": [
+        [
+          46.147761,
+          10.99696
+        ],
+        [
+          46.148724,
+          10.996411
+        ],
+        [
+          46.149272,
+          10.995822
+        ]
+      ],
+      "difficulty": "green"
     },
     {
       "id": "piste_268865053_0",
       "name": "Dosso Larici",
       "type": "slope",
-      "from": "node_67",
-      "to": "node_85",
+      "from": "node_61",
+      "to": "node_82",
       "distance": 0.27,
       "duration": 1,
-      "elevation": -43,
+      "elevation": -44,
       "geometry": [
         [
           46.148683,
@@ -5021,14 +5113,36 @@
       "difficulty": "red"
     },
     {
+      "id": "lift_326473387",
+      "name": "",
+      "type": "lift",
+      "from": "node_58",
+      "to": "node_85",
+      "distance": 0.04,
+      "duration": 2,
+      "elevation": 6,
+      "geometry": [
+        [
+          46.149602,
+          10.996533
+        ],
+        [
+          46.149278,
+          10.996759
+        ]
+      ],
+      "subtype": "magic_carpet",
+      "operatingHours": "08:45-16:45"
+    },
+    {
       "id": "piste_660266697_0",
       "name": "Lupetto",
       "type": "slope",
-      "from": "node_60",
-      "to": "node_83",
+      "from": "node_52",
+      "to": "node_78",
       "distance": 0.84,
       "duration": 1,
-      "elevation": -134,
+      "elevation": -238,
       "geometry": [
         [
           46.142122,
@@ -5090,14 +5204,77 @@
       "difficulty": "red"
     },
     {
+      "id": "lift_767889369",
+      "name": "Pian Dosson - Selletta",
+      "type": "lift",
+      "from": "node_86",
+      "to": "node_87",
+      "distance": 1.55,
+      "duration": 4,
+      "elevation": 515,
+      "geometry": [
+        [
+          46.154202,
+          11.016896
+        ],
+        [
+          46.154042,
+          11.017544
+        ],
+        [
+          46.153712,
+          11.018873
+        ],
+        [
+          46.153427,
+          11.02029
+        ],
+        [
+          46.152722,
+          11.023437
+        ],
+        [
+          46.152539,
+          11.02431
+        ],
+        [
+          46.152059,
+          11.026593
+        ],
+        [
+          46.151503,
+          11.028994
+        ],
+        [
+          46.151115,
+          11.030823
+        ],
+        [
+          46.150355,
+          11.034227
+        ],
+        [
+          46.150084,
+          11.035447
+        ],
+        [
+          46.149947,
+          11.036033
+        ]
+      ],
+      "subtype": "gondola",
+      "bidirectional": true,
+      "operatingHours": "08:30-17:00"
+    },
+    {
       "id": "piste_767890436_1",
       "name": "Jana Granda (N)",
       "type": "slope",
-      "from": "node_87",
-      "to": "node_88",
+      "from": "node_88",
+      "to": "node_89",
       "distance": 1.15,
-      "duration": 1,
-      "elevation": -184,
+      "duration": 2,
+      "elevation": -302,
       "geometry": [
         [
           46.150026,
@@ -5182,11 +5359,11 @@
       "id": "piste_767890436_2",
       "name": "Jana Granda (N)",
       "type": "slope",
-      "from": "node_88",
-      "to": "node_42",
+      "from": "node_89",
+      "to": "node_35",
       "distance": 0.76,
       "duration": 1,
-      "elevation": -121,
+      "elevation": -197,
       "geometry": [
         [
           46.152609,
@@ -5253,13 +5430,13 @@
     },
     {
       "id": "piste_767890437_0",
-      "name": "Piste 767890437",
+      "name": "",
       "type": "slope",
-      "from": "node_42",
-      "to": "node_45",
+      "from": "node_35",
+      "to": "node_38",
       "distance": 0.25,
       "duration": 1,
-      "elevation": -40,
+      "elevation": -22,
       "geometry": [
         [
           46.152528,
@@ -5288,8 +5465,8 @@
       "id": "piste_767890438_0",
       "name": "Gallo Cedrone",
       "type": "slope",
-      "from": "node_72",
-      "to": "node_73",
+      "from": "node_66",
+      "to": "node_67",
       "distance": 0.07,
       "duration": 1,
       "elevation": -11,
@@ -5309,11 +5486,11 @@
       "id": "piste_767890438_1",
       "name": "Gallo Cedrone",
       "type": "slope",
-      "from": "node_73",
-      "to": "node_88",
+      "from": "node_67",
+      "to": "node_89",
       "distance": 0.43,
       "duration": 1,
-      "elevation": -68,
+      "elevation": -78,
       "geometry": [
         [
           46.148978,
@@ -5348,13 +5525,13 @@
     },
     {
       "id": "piste_1076017466_0",
-      "name": "Piste 1076017466",
+      "name": "",
       "type": "slope",
-      "from": "node_37",
-      "to": "node_82",
+      "from": "node_30",
+      "to": "node_77",
       "distance": 0.18,
       "duration": 1,
-      "elevation": -28,
+      "elevation": -19,
       "geometry": [
         [
           46.146999,
@@ -5377,13 +5554,13 @@
     },
     {
       "id": "piste_1076017468_0",
-      "name": "Piste 1076017468",
+      "name": "",
       "type": "slope",
-      "from": "node_38",
-      "to": "node_37",
-      "distance": 0.05,
+      "from": "node_31",
+      "to": "node_30",
+      "distance": 0.04,
       "duration": 1,
-      "elevation": -8,
+      "elevation": 4,
       "geometry": [
         [
           46.14664,
@@ -5398,13 +5575,13 @@
     },
     {
       "id": "piste_1082473164_2",
-      "name": "Piste 1082473164",
+      "name": "",
       "type": "slope",
-      "from": "node_37",
+      "from": "node_30",
       "to": "node_6",
       "distance": 0.05,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -24,
       "geometry": [
         [
           46.147258,
@@ -5427,13 +5604,13 @@
     },
     {
       "id": "piste_1096693247_1",
-      "name": "Piste 1096693247",
+      "name": "",
       "type": "slope",
-      "from": "node_47",
-      "to": "node_44",
+      "from": "node_40",
+      "to": "node_37",
       "distance": 0.08,
       "duration": 1,
-      "elevation": -12,
+      "elevation": 1,
       "geometry": [
         [
           46.152478,
@@ -5448,13 +5625,13 @@
     },
     {
       "id": "piste_1096693248_0",
-      "name": "Piste 1096693248",
+      "name": "",
       "type": "slope",
-      "from": "node_87",
-      "to": "node_89",
+      "from": "node_88",
+      "to": "node_90",
       "distance": 0.05,
       "duration": 1,
-      "elevation": -8,
+      "elevation": 6,
       "geometry": [
         [
           46.149872,
@@ -5469,13 +5646,13 @@
     },
     {
       "id": "piste_1096693248_1",
-      "name": "Piste 1096693248",
+      "name": "",
       "type": "slope",
-      "from": "node_89",
-      "to": "node_71",
+      "from": "node_90",
+      "to": "node_65",
       "distance": 0.1,
       "duration": 1,
-      "elevation": -16,
+      "elevation": -11,
       "geometry": [
         [
           46.149447,
@@ -5493,35 +5670,14 @@
       "difficulty": "blue"
     },
     {
-      "id": "piste_1096693249_0",
-      "name": "Piste 1096693249",
-      "type": "slope",
-      "from": "node_87",
-      "to": "node_89",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": -9,
-      "geometry": [
-        [
-          46.149872,
-          11.03686
-        ],
-        [
-          46.149376,
-          11.037255
-        ]
-      ],
-      "difficulty": "blue"
-    },
-    {
       "id": "piste_1096693249_1",
-      "name": "Piste 1096693249",
+      "name": "",
       "type": "slope",
-      "from": "node_89",
+      "from": "node_90",
       "to": "node_4",
-      "distance": 0.05,
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": 0,
       "geometry": [
         [
           46.149376,
@@ -5536,13 +5692,13 @@
     },
     {
       "id": "piste_1096693249_2",
-      "name": "Piste 1096693249",
+      "name": "",
       "type": "slope",
       "from": "node_4",
-      "to": "node_66",
+      "to": "node_60",
       "distance": 0.06,
       "duration": 1,
-      "elevation": -9,
+      "elevation": -15,
       "geometry": [
         [
           46.149161,
@@ -5557,13 +5713,13 @@
     },
     {
       "id": "piste_1096693250_0",
-      "name": "Piste 1096693250",
+      "name": "",
       "type": "slope",
-      "from": "node_65",
-      "to": "node_87",
+      "from": "node_59",
+      "to": "node_88",
       "distance": 0.2,
       "duration": 1,
-      "elevation": -32,
+      "elevation": -15,
       "geometry": [
         [
           46.148072,
@@ -5578,13 +5734,13 @@
     },
     {
       "id": "piste_1096693251_1",
-      "name": "Piste 1096693251",
+      "name": "",
       "type": "slope",
       "from": "node_9",
-      "to": "node_87",
-      "distance": 0.05,
+      "to": "node_88",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -11,
       "geometry": [
         [
           46.149787,
@@ -5599,13 +5755,13 @@
     },
     {
       "id": "piste_1096693252_1",
-      "name": "Piste 1096693252",
+      "name": "",
       "type": "slope",
       "from": "node_9",
-      "to": "node_89",
-      "distance": 0.05,
+      "to": "node_90",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -5,
       "geometry": [
         [
           46.149634,
@@ -5620,13 +5776,13 @@
     },
     {
       "id": "piste_1101656036_2",
-      "name": "Piste 1101656036",
+      "name": "",
       "type": "slope",
-      "from": "node_30",
-      "to": "node_14",
-      "distance": 0.05,
+      "from": "node_24",
+      "to": "node_16",
+      "distance": 0.01,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -1,
       "geometry": [
         [
           46.145085,
@@ -5641,13 +5797,13 @@
     },
     {
       "id": "piste_1101656036_3",
-      "name": "Piste 1101656036",
+      "name": "",
       "type": "slope",
-      "from": "node_14",
-      "to": "node_84",
-      "distance": 0.05,
+      "from": "node_16",
+      "to": "node_81",
+      "distance": 0.01,
       "duration": 1,
-      "elevation": -8,
+      "elevation": 2,
       "geometry": [
         [
           46.145085,
@@ -5661,14 +5817,56 @@
       "difficulty": "red"
     },
     {
-      "id": "piste_1101656040_3",
-      "name": "Piste 1101656040",
+      "id": "piste_1101656038_2",
+      "name": "",
       "type": "slope",
-      "from": "node_53",
-      "to": "node_2",
+      "from": "node_14",
+      "to": "node_58",
+      "distance": 0.02,
+      "duration": 1,
+      "elevation": -2,
+      "geometry": [
+        [
+          46.149593,
+          10.996116
+        ],
+        [
+          46.149647,
+          10.996328
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_1101656039_0",
+      "name": "",
+      "type": "slope",
+      "from": "node_58",
+      "to": "node_18",
       "distance": 0.05,
       "duration": 1,
-      "elevation": -8,
+      "elevation": 4,
+      "geometry": [
+        [
+          46.149647,
+          10.996328
+        ],
+        [
+          46.149764,
+          10.996984
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_1101656040_3",
+      "name": "",
+      "type": "slope",
+      "from": "node_46",
+      "to": "node_2",
+      "distance": 0.02,
+      "duration": 1,
+      "elevation": -2,
       "geometry": [
         [
           46.163497,
@@ -5683,13 +5881,13 @@
     },
     {
       "id": "piste_1101656041_1",
-      "name": "Piste 1101656041",
+      "name": "",
       "type": "slope",
-      "from": "node_21",
-      "to": "node_61",
+      "from": "node_57",
+      "to": "node_53",
       "distance": 0.05,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -5,
       "geometry": [
         [
           46.16066,
@@ -5708,13 +5906,13 @@
     },
     {
       "id": "piste_1102563722_2",
-      "name": "Piste 1102563722",
+      "name": "",
       "type": "slope",
-      "from": "node_47",
-      "to": "node_48",
+      "from": "node_40",
+      "to": "node_41",
       "distance": 0.19,
       "duration": 1,
-      "elevation": -30,
+      "elevation": -31,
       "geometry": [
         [
           46.152639,
@@ -5769,13 +5967,13 @@
     },
     {
       "id": "piste_1102565722_1",
-      "name": "Piste 1102565722",
+      "name": "",
       "type": "slope",
       "from": "node_5",
-      "to": "node_75",
+      "to": "node_69",
       "distance": 0.1,
       "duration": 1,
-      "elevation": -16,
+      "elevation": -9,
       "geometry": [
         [
           46.143705,
@@ -5790,13 +5988,13 @@
     },
     {
       "id": "piste_1102565722_3",
-      "name": "Piste 1102565722",
+      "name": "",
       "type": "slope",
-      "from": "node_75",
-      "to": "node_34",
+      "from": "node_69",
+      "to": "node_28",
       "distance": 0.06,
       "duration": 1,
-      "elevation": -9,
+      "elevation": 3,
       "geometry": [
         [
           46.142664,
@@ -5811,13 +6009,13 @@
     },
     {
       "id": "piste_1102565723_0",
-      "name": "Piste 1102565723",
+      "name": "",
       "type": "slope",
       "from": "node_7",
-      "to": "node_75",
-      "distance": 0.05,
+      "to": "node_69",
+      "distance": 0.04,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -3,
       "geometry": [
         [
           46.142805,
@@ -5832,18 +6030,35 @@
     },
     {
       "id": "piste_1102580688_0",
-      "name": "Piste 1102580688",
+      "name": "",
       "type": "slope",
       "from": "node_13",
-      "to": "node_10",
-      "distance": 0.07,
+      "to": "node_83",
+      "distance": 0.04,
       "duration": 1,
-      "elevation": -11,
+      "elevation": -3,
       "geometry": [
         [
           46.163894,
           11.049497
         ],
+        [
+          46.163719,
+          11.049961
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_1102580688_1",
+      "name": "",
+      "type": "slope",
+      "from": "node_83",
+      "to": "node_10",
+      "distance": 0.03,
+      "duration": 1,
+      "elevation": 1,
+      "geometry": [
         [
           46.163719,
           11.049961
@@ -5856,14 +6071,56 @@
       "difficulty": "blue"
     },
     {
-      "id": "piste_1134522599_1",
-      "name": "Piste 1134522599",
-      "type": "slope",
-      "from": "node_25",
-      "to": "node_87",
-      "distance": 0.05,
+      "id": "piste_1110543878_0",
+      "name": "",
+      "type": "walk",
+      "from": "node_21",
+      "to": "node_58",
+      "distance": 0.06,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -2,
+      "geometry": [
+        [
+          46.150107,
+          10.996589
+        ],
+        [
+          46.149647,
+          10.996328
+        ]
+      ],
+      "bidirectional": true
+    },
+    {
+      "id": "piste_1110543879_2",
+      "name": "",
+      "type": "walk",
+      "from": "node_15",
+      "to": "node_79",
+      "distance": 0.01,
+      "duration": 1,
+      "elevation": 2,
+      "geometry": [
+        [
+          46.147295,
+          10.997444
+        ],
+        [
+          46.147344,
+          10.997612
+        ]
+      ],
+      "bidirectional": true
+    },
+    {
+      "id": "piste_1134522599_1",
+      "name": "",
+      "type": "slope",
+      "from": "node_87",
+      "to": "node_88",
+      "distance": 0.03,
+      "duration": 1,
+      "elevation": -9,
       "geometry": [
         [
           46.149904,
@@ -5878,13 +6135,13 @@
     },
     {
       "id": "piste_1134522603_0",
-      "name": "Piste 1134522603",
+      "name": "",
       "type": "slope",
-      "from": "node_65",
-      "to": "node_90",
-      "distance": 0.05,
+      "from": "node_59",
+      "to": "node_91",
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -12,
       "geometry": [
         [
           46.148351,
@@ -5898,14 +6155,53 @@
       "difficulty": "red"
     },
     {
+      "id": "lift_1252971902",
+      "name": "Baby Express",
+      "type": "lift",
+      "from": "node_92",
+      "to": "node_93",
+      "distance": 0.42,
+      "duration": 2,
+      "elevation": 132,
+      "geometry": [
+        [
+          46.160551,
+          11.00209
+        ],
+        [
+          46.160086,
+          11.002138
+        ],
+        [
+          46.157937,
+          11.002359
+        ],
+        [
+          46.157483,
+          11.00242
+        ],
+        [
+          46.157019,
+          11.002483
+        ],
+        [
+          46.156764,
+          11.002517
+        ]
+      ],
+      "subtype": "gondola",
+      "bidirectional": true,
+      "operatingHours": "08:30-17:00"
+    },
+    {
       "id": "piste_1252972367_3",
-      "name": "Piste 1252972367",
+      "name": "",
       "type": "slope",
-      "from": "node_91",
-      "to": "node_50",
+      "from": "node_94",
+      "to": "node_43",
       "distance": 0.05,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -31,
       "geometry": [
         [
           46.15587,
@@ -5919,18 +6215,17 @@
           46.155812,
           11.003243
         ]
-      ],
-      "difficulty": "red"
+      ]
     },
     {
       "id": "piste_1252972368_1",
-      "name": "Piste 1252972368",
+      "name": "",
       "type": "slope",
-      "from": "node_62",
-      "to": "node_92",
-      "distance": 0.05,
+      "from": "node_54",
+      "to": "node_95",
+      "distance": 0.04,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -13,
       "geometry": [
         [
           46.159898,
@@ -5940,18 +6235,17 @@
           46.159927,
           11.002271
         ]
-      ],
-      "difficulty": "red"
+      ]
     },
     {
       "id": "piste_1252972981_0",
-      "name": "Piste 1252972981",
+      "name": "",
       "type": "slope",
-      "from": "node_17",
-      "to": "node_56",
-      "distance": 0.05,
+      "from": "node_19",
+      "to": "node_48",
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": 2,
       "geometry": [
         [
           46.140702,
@@ -5961,18 +6255,17 @@
           46.140542,
           11.015601
         ]
-      ],
-      "difficulty": "red"
+      ]
     },
     {
       "id": "piste_1252972981_3",
-      "name": "Piste 1252972981",
+      "name": "",
       "type": "slope",
-      "from": "node_56",
-      "to": "node_57",
-      "distance": 0.05,
+      "from": "node_48",
+      "to": "node_49",
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -11,
       "geometry": [
         [
           46.140557,
@@ -5982,18 +6275,17 @@
           46.140628,
           11.014953
         ]
-      ],
-      "difficulty": "red"
+      ]
     },
     {
       "id": "piste_1252972982_0",
-      "name": "Piste 1252972982",
+      "name": "",
       "type": "slope",
-      "from": "node_56",
-      "to": "node_17",
-      "distance": 0.05,
+      "from": "node_48",
+      "to": "node_19",
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -2,
       "geometry": [
         [
           46.140702,
@@ -6003,18 +6295,17 @@
           46.140775,
           11.015897
         ]
-      ],
-      "difficulty": "red"
+      ]
     },
     {
       "id": "piste_1252972982_1",
-      "name": "Piste 1252972982",
+      "name": "",
       "type": "slope",
-      "from": "node_17",
-      "to": "node_58",
+      "from": "node_19",
+      "to": "node_50",
       "distance": 0.15,
       "duration": 1,
-      "elevation": -24,
+      "elevation": -19,
       "geometry": [
         [
           46.140775,
@@ -6060,81 +6351,58 @@
           46.140971,
           11.0148
         ]
-      ],
-      "difficulty": "red"
+      ]
     },
     {
-      "id": "piste_1457408284_0",
-      "name": "K",
+      "id": "piste_1559403634_1",
+      "name": "Orsetto Bianco",
       "type": "slope",
-      "from": "node_35",
-      "to": "node_93",
-      "distance": 0.05,
+      "from": "node_80",
+      "to": "node_96",
+      "distance": 0.2,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -35,
       "geometry": [
         [
-          46.142176,
-          11.035664
+          46.147835,
+          10.996683
         ],
         [
-          46.141849,
-          11.035441
+          46.147864,
+          10.996363
+        ],
+        [
+          46.147968,
+          10.995944
+        ],
+        [
+          46.148106,
+          10.995694
+        ],
+        [
+          46.148628,
+          10.995441
+        ],
+        [
+          46.148904,
+          10.995335
+        ],
+        [
+          46.149119,
+          10.995423
         ]
       ],
-      "difficulty": "black"
+      "difficulty": "green"
     },
     {
-      "id": "walk_node_2_node_53",
-      "name": "Walk: Andalo - Doss Pelà (Base) ↔ Junction: Cacciatori 1",
-      "type": "walk",
-      "from": "node_2",
-      "to": "node_53",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.163574,
-          11.0056
-        ],
-        [
-          46.163277,
-          11.005994
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_4_node_9",
-      "name": "Walk: La Selletta - Cima Paganella (Base) ↔ Meriz - La Selletta (Summit / Top)",
-      "type": "walk",
-      "from": "node_4",
-      "to": "node_9",
-      "distance": 0.08,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.149112,
-          11.037548
-        ],
-        [
-          46.149815,
-          11.037572
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_4_node_25",
+      "id": "walk_node_4_node_87",
       "name": "Walk: La Selletta - Cima Paganella (Base) ↔ Pian Dosson - Selletta (Summit / Top)",
       "type": "walk",
       "from": "node_4",
-      "to": "node_25",
+      "to": "node_87",
       "distance": 0.13,
       "duration": 2,
-      "elevation": 0,
+      "elevation": 3,
       "bidirectional": true,
       "geometry": [
         [
@@ -6148,14 +6416,14 @@
       ]
     },
     {
-      "id": "walk_node_4_node_66",
-      "name": "Walk: La Selletta - Cima Paganella (Base) ↔ Junction: Dosso Larici",
+      "id": "walk_node_4_node_9",
+      "name": "Walk: La Selletta - Cima Paganella (Base) ↔ Meriz - La Selletta (Summit / Top)",
       "type": "walk",
       "from": "node_4",
-      "to": "node_66",
-      "distance": 0.06,
+      "to": "node_9",
+      "distance": 0.08,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 5,
       "bidirectional": true,
       "geometry": [
         [
@@ -6163,29 +6431,8 @@
           11.037548
         ],
         [
-          46.148734,
-          11.038081
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_4_node_89",
-      "name": "Walk: La Selletta - Cima Paganella (Base) ↔ Junction #90",
-      "type": "walk",
-      "from": "node_4",
-      "to": "node_89",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.149112,
-          11.037548
-        ],
-        [
-          46.149405,
-          11.0371
+          46.149815,
+          11.037572
         ]
       ]
     },
@@ -6197,7 +6444,7 @@
       "to": "node_7",
       "distance": 0.13,
       "duration": 2,
-      "elevation": 0,
+      "elevation": -6,
       "bidirectional": true,
       "geometry": [
         [
@@ -6211,48 +6458,6 @@
       ]
     },
     {
-      "id": "walk_node_6_node_81",
-      "name": "Walk: Albi de Mez - Cima Paganella (Base) ↔ Junction #82",
-      "type": "walk",
-      "from": "node_6",
-      "to": "node_81",
-      "distance": 0.07,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.147796,
-          11.023483
-        ],
-        [
-          46.148277,
-          11.023983
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_7_node_75",
-      "name": "Walk: Albi de Mez - Cima Paganella (Summit / Top) ↔ Junction: Panoramica",
-      "type": "walk",
-      "from": "node_7",
-      "to": "node_75",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.142805,
-          11.036932
-        ],
-        [
-          46.14274,
-          11.037456
-        ]
-      ]
-    },
-    {
       "id": "walk_node_8_node_13",
       "name": "Walk: Meriz - La Selletta (Base) ↔ Santel - Meriz (Summit / Top)",
       "type": "walk",
@@ -6260,7 +6465,7 @@
       "to": "node_13",
       "distance": 0.11,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 12,
       "bidirectional": true,
       "geometry": [
         [
@@ -6274,14 +6479,14 @@
       ]
     },
     {
-      "id": "walk_node_9_node_25",
+      "id": "walk_node_9_node_87",
       "name": "Walk: Meriz - La Selletta (Summit / Top) ↔ Pian Dosson - Selletta (Summit / Top)",
       "type": "walk",
       "from": "node_9",
-      "to": "node_25",
+      "to": "node_87",
       "distance": 0.1,
       "duration": 1,
-      "elevation": 0,
+      "elevation": -2,
       "bidirectional": true,
       "geometry": [
         [
@@ -6295,48 +6500,6 @@
       ]
     },
     {
-      "id": "walk_node_9_node_87",
-      "name": "Walk: Meriz - La Selletta (Summit / Top) ↔ Junction: Jana Granda (N)",
-      "type": "walk",
-      "from": "node_9",
-      "to": "node_87",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.149815,
-          11.037572
-        ],
-        [
-          46.149884,
-          11.036948
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_9_node_89",
-      "name": "Walk: Meriz - La Selletta (Summit / Top) ↔ Junction #90",
-      "type": "walk",
-      "from": "node_9",
-      "to": "node_89",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.149815,
-          11.037572
-        ],
-        [
-          46.149405,
-          11.0371
-        ]
-      ]
-    },
-    {
       "id": "walk_node_10_node_13",
       "name": "Walk: Meriz (Base) ↔ Santel - Meriz (Summit / Top)",
       "type": "walk",
@@ -6344,7 +6507,7 @@
       "to": "node_13",
       "distance": 0.09,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 2,
       "bidirectional": true,
       "geometry": [
         [
@@ -6358,56 +6521,98 @@
       ]
     },
     {
-      "id": "walk_node_14_node_30",
-      "name": "Walk: Salare Conca (Base) ↔ Junction: Cacciatori 2",
+      "id": "walk_node_14_node_96",
+      "name": "Walk: Teresat (Base) ↔ Junction: Orsetto Bianco",
       "type": "walk",
       "from": "node_14",
-      "to": "node_30",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.145063,
-          11.015512
-        ],
-        [
-          46.14506,
-          11.0161
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_14_node_84",
-      "name": "Walk: Salare Conca (Base) ↔ Junction: Skiweg lo Scoiattolo",
-      "type": "walk",
-      "from": "node_14",
-      "to": "node_84",
+      "to": "node_96",
       "distance": 0.03,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 2,
       "bidirectional": true,
       "geometry": [
         [
-          46.145063,
-          11.015512
+          46.149409,
+          10.995911
         ],
         [
-          46.145062,
-          11.01516
+          46.149207,
+          10.995572
         ]
       ]
     },
     {
-      "id": "walk_node_16_node_19",
-      "name": "Walk: Prati di Gaggia - Paganella 2 (Base) ↔ Laghet - Prati di Gaggia (Summit / Top)",
+      "id": "walk_node_14_node_18",
+      "name": "Walk: Teresat (Base) ↔ Prati di Gaggia - Paganella 2 (Base)",
       "type": "walk",
-      "from": "node_16",
-      "to": "node_19",
-      "distance": 0.05,
+      "from": "node_14",
+      "to": "node_18",
+      "distance": 0.09,
+      "duration": 1,
+      "elevation": 2,
+      "bidirectional": true,
+      "geometry": [
+        [
+          46.149409,
+          10.995911
+        ],
+        [
+          46.149764,
+          10.996984
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_14_node_21",
+      "name": "Walk: Teresat (Base) ↔ Laghet - Prati di Gaggia (Summit / Top)",
+      "type": "walk",
+      "from": "node_14",
+      "to": "node_21",
+      "distance": 0.09,
       "duration": 1,
       "elevation": 0,
+      "bidirectional": true,
+      "geometry": [
+        [
+          46.149409,
+          10.995911
+        ],
+        [
+          46.150107,
+          10.996589
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_14_node_85",
+      "name": "Walk: Teresat (Base) ↔ Junction #86",
+      "type": "walk",
+      "from": "node_14",
+      "to": "node_85",
+      "distance": 0.07,
+      "duration": 1,
+      "elevation": 4,
+      "bidirectional": true,
+      "geometry": [
+        [
+          46.149409,
+          10.995911
+        ],
+        [
+          46.149278,
+          10.996759
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_18_node_21",
+      "name": "Walk: Prati di Gaggia - Paganella 2 (Base) ↔ Laghet - Prati di Gaggia (Summit / Top)",
+      "type": "walk",
+      "from": "node_18",
+      "to": "node_21",
+      "distance": 0.05,
+      "duration": 1,
+      "elevation": -2,
       "bidirectional": true,
       "geometry": [
         [
@@ -6421,14 +6626,14 @@
       ]
     },
     {
-      "id": "walk_node_16_node_64",
-      "name": "Walk: Prati di Gaggia - Paganella 2 (Base) ↔ Junction: Gaggia",
+      "id": "walk_node_18_node_85",
+      "name": "Walk: Prati di Gaggia - Paganella 2 (Base) ↔ Junction #86",
       "type": "walk",
-      "from": "node_16",
-      "to": "node_64",
-      "distance": 0.05,
+      "from": "node_18",
+      "to": "node_85",
+      "distance": 0.06,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 2,
       "bidirectional": true,
       "geometry": [
         [
@@ -6436,41 +6641,20 @@
           10.996984
         ],
         [
-          46.149647,
-          10.996328
+          46.149278,
+          10.996759
         ]
       ]
     },
     {
-      "id": "walk_node_17_node_56",
+      "id": "walk_node_19_node_49",
       "name": "Walk: Prati di Gaggia - Paganella 2 (Summit / Top) ↔ Junction: Sant'Antonio 1",
       "type": "walk",
-      "from": "node_17",
-      "to": "node_56",
-      "distance": 0.03,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.140745,
-          11.015773
-        ],
-        [
-          46.140481,
-          11.015572
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_17_node_57",
-      "name": "Walk: Prati di Gaggia - Paganella 2 (Summit / Top) ↔ Junction: Sant'Antonio 1",
-      "type": "walk",
-      "from": "node_17",
-      "to": "node_57",
+      "from": "node_19",
+      "to": "node_49",
       "distance": 0.06,
       "duration": 1,
-      "elevation": 0,
+      "elevation": -9,
       "bidirectional": true,
       "geometry": [
         [
@@ -6484,14 +6668,14 @@
       ]
     },
     {
-      "id": "walk_node_18_node_26",
+      "id": "walk_node_20_node_92",
       "name": "Walk: Laghet - Prati di Gaggia (Base) ↔ Baby Express (Base)",
       "type": "walk",
-      "from": "node_18",
-      "to": "node_26",
+      "from": "node_20",
+      "to": "node_92",
       "distance": 0.13,
       "duration": 2,
-      "elevation": 0,
+      "elevation": -3,
       "bidirectional": true,
       "geometry": [
         [
@@ -6505,35 +6689,14 @@
       ]
     },
     {
-      "id": "walk_node_18_node_63",
-      "name": "Walk: Laghet - Prati di Gaggia (Base) ↔ Junction: Gaggia",
+      "id": "walk_node_21_node_85",
+      "name": "Walk: Laghet - Prati di Gaggia (Summit / Top) ↔ Junction #86",
       "type": "walk",
-      "from": "node_18",
-      "to": "node_63",
-      "distance": 0.04,
+      "from": "node_21",
+      "to": "node_85",
+      "distance": 0.09,
       "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.159465,
-          11.001549
-        ],
-        [
-          46.15949,
-          11.002036
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_19_node_64",
-      "name": "Walk: Laghet - Prati di Gaggia (Summit / Top) ↔ Junction: Gaggia",
-      "type": "walk",
-      "from": "node_19",
-      "to": "node_64",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
+      "elevation": 4,
       "bidirectional": true,
       "geometry": [
         [
@@ -6541,20 +6704,83 @@
           10.996589
         ],
         [
-          46.149647,
-          10.996328
+          46.149278,
+          10.996759
         ]
       ]
     },
     {
-      "id": "walk_node_20_node_26",
+      "id": "walk_node_38_node_86",
+      "name": "Walk: Junction: Olimpionica 1 ↔ Pian Dosson - Selletta (Base)",
+      "type": "walk",
+      "from": "node_38",
+      "to": "node_86",
+      "distance": 0.06,
+      "duration": 1,
+      "elevation": 15,
+      "bidirectional": true,
+      "geometry": [
+        [
+          46.154013,
+          11.016107
+        ],
+        [
+          46.154202,
+          11.016896
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_52_node_75",
+      "name": "Walk: Junction: Sant'Antonio 1 ↔ Sant'Antonio (Base)",
+      "type": "walk",
+      "from": "node_52",
+      "to": "node_75",
+      "distance": 0.04,
+      "duration": 1,
+      "elevation": -1,
+      "bidirectional": true,
+      "geometry": [
+        [
+          46.142133,
+          11.009779
+        ],
+        [
+          46.142408,
+          11.010204
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_55_node_95",
+      "name": "Walk: Junction: Gaggia ↔ Junction #96",
+      "type": "walk",
+      "from": "node_55",
+      "to": "node_95",
+      "distance": 0.05,
+      "duration": 1,
+      "elevation": -2,
+      "bidirectional": true,
+      "geometry": [
+        [
+          46.15949,
+          11.002036
+        ],
+        [
+          46.159927,
+          11.002271
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_56_node_92",
       "name": "Walk: Laghet - Doss (Base) ↔ Baby Express (Base)",
       "type": "walk",
-      "from": "node_20",
-      "to": "node_26",
+      "from": "node_56",
+      "to": "node_92",
       "distance": 0.09,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 3,
       "bidirectional": true,
       "geometry": [
         [
@@ -6568,371 +6794,14 @@
       ]
     },
     {
-      "id": "walk_node_21_node_61",
-      "name": "Walk: Laghet - Doss (Summit / Top) ↔ Junction: Gaggia",
-      "type": "walk",
-      "from": "node_21",
-      "to": "node_61",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.160711,
-          11.004425
-        ],
-        [
-          46.160291,
-          11.004849
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_22_node_60",
-      "name": "Walk: Sant'Antonio (Base) ↔ Junction: Sant'Antonio 1",
-      "type": "walk",
-      "from": "node_22",
-      "to": "node_60",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.142408,
-          11.010204
-        ],
-        [
-          46.142133,
-          11.009779
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_24_node_45",
-      "name": "Walk: Pian Dosson - Selletta (Base) ↔ Junction: Olimpionica 1",
-      "type": "walk",
-      "from": "node_24",
-      "to": "node_45",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.154202,
-          11.016896
-        ],
-        [
-          46.154013,
-          11.016107
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_25_node_87",
-      "name": "Walk: Pian Dosson - Selletta (Summit / Top) ↔ Junction: Jana Granda (N)",
-      "type": "walk",
-      "from": "node_25",
-      "to": "node_87",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.149925,
-          11.036269
-        ],
-        [
-          46.149884,
-          11.036948
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_30_node_31",
-      "name": "Walk: Junction: Cacciatori 2 ↔ Junction: Cacciatori 2",
-      "type": "walk",
-      "from": "node_30",
-      "to": "node_31",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.14506,
-          11.0161
-        ],
-        [
-          46.145548,
-          11.016352
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_32_node_44",
-      "name": "Walk: Junction: Cacciatori 2 ↔ Junction: Olimpionica 1",
-      "type": "walk",
-      "from": "node_32",
-      "to": "node_44",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.152417,
-          11.017051
-        ],
-        [
-          46.152737,
-          11.016511
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_34_node_75",
-      "name": "Walk: Junction: Olimpionica 3 ↔ Junction: Panoramica",
-      "type": "walk",
-      "from": "node_34",
-      "to": "node_75",
-      "distance": 0.07,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.142188,
-          11.03713
-        ],
-        [
-          46.14274,
-          11.037456
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_35_node_93",
-      "name": "Walk: Junction: Olimpionica 3 ↔ Junction: K",
-      "type": "walk",
-      "from": "node_35",
-      "to": "node_93",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.142176,
-          11.035664
-        ],
-        [
-          46.141849,
-          11.035441
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_37_node_38",
-      "name": "Walk: Junction: Olimpionica 3 ↔ Junction: Olimpionica 3",
-      "type": "walk",
-      "from": "node_37",
-      "to": "node_38",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.147038,
-          11.023915
-        ],
-        [
-          46.146788,
-          11.023465
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_38_node_40",
-      "name": "Walk: Junction: Olimpionica 3 ↔ Junction: Olimpionica 2 (H)",
-      "type": "walk",
-      "from": "node_38",
-      "to": "node_40",
-      "distance": 0.07,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.146788,
-          11.023465
-        ],
-        [
-          46.146775,
-          11.022573
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_54_node_80",
-      "name": "Walk: Junction: Sant'Antonio 1 ↔ Junction: Skiweg conca d'argento",
-      "type": "walk",
-      "from": "node_54",
-      "to": "node_80",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.138377,
-          11.02152
-        ],
-        [
-          46.13787,
-          11.021719
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_56_node_57",
-      "name": "Walk: Junction: Sant'Antonio 1 ↔ Junction: Sant'Antonio 1",
-      "type": "walk",
-      "from": "node_56",
-      "to": "node_57",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.140481,
-          11.015572
-        ],
-        [
-          46.140628,
-          11.014953
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_57_node_58",
-      "name": "Walk: Junction: Sant'Antonio 1 ↔ Junction: Sant'Antonio 1",
-      "type": "walk",
-      "from": "node_57",
-      "to": "node_58",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.140628,
-          11.014953
-        ],
-        [
-          46.140969,
-          11.014595
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_62_node_92",
-      "name": "Walk: Junction: Gaggia ↔ Junction #93",
-      "type": "walk",
-      "from": "node_62",
-      "to": "node_92",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.159898,
-          11.003019
-        ],
-        [
-          46.159927,
-          11.002271
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_63_node_92",
-      "name": "Walk: Junction: Gaggia ↔ Junction #93",
-      "type": "walk",
-      "from": "node_63",
-      "to": "node_92",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.15949,
-          11.002036
-        ],
-        [
-          46.159927,
-          11.002271
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_65_node_90",
-      "name": "Walk: Junction: Dosso Larici ↔ Junction #91",
+      "id": "walk_node_65_node_91",
+      "name": "Walk: Junction: Tre-Tre (selletta) ↔ Junction #92",
       "type": "walk",
       "from": "node_65",
-      "to": "node_90",
+      "to": "node_91",
       "distance": 0.04,
       "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.148165,
-          11.037062
-        ],
-        [
-          46.148479,
-          11.036705
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_66_node_67",
-      "name": "Walk: Junction: Dosso Larici ↔ Junction: Dosso Larici",
-      "type": "walk",
-      "from": "node_66",
-      "to": "node_67",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.148734,
-          11.038081
-        ],
-        [
-          46.148683,
-          11.038835
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_71_node_90",
-      "name": "Walk: Junction: Tre-Tre (selletta) ↔ Junction #91",
-      "type": "walk",
-      "from": "node_71",
-      "to": "node_90",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
+      "elevation": 8,
       "bidirectional": true,
       "geometry": [
         [
@@ -6942,48 +6811,6 @@
         [
           46.148479,
           11.036705
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_73_node_82",
-      "name": "Walk: Junction: Tre-Tre (selletta) ↔ Junction #83",
-      "type": "walk",
-      "from": "node_73",
-      "to": "node_82",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.148978,
-          11.025303
-        ],
-        [
-          46.148622,
-          11.024784
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_87_node_89",
-      "name": "Walk: Junction: Jana Granda (N) ↔ Junction #90",
-      "type": "walk",
-      "from": "node_87",
-      "to": "node_89",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.149884,
-          11.036948
-        ],
-        [
-          46.149405,
-          11.0371
         ]
       ]
     }

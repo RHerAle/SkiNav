@@ -2,515 +2,1241 @@
   "id": "aprica",
   "name": "Aprica",
   "country": "Italy",
+  "countryCode": "IT",
   "flag": "🇮🇹",
+  "timezone": "Europe/Rome",
+  "season": {
+    "start": "12-01",
+    "end": "04-15",
+    "source": "Ventana genérica del 1 de diciembre al 15 de abril, sin fechas propias de la estación"
+  },
   "bounds": [
     [
-      46.1332,
-      10.1366
+      46.1191,
+      10.1332
     ],
     [
-      46.1597,
-      10.172
+      46.1604,
+      10.1841
     ]
   ],
   "center": [
-    46.1469,
-    10.155
+    46.1411,
+    10.1584
   ],
   "stats": {
-    "slopes": "13.7 km",
-    "lifts": 7,
-    "elevation": "1180m - 2300m",
-    "drop": "1120m"
+    "slopes": "34.1 km",
+    "lifts": 14,
+    "elevation": "1157m - 2254m",
+    "drop": "1097m"
+  },
+  "sources": {
+    "osm": "2026-12-03T01:52:59Z",
+    "elevation": "Copernicus GLO-30",
+    "elevationNotice": "produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.",
+    "generated": "2026-12-03"
   },
   "nodes": [
     {
       "id": "node_0",
-      "name": "Palabione (Base)",
-      "lat": 46.151671,
-      "lng": 10.154303,
-      "type": "station"
+      "name": "Junction: Salina",
+      "lat": 46.132924,
+      "lng": 10.16749,
+      "type": "intersection",
+      "ele": 1986
     },
     {
       "id": "node_1",
-      "name": "Palabione (Summit / Top)",
-      "lat": 46.13958,
-      "lng": 10.159135,
-      "type": "station"
+      "name": "Junction: Salina",
+      "lat": 46.134744,
+      "lng": 10.16659,
+      "type": "intersection",
+      "ele": 1889
     },
     {
       "id": "node_2",
-      "name": "Alpe Vago (Base)",
-      "lat": 46.151948,
-      "lng": 10.157375,
-      "type": "station"
+      "name": "Junction: Salina",
+      "lat": 46.135836,
+      "lng": 10.166242,
+      "type": "intersection",
+      "ele": 1841
     },
     {
       "id": "node_3",
-      "name": "Alpe Vago (Summit / Top)",
-      "lat": 46.149498,
-      "lng": 10.158861,
-      "type": "station"
+      "name": "Junction: Salina",
+      "lat": 46.136447,
+      "lng": 10.165273,
+      "type": "intersection",
+      "ele": 1801
     },
     {
       "id": "node_4",
-      "name": "Palabione (Base)",
-      "lat": 46.140409,
-      "lng": 10.158847,
-      "type": "station"
+      "name": "Salina (Base)",
+      "lat": 46.14043,
+      "lng": 10.159922,
+      "type": "station",
+      "ele": 1674
     },
     {
       "id": "node_5",
-      "name": "San Pietro (Base)",
-      "lat": 46.152815,
-      "lng": 10.158599,
-      "type": "station"
+      "name": "Junction: Salina",
+      "lat": 46.140558,
+      "lng": 10.159291,
+      "type": "intersection",
+      "ele": 1669
     },
     {
       "id": "node_6",
-      "name": "San Pietro (Summit / Top)",
-      "lat": 46.149483,
-      "lng": 10.16049,
-      "type": "station"
+      "name": "Palabione (Base)",
+      "lat": 46.151671,
+      "lng": 10.154303,
+      "type": "station",
+      "ele": 1179
     },
     {
       "id": "node_7",
-      "name": "Quadri (Summit / Top)",
-      "lat": 46.150532,
-      "lng": 10.159417,
-      "type": "station"
+      "name": "Palabione (Summit / Top)",
+      "lat": 46.139689,
+      "lng": 10.159074,
+      "type": "station",
+      "ele": 1674
     },
     {
       "id": "node_8",
-      "name": "Fantaski (Base)",
-      "lat": 46.152061,
-      "lng": 10.157759,
-      "type": "station"
-    },
-    {
-      "id": "node_9",
-      "name": "Fantaski (Summit / Top)",
-      "lat": 46.151633,
-      "lng": 10.158015,
-      "type": "station"
-    },
-    {
-      "id": "node_10",
-      "name": "Cucciolo (Summit / Top)",
-      "lat": 46.151984,
-      "lng": 10.158417,
-      "type": "station"
-    },
-    {
-      "id": "node_11",
-      "name": "Kip Baradello (Mid-Station / Hub)",
-      "lat": 46.154735,
-      "lng": 10.167041,
-      "type": "station"
-    },
-    {
-      "id": "node_12",
       "name": "Junction: Collegamento Magnolta - B",
       "lat": 46.146354,
       "lng": 10.147692,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1314
     },
     {
-      "id": "node_13",
+      "id": "node_9",
       "name": "Junction: Collegamento Magnolta - B",
       "lat": 46.14753,
       "lng": 10.149401,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1292
+    },
+    {
+      "id": "node_10",
+      "name": "Dosso Pasò (Base)",
+      "lat": 46.129353,
+      "lng": 10.164755,
+      "type": "station",
+      "ele": 2037
+    },
+    {
+      "id": "node_11",
+      "name": "Dosso Pasò (Summit / Top)",
+      "lat": 46.124069,
+      "lng": 10.166633,
+      "type": "station",
+      "ele": 2254
+    },
+    {
+      "id": "node_12",
+      "name": "Alpe Vago (Base)",
+      "lat": 46.151948,
+      "lng": 10.157375,
+      "type": "station",
+      "ele": 1193
+    },
+    {
+      "id": "node_13",
+      "name": "Alpe Vago (Summit / Top)",
+      "lat": 46.149498,
+      "lng": 10.158861,
+      "type": "station",
+      "ele": 1253
+    },
+    {
+      "id": "node_14",
+      "name": "Stella Alpina (Base)",
+      "lat": 46.139524,
+      "lng": 10.159379,
+      "type": "station",
+      "ele": 1677
     },
     {
       "id": "node_15",
-      "name": "Junction: Magnolta Inferiore",
-      "lat": 46.138202,
-      "lng": 10.141607,
-      "type": "intersection"
+      "name": "Stella Alpina (Summit / Top)",
+      "lat": 46.128797,
+      "lng": 10.164255,
+      "type": "station",
+      "ele": 2045
     },
     {
       "id": "node_16",
-      "name": "Junction: Magnolta Inferiore",
-      "lat": 46.144718,
-      "lng": 10.144555,
-      "type": "intersection"
+      "name": "Baradello - Piana Galli (Base)",
+      "lat": 46.155379,
+      "lng": 10.166493,
+      "type": "station",
+      "ele": 1157
     },
     {
       "id": "node_17",
-      "name": "Junction: Magnolta Inferiore",
-      "lat": 46.146709,
-      "lng": 10.145198,
-      "type": "intersection"
+      "name": "Baradello - Piana Galli (Summit / Top)",
+      "lat": 46.137371,
+      "lng": 10.17633,
+      "type": "station",
+      "ele": 1969
     },
     {
       "id": "node_18",
-      "name": "Junction: Magnolta Inferiore",
-      "lat": 46.14919,
-      "lng": 10.146449,
-      "type": "intersection"
+      "name": "Junction: Superpanoramica",
+      "lat": 46.137543,
+      "lng": 10.17578,
+      "type": "intersection",
+      "ele": 1960
     },
     {
       "id": "node_19",
-      "name": "Junction: B del Palabione",
-      "lat": 46.140605,
-      "lng": 10.156472,
-      "type": "intersection"
+      "name": "Junction: Superpanoramica",
+      "lat": 46.137004,
+      "lng": 10.168111,
+      "type": "intersection",
+      "ele": 1843
     },
     {
       "id": "node_20",
-      "name": "Junction: B del Palabione",
-      "lat": 46.143009,
-      "lng": 10.151463,
-      "type": "intersection"
+      "name": "Junction: Superpanoramica",
+      "lat": 46.137184,
+      "lng": 10.167387,
+      "type": "intersection",
+      "ele": 1823
     },
     {
       "id": "node_21",
-      "name": "Junction: Collegamento B - Magnolta",
-      "lat": 46.145242,
-      "lng": 10.147551,
-      "type": "intersection"
+      "name": "Junction: Superpanoramica",
+      "lat": 46.143957,
+      "lng": 10.174717,
+      "type": "intersection",
+      "ele": 1665
     },
     {
       "id": "node_22",
-      "name": "Junction: Collegamento B - Magnolta",
-      "lat": 46.144257,
-      "lng": 10.147091,
-      "type": "intersection"
+      "name": "Junction: Superpanoramica",
+      "lat": 46.146523,
+      "lng": 10.177124,
+      "type": "intersection",
+      "ele": 1617
     },
     {
       "id": "node_23",
-      "name": "Junction: C del Palabione",
-      "lat": 46.140682,
-      "lng": 10.157735,
-      "type": "intersection"
+      "name": "Junction: Superpanoramica",
+      "lat": 46.147214,
+      "lng": 10.172866,
+      "type": "intersection",
+      "ele": 1501
     },
     {
       "id": "node_24",
-      "name": "Junction: C del Palabione",
-      "lat": 46.14315,
-      "lng": 10.155172,
-      "type": "intersection"
+      "name": "Junction: Superpanoramica",
+      "lat": 46.150974,
+      "lng": 10.164155,
+      "type": "intersection",
+      "ele": 1252
     },
     {
       "id": "node_25",
-      "name": "Junction: C del Palabione",
-      "lat": 46.144237,
-      "lng": 10.15671,
-      "type": "intersection"
+      "name": "Junction: Superpanoramica",
+      "lat": 46.151771,
+      "lng": 10.162662,
+      "type": "intersection",
+      "ele": 1217
     },
     {
       "id": "node_26",
-      "name": "Junction: K",
-      "lat": 46.145164,
-      "lng": 10.161813,
-      "type": "intersection"
+      "name": "Junction: Superpanoramica",
+      "lat": 46.152286,
+      "lng": 10.162935,
+      "type": "intersection",
+      "ele": 1210
     },
     {
       "id": "node_27",
-      "name": "Junction: K",
-      "lat": 46.149012,
-      "lng": 10.16157,
-      "type": "intersection"
+      "name": "Kip Baradello (Base)",
+      "lat": 46.15493,
+      "lng": 10.16685,
+      "type": "station",
+      "ele": 1162
     },
     {
       "id": "node_28",
-      "name": "Junction: C del Palabione",
-      "lat": 46.145531,
-      "lng": 10.15722,
-      "type": "intersection"
+      "name": "Junction: Direttissima",
+      "lat": 46.147048,
+      "lng": 10.170645,
+      "type": "intersection",
+      "ele": 1485
     },
     {
       "id": "node_29",
-      "name": "Junction: C del Palabione",
-      "lat": 46.14653,
-      "lng": 10.153296,
-      "type": "intersection"
+      "name": "Junction: Valscesa Ovest",
+      "lat": 46.140186,
+      "lng": 10.179145,
+      "type": "intersection",
+      "ele": 1879
     },
     {
       "id": "node_30",
-      "name": "Junction: C del Palabione",
-      "lat": 46.147957,
-      "lng": 10.153477,
-      "type": "intersection"
+      "name": "Junction: Collegamento alto Palabione - Baradello - Palabione",
+      "lat": 46.136613,
+      "lng": 10.166675,
+      "type": "intersection",
+      "ele": 1825
     },
     {
       "id": "node_31",
-      "name": "Junction: C del Palabione",
-      "lat": 46.149007,
-      "lng": 10.155557,
-      "type": "intersection"
+      "name": "Salina (Summit / Top)",
+      "lat": 46.132522,
+      "lng": 10.167632,
+      "type": "station",
+      "ele": 2003
     },
     {
       "id": "node_32",
-      "name": "Junction: Campetti",
-      "lat": 46.150135,
-      "lng": 10.160611,
-      "type": "intersection"
+      "name": "Junction: Medici",
+      "lat": 46.134072,
+      "lng": 10.165412,
+      "type": "intersection",
+      "ele": 1885
     },
     {
       "id": "node_33",
-      "name": "Junction: Campetti",
-      "lat": 46.151955,
-      "lng": 10.159636,
-      "type": "intersection"
+      "name": "Junction: Medici",
+      "lat": 46.136975,
+      "lng": 10.162409,
+      "type": "intersection",
+      "ele": 1776
     },
     {
       "id": "node_34",
-      "name": "Junction: Campetti",
-      "lat": 46.152831,
-      "lng": 10.158996,
-      "type": "intersection"
+      "name": "Junction: Dosso Pasò (Valletta)",
+      "lat": 46.126056,
+      "lng": 10.165805,
+      "type": "intersection",
+      "ele": 2177
     },
     {
       "id": "node_35",
-      "name": "Junction: Collegamento Magnolta - B",
-      "lat": 46.144773,
-      "lng": 10.145404,
-      "type": "intersection"
+      "name": "Junction: Collegamento Granvia del Gallo Palabione - Magnolta",
+      "lat": 46.128732,
+      "lng": 10.16154,
+      "type": "intersection",
+      "ele": 2022
     },
     {
       "id": "node_36",
-      "name": "Junction: Collegamento Magnolta - B",
-      "lat": 46.144862,
-      "lng": 10.146477,
-      "type": "intersection"
+      "name": "Junction: Lago Palabione",
+      "lat": 46.132494,
+      "lng": 10.162837,
+      "type": "intersection",
+      "ele": 1908
     },
     {
       "id": "node_37",
-      "name": "Junction: Variante dell'Orso",
-      "lat": 46.145215,
-      "lng": 10.149706,
-      "type": "intersection"
+      "name": "Junction: Dosso Pasò (Valletta)",
+      "lat": 46.127491,
+      "lng": 10.162729,
+      "type": "intersection",
+      "ele": 2059
     },
     {
       "id": "node_38",
-      "name": "Junction: B del Palabione",
-      "lat": 46.147841,
-      "lng": 10.150062,
-      "type": "intersection"
+      "name": "Magnolta (Base)",
+      "lat": 46.149208,
+      "lng": 10.146424,
+      "type": "station",
+      "ele": 1215
     },
     {
       "id": "node_39",
-      "name": "Junction: Benedetti",
-      "lat": 46.143652,
-      "lng": 10.160155,
-      "type": "intersection"
+      "name": "Magnolta (Summit / Top)",
+      "lat": 46.132711,
+      "lng": 10.140053,
+      "type": "station",
+      "ele": 1875
     },
     {
       "id": "node_40",
-      "name": "Junction: C del Palabione",
-      "lat": 46.144473,
-      "lng": 10.158116,
-      "type": "intersection"
+      "name": "Junction: Magnolta Inferiore",
+      "lat": 46.138202,
+      "lng": 10.141607,
+      "type": "intersection",
+      "ele": 1697
     },
     {
       "id": "node_41",
-      "name": "Junction: B del Palabione",
-      "lat": 46.148631,
-      "lng": 10.151836,
-      "type": "intersection"
+      "name": "Junction: Magnolta Inferiore",
+      "lat": 46.144718,
+      "lng": 10.144555,
+      "type": "intersection",
+      "ele": 1350
     },
     {
       "id": "node_42",
-      "name": "Junction: Collegamento Campetti - Baradello",
-      "lat": 46.151744,
-      "lng": 10.162589,
-      "type": "intersection"
+      "name": "Junction: Magnolta Inferiore",
+      "lat": 46.146709,
+      "lng": 10.145198,
+      "type": "intersection",
+      "ele": 1290
     },
     {
       "id": "node_43",
-      "name": "Junction: Collegamento B - Magnolta",
-      "lat": 46.145608,
-      "lng": 10.145406,
-      "type": "intersection"
+      "name": "Junction: Roccolo",
+      "lat": 46.131914,
+      "lng": 10.141776,
+      "type": "intersection",
+      "ele": 1894
     },
     {
       "id": "node_44",
-      "name": "Junction: Collegamento Baradello - Campetti",
-      "lat": 46.150722,
-      "lng": 10.163035,
-      "type": "intersection"
+      "name": "Junction: Roccolo",
+      "lat": 46.132158,
+      "lng": 10.141078,
+      "type": "intersection",
+      "ele": 1885
     },
     {
       "id": "node_45",
-      "name": "Junction: B del Palabione",
-      "lat": 46.145936,
-      "lng": 10.148224,
-      "type": "intersection"
+      "name": "Junction: Roccolo",
+      "lat": 46.137998,
+      "lng": 10.142349,
+      "type": "intersection",
+      "ele": 1692
     },
     {
       "id": "node_46",
-      "name": "Junction: Collegamento Magnolta - B",
-      "lat": 46.144428,
-      "lng": 10.146786,
-      "type": "intersection"
+      "name": "Piana Galli (Base)",
+      "lat": 46.133025,
+      "lng": 10.138196,
+      "type": "station",
+      "ele": 1859
     },
     {
       "id": "node_47",
-      "name": "Junction: Benedetti",
-      "lat": 46.140567,
-      "lng": 10.159344,
-      "type": "intersection"
+      "name": "Piana Galli (Summit / Top)",
+      "lat": 46.126277,
+      "lng": 10.150696,
+      "type": "station",
+      "ele": 2060
     },
     {
       "id": "node_48",
-      "name": "Junction: Collegamento Baradello - Campetti",
-      "lat": 46.15098,
-      "lng": 10.163823,
-      "type": "intersection"
+      "name": "Junction: Piana dei Galli",
+      "lat": 46.128217,
+      "lng": 10.148103,
+      "type": "intersection",
+      "ele": 1989
     },
     {
       "id": "node_49",
-      "name": "Junction: Collegamento B - Magnolta",
-      "lat": 46.146395,
-      "lng": 10.145297,
-      "type": "intersection"
+      "name": "Palabione (Base)",
+      "lat": 46.140258,
+      "lng": 10.158964,
+      "type": "station",
+      "ele": 1666
     },
     {
       "id": "node_50",
-      "name": "Junction: Collegamento B - Magnolta",
-      "lat": 46.146063,
-      "lng": 10.145432,
-      "type": "intersection"
+      "name": "Junction: B del Palabione",
+      "lat": 46.140605,
+      "lng": 10.156472,
+      "type": "intersection",
+      "ele": 1632
     },
     {
       "id": "node_51",
-      "name": "Junction: Benedetti",
-      "lat": 46.145075,
-      "lng": 10.161368,
-      "type": "intersection"
+      "name": "Junction: B del Palabione",
+      "lat": 46.143009,
+      "lng": 10.151463,
+      "type": "intersection",
+      "ele": 1471
     },
     {
       "id": "node_52",
-      "name": "Junction: Medici",
-      "lat": 46.140483,
-      "lng": 10.159913,
-      "type": "intersection"
+      "name": "Junction: Benedetti",
+      "lat": 46.125978,
+      "lng": 10.167355,
+      "type": "intersection",
+      "ele": 2209
     },
     {
       "id": "node_53",
-      "name": "Junction: B del Palabione",
-      "lat": 46.140526,
-      "lng": 10.156979,
-      "type": "intersection"
+      "name": "Junction: Benedetti",
+      "lat": 46.129546,
+      "lng": 10.166274,
+      "type": "intersection",
+      "ele": 2064
     },
     {
       "id": "node_54",
-      "name": "Junction: B del Palabione",
-      "lat": 46.143115,
-      "lng": 10.150865,
-      "type": "intersection"
+      "name": "Junction: Benedetti",
+      "lat": 46.12988,
+      "lng": 10.165183,
+      "type": "intersection",
+      "ele": 2021
     },
     {
       "id": "node_55",
-      "name": "Junction: B del Palabione",
-      "lat": 46.145022,
-      "lng": 10.148368,
-      "type": "intersection"
+      "name": "Junction: Benedetti",
+      "lat": 46.132425,
+      "lng": 10.16456,
+      "type": "intersection",
+      "ele": 1924
     },
     {
       "id": "node_56",
-      "name": "Junction: B del Palabione",
-      "lat": 46.145424,
-      "lng": 10.147967,
-      "type": "intersection"
+      "name": "Junction: Collegamento B - Magnolta",
+      "lat": 46.145242,
+      "lng": 10.147551,
+      "type": "intersection",
+      "ele": 1346
     },
     {
       "id": "node_57",
-      "name": "Junction: B del Palabione",
-      "lat": 46.149157,
-      "lng": 10.15321,
-      "type": "intersection"
+      "name": "Junction: Collegamento B - Magnolta",
+      "lat": 46.144257,
+      "lng": 10.147091,
+      "type": "intersection",
+      "ele": 1348
     },
     {
       "id": "node_58",
-      "name": "Junction: B del Palabione",
-      "lat": 46.149615,
-      "lng": 10.153477,
-      "type": "intersection"
+      "name": "Junction: C del Palabione",
+      "lat": 46.140682,
+      "lng": 10.157735,
+      "type": "intersection",
+      "ele": 1645
     },
     {
       "id": "node_59",
-      "name": "Junction: B del Palabione",
-      "lat": 46.150361,
-      "lng": 10.154802,
-      "type": "intersection"
+      "name": "Junction: C del Palabione",
+      "lat": 46.14315,
+      "lng": 10.155172,
+      "type": "intersection",
+      "ele": 1577
     },
     {
       "id": "node_60",
-      "name": "Junction: B del Palabione",
-      "lat": 46.151008,
-      "lng": 10.154877,
-      "type": "intersection"
+      "name": "Junction: C del Palabione",
+      "lat": 46.144237,
+      "lng": 10.15671,
+      "type": "intersection",
+      "ele": 1540
     },
     {
       "id": "node_61",
-      "name": "Junction: C del Palabione",
-      "lat": 46.140589,
-      "lng": 10.158304,
-      "type": "intersection"
+      "name": "Junction: K",
+      "lat": 46.145164,
+      "lng": 10.161813,
+      "type": "intersection",
+      "ele": 1474
     },
     {
       "id": "node_62",
-      "name": "Junction: C del Palabione",
-      "lat": 46.144404,
-      "lng": 10.157647,
-      "type": "intersection"
+      "name": "Junction: K",
+      "lat": 46.149012,
+      "lng": 10.16157,
+      "type": "intersection",
+      "ele": 1285
     },
     {
       "id": "node_63",
-      "name": "Junction: Collegamento Campetti - Palabione",
-      "lat": 46.149926,
-      "lng": 10.160082,
-      "type": "intersection"
+      "name": "Junction: C del Palabione",
+      "lat": 46.145531,
+      "lng": 10.15722,
+      "type": "intersection",
+      "ele": 1485
     },
     {
       "id": "node_64",
-      "name": "Junction: Collegamento A Palabione - Baradello",
-      "lat": 46.140944,
-      "lng": 10.160025,
-      "type": "intersection"
+      "name": "Junction: C del Palabione",
+      "lat": 46.14653,
+      "lng": 10.153296,
+      "type": "intersection",
+      "ele": 1413
     },
     {
       "id": "node_65",
-      "name": "Junction: Collegamento Campetti - Baradello",
-      "lat": 46.152226,
-      "lng": 10.162889,
-      "type": "intersection"
+      "name": "Junction: C del Palabione",
+      "lat": 46.149007,
+      "lng": 10.155557,
+      "type": "intersection",
+      "ele": 1276
     },
     {
       "id": "node_66",
-      "name": "Junction: Collegamento Baradello - Campetti",
-      "lat": 46.150744,
-      "lng": 10.162326,
-      "type": "intersection"
+      "name": "San Pietro (Base)",
+      "lat": 46.152837,
+      "lng": 10.158918,
+      "type": "station",
+      "ele": 1191
     },
     {
       "id": "node_67",
-      "name": "Junction: Campetti",
-      "lat": 46.150886,
-      "lng": 10.158256,
-      "type": "intersection"
+      "name": "San Pietro (Summit / Top)",
+      "lat": 46.149483,
+      "lng": 10.16049,
+      "type": "station",
+      "ele": 1258
     },
     {
       "id": "node_68",
       "name": "Junction: Campetti",
+      "lat": 46.150155,
+      "lng": 10.16059,
+      "type": "intersection",
+      "ele": 1241
+    },
+    {
+      "id": "node_69",
+      "name": "Junction: Campetti",
+      "lat": 46.151998,
+      "lng": 10.159559,
+      "type": "intersection",
+      "ele": 1202
+    },
+    {
+      "id": "node_70",
+      "name": "Quadri (Base)",
+      "lat": 46.15281,
+      "lng": 10.158553,
+      "type": "station",
+      "ele": 1190
+    },
+    {
+      "id": "node_71",
+      "name": "Quadri (Summit / Top)",
+      "lat": 46.150532,
+      "lng": 10.159417,
+      "type": "station",
+      "ele": 1227
+    },
+    {
+      "id": "node_72",
+      "name": "Fantaski (Base)",
+      "lat": 46.152061,
+      "lng": 10.157759,
+      "type": "station",
+      "ele": 1194
+    },
+    {
+      "id": "node_73",
+      "name": "Fantaski (Summit / Top)",
+      "lat": 46.151633,
+      "lng": 10.158015,
+      "type": "station",
+      "ele": 1200
+    },
+    {
+      "id": "node_74",
+      "name": "Junction: Collegamento Magnolta - B",
+      "lat": 46.144773,
+      "lng": 10.145404,
+      "type": "intersection",
+      "ele": 1351
+    },
+    {
+      "id": "node_75",
+      "name": "Junction: Collegamento Magnolta - B",
+      "lat": 46.144862,
+      "lng": 10.146477,
+      "type": "intersection",
+      "ele": 1338
+    },
+    {
+      "id": "node_76",
+      "name": "Cucciolo (Summit / Top)",
+      "lat": 46.151984,
+      "lng": 10.158417,
+      "type": "station",
+      "ele": 1197
+    },
+    {
+      "id": "node_77",
+      "name": "Junction: Collegamento Granvia del Gallo Magnolta - Palabione",
+      "lat": 46.128529,
+      "lng": 10.148238,
+      "type": "intersection",
+      "ele": 1987
+    },
+    {
+      "id": "node_78",
+      "name": "Junction: Collegamento Granvia del Gallo Magnolta - Palabione",
+      "lat": 46.128475,
+      "lng": 10.150429,
+      "type": "intersection",
+      "ele": 1973
+    },
+    {
+      "id": "node_79",
+      "name": "Junction: Collegamento Granvia del Gallo Palabione - Magnolta",
+      "lat": 46.128836,
+      "lng": 10.161178,
+      "type": "intersection",
+      "ele": 2018
+    },
+    {
+      "id": "node_80",
+      "name": "Junction: Collegamento Granvia del Gallo Palabione - Magnolta",
+      "lat": 46.129994,
+      "lng": 10.15766,
+      "type": "intersection",
+      "ele": 2000
+    },
+    {
+      "id": "node_81",
+      "name": "Junction: Collegamento A Palabione - Baradello",
+      "lat": 46.140974,
+      "lng": 10.160488,
+      "type": "intersection",
+      "ele": 1654
+    },
+    {
+      "id": "node_82",
+      "name": "Junction: Collegamento A Palabione - Baradello",
+      "lat": 46.146766,
+      "lng": 10.170044,
+      "type": "intersection",
+      "ele": 1488
+    },
+    {
+      "id": "node_83",
+      "name": "Junction: Benedetti",
+      "lat": 46.124323,
+      "lng": 10.167764,
+      "type": "intersection",
+      "ele": 2249
+    },
+    {
+      "id": "node_84",
+      "name": "Junction: Variante dell'Orso",
+      "lat": 46.145215,
+      "lng": 10.149706,
+      "type": "intersection",
+      "ele": 1385
+    },
+    {
+      "id": "node_85",
+      "name": "Junction: Collegamento Granvia del Gallo Magnolta - Palabione",
+      "lat": 46.128933,
+      "lng": 10.151788,
+      "type": "intersection",
+      "ele": 1964
+    },
+    {
+      "id": "node_86",
+      "name": "Junction: Collegamento Granvia del Gallo Magnolta - Palabione",
+      "lat": 46.134136,
+      "lng": 10.161752,
+      "type": "intersection",
+      "ele": 1842
+    },
+    {
+      "id": "node_87",
+      "name": "Junction: B del Palabione",
+      "lat": 46.147841,
+      "lng": 10.150062,
+      "type": "intersection",
+      "ele": 1279
+    },
+    {
+      "id": "node_88",
+      "name": "Junction: Collegamento Granvia del Gallo Magnolta - Palabione",
+      "lat": 46.126586,
+      "lng": 10.149862,
+      "type": "intersection",
+      "ele": 2038
+    },
+    {
+      "id": "node_89",
+      "name": "Junction: Collegamento A Palabione - Baradello",
+      "lat": 46.146965,
+      "lng": 10.171513,
+      "type": "intersection",
+      "ele": 1493
+    },
+    {
+      "id": "node_90",
+      "name": "Junction: Benedetti",
+      "lat": 46.143652,
+      "lng": 10.160155,
+      "type": "intersection",
+      "ele": 1541
+    },
+    {
+      "id": "node_91",
+      "name": "Junction: C del Palabione",
+      "lat": 46.144473,
+      "lng": 10.158116,
+      "type": "intersection",
+      "ele": 1513
+    },
+    {
+      "id": "node_92",
+      "name": "Junction: B del Palabione",
+      "lat": 46.148631,
+      "lng": 10.151836,
+      "type": "intersection",
+      "ele": 1269
+    },
+    {
+      "id": "node_93",
+      "name": "Junction: Collegamento B - Magnolta",
+      "lat": 46.145608,
+      "lng": 10.145406,
+      "type": "intersection",
+      "ele": 1314
+    },
+    {
+      "id": "node_94",
+      "name": "Junction: Collegamento Baradello - Campetti",
+      "lat": 46.150722,
+      "lng": 10.163035,
+      "type": "intersection",
+      "ele": 1240
+    },
+    {
+      "id": "node_95",
+      "name": "Kip Baradello (Summit / Top)",
+      "lat": 46.154604,
+      "lng": 10.167093,
+      "type": "station",
+      "ele": 1170
+    },
+    {
+      "id": "node_96",
+      "name": "Junction: Benedetti",
+      "lat": 46.124134,
+      "lng": 10.167392,
+      "type": "intersection",
+      "ele": 2251
+    },
+    {
+      "id": "node_97",
+      "name": "Junction: Dosso Pasò (Valletta)",
+      "lat": 46.128561,
+      "lng": 10.164017,
+      "type": "intersection",
+      "ele": 2046
+    },
+    {
+      "id": "node_98",
+      "name": "Junction: Collegamento Granvia del Gallo Magnolta - Palabione",
+      "lat": 46.13528,
+      "lng": 10.162097,
+      "type": "intersection",
+      "ele": 1809
+    },
+    {
+      "id": "node_99",
+      "name": "Junction: B del Palabione",
+      "lat": 46.145936,
+      "lng": 10.148224,
+      "type": "intersection",
+      "ele": 1334
+    },
+    {
+      "id": "node_100",
+      "name": "Junction: Collegamento Magnolta - B",
+      "lat": 46.144428,
+      "lng": 10.146786,
+      "type": "intersection",
+      "ele": 1347
+    },
+    {
+      "id": "node_101",
+      "name": "Junction: Collegamento A Palabione - Baradello",
+      "lat": 46.147124,
+      "lng": 10.172579,
+      "type": "intersection",
+      "ele": 1501
+    },
+    {
+      "id": "node_102",
+      "name": "Junction: Collegamento Baradello - Campetti",
+      "lat": 46.150971,
+      "lng": 10.163783,
+      "type": "intersection",
+      "ele": 1247
+    },
+    {
+      "id": "node_103",
+      "name": "Junction: Collegamento Granvia del Gallo Palabione - Magnolta",
+      "lat": 46.130708,
+      "lng": 10.156621,
+      "type": "intersection",
+      "ele": 1997
+    },
+    {
+      "id": "node_104",
+      "name": "Junction: Collegamento Granvia del Gallo Magnolta - Palabione",
+      "lat": 46.128642,
+      "lng": 10.151125,
+      "type": "intersection",
+      "ele": 1968
+    },
+    {
+      "id": "node_105",
+      "name": "Junction: Lago Palabione",
+      "lat": 46.135624,
+      "lng": 10.16223,
+      "type": "intersection",
+      "ele": 1801
+    },
+    {
+      "id": "node_106",
+      "name": "Junction: Lago Palabione",
+      "lat": 46.139381,
+      "lng": 10.159908,
+      "type": "intersection",
+      "ele": 1686
+    },
+    {
+      "id": "node_107",
+      "name": "Junction: Collegamento B - Magnolta",
+      "lat": 46.146395,
+      "lng": 10.145297,
+      "type": "intersection",
+      "ele": 1294
+    },
+    {
+      "id": "node_108",
+      "name": "Junction: Collegamento B - Magnolta",
+      "lat": 46.146063,
+      "lng": 10.145432,
+      "type": "intersection",
+      "ele": 1301
+    },
+    {
+      "id": "node_109",
+      "name": "Junction: Collegamento Granvia del Gallo Palabione - Magnolta",
+      "lat": 46.130234,
+      "lng": 10.146492,
+      "type": "intersection",
+      "ele": 1930
+    },
+    {
+      "id": "node_110",
+      "name": "Junction: Collegamento Granvia del Gallo Palabione - Magnolta",
+      "lat": 46.131229,
+      "lng": 10.143983,
+      "type": "intersection",
+      "ele": 1903
+    },
+    {
+      "id": "node_111",
+      "name": "Junction: Lago Palabione",
+      "lat": 46.133463,
+      "lng": 10.163491,
+      "type": "intersection",
+      "ele": 1884
+    },
+    {
+      "id": "node_112",
+      "name": "Junction: Medici",
+      "lat": 46.134181,
+      "lng": 10.165886,
+      "type": "intersection",
+      "ele": 1893
+    },
+    {
+      "id": "node_113",
+      "name": "Junction: Benedetti",
+      "lat": 46.145075,
+      "lng": 10.161368,
+      "type": "intersection",
+      "ele": 1478
+    },
+    {
+      "id": "node_114",
+      "name": "Junction: B del Palabione",
+      "lat": 46.140578,
+      "lng": 10.158538,
+      "type": "intersection",
+      "ele": 1659
+    },
+    {
+      "id": "node_115",
+      "name": "Junction: B del Palabione",
+      "lat": 46.140526,
+      "lng": 10.156979,
+      "type": "intersection",
+      "ele": 1639
+    },
+    {
+      "id": "node_116",
+      "name": "Junction: B del Palabione",
+      "lat": 46.143115,
+      "lng": 10.150865,
+      "type": "intersection",
+      "ele": 1456
+    },
+    {
+      "id": "node_117",
+      "name": "Junction: B del Palabione",
+      "lat": 46.145022,
+      "lng": 10.148368,
+      "type": "intersection",
+      "ele": 1361
+    },
+    {
+      "id": "node_118",
+      "name": "Junction: B del Palabione",
+      "lat": 46.145424,
+      "lng": 10.147967,
+      "type": "intersection",
+      "ele": 1348
+    },
+    {
+      "id": "node_119",
+      "name": "Junction: B del Palabione",
+      "lat": 46.149166,
+      "lng": 10.153215,
+      "type": "intersection",
+      "ele": 1250
+    },
+    {
+      "id": "node_120",
+      "name": "Junction: B del Palabione",
+      "lat": 46.149615,
+      "lng": 10.153477,
+      "type": "intersection",
+      "ele": 1235
+    },
+    {
+      "id": "node_121",
+      "name": "Junction: B del Palabione",
+      "lat": 46.150361,
+      "lng": 10.154802,
+      "type": "intersection",
+      "ele": 1214
+    },
+    {
+      "id": "node_122",
+      "name": "Junction: B del Palabione",
+      "lat": 46.151008,
+      "lng": 10.154877,
+      "type": "intersection",
+      "ele": 1197
+    },
+    {
+      "id": "node_123",
+      "name": "Junction: C del Palabione",
+      "lat": 46.140031,
+      "lng": 10.159491,
+      "type": "intersection",
+      "ele": 1673
+    },
+    {
+      "id": "node_124",
+      "name": "Junction: C del Palabione",
+      "lat": 46.144404,
+      "lng": 10.157647,
+      "type": "intersection",
+      "ele": 1521
+    },
+    {
+      "id": "node_125",
+      "name": "Junction: Collegamento Campetti - Palabione",
+      "lat": 46.149926,
+      "lng": 10.160082,
+      "type": "intersection",
+      "ele": 1243
+    },
+    {
+      "id": "node_126",
+      "name": "Junction: Collegamento A Palabione - Baradello",
+      "lat": 46.140895,
+      "lng": 10.159959,
+      "type": "intersection",
+      "ele": 1663
+    },
+    {
+      "id": "node_127",
+      "name": "Junction: Collegamento Baradello - Campetti",
+      "lat": 46.150744,
+      "lng": 10.162326,
+      "type": "intersection",
+      "ele": 1234
+    },
+    {
+      "id": "node_128",
+      "name": "Junction: Campetti",
+      "lat": 46.150886,
+      "lng": 10.158256,
+      "type": "intersection",
+      "ele": 1213
+    },
+    {
+      "id": "node_129",
+      "name": "Junction: Campetti",
       "lat": 46.152585,
       "lng": 10.158166,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1190
+    },
+    {
+      "id": "node_130",
+      "name": "Junction: Collegamento A Palabione - Baradello",
+      "lat": 46.147007,
+      "lng": 10.172067,
+      "type": "intersection",
+      "ele": 1498
     }
   ],
   "edges": [
     {
+      "id": "piste_27676996_2",
+      "name": "Salina",
+      "type": "slope",
+      "from": "node_0",
+      "to": "node_1",
+      "distance": 0.28,
+      "duration": 1,
+      "elevation": -97,
+      "geometry": [
+        [
+          46.132984,
+          10.167591
+        ],
+        [
+          46.133458,
+          10.168054
+        ],
+        [
+          46.133671,
+          10.168161
+        ],
+        [
+          46.133873,
+          10.168168
+        ],
+        [
+          46.134362,
+          10.167825
+        ],
+        [
+          46.13446,
+          10.167338
+        ],
+        [
+          46.134506,
+          10.16691
+        ],
+        [
+          46.134776,
+          10.166644
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
+      "id": "piste_27676996_4",
+      "name": "Salina",
+      "type": "slope",
+      "from": "node_1",
+      "to": "node_2",
+      "distance": 0.1,
+      "duration": 1,
+      "elevation": -48,
+      "geometry": [
+        [
+          46.134951,
+          10.166539
+        ],
+        [
+          46.135836,
+          10.166242
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
+      "id": "piste_27676996_5",
+      "name": "Salina",
+      "type": "slope",
+      "from": "node_2",
+      "to": "node_3",
+      "distance": 0.1,
+      "duration": 1,
+      "elevation": -40,
+      "geometry": [
+        [
+          46.135836,
+          10.166242
+        ],
+        [
+          46.136442,
+          10.165216
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
+      "id": "piste_27676996_6",
+      "name": "Salina",
+      "type": "slope",
+      "from": "node_3",
+      "to": "node_4",
+      "distance": 0.6,
+      "duration": 1,
+      "elevation": -127,
+      "geometry": [
+        [
+          46.136442,
+          10.165216
+        ],
+        [
+          46.137175,
+          10.163992
+        ],
+        [
+          46.139561,
+          10.161494
+        ],
+        [
+          46.140237,
+          10.160573
+        ],
+        [
+          46.140436,
+          10.160152
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
+      "id": "piste_27676996_9",
+      "name": "Salina",
+      "type": "slope",
+      "from": "node_4",
+      "to": "node_5",
+      "distance": 0.03,
+      "duration": 1,
+      "elevation": -5,
+      "geometry": [
+        [
+          46.140482,
+          10.159942
+        ],
+        [
+          46.140523,
+          10.159541
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
       "id": "lift_41994509",
       "name": "Palabione",
       "type": "lift",
-      "from": "node_0",
-      "to": "node_1",
+      "from": "node_6",
+      "to": "node_7",
       "distance": 1.4,
-      "duration": 3,
-      "elevation": 308,
+      "duration": 7,
+      "elevation": 495,
       "geometry": [
         [
           46.151694,
@@ -570,14 +1296,93 @@
       "operatingHours": "08:30-17:00"
     },
     {
+      "id": "piste_76605550_2",
+      "name": "Collegamento Magnolta - B",
+      "type": "slope",
+      "from": "node_8",
+      "to": "node_9",
+      "distance": 0.15,
+      "duration": 1,
+      "elevation": -22,
+      "geometry": [
+        [
+          46.146528,
+          10.147928
+        ],
+        [
+          46.146711,
+          10.148058
+        ],
+        [
+          46.146886,
+          10.148286
+        ],
+        [
+          46.147488,
+          10.149335
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "lift_76605687",
+      "name": "Dosso Pasò",
+      "type": "lift",
+      "from": "node_10",
+      "to": "node_11",
+      "distance": 0.61,
+      "duration": 4,
+      "elevation": 217,
+      "geometry": [
+        [
+          46.129373,
+          10.16492
+        ],
+        [
+          46.12878,
+          10.165073
+        ],
+        [
+          46.12777,
+          10.16542
+        ],
+        [
+          46.126677,
+          10.165796
+        ],
+        [
+          46.125826,
+          10.166088
+        ],
+        [
+          46.125161,
+          10.166317
+        ],
+        [
+          46.124792,
+          10.166443
+        ],
+        [
+          46.124166,
+          10.166658
+        ],
+        [
+          46.124058,
+          10.166683
+        ]
+      ],
+      "subtype": "platter",
+      "operatingHours": "08:45-16:45"
+    },
+    {
       "id": "lift_76605907",
       "name": "Alpe Vago",
       "type": "lift",
-      "from": "node_2",
-      "to": "node_3",
+      "from": "node_12",
+      "to": "node_13",
       "distance": 0.29,
-      "duration": 2,
-      "elevation": 63,
+      "duration": 3,
+      "elevation": 60,
       "geometry": [
         [
           46.151851,
@@ -608,185 +1413,1262 @@
       "operatingHours": "08:45-16:45"
     },
     {
-      "id": "lift_151174604",
-      "name": "Palabione",
+      "id": "lift_76605929",
+      "name": "Stella Alpina",
       "type": "lift",
-      "from": "node_4",
-      "to": "node_1",
-      "distance": 0.07,
-      "duration": 2,
-      "elevation": 15,
+      "from": "node_14",
+      "to": "node_15",
+      "distance": 1.24,
+      "duration": 4,
+      "elevation": 368,
       "geometry": [
         [
-          46.140179,
-          10.158739
+          46.139283,
+          10.15936
         ],
         [
-          46.139611,
-          10.159113
+          46.13912,
+          10.159436
+        ],
+        [
+          46.138803,
+          10.159565
+        ],
+        [
+          46.138503,
+          10.159709
+        ],
+        [
+          46.138031,
+          10.159936
+        ],
+        [
+          46.137721,
+          10.160085
+        ],
+        [
+          46.136833,
+          10.160512
+        ],
+        [
+          46.136394,
+          10.160723
+        ],
+        [
+          46.13607,
+          10.160879
+        ],
+        [
+          46.135379,
+          10.161211
+        ],
+        [
+          46.134965,
+          10.16141
+        ],
+        [
+          46.134524,
+          10.161622
+        ],
+        [
+          46.133832,
+          10.161954
+        ],
+        [
+          46.133774,
+          10.161982
+        ],
+        [
+          46.133471,
+          10.162128
+        ],
+        [
+          46.132939,
+          10.162383
+        ],
+        [
+          46.132464,
+          10.162612
+        ],
+        [
+          46.13198,
+          10.162845
+        ],
+        [
+          46.131537,
+          10.163057
+        ],
+        [
+          46.130637,
+          10.16349
+        ],
+        [
+          46.130419,
+          10.163594
+        ],
+        [
+          46.12974,
+          10.163921
+        ],
+        [
+          46.129494,
+          10.164039
+        ],
+        [
+          46.129056,
+          10.164249
+        ],
+        [
+          46.128692,
+          10.164424
         ]
       ],
-      "subtype": "magic_carpet",
+      "subtype": "chair_lift",
       "operatingHours": "08:45-16:45"
     },
     {
-      "id": "lift_151177653",
-      "name": "San Pietro",
+      "id": "lift_151166327",
+      "name": "Baradello - Piana Galli",
       "type": "lift",
-      "from": "node_5",
-      "to": "node_6",
-      "distance": 0.41,
-      "duration": 2,
-      "elevation": 90,
+      "from": "node_16",
+      "to": "node_17",
+      "distance": 2.12,
+      "duration": 8,
+      "elevation": 812,
       "geometry": [
         [
-          46.152809,
-          10.158817
+          46.155231,
+          10.166359
         ],
         [
-          46.152383,
-          10.159029
+          46.1551,
+          10.166433
         ],
         [
-          46.151476,
-          10.159483
+          46.154632,
+          10.166698
         ],
         [
-          46.15049,
-          10.159975
+          46.154186,
+          10.166951
         ],
         [
-          46.14958,
-          10.16043
+          46.153143,
+          10.167542
         ],
         [
-          46.149362,
-          10.160539
+          46.152318,
+          10.16801
+        ],
+        [
+          46.151761,
+          10.168326
+        ],
+        [
+          46.15104,
+          10.168735
+        ],
+        [
+          46.150351,
+          10.169125
+        ],
+        [
+          46.14951,
+          10.169602
+        ],
+        [
+          46.148515,
+          10.170166
+        ],
+        [
+          46.147534,
+          10.170722
+        ],
+        [
+          46.147259,
+          10.170878
+        ],
+        [
+          46.146676,
+          10.171209
+        ],
+        [
+          46.146133,
+          10.171518
+        ],
+        [
+          46.144933,
+          10.172199
+        ],
+        [
+          46.143535,
+          10.172993
+        ],
+        [
+          46.142329,
+          10.173678
+        ],
+        [
+          46.141823,
+          10.173965
+        ],
+        [
+          46.14104,
+          10.17441
+        ],
+        [
+          46.139942,
+          10.175033
+        ],
+        [
+          46.138627,
+          10.17578
+        ],
+        [
+          46.137846,
+          10.176223
+        ],
+        [
+          46.13746,
+          10.176442
         ]
       ],
-      "subtype": "platter",
+      "subtype": "chair_lift",
       "operatingHours": "08:45-16:45"
     },
     {
-      "id": "lift_151179258",
-      "name": "Quadri",
-      "type": "lift",
-      "from": "node_5",
-      "to": "node_7",
-      "distance": 0.27,
-      "duration": 2,
-      "elevation": 59,
-      "geometry": [
-        [
-          46.152759,
-          10.15838
-        ],
-        [
-          46.152713,
-          10.158405
-        ],
-        [
-          46.152457,
-          10.15854
-        ],
-        [
-          46.151525,
-          10.159035
-        ],
-        [
-          46.150629,
-          10.15951
-        ],
-        [
-          46.150497,
-          10.159574
-        ]
-      ],
-      "subtype": "platter",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_151179264",
-      "name": "Fantaski",
-      "type": "lift",
-      "from": "node_8",
-      "to": "node_9",
-      "distance": 0.06,
-      "duration": 2,
-      "elevation": 13,
-      "geometry": [
-        [
-          46.152061,
-          10.157759
-        ],
-        [
-          46.151618,
-          10.158159
-        ]
-      ],
-      "subtype": "magic_carpet",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_322808489",
-      "name": "Cucciolo",
-      "type": "lift",
-      "from": "node_5",
-      "to": "node_10",
-      "distance": 0.08,
-      "duration": 2,
-      "elevation": 17,
-      "geometry": [
-        [
-          46.15261,
-          10.158179
-        ],
-        [
-          46.151969,
-          10.158534
-        ]
-      ],
-      "subtype": "magic_carpet",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "piste_76605550_2",
-      "name": "Collegamento Magnolta - B",
+      "id": "piste_151166347_4",
+      "name": "Superpanoramica",
       "type": "slope",
-      "from": "node_12",
-      "to": "node_13",
-      "distance": 0.15,
+      "from": "node_17",
+      "to": "node_18",
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -24,
+      "elevation": -9,
       "geometry": [
         [
-          46.146528,
-          10.147928
+          46.13734,
+          10.176062
         ],
         [
-          46.146711,
-          10.148058
-        ],
-        [
-          46.146886,
-          10.148286
-        ],
-        [
-          46.147488,
-          10.149335
+          46.137443,
+          10.175835
         ]
       ],
       "difficulty": "blue"
     },
     {
+      "id": "piste_151166347_6",
+      "name": "Superpanoramica",
+      "type": "slope",
+      "from": "node_18",
+      "to": "node_19",
+      "distance": 0.6,
+      "duration": 1,
+      "elevation": -117,
+      "geometry": [
+        [
+          46.13761,
+          10.175639
+        ],
+        [
+          46.13772,
+          10.175368
+        ],
+        [
+          46.137763,
+          10.175064
+        ],
+        [
+          46.137586,
+          10.173791
+        ],
+        [
+          46.137484,
+          10.172416
+        ],
+        [
+          46.137414,
+          10.170304
+        ],
+        [
+          46.137347,
+          10.169168
+        ],
+        [
+          46.137004,
+          10.168111
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_151166347_7",
+      "name": "Superpanoramica",
+      "type": "slope",
+      "from": "node_19",
+      "to": "node_20",
+      "distance": 0.06,
+      "duration": 1,
+      "elevation": -20,
+      "geometry": [
+        [
+          46.137004,
+          10.168111
+        ],
+        [
+          46.136974,
+          10.167596
+        ],
+        [
+          46.137075,
+          10.167428
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_151166347_9",
+      "name": "Superpanoramica",
+      "type": "slope",
+      "from": "node_20",
+      "to": "node_21",
+      "distance": 0.95,
+      "duration": 2,
+      "elevation": -158,
+      "geometry": [
+        [
+          46.137257,
+          10.16736
+        ],
+        [
+          46.137628,
+          10.16751
+        ],
+        [
+          46.139948,
+          10.169699
+        ],
+        [
+          46.141286,
+          10.172081
+        ],
+        [
+          46.142333,
+          10.173302
+        ],
+        [
+          46.142758,
+          10.173797
+        ],
+        [
+          46.143419,
+          10.174348
+        ],
+        [
+          46.143957,
+          10.174717
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_151166347_10",
+      "name": "Superpanoramica",
+      "type": "slope",
+      "from": "node_21",
+      "to": "node_22",
+      "distance": 0.34,
+      "duration": 1,
+      "elevation": -48,
+      "geometry": [
+        [
+          46.143957,
+          10.174717
+        ],
+        [
+          46.14472,
+          10.175192
+        ],
+        [
+          46.146162,
+          10.176587
+        ],
+        [
+          46.146523,
+          10.177124
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_151166347_11",
+      "name": "Superpanoramica",
+      "type": "slope",
+      "from": "node_22",
+      "to": "node_23",
+      "distance": 0.65,
+      "duration": 1,
+      "elevation": -116,
+      "geometry": [
+        [
+          46.146523,
+          10.177124
+        ],
+        [
+          46.146891,
+          10.177681
+        ],
+        [
+          46.147069,
+          10.17826
+        ],
+        [
+          46.147277,
+          10.178861
+        ],
+        [
+          46.147441,
+          10.178926
+        ],
+        [
+          46.147604,
+          10.178754
+        ],
+        [
+          46.147594,
+          10.178368
+        ],
+        [
+          46.14723,
+          10.175687
+        ],
+        [
+          46.147048,
+          10.17296
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_151166347_14",
+      "name": "Superpanoramica",
+      "type": "slope",
+      "from": "node_23",
+      "to": "node_24",
+      "distance": 1.56,
+      "duration": 3,
+      "elevation": -249,
+      "geometry": [
+        [
+          46.147346,
+          10.172826
+        ],
+        [
+          46.147916,
+          10.173898
+        ],
+        [
+          46.148718,
+          10.174836
+        ],
+        [
+          46.149551,
+          10.176079
+        ],
+        [
+          46.149784,
+          10.176751
+        ],
+        [
+          46.149909,
+          10.177237
+        ],
+        [
+          46.150038,
+          10.177423
+        ],
+        [
+          46.150247,
+          10.177493
+        ],
+        [
+          46.150325,
+          10.177509
+        ],
+        [
+          46.150467,
+          10.177193
+        ],
+        [
+          46.150931,
+          10.175141
+        ],
+        [
+          46.150971,
+          10.174561
+        ],
+        [
+          46.150879,
+          10.173389
+        ],
+        [
+          46.150566,
+          10.171695
+        ],
+        [
+          46.15072,
+          10.170942
+        ],
+        [
+          46.15075,
+          10.169606
+        ],
+        [
+          46.150696,
+          10.16869
+        ],
+        [
+          46.150661,
+          10.166236
+        ],
+        [
+          46.150869,
+          10.164884
+        ],
+        [
+          46.151042,
+          10.164126
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_151166347_15",
+      "name": "Superpanoramica",
+      "type": "slope",
+      "from": "node_24",
+      "to": "node_25",
+      "distance": 0.13,
+      "duration": 1,
+      "elevation": -35,
+      "geometry": [
+        [
+          46.151042,
+          10.164126
+        ],
+        [
+          46.151404,
+          10.163295
+        ],
+        [
+          46.151879,
+          10.162951
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_151166347_16",
+      "name": "Superpanoramica",
+      "type": "slope",
+      "from": "node_25",
+      "to": "node_26",
+      "distance": 0.06,
+      "duration": 1,
+      "elevation": -7,
+      "geometry": [
+        [
+          46.151879,
+          10.162951
+        ],
+        [
+          46.152376,
+          10.163004
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_151166347_17",
+      "name": "Superpanoramica",
+      "type": "slope",
+      "from": "node_26",
+      "to": "node_27",
+      "distance": 0.42,
+      "duration": 1,
+      "elevation": -48,
+      "geometry": [
+        [
+          46.152376,
+          10.163004
+        ],
+        [
+          46.152837,
+          10.163154
+        ],
+        [
+          46.153194,
+          10.163476
+        ],
+        [
+          46.153521,
+          10.163841
+        ],
+        [
+          46.153773,
+          10.164291
+        ],
+        [
+          46.154963,
+          10.166781
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_151166347_18",
+      "name": "Superpanoramica",
+      "type": "slope",
+      "from": "node_27",
+      "to": "node_16",
+      "distance": 0.05,
+      "duration": 1,
+      "elevation": -5,
+      "geometry": [
+        [
+          46.154963,
+          10.166781
+        ],
+        [
+          46.155186,
+          10.166781
+        ],
+        [
+          46.155364,
+          10.166716
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_151169505_0",
+      "name": "Direttissima",
+      "type": "slope",
+      "from": "node_21",
+      "to": "node_28",
+      "distance": 0.53,
+      "duration": 1,
+      "elevation": -180,
+      "geometry": [
+        [
+          46.143957,
+          10.174717
+        ],
+        [
+          46.143812,
+          10.173907
+        ],
+        [
+          46.143927,
+          10.173109
+        ],
+        [
+          46.14511,
+          10.171819
+        ],
+        [
+          46.146922,
+          10.170284
+        ]
+      ],
+      "difficulty": "black"
+    },
+    {
+      "id": "piste_151169505_1",
+      "name": "Direttissima",
+      "type": "slope",
+      "from": "node_28",
+      "to": "node_24",
+      "distance": 0.68,
+      "duration": 1,
+      "elevation": -233,
+      "geometry": [
+        [
+          46.146922,
+          10.170284
+        ],
+        [
+          46.146998,
+          10.169274
+        ],
+        [
+          46.147146,
+          10.168681
+        ],
+        [
+          46.148026,
+          10.167397
+        ],
+        [
+          46.148359,
+          10.166447
+        ],
+        [
+          46.149336,
+          10.165717
+        ],
+        [
+          46.150267,
+          10.164948
+        ],
+        [
+          46.150882,
+          10.164253
+        ]
+      ],
+      "difficulty": "black"
+    },
+    {
+      "id": "piste_151169510_0",
+      "name": "Valscesa Ovest",
+      "type": "slope",
+      "from": "node_29",
+      "to": "node_21",
+      "distance": 0.57,
+      "duration": 1,
+      "elevation": -214,
+      "geometry": [
+        [
+          46.140186,
+          10.179145
+        ],
+        [
+          46.143149,
+          10.176939
+        ],
+        [
+          46.143699,
+          10.176289
+        ],
+        [
+          46.143839,
+          10.175659
+        ],
+        [
+          46.143957,
+          10.174717
+        ]
+      ],
+      "difficulty": "black"
+    },
+    {
+      "id": "piste_151169524_0",
+      "name": "Valscesa Est",
+      "type": "slope",
+      "from": "node_29",
+      "to": "node_22",
+      "distance": 0.73,
+      "duration": 1,
+      "elevation": -262,
+      "geometry": [
+        [
+          46.140186,
+          10.179145
+        ],
+        [
+          46.140637,
+          10.179235
+        ],
+        [
+          46.146523,
+          10.177124
+        ]
+      ],
+      "difficulty": "black"
+    },
+    {
+      "id": "piste_151171198_0",
+      "name": "Collegamento alto Palabione - Baradello - Palabione",
+      "type": "slope",
+      "from": "node_2",
+      "to": "node_30",
+      "distance": 0.1,
+      "duration": 1,
+      "elevation": -16,
+      "geometry": [
+        [
+          46.135836,
+          10.166242
+        ],
+        [
+          46.136617,
+          10.166888
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
+      "id": "piste_151171198_1",
+      "name": "Collegamento alto Palabione - Baradello - Palabione",
+      "type": "slope",
+      "from": "node_30",
+      "to": "node_20",
+      "distance": 0.08,
+      "duration": 1,
+      "elevation": -2,
+      "geometry": [
+        [
+          46.136617,
+          10.166888
+        ],
+        [
+          46.137257,
+          10.16736
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
+      "id": "lift_151171199",
+      "name": "Salina",
+      "type": "lift",
+      "from": "node_4",
+      "to": "node_31",
+      "distance": 1.05,
+      "duration": 7,
+      "elevation": 329,
+      "geometry": [
+        [
+          46.140366,
+          10.160061
+        ],
+        [
+          46.13977,
+          10.160571
+        ],
+        [
+          46.137783,
+          10.162507
+        ],
+        [
+          46.137197,
+          10.163078
+        ],
+        [
+          46.136374,
+          10.163879
+        ],
+        [
+          46.135354,
+          10.164873
+        ],
+        [
+          46.134338,
+          10.165863
+        ],
+        [
+          46.134219,
+          10.165979
+        ],
+        [
+          46.133854,
+          10.166334
+        ],
+        [
+          46.132839,
+          10.167322
+        ],
+        [
+          46.132522,
+          10.167632
+        ]
+      ],
+      "subtype": "platter",
+      "operatingHours": "08:45-16:45"
+    },
+    {
+      "id": "piste_151171202_0",
+      "name": "Medici",
+      "type": "slope",
+      "from": "node_32",
+      "to": "node_33",
+      "distance": 0.4,
+      "duration": 1,
+      "elevation": -109,
+      "geometry": [
+        [
+          46.134075,
+          10.165297
+        ],
+        [
+          46.13614,
+          10.16354
+        ],
+        [
+          46.136399,
+          10.163001
+        ],
+        [
+          46.136975,
+          10.162409
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_151172440_2",
+      "name": "Dosso Pasò (Valletta)",
+      "type": "slope",
+      "from": "node_11",
+      "to": "node_34",
+      "distance": 0.22,
+      "duration": 1,
+      "elevation": -77,
+      "geometry": [
+        [
+          46.12416,
+          10.166373
+        ],
+        [
+          46.124706,
+          10.166174
+        ],
+        [
+          46.125133,
+          10.166154
+        ],
+        [
+          46.125716,
+          10.166016
+        ],
+        [
+          46.126056,
+          10.165805
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
+      "id": "piste_151172441_1",
+      "name": "Dosso Pasò (Valletta)",
+      "type": "slope",
+      "from": "node_15",
+      "to": "node_10",
+      "distance": 0.03,
+      "duration": 1,
+      "elevation": -8,
+      "geometry": [
+        [
+          46.129021,
+          10.164394
+        ],
+        [
+          46.129207,
+          10.164586
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
+      "id": "piste_151172442_3",
+      "name": "Collegamento Granvia del Gallo Palabione - Magnolta",
+      "type": "slope",
+      "from": "node_15",
+      "to": "node_35",
+      "distance": 0.19,
+      "duration": 1,
+      "elevation": -23,
+      "geometry": [
+        [
+          46.129034,
+          10.164065
+        ],
+        [
+          46.129106,
+          10.16392
+        ],
+        [
+          46.12915,
+          10.163773
+        ],
+        [
+          46.129171,
+          10.163457
+        ],
+        [
+          46.129172,
+          10.163184
+        ],
+        [
+          46.129067,
+          10.162772
+        ],
+        [
+          46.128982,
+          10.162418
+        ],
+        [
+          46.128739,
+          10.161772
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_151172444_0",
+      "name": "Lago Palabione",
+      "type": "slope",
+      "from": "node_35",
+      "to": "node_36",
+      "distance": 0.43,
+      "duration": 1,
+      "elevation": -114,
+      "geometry": [
+        [
+          46.128791,
+          10.161358
+        ],
+        [
+          46.129135,
+          10.161438
+        ],
+        [
+          46.12941,
+          10.161618
+        ],
+        [
+          46.129788,
+          10.161874
+        ],
+        [
+          46.130408,
+          10.162094
+        ],
+        [
+          46.131915,
+          10.162335
+        ],
+        [
+          46.132132,
+          10.162473
+        ],
+        [
+          46.13247,
+          10.162815
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
+      "id": "piste_151172447_0",
+      "name": "Dosso Pasò (Valletta)",
+      "type": "slope",
+      "from": "node_34",
+      "to": "node_37",
+      "distance": 0.58,
+      "duration": 1,
+      "elevation": -118,
+      "geometry": [
+        [
+          46.126056,
+          10.165805
+        ],
+        [
+          46.126124,
+          10.165303
+        ],
+        [
+          46.126106,
+          10.164386
+        ],
+        [
+          46.125979,
+          10.163363
+        ],
+        [
+          46.125972,
+          10.163018
+        ],
+        [
+          46.126001,
+          10.162664
+        ],
+        [
+          46.126042,
+          10.162401
+        ],
+        [
+          46.126065,
+          10.162251
+        ],
+        [
+          46.126094,
+          10.162033
+        ],
+        [
+          46.126167,
+          10.161578
+        ],
+        [
+          46.126257,
+          10.161376
+        ],
+        [
+          46.126325,
+          10.16129
+        ],
+        [
+          46.126413,
+          10.161192
+        ],
+        [
+          46.126755,
+          10.160986
+        ],
+        [
+          46.126836,
+          10.160978
+        ],
+        [
+          46.1269,
+          10.16104
+        ],
+        [
+          46.12696,
+          10.161188
+        ],
+        [
+          46.127028,
+          10.161459
+        ],
+        [
+          46.127097,
+          10.161591
+        ],
+        [
+          46.127184,
+          10.161962
+        ],
+        [
+          46.127221,
+          10.162138
+        ],
+        [
+          46.127491,
+          10.162729
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
+      "id": "lift_151174009",
+      "name": "Magnolta",
+      "type": "lift",
+      "from": "node_38",
+      "to": "node_39",
+      "distance": 1.9,
+      "duration": 10,
+      "elevation": 660,
+      "geometry": [
+        [
+          46.149261,
+          10.146349
+        ],
+        [
+          46.148919,
+          10.146219
+        ],
+        [
+          46.147964,
+          10.145856
+        ],
+        [
+          46.147061,
+          10.145512
+        ],
+        [
+          46.146575,
+          10.145328
+        ],
+        [
+          46.145184,
+          10.144798
+        ],
+        [
+          46.144109,
+          10.144389
+        ],
+        [
+          46.143724,
+          10.144243
+        ],
+        [
+          46.143174,
+          10.144033
+        ],
+        [
+          46.142098,
+          10.143624
+        ],
+        [
+          46.140853,
+          10.14315
+        ],
+        [
+          46.140023,
+          10.142834
+        ],
+        [
+          46.138731,
+          10.142343
+        ],
+        [
+          46.138456,
+          10.142238
+        ],
+        [
+          46.137903,
+          10.142028
+        ],
+        [
+          46.13686,
+          10.141631
+        ],
+        [
+          46.135888,
+          10.141261
+        ],
+        [
+          46.134935,
+          10.140899
+        ],
+        [
+          46.134057,
+          10.140565
+        ],
+        [
+          46.133361,
+          10.1403
+        ],
+        [
+          46.132711,
+          10.140053
+        ]
+      ],
+      "subtype": "gondola",
+      "bidirectional": true,
+      "operatingHours": "08:30-17:00"
+    },
+    {
       "id": "piste_151174010_0",
       "name": "Magnolta Inferiore",
       "type": "slope",
-      "from": "node_15",
-      "to": "node_16",
+      "from": "node_40",
+      "to": "node_41",
       "distance": 0.76,
       "duration": 1,
-      "elevation": -121,
+      "elevation": -347,
       "geometry": [
         [
           46.138202,
@@ -839,11 +2721,11 @@
       "id": "piste_151174010_1",
       "name": "Magnolta Inferiore",
       "type": "slope",
-      "from": "node_16",
-      "to": "node_17",
+      "from": "node_41",
+      "to": "node_42",
       "distance": 0.24,
       "duration": 1,
-      "elevation": -38,
+      "elevation": -60,
       "geometry": [
         [
           46.14464,
@@ -860,11 +2742,11 @@
       "id": "piste_151174010_3",
       "name": "Magnolta Inferiore",
       "type": "slope",
-      "from": "node_17",
-      "to": "node_18",
+      "from": "node_42",
+      "to": "node_38",
       "distance": 0.29,
       "duration": 1,
-      "elevation": -46,
+      "elevation": -75,
       "geometry": [
         [
           46.146756,
@@ -894,14 +2776,371 @@
       "difficulty": "black"
     },
     {
+      "id": "piste_151174011_0",
+      "name": "Roccolo",
+      "type": "slope",
+      "from": "node_43",
+      "to": "node_44",
+      "distance": 0.07,
+      "duration": 1,
+      "elevation": -9,
+      "geometry": [
+        [
+          46.132036,
+          10.141991
+        ],
+        [
+          46.132129,
+          10.141557
+        ],
+        [
+          46.132158,
+          10.141078
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
+      "id": "piste_151174011_1",
+      "name": "Roccolo",
+      "type": "slope",
+      "from": "node_44",
+      "to": "node_40",
+      "distance": 0.78,
+      "duration": 1,
+      "elevation": -188,
+      "geometry": [
+        [
+          46.132158,
+          10.141078
+        ],
+        [
+          46.133636,
+          10.139493
+        ],
+        [
+          46.133848,
+          10.13934
+        ],
+        [
+          46.13428,
+          10.139309
+        ],
+        [
+          46.13471,
+          10.139423
+        ],
+        [
+          46.135289,
+          10.139541
+        ],
+        [
+          46.135878,
+          10.139597
+        ],
+        [
+          46.136517,
+          10.139522
+        ],
+        [
+          46.136934,
+          10.139726
+        ],
+        [
+          46.137832,
+          10.140737
+        ],
+        [
+          46.138043,
+          10.141114
+        ],
+        [
+          46.138202,
+          10.141607
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
+      "id": "piste_151174011_2",
+      "name": "Roccolo",
+      "type": "slope",
+      "from": "node_40",
+      "to": "node_45",
+      "distance": 0.06,
+      "duration": 1,
+      "elevation": -5,
+      "geometry": [
+        [
+          46.138202,
+          10.141607
+        ],
+        [
+          46.137998,
+          10.142349
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
+      "id": "piste_151174012_0",
+      "name": "Puncera",
+      "type": "slope",
+      "from": "node_43",
+      "to": "node_40",
+      "distance": 0.71,
+      "duration": 1,
+      "elevation": -197,
+      "geometry": [
+        [
+          46.132036,
+          10.141991
+        ],
+        [
+          46.132359,
+          10.141459
+        ],
+        [
+          46.132684,
+          10.141187
+        ],
+        [
+          46.133181,
+          10.140962
+        ],
+        [
+          46.135802,
+          10.141379
+        ],
+        [
+          46.138202,
+          10.141607
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
+      "id": "piste_151174012_1",
+      "name": "Puncera",
+      "type": "slope",
+      "from": "node_40",
+      "to": "node_45",
+      "distance": 0.06,
+      "duration": 1,
+      "elevation": -5,
+      "geometry": [
+        [
+          46.138202,
+          10.141607
+        ],
+        [
+          46.137998,
+          10.142349
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
+      "id": "lift_151174015",
+      "name": "Piana Galli",
+      "type": "lift",
+      "from": "node_46",
+      "to": "node_47",
+      "distance": 1.22,
+      "duration": 8,
+      "elevation": 201,
+      "geometry": [
+        [
+          46.133025,
+          10.138196
+        ],
+        [
+          46.13279,
+          10.13863
+        ],
+        [
+          46.132449,
+          10.139263
+        ],
+        [
+          46.132272,
+          10.139589
+        ],
+        [
+          46.131933,
+          10.140218
+        ],
+        [
+          46.131446,
+          10.14112
+        ],
+        [
+          46.131001,
+          10.141944
+        ],
+        [
+          46.13027,
+          10.143297
+        ],
+        [
+          46.129646,
+          10.144452
+        ],
+        [
+          46.12895,
+          10.145742
+        ],
+        [
+          46.128301,
+          10.146943
+        ],
+        [
+          46.127462,
+          10.148497
+        ],
+        [
+          46.126921,
+          10.149499
+        ],
+        [
+          46.126296,
+          10.150656
+        ]
+      ],
+      "subtype": "chair_lift",
+      "operatingHours": "08:45-16:45"
+    },
+    {
+      "id": "piste_151174016_3",
+      "name": "Piana dei Galli",
+      "type": "slope",
+      "from": "node_47",
+      "to": "node_48",
+      "distance": 0.27,
+      "duration": 1,
+      "elevation": -71,
+      "geometry": [
+        [
+          46.126474,
+          10.150787
+        ],
+        [
+          46.126913,
+          10.149869
+        ],
+        [
+          46.127657,
+          10.148895
+        ],
+        [
+          46.128089,
+          10.148111
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_151174016_4",
+      "name": "Piana dei Galli",
+      "type": "slope",
+      "from": "node_48",
+      "to": "node_43",
+      "distance": 0.65,
+      "duration": 1,
+      "elevation": -95,
+      "geometry": [
+        [
+          46.128089,
+          10.148111
+        ],
+        [
+          46.129327,
+          10.145944
+        ],
+        [
+          46.131833,
+          10.141632
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_151174016_5",
+      "name": "Piana dei Galli",
+      "type": "slope",
+      "from": "node_43",
+      "to": "node_44",
+      "distance": 0.06,
+      "duration": 1,
+      "elevation": -9,
+      "geometry": [
+        [
+          46.131833,
+          10.141632
+        ],
+        [
+          46.132158,
+          10.141078
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_151174016_6",
+      "name": "Piana dei Galli",
+      "type": "slope",
+      "from": "node_44",
+      "to": "node_46",
+      "distance": 0.25,
+      "duration": 1,
+      "elevation": -26,
+      "geometry": [
+        [
+          46.132158,
+          10.141078
+        ],
+        [
+          46.1322,
+          10.140159
+        ],
+        [
+          46.133025,
+          10.138196
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "lift_151174604",
+      "name": "Palabione",
+      "type": "lift",
+      "from": "node_49",
+      "to": "node_7",
+      "distance": 0.07,
+      "duration": 2,
+      "elevation": 8,
+      "geometry": [
+        [
+          46.140179,
+          10.158739
+        ],
+        [
+          46.139611,
+          10.159113
+        ]
+      ],
+      "subtype": "magic_carpet",
+      "operatingHours": "08:45-16:45"
+    },
+    {
       "id": "piste_151176900_2",
       "name": "B del Palabione",
       "type": "slope",
-      "from": "node_19",
-      "to": "node_20",
+      "from": "node_50",
+      "to": "node_51",
       "distance": 0.58,
       "duration": 1,
-      "elevation": -92,
+      "elevation": -161,
       "geometry": [
         [
           46.140658,
@@ -1007,19 +3246,151 @@
       "difficulty": "red"
     },
     {
-      "id": "piste_151176902_0",
-      "name": "Piste 151176902",
+      "id": "piste_151176901_0",
+      "name": "Benedetti",
       "type": "slope",
-      "from": "node_1",
-      "to": "node_4",
-      "distance": 0.08,
+      "from": "node_52",
+      "to": "node_53",
+      "distance": 0.39,
       "duration": 1,
-      "elevation": -12,
+      "elevation": -145,
       "geometry": [
         [
-          46.139611,
-          10.159113
+          46.126059,
+          10.16724
         ],
+        [
+          46.126488,
+          10.166897
+        ],
+        [
+          46.127044,
+          10.166709
+        ],
+        [
+          46.128046,
+          10.16685
+        ],
+        [
+          46.128329,
+          10.166832
+        ],
+        [
+          46.128772,
+          10.166482
+        ],
+        [
+          46.129225,
+          10.166444
+        ],
+        [
+          46.129429,
+          10.166476
+        ]
+      ],
+      "difficulty": "black"
+    },
+    {
+      "id": "piste_151176901_2",
+      "name": "Benedetti",
+      "type": "slope",
+      "from": "node_53",
+      "to": "node_54",
+      "distance": 0.09,
+      "duration": 1,
+      "elevation": -43,
+      "geometry": [
+        [
+          46.129579,
+          10.166299
+        ],
+        [
+          46.129954,
+          10.165278
+        ]
+      ],
+      "difficulty": "black"
+    },
+    {
+      "id": "piste_151176901_3",
+      "name": "Benedetti",
+      "type": "slope",
+      "from": "node_54",
+      "to": "node_55",
+      "distance": 0.28,
+      "duration": 1,
+      "elevation": -97,
+      "geometry": [
+        [
+          46.129954,
+          10.165278
+        ],
+        [
+          46.132425,
+          10.16456
+        ]
+      ],
+      "difficulty": "black"
+    },
+    {
+      "id": "piste_151176901_4",
+      "name": "Benedetti",
+      "type": "slope",
+      "from": "node_55",
+      "to": "node_4",
+      "distance": 0.97,
+      "duration": 2,
+      "elevation": -250,
+      "geometry": [
+        [
+          46.132425,
+          10.16456
+        ],
+        [
+          46.133146,
+          10.164155
+        ],
+        [
+          46.134043,
+          10.163778
+        ],
+        [
+          46.135095,
+          10.163386
+        ],
+        [
+          46.135824,
+          10.163074
+        ],
+        [
+          46.136422,
+          10.162571
+        ],
+        [
+          46.137989,
+          10.161192
+        ],
+        [
+          46.139482,
+          10.160291
+        ],
+        [
+          46.140375,
+          10.159684
+        ]
+      ],
+      "difficulty": "black"
+    },
+    {
+      "id": "piste_151176902_1",
+      "name": "",
+      "type": "slope",
+      "from": "node_7",
+      "to": "node_49",
+      "distance": 0.02,
+      "duration": 1,
+      "elevation": -8,
+      "geometry": [
         [
           46.139901,
           10.159235
@@ -1027,23 +3398,48 @@
         [
           46.140073,
           10.159177
-        ],
-        [
-          46.140287,
-          10.159021
         ]
       ],
       "difficulty": "green"
     },
     {
+      "id": "piste_151176903_0",
+      "name": "Medici",
+      "type": "slope",
+      "from": "node_55",
+      "to": "node_32",
+      "distance": 0.21,
+      "duration": 1,
+      "elevation": -39,
+      "geometry": [
+        [
+          46.132425,
+          10.16456
+        ],
+        [
+          46.13285,
+          10.16511
+        ],
+        [
+          46.133276,
+          10.165406
+        ],
+        [
+          46.134075,
+          10.165297
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
       "id": "piste_151176904_3",
       "name": "Collegamento B - Magnolta",
       "type": "slope",
-      "from": "node_21",
-      "to": "node_22",
+      "from": "node_56",
+      "to": "node_57",
       "distance": 0.1,
       "duration": 1,
-      "elevation": -16,
+      "elevation": 2,
       "geometry": [
         [
           46.145109,
@@ -1072,11 +3468,11 @@
       "id": "piste_151177647_0",
       "name": "C del Palabione",
       "type": "slope",
-      "from": "node_23",
-      "to": "node_24",
+      "from": "node_58",
+      "to": "node_59",
       "distance": 0.34,
       "duration": 1,
-      "elevation": -54,
+      "elevation": -68,
       "geometry": [
         [
           46.14072,
@@ -1133,11 +3529,11 @@
       "id": "piste_151177647_3",
       "name": "C del Palabione",
       "type": "slope",
-      "from": "node_24",
-      "to": "node_25",
+      "from": "node_59",
+      "to": "node_60",
       "distance": 0.15,
       "duration": 1,
-      "elevation": -24,
+      "elevation": -37,
       "geometry": [
         [
           46.143345,
@@ -1166,11 +3562,11 @@
       "id": "piste_151177648_2",
       "name": "K",
       "type": "slope",
-      "from": "node_26",
-      "to": "node_27",
+      "from": "node_61",
+      "to": "node_62",
       "distance": 0.79,
       "duration": 1,
-      "elevation": -126,
+      "elevation": -189,
       "geometry": [
         [
           46.145179,
@@ -1355,11 +3751,11 @@
       "id": "piste_151177649_1",
       "name": "C del Palabione",
       "type": "slope",
-      "from": "node_28",
-      "to": "node_29",
+      "from": "node_63",
+      "to": "node_64",
       "distance": 0.31,
       "duration": 1,
-      "elevation": -49,
+      "elevation": -72,
       "geometry": [
         [
           46.145616,
@@ -1404,11 +3800,11 @@
       "id": "piste_151177649_5",
       "name": "C del Palabione",
       "type": "slope",
-      "from": "node_29",
-      "to": "node_30",
-      "distance": 0.29,
+      "from": "node_64",
+      "to": "node_65",
+      "distance": 0.49,
       "duration": 1,
-      "elevation": -46,
+      "elevation": -137,
       "geometry": [
         [
           46.146703,
@@ -1453,20 +3849,11 @@
         [
           46.147856,
           10.153542
-        ]
-      ],
-      "difficulty": "red"
-    },
-    {
-      "id": "piste_151177649_8",
-      "name": "C del Palabione",
-      "type": "slope",
-      "from": "node_30",
-      "to": "node_31",
-      "distance": 0.18,
-      "duration": 1,
-      "elevation": -28,
-      "geometry": [
+        ],
+        [
+          46.147908,
+          10.153506
+        ],
         [
           46.148094,
           10.153584
@@ -1491,14 +3878,52 @@
       "difficulty": "red"
     },
     {
+      "id": "lift_151177653",
+      "name": "San Pietro",
+      "type": "lift",
+      "from": "node_66",
+      "to": "node_67",
+      "distance": 0.41,
+      "duration": 3,
+      "elevation": 67,
+      "geometry": [
+        [
+          46.152809,
+          10.158817
+        ],
+        [
+          46.152383,
+          10.159029
+        ],
+        [
+          46.151476,
+          10.159483
+        ],
+        [
+          46.15049,
+          10.159975
+        ],
+        [
+          46.14958,
+          10.16043
+        ],
+        [
+          46.149362,
+          10.160539
+        ]
+      ],
+      "subtype": "platter",
+      "operatingHours": "08:45-16:45"
+    },
+    {
       "id": "piste_151177655_2",
       "name": "Campetti",
       "type": "slope",
-      "from": "node_6",
-      "to": "node_32",
+      "from": "node_67",
+      "to": "node_68",
       "distance": 0.07,
       "duration": 1,
-      "elevation": -11,
+      "elevation": -17,
       "geometry": [
         [
           46.149524,
@@ -1519,11 +3944,11 @@
       "id": "piste_151177655_3",
       "name": "Campetti",
       "type": "slope",
-      "from": "node_32",
-      "to": "node_33",
+      "from": "node_68",
+      "to": "node_69",
       "distance": 0.21,
       "duration": 1,
-      "elevation": -33,
+      "elevation": -39,
       "geometry": [
         [
           46.150112,
@@ -1540,11 +3965,11 @@
       "id": "piste_151177655_5",
       "name": "Campetti",
       "type": "slope",
-      "from": "node_33",
-      "to": "node_34",
+      "from": "node_69",
+      "to": "node_66",
       "distance": 0.09,
       "duration": 1,
-      "elevation": -14,
+      "elevation": -11,
       "geometry": [
         [
           46.152101,
@@ -1558,85 +3983,74 @@
       "difficulty": "blue"
     },
     {
-      "id": "piste_151177655_7",
-      "name": "Campetti",
-      "type": "slope",
-      "from": "node_34",
-      "to": "node_5",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": -8,
+      "id": "lift_151179258",
+      "name": "Quadri",
+      "type": "lift",
+      "from": "node_70",
+      "to": "node_71",
+      "distance": 0.27,
+      "duration": 3,
+      "elevation": 37,
       "geometry": [
         [
-          46.152854,
-          10.158961
+          46.152759,
+          10.15838
         ],
         [
-          46.152877,
-          10.158862
+          46.152713,
+          10.158405
+        ],
+        [
+          46.152457,
+          10.15854
+        ],
+        [
+          46.151525,
+          10.159035
+        ],
+        [
+          46.150629,
+          10.15951
+        ],
+        [
+          46.150497,
+          10.159574
         ]
       ],
-      "difficulty": "blue"
+      "subtype": "platter",
+      "operatingHours": "08:45-16:45"
     },
     {
-      "id": "piste_151177656_0",
-      "name": "Piste 151177656",
-      "type": "slope",
-      "from": "node_33",
-      "to": "node_32",
-      "distance": 0.2,
-      "duration": 1,
-      "elevation": -32,
+      "id": "lift_151179264",
+      "name": "Fantaski",
+      "type": "lift",
+      "from": "node_72",
+      "to": "node_73",
+      "distance": 0.06,
+      "duration": 2,
+      "elevation": 6,
       "geometry": [
         [
-          46.151848,
-          10.159828
+          46.152061,
+          10.157759
         ],
         [
-          46.150133,
-          10.160633
+          46.151618,
+          10.158159
         ]
       ],
-      "difficulty": "red"
-    },
-    {
-      "id": "piste_151177656_2",
-      "name": "Piste 151177656",
-      "type": "slope",
-      "from": "node_32",
-      "to": "node_33",
-      "distance": 0.29,
-      "duration": 1,
-      "elevation": -46,
-      "geometry": [
-        [
-          46.150064,
-          10.160665
-        ],
-        [
-          46.151164,
-          10.16148
-        ],
-        [
-          46.151598,
-          10.160452
-        ],
-        [
-          46.151848,
-          10.159828
-        ]
-      ],
-      "difficulty": "red"
+      "subtype": "magic_carpet",
+      "operatingHours": "08:45-16:45"
     },
     {
       "id": "piste_319691947_3",
       "name": "Collegamento Magnolta - B",
       "type": "slope",
-      "from": "node_35",
-      "to": "node_36",
+      "from": "node_74",
+      "to": "node_75",
       "distance": 0.08,
       "duration": 1,
-      "elevation": -12,
+      "elevation": -13,
       "geometry": [
         [
           46.144936,
@@ -1662,14 +4076,273 @@
       "difficulty": "blue"
     },
     {
+      "id": "lift_322808489",
+      "name": "Cucciolo",
+      "type": "lift",
+      "from": "node_70",
+      "to": "node_76",
+      "distance": 0.08,
+      "duration": 2,
+      "elevation": 7,
+      "geometry": [
+        [
+          46.15261,
+          10.158179
+        ],
+        [
+          46.151969,
+          10.158534
+        ]
+      ],
+      "subtype": "magic_carpet",
+      "operatingHours": "08:45-16:45"
+    },
+    {
+      "id": "piste_377171080_2",
+      "name": "Collegamento Granvia del Gallo Magnolta - Palabione",
+      "type": "slope",
+      "from": "node_77",
+      "to": "node_78",
+      "distance": 0.15,
+      "duration": 1,
+      "elevation": -14,
+      "geometry": [
+        [
+          46.128567,
+          10.148312
+        ],
+        [
+          46.128658,
+          10.148746
+        ],
+        [
+          46.128678,
+          10.149082
+        ],
+        [
+          46.128672,
+          10.149339
+        ],
+        [
+          46.128647,
+          10.149597
+        ],
+        [
+          46.128597,
+          10.149802
+        ],
+        [
+          46.128472,
+          10.150211
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_377171081_1",
+      "name": "Collegamento Granvia del Gallo Palabione - Magnolta",
+      "type": "slope",
+      "from": "node_35",
+      "to": "node_79",
+      "distance": 0.03,
+      "duration": 1,
+      "elevation": -4,
+      "geometry": [
+        [
+          46.128797,
+          10.161328
+        ],
+        [
+          46.128882,
+          10.160999
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_377171081_2",
+      "name": "Collegamento Granvia del Gallo Palabione - Magnolta",
+      "type": "slope",
+      "from": "node_79",
+      "to": "node_80",
+      "distance": 0.28,
+      "duration": 1,
+      "elevation": -18,
+      "geometry": [
+        [
+          46.128882,
+          10.160999
+        ],
+        [
+          46.129523,
+          10.160233
+        ],
+        [
+          46.129616,
+          10.159932
+        ],
+        [
+          46.129671,
+          10.15854
+        ],
+        [
+          46.129878,
+          10.157827
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_403452819_1",
+      "name": "Collegamento A Palabione - Baradello",
+      "type": "slope",
+      "from": "node_81",
+      "to": "node_82",
+      "distance": 1.11,
+      "duration": 2,
+      "elevation": -166,
+      "geometry": [
+        [
+          46.140968,
+          10.160587
+        ],
+        [
+          46.140997,
+          10.161568
+        ],
+        [
+          46.141062,
+          10.161866
+        ],
+        [
+          46.141608,
+          10.1634
+        ],
+        [
+          46.141843,
+          10.163911
+        ],
+        [
+          46.14219,
+          10.164428
+        ],
+        [
+          46.142463,
+          10.164675
+        ],
+        [
+          46.142599,
+          10.164798
+        ],
+        [
+          46.143014,
+          10.164871
+        ],
+        [
+          46.143445,
+          10.165205
+        ],
+        [
+          46.143618,
+          10.165471
+        ],
+        [
+          46.144034,
+          10.165805
+        ],
+        [
+          46.1442,
+          10.166035
+        ],
+        [
+          46.144406,
+          10.166676
+        ],
+        [
+          46.144468,
+          10.167047
+        ],
+        [
+          46.144468,
+          10.167282
+        ],
+        [
+          46.144439,
+          10.167741
+        ],
+        [
+          46.144594,
+          10.169144
+        ],
+        [
+          46.14474,
+          10.169286
+        ],
+        [
+          46.144887,
+          10.169332
+        ],
+        [
+          46.145165,
+          10.169275
+        ],
+        [
+          46.145523,
+          10.169176
+        ],
+        [
+          46.145765,
+          10.169207
+        ],
+        [
+          46.146138,
+          10.169384
+        ],
+        [
+          46.14629,
+          10.169532
+        ],
+        [
+          46.146434,
+          10.169671
+        ],
+        [
+          46.146766,
+          10.170044
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_403452819_2",
+      "name": "Collegamento A Palabione - Baradello",
+      "type": "slope",
+      "from": "node_82",
+      "to": "node_28",
+      "distance": 0.03,
+      "duration": 1,
+      "elevation": -3,
+      "geometry": [
+        [
+          46.146766,
+          10.170044
+        ],
+        [
+          46.146922,
+          10.170284
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
       "id": "piste_412400180_1",
       "name": "Collegamento Magnolta - B",
       "type": "slope",
-      "from": "node_22",
-      "to": "node_12",
+      "from": "node_57",
+      "to": "node_8",
       "distance": 0.22,
       "duration": 1,
-      "elevation": -35,
+      "elevation": -34,
       "geometry": [
         [
           46.144446,
@@ -1727,14 +4400,79 @@
       "difficulty": "blue"
     },
     {
+      "id": "piste_417706754_1",
+      "name": "Benedetti",
+      "type": "slope",
+      "from": "node_83",
+      "to": "node_52",
+      "distance": 0.19,
+      "duration": 1,
+      "elevation": -40,
+      "geometry": [
+        [
+          46.124381,
+          10.167868
+        ],
+        [
+          46.124452,
+          10.167967
+        ],
+        [
+          46.124518,
+          10.168018
+        ],
+        [
+          46.124564,
+          10.168018
+        ],
+        [
+          46.124599,
+          10.168007
+        ],
+        [
+          46.124654,
+          10.167955
+        ],
+        [
+          46.124817,
+          10.16777
+        ],
+        [
+          46.124969,
+          10.167637
+        ],
+        [
+          46.125051,
+          10.167594
+        ],
+        [
+          46.125202,
+          10.167564
+        ],
+        [
+          46.125548,
+          10.167537
+        ],
+        [
+          46.125782,
+          10.167502
+        ],
+        [
+          46.125914,
+          10.167432
+        ]
+      ],
+      "difficulty": "black"
+    },
+    {
       "id": "piste_434738238_2",
       "name": "Variante dell'Orso",
       "type": "slope",
-      "from": "node_29",
-      "to": "node_37",
+      "from": "node_64",
+      "to": "node_84",
       "distance": 0.28,
       "duration": 1,
-      "elevation": -44,
+      "elevation": -28,
       "geometry": [
         [
           46.146421,
@@ -1784,14 +4522,188 @@
       "difficulty": "red"
     },
     {
+      "id": "piste_468792780_0",
+      "name": "Medici",
+      "type": "slope",
+      "from": "node_33",
+      "to": "node_4",
+      "distance": 0.4,
+      "duration": 1,
+      "elevation": -102,
+      "geometry": [
+        [
+          46.136975,
+          10.162409
+        ],
+        [
+          46.137328,
+          10.162031
+        ],
+        [
+          46.137522,
+          10.161878
+        ],
+        [
+          46.138823,
+          10.16096
+        ],
+        [
+          46.138972,
+          10.160876
+        ],
+        [
+          46.139478,
+          10.160665
+        ],
+        [
+          46.139873,
+          10.160332
+        ],
+        [
+          46.139935,
+          10.160279
+        ],
+        [
+          46.140065,
+          10.16017
+        ],
+        [
+          46.140161,
+          10.160089
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_474030199_1",
+      "name": "Collegamento Granvia del Gallo Magnolta - Palabione",
+      "type": "slope",
+      "from": "node_85",
+      "to": "node_86",
+      "distance": 1.08,
+      "duration": 2,
+      "elevation": -122,
+      "geometry": [
+        [
+          46.128945,
+          10.151762
+        ],
+        [
+          46.129958,
+          10.152985
+        ],
+        [
+          46.13096,
+          10.154
+        ],
+        [
+          46.132193,
+          10.15482
+        ],
+        [
+          46.13228,
+          10.155
+        ],
+        [
+          46.132306,
+          10.155263
+        ],
+        [
+          46.132189,
+          10.155627
+        ],
+        [
+          46.131977,
+          10.156614
+        ],
+        [
+          46.131788,
+          10.157408
+        ],
+        [
+          46.131763,
+          10.157834
+        ],
+        [
+          46.131775,
+          10.158086
+        ],
+        [
+          46.131976,
+          10.158476
+        ],
+        [
+          46.132071,
+          10.15861
+        ],
+        [
+          46.132357,
+          10.158827
+        ],
+        [
+          46.132454,
+          10.159073
+        ],
+        [
+          46.132495,
+          10.159272
+        ],
+        [
+          46.132557,
+          10.159429
+        ],
+        [
+          46.13258,
+          10.15953
+        ],
+        [
+          46.132664,
+          10.159652
+        ],
+        [
+          46.132864,
+          10.159846
+        ],
+        [
+          46.133012,
+          10.159937
+        ],
+        [
+          46.133177,
+          10.160083
+        ],
+        [
+          46.1335,
+          10.160455
+        ],
+        [
+          46.133629,
+          10.160669
+        ],
+        [
+          46.133695,
+          10.161139
+        ],
+        [
+          46.133831,
+          10.161537
+        ],
+        [
+          46.133943,
+          10.161659
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
       "id": "piste_474031795_1",
       "name": "B del Palabione",
       "type": "slope",
-      "from": "node_13",
-      "to": "node_38",
+      "from": "node_9",
+      "to": "node_87",
       "distance": 0.05,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -13,
       "geometry": [
         [
           46.147594,
@@ -1805,11 +4717,85 @@
       "difficulty": "red"
     },
     {
-      "id": "piste_599300444_0",
-      "name": "Piste 599300444",
+      "id": "piste_485679432_3",
+      "name": "Collegamento Granvia del Gallo Magnolta - Palabione",
       "type": "slope",
-      "from": "node_39",
-      "to": "node_40",
+      "from": "node_88",
+      "to": "node_48",
+      "distance": 0.31,
+      "duration": 1,
+      "elevation": -49,
+      "geometry": [
+        [
+          46.126596,
+          10.149686
+        ],
+        [
+          46.126272,
+          10.149616
+        ],
+        [
+          46.126171,
+          10.149501
+        ],
+        [
+          46.12617,
+          10.149279
+        ],
+        [
+          46.12623,
+          10.149093
+        ],
+        [
+          46.126326,
+          10.14898
+        ],
+        [
+          46.127264,
+          10.148252
+        ],
+        [
+          46.127603,
+          10.148162
+        ],
+        [
+          46.128089,
+          10.148111
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_512903477_4",
+      "name": "Collegamento A Palabione - Baradello",
+      "type": "slope",
+      "from": "node_28",
+      "to": "node_89",
+      "distance": 0.01,
+      "duration": 1,
+      "elevation": 8,
+      "geometry": [
+        [
+          46.146947,
+          10.170941
+        ],
+        [
+          46.146935,
+          10.170999
+        ],
+        [
+          46.146935,
+          10.171087
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_599300444_0",
+      "name": "",
+      "type": "slope",
+      "from": "node_90",
+      "to": "node_91",
       "distance": 0.18,
       "duration": 1,
       "elevation": -28,
@@ -1845,11 +4831,11 @@
       "id": "piste_696101037_0",
       "name": "B del Palabione",
       "type": "slope",
-      "from": "node_38",
-      "to": "node_41",
+      "from": "node_87",
+      "to": "node_92",
       "distance": 0.15,
       "duration": 1,
-      "elevation": -24,
+      "elevation": -10,
       "geometry": [
         [
           46.147841,
@@ -1886,11 +4872,11 @@
       "id": "piste_711579784_3",
       "name": "Collegamento B - Magnolta",
       "type": "slope",
-      "from": "node_36",
-      "to": "node_43",
+      "from": "node_75",
+      "to": "node_93",
       "distance": 0.09,
       "duration": 1,
-      "elevation": -14,
+      "elevation": -24,
       "geometry": [
         [
           46.144991,
@@ -1932,14 +4918,148 @@
       "difficulty": "blue"
     },
     {
+      "id": "lift_871914561",
+      "name": "Kip Baradello",
+      "type": "lift",
+      "from": "node_27",
+      "to": "node_95",
+      "distance": 0.03,
+      "duration": 2,
+      "elevation": 8,
+      "geometry": [
+        [
+          46.154865,
+          10.166989
+        ],
+        [
+          46.154604,
+          10.167093
+        ]
+      ],
+      "subtype": "magic_carpet",
+      "operatingHours": "08:45-16:45"
+    },
+    {
+      "id": "piste_1104507858_0",
+      "name": "Dosso Pasò (Valletta)",
+      "type": "slope",
+      "from": "node_37",
+      "to": "node_97",
+      "distance": 0.16,
+      "duration": 1,
+      "elevation": -13,
+      "geometry": [
+        [
+          46.127491,
+          10.162729
+        ],
+        [
+          46.12778,
+          10.163084
+        ],
+        [
+          46.127926,
+          10.163234
+        ],
+        [
+          46.128135,
+          10.163441
+        ],
+        [
+          46.128344,
+          10.16365
+        ],
+        [
+          46.128497,
+          10.16387
+        ],
+        [
+          46.128561,
+          10.164017
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
+      "id": "piste_1104507858_1",
+      "name": "Dosso Pasò (Valletta)",
+      "type": "slope",
+      "from": "node_97",
+      "to": "node_15",
+      "distance": 0.02,
+      "duration": 1,
+      "elevation": -1,
+      "geometry": [
+        [
+          46.128561,
+          10.164017
+        ],
+        [
+          46.128716,
+          10.164145
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
+      "id": "piste_1104507860_1",
+      "name": "Coll. Gran Via del Gallo M P",
+      "type": "slope",
+      "from": "node_35",
+      "to": "node_79",
+      "distance": 0.01,
+      "duration": 1,
+      "elevation": -4,
+      "geometry": [
+        [
+          46.128771,
+          10.161479
+        ],
+        [
+          46.128791,
+          10.161358
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_1104507866_1",
+      "name": "Collegamento Granvia del Gallo Magnolta - Palabione",
+      "type": "slope",
+      "from": "node_86",
+      "to": "node_98",
+      "distance": 0.1,
+      "duration": 1,
+      "elevation": -33,
+      "geometry": [
+        [
+          46.134361,
+          10.161762
+        ],
+        [
+          46.13481,
+          10.161669
+        ],
+        [
+          46.135032,
+          10.16182
+        ],
+        [
+          46.135192,
+          10.161976
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
       "id": "piste_1104508535_1",
       "name": "B del Palabione",
       "type": "slope",
-      "from": "node_45",
-      "to": "node_13",
+      "from": "node_99",
+      "to": "node_9",
       "distance": 0.19,
       "duration": 1,
-      "elevation": -30,
+      "elevation": -42,
       "geometry": [
         [
           46.146001,
@@ -1973,14 +5093,56 @@
       "difficulty": "red"
     },
     {
+      "id": "piste_1105471543_0",
+      "name": "",
+      "type": "slope",
+      "from": "node_4",
+      "to": "node_5",
+      "distance": 0.01,
+      "duration": 1,
+      "elevation": -5,
+      "geometry": [
+        [
+          46.140523,
+          10.159541
+        ],
+        [
+          46.140538,
+          10.159432
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
+      "id": "piste_1105620748_0",
+      "name": "Collegamento Baradello - Campetti",
+      "type": "slope",
+      "from": "node_24",
+      "to": "node_102",
+      "distance": 0.02,
+      "duration": 1,
+      "elevation": -5,
+      "geometry": [
+        [
+          46.150984,
+          10.163846
+        ],
+        [
+          46.150934,
+          10.163652
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
       "id": "piste_1105620748_1",
       "name": "Collegamento Baradello - Campetti",
       "type": "slope",
-      "from": "node_48",
-      "to": "node_44",
-      "distance": 0.05,
+      "from": "node_102",
+      "to": "node_94",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -7,
       "geometry": [
         [
           46.150934,
@@ -1994,14 +5156,242 @@
       "difficulty": "blue"
     },
     {
+      "id": "piste_1105629946_1",
+      "name": "Collegamento Granvia del Gallo Palabione - Magnolta",
+      "type": "slope",
+      "from": "node_80",
+      "to": "node_103",
+      "distance": 0.09,
+      "duration": 1,
+      "elevation": -3,
+      "geometry": [
+        [
+          46.130143,
+          10.157446
+        ],
+        [
+          46.130708,
+          10.156621
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_1105629947_0",
+      "name": "Collegamento Granvia del Gallo Palabione - Magnolta",
+      "type": "slope",
+      "from": "node_103",
+      "to": "node_85",
+      "distance": 0.51,
+      "duration": 1,
+      "elevation": -33,
+      "geometry": [
+        [
+          46.130708,
+          10.156621
+        ],
+        [
+          46.1313,
+          10.155927
+        ],
+        [
+          46.131469,
+          10.155683
+        ],
+        [
+          46.131473,
+          10.155446
+        ],
+        [
+          46.131344,
+          10.155119
+        ],
+        [
+          46.129292,
+          10.152522
+        ],
+        [
+          46.129002,
+          10.152049
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_1105629949_0",
+      "name": "Collegamento Granvia del Gallo Magnolta - Palabione",
+      "type": "slope",
+      "from": "node_78",
+      "to": "node_104",
+      "distance": 0.03,
+      "duration": 1,
+      "elevation": -5,
+      "geometry": [
+        [
+          46.128495,
+          10.150597
+        ],
+        [
+          46.128586,
+          10.15096
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_1105629950_1",
+      "name": "Collegamento Granvia del Gallo Magnolta - Palabione",
+      "type": "slope",
+      "from": "node_104",
+      "to": "node_85",
+      "distance": 0.03,
+      "duration": 1,
+      "elevation": -4,
+      "geometry": [
+        [
+          46.128698,
+          10.15129
+        ],
+        [
+          46.128839,
+          10.151611
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_1125727475_1",
+      "name": "Collegamento Granvia del Gallo Magnolta - Palabione",
+      "type": "slope",
+      "from": "node_47",
+      "to": "node_88",
+      "distance": 0.12,
+      "duration": 1,
+      "elevation": -22,
+      "geometry": [
+        [
+          46.126018,
+          10.150523
+        ],
+        [
+          46.12581,
+          10.150428
+        ],
+        [
+          46.125722,
+          10.150301
+        ],
+        [
+          46.125748,
+          10.150197
+        ],
+        [
+          46.125814,
+          10.150162
+        ],
+        [
+          46.126406,
+          10.150063
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_1125727478_0",
+      "name": "Lago Palabione",
+      "type": "slope",
+      "from": "node_105",
+      "to": "node_106",
+      "distance": 0.45,
+      "duration": 1,
+      "elevation": -115,
+      "geometry": [
+        [
+          46.135624,
+          10.16223
+        ],
+        [
+          46.136247,
+          10.162114
+        ],
+        [
+          46.136532,
+          10.162021
+        ],
+        [
+          46.136737,
+          10.161875
+        ],
+        [
+          46.136944,
+          10.161567
+        ],
+        [
+          46.137272,
+          10.161212
+        ],
+        [
+          46.13783,
+          10.160726
+        ],
+        [
+          46.139256,
+          10.160004
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
+      "id": "piste_1125727478_2",
+      "name": "Lago Palabione",
+      "type": "slope",
+      "from": "node_106",
+      "to": "node_14",
+      "distance": 0.01,
+      "duration": 1,
+      "elevation": -9,
+      "geometry": [
+        [
+          46.139506,
+          10.159813
+        ],
+        [
+          46.139553,
+          10.15966
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
+      "id": "piste_1125727479_1",
+      "name": "Collegamento Granvia del Gallo Magnolta - Palabione",
+      "type": "slope",
+      "from": "node_98",
+      "to": "node_105",
+      "distance": 0.03,
+      "duration": 1,
+      "elevation": -8,
+      "geometry": [
+        [
+          46.135386,
+          10.162062
+        ],
+        [
+          46.135624,
+          10.16223
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
       "id": "piste_1125730335_1",
       "name": "Collegamento B - Magnolta",
       "type": "slope",
-      "from": "node_43",
-      "to": "node_50",
-      "distance": 0.05,
+      "from": "node_93",
+      "to": "node_108",
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -13,
       "geometry": [
         [
           46.145861,
@@ -2018,11 +5408,11 @@
       "id": "piste_1125730335_3",
       "name": "Collegamento B - Magnolta",
       "type": "slope",
-      "from": "node_50",
-      "to": "node_49",
-      "distance": 0.05,
+      "from": "node_108",
+      "to": "node_107",
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -7,
       "geometry": [
         [
           46.146119,
@@ -2037,13 +5427,13 @@
     },
     {
       "id": "piste_1125730336_1",
-      "name": "Piste 1125730336",
+      "name": "",
       "type": "slope",
-      "from": "node_46",
-      "to": "node_36",
-      "distance": 0.05,
+      "from": "node_100",
+      "to": "node_75",
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -9,
       "geometry": [
         [
           46.144544,
@@ -2060,11 +5450,11 @@
       "id": "piste_1125730338_0",
       "name": "Collegamento Magnolta - B",
       "type": "slope",
-      "from": "node_16",
-      "to": "node_35",
-      "distance": 0.05,
+      "from": "node_41",
+      "to": "node_74",
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": 1,
       "geometry": [
         [
           46.144756,
@@ -2078,14 +5468,396 @@
       "difficulty": "blue"
     },
     {
+      "id": "piste_1125731650_0",
+      "name": "Collegamento Granvia del Gallo Palabione - Magnolta",
+      "type": "slope",
+      "from": "node_85",
+      "to": "node_109",
+      "distance": 0.46,
+      "duration": 1,
+      "elevation": -34,
+      "geometry": [
+        [
+          46.128941,
+          10.151758
+        ],
+        [
+          46.128856,
+          10.150679
+        ],
+        [
+          46.128902,
+          10.150188
+        ],
+        [
+          46.12909,
+          10.149726
+        ],
+        [
+          46.129425,
+          10.149418
+        ],
+        [
+          46.12984,
+          10.14904
+        ],
+        [
+          46.130048,
+          10.148493
+        ],
+        [
+          46.13011,
+          10.14828
+        ],
+        [
+          46.130137,
+          10.147981
+        ],
+        [
+          46.130157,
+          10.147241
+        ],
+        [
+          46.130205,
+          10.146619
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_1125731651_0",
+      "name": "Collegamento Granvia del Gallo Palabione - Magnolta",
+      "type": "slope",
+      "from": "node_110",
+      "to": "node_43",
+      "distance": 0.19,
+      "duration": 1,
+      "elevation": -9,
+      "geometry": [
+        [
+          46.131229,
+          10.143983
+        ],
+        [
+          46.131349,
+          10.143528
+        ],
+        [
+          46.13159,
+          10.14262
+        ],
+        [
+          46.131833,
+          10.141632
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_1125731652_0",
+      "name": "Collegamento Granvia del Gallo Palabione - Magnolta",
+      "type": "slope",
+      "from": "node_109",
+      "to": "node_110",
+      "distance": 0.21,
+      "duration": 1,
+      "elevation": -27,
+      "geometry": [
+        [
+          46.130264,
+          10.146366
+        ],
+        [
+          46.131229,
+          10.143983
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_1125733144_0",
+      "name": "Dosso Pasò (Valletta)",
+      "type": "slope",
+      "from": "node_37",
+      "to": "node_35",
+      "distance": 0.14,
+      "duration": 1,
+      "elevation": -37,
+      "geometry": [
+        [
+          46.127491,
+          10.162729
+        ],
+        [
+          46.127826,
+          10.16262
+        ],
+        [
+          46.128565,
+          10.16176
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
+      "id": "piste_1125733144_1",
+      "name": "Dosso Pasò (Valletta)",
+      "type": "slope",
+      "from": "node_35",
+      "to": "node_79",
+      "distance": 0.04,
+      "duration": 1,
+      "elevation": -4,
+      "geometry": [
+        [
+          46.128565,
+          10.16176
+        ],
+        [
+          46.128791,
+          10.161358
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
+      "id": "piste_1125734503_1",
+      "name": "Benedetti",
+      "type": "slope",
+      "from": "node_11",
+      "to": "node_96",
+      "distance": 0.03,
+      "duration": 1,
+      "elevation": -3,
+      "geometry": [
+        [
+          46.124027,
+          10.16693
+        ],
+        [
+          46.124079,
+          10.167279
+        ]
+      ],
+      "difficulty": "black"
+    },
+    {
+      "id": "piste_1125734504_1",
+      "name": "Benedetti",
+      "type": "slope",
+      "from": "node_53",
+      "to": "node_10",
+      "distance": 0.08,
+      "duration": 1,
+      "elevation": -27,
+      "geometry": [
+        [
+          46.129616,
+          10.166036
+        ],
+        [
+          46.129524,
+          10.165722
+        ],
+        [
+          46.129463,
+          10.165386
+        ],
+        [
+          46.129441,
+          10.165098
+        ]
+      ],
+      "difficulty": "black"
+    },
+    {
+      "id": "piste_1125734505_0",
+      "name": "Benedetti",
+      "type": "slope",
+      "from": "node_15",
+      "to": "node_10",
+      "distance": 0.02,
+      "duration": 1,
+      "elevation": -8,
+      "geometry": [
+        [
+          46.129021,
+          10.164394
+        ],
+        [
+          46.129177,
+          10.164411
+        ]
+      ],
+      "difficulty": "black"
+    },
+    {
+      "id": "piste_1125734505_2",
+      "name": "Benedetti",
+      "type": "slope",
+      "from": "node_10",
+      "to": "node_54",
+      "distance": 0.04,
+      "duration": 1,
+      "elevation": -16,
+      "geometry": [
+        [
+          46.129547,
+          10.164676
+        ],
+        [
+          46.129768,
+          10.165039
+        ]
+      ],
+      "difficulty": "black"
+    },
+    {
+      "id": "piste_1125789335_0",
+      "name": "Lago Palabione",
+      "type": "slope",
+      "from": "node_111",
+      "to": "node_98",
+      "distance": 0.21,
+      "duration": 1,
+      "elevation": -75,
+      "geometry": [
+        [
+          46.133548,
+          10.163346
+        ],
+        [
+          46.134172,
+          10.162747
+        ],
+        [
+          46.135249,
+          10.162295
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
+      "id": "piste_1125789335_1",
+      "name": "Lago Palabione",
+      "type": "slope",
+      "from": "node_98",
+      "to": "node_105",
+      "distance": 0.04,
+      "duration": 1,
+      "elevation": -8,
+      "geometry": [
+        [
+          46.135249,
+          10.162295
+        ],
+        [
+          46.135624,
+          10.16223
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
+      "id": "piste_1125789337_1",
+      "name": "Lago Palabione",
+      "type": "slope",
+      "from": "node_36",
+      "to": "node_111",
+      "distance": 0.12,
+      "duration": 1,
+      "elevation": -24,
+      "geometry": [
+        [
+          46.132519,
+          10.162859
+        ],
+        [
+          46.132878,
+          10.163281
+        ],
+        [
+          46.132959,
+          10.163345
+        ],
+        [
+          46.133044,
+          10.163376
+        ],
+        [
+          46.133207,
+          10.163604
+        ],
+        [
+          46.133259,
+          10.163648
+        ],
+        [
+          46.133324,
+          10.163651
+        ],
+        [
+          46.133384,
+          10.163622
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
+      "id": "piste_1125790755_0",
+      "name": "",
+      "type": "slope",
+      "from": "node_112",
+      "to": "node_1",
+      "distance": 0.06,
+      "duration": 1,
+      "elevation": -4,
+      "geometry": [
+        [
+          46.134219,
+          10.165979
+        ],
+        [
+          46.134414,
+          10.166303
+        ],
+        [
+          46.134572,
+          10.166532
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
+      "id": "piste_1125791923_1",
+      "name": "Medici",
+      "type": "slope",
+      "from": "node_112",
+      "to": "node_32",
+      "distance": 0.02,
+      "duration": 1,
+      "elevation": -8,
+      "geometry": [
+        [
+          46.134143,
+          10.165794
+        ],
+        [
+          46.134069,
+          10.165585
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
       "id": "piste_1125791924_0",
       "name": "Benedetti",
       "type": "slope",
-      "from": "node_47",
-      "to": "node_39",
+      "from": "node_4",
+      "to": "node_90",
       "distance": 0.37,
       "duration": 1,
-      "elevation": -59,
+      "elevation": -133,
       "geometry": [
         [
           46.140691,
@@ -2118,11 +5890,11 @@
       "id": "piste_1125791924_2",
       "name": "Benedetti",
       "type": "slope",
-      "from": "node_39",
-      "to": "node_51",
+      "from": "node_90",
+      "to": "node_113",
       "distance": 0.17,
       "duration": 1,
-      "elevation": -27,
+      "elevation": -63,
       "geometry": [
         [
           46.143672,
@@ -2147,11 +5919,11 @@
       "id": "piste_1125793619_0",
       "name": "B del Palabione",
       "type": "slope",
-      "from": "node_4",
-      "to": "node_23",
+      "from": "node_114",
+      "to": "node_58",
       "distance": 0.07,
       "duration": 1,
-      "elevation": -11,
+      "elevation": -14,
       "geometry": [
         [
           46.140573,
@@ -2168,11 +5940,11 @@
       "id": "piste_1125793619_1",
       "name": "B del Palabione",
       "type": "slope",
-      "from": "node_23",
-      "to": "node_53",
+      "from": "node_58",
+      "to": "node_115",
       "distance": 0.05,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -6,
       "geometry": [
         [
           46.140515,
@@ -2189,11 +5961,11 @@
       "id": "piste_1125793619_2",
       "name": "B del Palabione",
       "type": "slope",
-      "from": "node_53",
-      "to": "node_19",
-      "distance": 0.05,
+      "from": "node_115",
+      "to": "node_50",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -7,
       "geometry": [
         [
           46.140526,
@@ -2210,11 +5982,11 @@
       "id": "piste_1125793621_0",
       "name": "B del Palabione",
       "type": "slope",
-      "from": "node_20",
-      "to": "node_54",
-      "distance": 0.05,
+      "from": "node_51",
+      "to": "node_116",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -15,
       "geometry": [
         [
           46.143048,
@@ -2231,11 +6003,11 @@
       "id": "piste_1125793621_1",
       "name": "B del Palabione",
       "type": "slope",
-      "from": "node_54",
-      "to": "node_55",
+      "from": "node_116",
+      "to": "node_117",
       "distance": 0.35,
       "duration": 1,
-      "elevation": -56,
+      "elevation": -95,
       "geometry": [
         [
           46.143115,
@@ -2276,11 +6048,11 @@
       "id": "piste_1125793621_4",
       "name": "B del Palabione",
       "type": "slope",
-      "from": "node_55",
-      "to": "node_56",
-      "distance": 0.05,
+      "from": "node_117",
+      "to": "node_118",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -13,
       "geometry": [
         [
           46.145132,
@@ -2297,11 +6069,11 @@
       "id": "piste_1125793621_5",
       "name": "B del Palabione",
       "type": "slope",
-      "from": "node_56",
-      "to": "node_45",
+      "from": "node_118",
+      "to": "node_99",
       "distance": 0.05,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -14,
       "geometry": [
         [
           46.145424,
@@ -2318,11 +6090,11 @@
       "id": "piste_1125793624_3",
       "name": "B del Palabione",
       "type": "slope",
-      "from": "node_41",
-      "to": "node_57",
+      "from": "node_92",
+      "to": "node_119",
       "distance": 0.1,
       "duration": 1,
-      "elevation": -16,
+      "elevation": -19,
       "geometry": [
         [
           46.148703,
@@ -2359,11 +6131,11 @@
       "id": "piste_1125793625_1",
       "name": "B del Palabione",
       "type": "slope",
-      "from": "node_58",
-      "to": "node_59",
+      "from": "node_120",
+      "to": "node_121",
       "distance": 0.1,
       "duration": 1,
-      "elevation": -16,
+      "elevation": -21,
       "geometry": [
         [
           46.149659,
@@ -2384,11 +6156,11 @@
       "id": "piste_1125793625_4",
       "name": "B del Palabione",
       "type": "slope",
-      "from": "node_59",
-      "to": "node_60",
+      "from": "node_121",
+      "to": "node_122",
       "distance": 0.06,
       "duration": 1,
-      "elevation": -9,
+      "elevation": -17,
       "geometry": [
         [
           46.150504,
@@ -2402,14 +6174,35 @@
       "difficulty": "red"
     },
     {
+      "id": "piste_1125795069_0",
+      "name": "C del Palabione",
+      "type": "slope",
+      "from": "node_7",
+      "to": "node_14",
+      "distance": 0.02,
+      "duration": 1,
+      "elevation": 3,
+      "geometry": [
+        [
+          46.139555,
+          10.158872
+        ],
+        [
+          46.139499,
+          10.159053
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
       "id": "piste_1125795069_3",
       "name": "C del Palabione",
       "type": "slope",
-      "from": "node_1",
-      "to": "node_4",
-      "distance": 0.09,
+      "from": "node_14",
+      "to": "node_123",
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -14,
+      "elevation": -4,
       "geometry": [
         [
           46.139703,
@@ -2418,7 +6211,20 @@
         [
           46.139906,
           10.159493
-        ],
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
+      "id": "piste_1125795069_5",
+      "name": "C del Palabione",
+      "type": "slope",
+      "from": "node_123",
+      "to": "node_49",
+      "distance": 0.05,
+      "duration": 1,
+      "elevation": -7,
+      "geometry": [
         [
           46.140115,
           10.15949
@@ -2431,35 +6237,35 @@
       "difficulty": "red"
     },
     {
-      "id": "piste_1125795069_5",
+      "id": "piste_1125795069_6",
       "name": "C del Palabione",
       "type": "slope",
-      "from": "node_4",
-      "to": "node_61",
-      "distance": 0.05,
+      "from": "node_49",
+      "to": "node_114",
+      "distance": 0.04,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -7,
       "geometry": [
+        [
+          46.140432,
+          10.159112
+        ],
         [
           46.140573,
           10.158655
-        ],
-        [
-          46.140589,
-          10.158304
         ]
       ],
       "difficulty": "red"
     },
     {
-      "id": "piste_1125795069_6",
+      "id": "piste_1125795069_8",
       "name": "C del Palabione",
       "type": "slope",
-      "from": "node_61",
-      "to": "node_23",
-      "distance": 0.05,
+      "from": "node_114",
+      "to": "node_58",
+      "distance": 0.04,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -14,
       "geometry": [
         [
           46.140589,
@@ -2473,14 +6279,56 @@
       "difficulty": "red"
     },
     {
+      "id": "piste_1125795070_0",
+      "name": "Lago Palabione",
+      "type": "slope",
+      "from": "node_14",
+      "to": "node_123",
+      "distance": 0.07,
+      "duration": 1,
+      "elevation": -4,
+      "geometry": [
+        [
+          46.139506,
+          10.159813
+        ],
+        [
+          46.140115,
+          10.15949
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
+      "id": "piste_1125795071_0",
+      "name": "",
+      "type": "slope",
+      "from": "node_5",
+      "to": "node_114",
+      "distance": 0.03,
+      "duration": 1,
+      "elevation": -10,
+      "geometry": [
+        [
+          46.14059,
+          10.159108
+        ],
+        [
+          46.140573,
+          10.158655
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
       "id": "piste_1125795072_0",
       "name": "C del Palabione",
       "type": "slope",
-      "from": "node_25",
-      "to": "node_62",
-      "distance": 0.05,
+      "from": "node_60",
+      "to": "node_124",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -19,
       "geometry": [
         [
           46.144275,
@@ -2497,9 +6345,9 @@
       "id": "piste_1125795072_4",
       "name": "C del Palabione",
       "type": "slope",
-      "from": "node_62",
-      "to": "node_40",
-      "distance": 0.05,
+      "from": "node_124",
+      "to": "node_91",
+      "distance": 0.01,
       "duration": 1,
       "elevation": -8,
       "geometry": [
@@ -2518,11 +6366,11 @@
       "id": "piste_1125795073_2",
       "name": "C del Palabione",
       "type": "slope",
-      "from": "node_40",
-      "to": "node_28",
+      "from": "node_91",
+      "to": "node_63",
       "distance": 0.11,
       "duration": 1,
-      "elevation": -17,
+      "elevation": -28,
       "geometry": [
         [
           46.144668,
@@ -2547,11 +6395,11 @@
       "id": "piste_1125795074_1",
       "name": "C del Palabione",
       "type": "slope",
-      "from": "node_31",
-      "to": "node_59",
+      "from": "node_65",
+      "to": "node_121",
       "distance": 0.15,
       "duration": 1,
-      "elevation": -24,
+      "elevation": -62,
       "geometry": [
         [
           46.14909,
@@ -2572,11 +6420,11 @@
       "id": "piste_1125795074_2",
       "name": "C del Palabione",
       "type": "slope",
-      "from": "node_59",
-      "to": "node_60",
+      "from": "node_121",
+      "to": "node_122",
       "distance": 0.07,
       "duration": 1,
-      "elevation": -11,
+      "elevation": -17,
       "geometry": [
         [
           46.150408,
@@ -2591,13 +6439,13 @@
     },
     {
       "id": "piste_1125795075_0",
-      "name": "Piste 1125795075",
+      "name": "",
       "type": "slope",
-      "from": "node_60",
-      "to": "node_0",
+      "from": "node_122",
+      "to": "node_6",
       "distance": 0.08,
       "duration": 1,
-      "elevation": -12,
+      "elevation": -18,
       "geometry": [
         [
           46.151008,
@@ -2615,43 +6463,14 @@
       "difficulty": "red"
     },
     {
-      "id": "piste_1125830283_1",
-      "name": "C del Palabione",
-      "type": "slope",
-      "from": "node_30",
-      "to": "node_57",
-      "distance": 0.12,
-      "duration": 1,
-      "elevation": -19,
-      "geometry": [
-        [
-          46.148021,
-          10.153245
-        ],
-        [
-          46.148336,
-          10.153042
-        ],
-        [
-          46.148752,
-          10.153156
-        ],
-        [
-          46.149057,
-          10.153148
-        ]
-      ],
-      "difficulty": "black"
-    },
-    {
       "id": "piste_1125830284_1",
       "name": "Variante dell'Orso",
       "type": "slope",
-      "from": "node_37",
-      "to": "node_55",
+      "from": "node_84",
+      "to": "node_117",
       "distance": 0.05,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -24,
       "geometry": [
         [
           46.145106,
@@ -2672,11 +6491,11 @@
       "id": "piste_1125831330_1",
       "name": "K",
       "type": "slope",
-      "from": "node_40",
-      "to": "node_51",
+      "from": "node_91",
+      "to": "node_113",
       "distance": 0.25,
       "duration": 1,
-      "elevation": -40,
+      "elevation": -35,
       "geometry": [
         [
           46.144505,
@@ -2737,11 +6556,11 @@
       "id": "piste_1125831331_0",
       "name": "K",
       "type": "slope",
-      "from": "node_27",
-      "to": "node_32",
+      "from": "node_62",
+      "to": "node_68",
       "distance": 0.14,
       "duration": 1,
-      "elevation": -22,
+      "elevation": -44,
       "geometry": [
         [
           46.14909,
@@ -2762,11 +6581,11 @@
       "id": "piste_1125836710_3",
       "name": "Collegamento Campetti - Palabione",
       "type": "slope",
-      "from": "node_6",
-      "to": "node_63",
-      "distance": 0.05,
+      "from": "node_67",
+      "to": "node_125",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -15,
       "geometry": [
         [
           46.149731,
@@ -2783,11 +6602,11 @@
       "id": "piste_1125836710_4",
       "name": "Collegamento Campetti - Palabione",
       "type": "slope",
-      "from": "node_63",
-      "to": "node_0",
+      "from": "node_125",
+      "to": "node_6",
       "distance": 0.5,
       "duration": 1,
-      "elevation": -80,
+      "elevation": -64,
       "geometry": [
         [
           46.149926,
@@ -2833,35 +6652,114 @@
       "difficulty": "blue"
     },
     {
-      "id": "piste_1125844277_2",
+      "id": "piste_1125841849_0",
+      "name": "Collegamento alto Palabione - Baradello - Palabione",
+      "type": "slope",
+      "from": "node_19",
+      "to": "node_30",
+      "distance": 0.11,
+      "duration": 1,
+      "elevation": -18,
+      "geometry": [
+        [
+          46.137004,
+          10.168111
+        ],
+        [
+          46.136738,
+          10.167411
+        ],
+        [
+          46.136631,
+          10.166769
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
+      "id": "piste_1125841850_1",
+      "name": "Collegamento alto Palabione - Baradello - Palabione",
+      "type": "slope",
+      "from": "node_30",
+      "to": "node_3",
+      "distance": 0.08,
+      "duration": 1,
+      "elevation": -24,
+      "geometry": [
+        [
+          46.13659,
+          10.166368
+        ],
+        [
+          46.136516,
+          10.166067
+        ],
+        [
+          46.136478,
+          10.165775
+        ],
+        [
+          46.136453,
+          10.165359
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
+      "id": "piste_1125844277_1",
       "name": "Collegamento A Palabione - Baradello",
       "type": "slope",
-      "from": "node_52",
-      "to": "node_64",
-      "distance": 0.05,
+      "from": "node_4",
+      "to": "node_126",
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -11,
       "geometry": [
+        [
+          46.140582,
+          10.159792
+        ],
         [
           46.140771,
           10.159795
-        ],
-        [
-          46.140903,
-          10.15986
         ]
       ],
       "difficulty": "blue"
     },
     {
+      "id": "piste_1126010915_1",
+      "name": "",
+      "type": "slope",
+      "from": "node_18",
+      "to": "node_29",
+      "distance": 0.38,
+      "duration": 1,
+      "elevation": -81,
+      "geometry": [
+        [
+          46.137628,
+          10.17584
+        ],
+        [
+          46.137762,
+          10.175921
+        ],
+        [
+          46.140186,
+          10.179145
+        ]
+      ],
+      "difficulty": "black"
+    },
+    {
       "id": "piste_1126012973_1",
       "name": "Collegamento Campetti - Baradello",
       "type": "slope",
-      "from": "node_32",
-      "to": "node_42",
+      "from": "node_68",
+      "to": "node_25",
       "distance": 0.2,
       "duration": 1,
-      "elevation": -32,
+      "elevation": -24,
       "geometry": [
         [
           46.150264,
@@ -2890,11 +6788,11 @@
       "id": "piste_1126012974_0",
       "name": "Collegamento Campetti - Baradello",
       "type": "slope",
-      "from": "node_42",
-      "to": "node_65",
-      "distance": 0.05,
+      "from": "node_25",
+      "to": "node_26",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -7,
       "geometry": [
         [
           46.151905,
@@ -2911,11 +6809,11 @@
       "id": "piste_1126012977_1",
       "name": "Collegamento Baradello - Campetti",
       "type": "slope",
-      "from": "node_66",
-      "to": "node_33",
+      "from": "node_127",
+      "to": "node_69",
       "distance": 0.23,
       "duration": 1,
-      "elevation": -36,
+      "elevation": -32,
       "geometry": [
         [
           46.150744,
@@ -2948,11 +6846,11 @@
       "id": "piste_1126012978_2",
       "name": "Collegamento Baradello - Campetti",
       "type": "slope",
-      "from": "node_44",
-      "to": "node_66",
-      "distance": 0.05,
+      "from": "node_94",
+      "to": "node_127",
+      "distance": 0.01,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -6,
       "geometry": [
         [
           46.150712,
@@ -2969,11 +6867,11 @@
       "id": "piste_1126021463_0",
       "name": "Campetti",
       "type": "slope",
-      "from": "node_63",
-      "to": "node_5",
+      "from": "node_125",
+      "to": "node_70",
       "distance": 0.33,
       "duration": 1,
-      "elevation": -52,
+      "elevation": -53,
       "geometry": [
         [
           46.149926,
@@ -2998,8 +6896,8 @@
       "id": "piste_1126021465_1",
       "name": "Campetti",
       "type": "slope",
-      "from": "node_7",
-      "to": "node_67",
+      "from": "node_71",
+      "to": "node_128",
       "distance": 0.09,
       "duration": 1,
       "elevation": -14,
@@ -3023,11 +6921,11 @@
       "id": "piste_1126021466_2",
       "name": "Campetti",
       "type": "slope",
-      "from": "node_3",
-      "to": "node_67",
+      "from": "node_13",
+      "to": "node_128",
       "distance": 0.16,
       "duration": 1,
-      "elevation": -25,
+      "elevation": -40,
       "geometry": [
         [
           46.149546,
@@ -3052,8 +6950,8 @@
       "id": "piste_1126021466_3",
       "name": "Campetti",
       "type": "slope",
-      "from": "node_67",
-      "to": "node_2",
+      "from": "node_128",
+      "to": "node_12",
       "distance": 0.13,
       "duration": 1,
       "elevation": -20,
@@ -3073,11 +6971,11 @@
       "id": "piste_1126021467_2",
       "name": "Campetti",
       "type": "slope",
-      "from": "node_9",
-      "to": "node_2",
-      "distance": 0.05,
+      "from": "node_73",
+      "to": "node_12",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -7,
       "geometry": [
         [
           46.151679,
@@ -3094,11 +6992,11 @@
       "id": "piste_1126021468_1",
       "name": "Campetti",
       "type": "slope",
-      "from": "node_10",
-      "to": "node_68",
+      "from": "node_76",
+      "to": "node_129",
       "distance": 0.05,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -7,
       "geometry": [
         [
           46.151999,
@@ -3113,13 +7011,13 @@
     },
     {
       "id": "piste_1126021469_0",
-      "name": "Piste 1126021469",
+      "name": "",
       "type": "slope",
-      "from": "node_59",
-      "to": "node_2",
+      "from": "node_121",
+      "to": "node_12",
       "distance": 0.29,
       "duration": 1,
-      "elevation": -46,
+      "elevation": -21,
       "geometry": [
         [
           46.150343,
@@ -3146,13 +7044,13 @@
     },
     {
       "id": "piste_1126021469_2",
-      "name": "Piste 1126021469",
+      "name": "",
       "type": "slope",
-      "from": "node_2",
-      "to": "node_68",
-      "distance": 0.05,
+      "from": "node_12",
+      "to": "node_129",
+      "distance": 0.04,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -3,
       "geometry": [
         [
           46.152061,
@@ -3169,11 +7067,11 @@
       "id": "piste_1127337621_0",
       "name": "Collegamento Campetti - Baradello",
       "type": "slope",
-      "from": "node_3",
-      "to": "node_32",
+      "from": "node_13",
+      "to": "node_68",
       "distance": 0.13,
       "duration": 1,
-      "elevation": -20,
+      "elevation": -12,
       "geometry": [
         [
           46.149546,
@@ -3194,11 +7092,11 @@
       "id": "piste_1127345441_0",
       "name": "Collegamento B - Magnolta",
       "type": "slope",
-      "from": "node_55",
-      "to": "node_21",
-      "distance": 0.05,
+      "from": "node_117",
+      "to": "node_56",
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -15,
       "geometry": [
         [
           46.145132,
@@ -3215,11 +7113,11 @@
       "id": "piste_1127345443_1",
       "name": "Funslope",
       "type": "slope",
-      "from": "node_23",
-      "to": "node_24",
+      "from": "node_58",
+      "to": "node_59",
       "distance": 0.31,
       "duration": 1,
-      "elevation": -49,
+      "elevation": -68,
       "geometry": [
         [
           46.140794,
@@ -3250,13 +7148,13 @@
     },
     {
       "id": "piste_1415182010_1",
-      "name": "Piste 1415182010",
+      "name": "",
       "type": "slope",
-      "from": "node_48",
-      "to": "node_44",
-      "distance": 0.05,
+      "from": "node_102",
+      "to": "node_94",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -7,
       "geometry": [
         [
           46.150934,
@@ -3266,18 +7164,17 @@
           46.15077,
           10.163271
         ]
-      ],
-      "difficulty": "red"
+      ]
     },
     {
       "id": "piste_1415182010_4",
-      "name": "Piste 1415182010",
+      "name": "",
       "type": "slope",
-      "from": "node_44",
-      "to": "node_66",
-      "distance": 0.05,
+      "from": "node_94",
+      "to": "node_127",
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -6,
       "geometry": [
         [
           46.1507,
@@ -3287,18 +7184,98 @@
           46.150712,
           10.162602
         ]
+      ]
+    },
+    {
+      "id": "piste_1415182012_2",
+      "name": "",
+      "type": "slope",
+      "from": "node_101",
+      "to": "node_130",
+      "distance": 0.04,
+      "duration": 1,
+      "elevation": -3,
+      "geometry": [
+        [
+          46.147083,
+          10.172522
+        ],
+        [
+          46.147007,
+          10.172067
+        ]
+      ]
+    },
+    {
+      "id": "piste_1415182012_3",
+      "name": "",
+      "type": "slope",
+      "from": "node_130",
+      "to": "node_89",
+      "distance": 0.02,
+      "duration": 1,
+      "elevation": -5,
+      "geometry": [
+        [
+          46.147007,
+          10.172067
+        ],
+        [
+          46.146988,
+          10.171826
+        ]
+      ]
+    },
+    {
+      "id": "piste_1415182012_7",
+      "name": "",
+      "type": "slope",
+      "from": "node_89",
+      "to": "node_28",
+      "distance": 0.01,
+      "duration": 1,
+      "elevation": -8,
+      "geometry": [
+        [
+          46.146935,
+          10.171087
+        ],
+        [
+          46.146947,
+          10.170941
+        ]
+      ]
+    },
+    {
+      "id": "piste_1415182018_0",
+      "name": "Collegamento A Palabione - Baradello",
+      "type": "slope",
+      "from": "node_89",
+      "to": "node_130",
+      "distance": 0.02,
+      "duration": 1,
+      "elevation": 5,
+      "geometry": [
+        [
+          46.146988,
+          10.171826
+        ],
+        [
+          46.147007,
+          10.172067
+        ]
       ],
-      "difficulty": "red"
+      "difficulty": "blue"
     },
     {
       "id": "piste_1464579325_2",
       "name": "B del Palabione",
       "type": "slope",
-      "from": "node_57",
-      "to": "node_58",
-      "distance": 0.05,
+      "from": "node_119",
+      "to": "node_120",
+      "distance": 0.04,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -15,
       "geometry": [
         [
           46.149233,
@@ -3315,11 +7292,11 @@
       "id": "piste_1553523994_2",
       "name": "C del Palabione",
       "type": "slope",
-      "from": "node_57",
-      "to": "node_58",
-      "distance": 0.05,
+      "from": "node_119",
+      "to": "node_120",
+      "distance": 0.04,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -15,
       "geometry": [
         [
           46.149233,
@@ -3333,434 +7310,203 @@
       "difficulty": "black"
     },
     {
-      "id": "walk_node_1_node_4",
-      "name": "Walk: Palabione (Summit / Top) ↔ Palabione (Base)",
+      "id": "walk_node_0_node_31",
+      "name": "Walk: Junction: Salina ↔ Salina (Summit / Top)",
       "type": "walk",
-      "from": "node_1",
-      "to": "node_4",
-      "distance": 0.09,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.13958,
-          10.159135
-        ],
-        [
-          46.140409,
-          10.158847
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_2_node_5",
-      "name": "Walk: Alpe Vago (Base) ↔ San Pietro (Base)",
-      "type": "walk",
-      "from": "node_2",
-      "to": "node_5",
-      "distance": 0.13,
-      "duration": 2,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.151948,
-          10.157375
-        ],
-        [
-          46.152815,
-          10.158599
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_2_node_8",
-      "name": "Walk: Alpe Vago (Base) ↔ Fantaski (Base)",
-      "type": "walk",
-      "from": "node_2",
-      "to": "node_8",
-      "distance": 0.03,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.151948,
-          10.157375
-        ],
-        [
-          46.152061,
-          10.157759
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_2_node_9",
-      "name": "Walk: Alpe Vago (Base) ↔ Fantaski (Summit / Top)",
-      "type": "walk",
-      "from": "node_2",
-      "to": "node_9",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.151948,
-          10.157375
-        ],
-        [
-          46.151633,
-          10.158015
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_2_node_10",
-      "name": "Walk: Alpe Vago (Base) ↔ Cucciolo (Summit / Top)",
-      "type": "walk",
-      "from": "node_2",
-      "to": "node_10",
-      "distance": 0.08,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.151948,
-          10.157375
-        ],
-        [
-          46.151984,
-          10.158417
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_3_node_6",
-      "name": "Walk: Alpe Vago (Summit / Top) ↔ San Pietro (Summit / Top)",
-      "type": "walk",
-      "from": "node_3",
-      "to": "node_6",
-      "distance": 0.13,
-      "duration": 2,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.149498,
-          10.158861
-        ],
-        [
-          46.149483,
-          10.16049
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_3_node_7",
-      "name": "Walk: Alpe Vago (Summit / Top) ↔ Quadri (Summit / Top)",
-      "type": "walk",
-      "from": "node_3",
-      "to": "node_7",
-      "distance": 0.12,
-      "duration": 2,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.149498,
-          10.158861
-        ],
-        [
-          46.150532,
-          10.159417
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_4_node_47",
-      "name": "Walk: Palabione (Base) ↔ Junction: Benedetti",
-      "type": "walk",
-      "from": "node_4",
-      "to": "node_47",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.140409,
-          10.158847
-        ],
-        [
-          46.140567,
-          10.159344
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_4_node_61",
-      "name": "Walk: Palabione (Base) ↔ Junction: C del Palabione",
-      "type": "walk",
-      "from": "node_4",
-      "to": "node_61",
+      "from": "node_0",
+      "to": "node_31",
       "distance": 0.05,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 17,
       "bidirectional": true,
       "geometry": [
         [
-          46.140409,
-          10.158847
+          46.132924,
+          10.16749
         ],
         [
-          46.140589,
-          10.158304
+          46.132522,
+          10.167632
         ]
       ]
     },
     {
-      "id": "walk_node_5_node_8",
-      "name": "Walk: San Pietro (Base) ↔ Fantaski (Base)",
+      "id": "walk_node_4_node_7",
+      "name": "Walk: Salina (Base) ↔ Palabione (Summit / Top)",
       "type": "walk",
-      "from": "node_5",
-      "to": "node_8",
+      "from": "node_4",
+      "to": "node_7",
       "distance": 0.11,
       "duration": 1,
       "elevation": 0,
       "bidirectional": true,
       "geometry": [
         [
-          46.152815,
-          10.158599
+          46.14043,
+          10.159922
         ],
         [
-          46.152061,
-          10.157759
+          46.139689,
+          10.159074
         ]
       ]
     },
     {
-      "id": "walk_node_5_node_9",
-      "name": "Walk: San Pietro (Base) ↔ Fantaski (Summit / Top)",
+      "id": "walk_node_4_node_14",
+      "name": "Walk: Salina (Base) ↔ Stella Alpina (Base)",
       "type": "walk",
-      "from": "node_5",
-      "to": "node_9",
-      "distance": 0.14,
-      "duration": 2,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.152815,
-          10.158599
-        ],
-        [
-          46.151633,
-          10.158015
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_5_node_10",
-      "name": "Walk: San Pietro (Base) ↔ Cucciolo (Summit / Top)",
-      "type": "walk",
-      "from": "node_5",
-      "to": "node_10",
-      "distance": 0.09,
+      "from": "node_4",
+      "to": "node_14",
+      "distance": 0.11,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 3,
       "bidirectional": true,
       "geometry": [
         [
-          46.152815,
-          10.158599
+          46.14043,
+          10.159922
         ],
         [
-          46.151984,
-          10.158417
+          46.139524,
+          10.159379
         ]
       ]
     },
     {
-      "id": "walk_node_5_node_34",
-      "name": "Walk: San Pietro (Base) ↔ Junction: Campetti",
+      "id": "walk_node_4_node_49",
+      "name": "Walk: Salina (Base) ↔ Palabione (Base)",
       "type": "walk",
-      "from": "node_5",
-      "to": "node_34",
-      "distance": 0.03,
+      "from": "node_4",
+      "to": "node_49",
+      "distance": 0.08,
       "duration": 1,
-      "elevation": 0,
+      "elevation": -8,
       "bidirectional": true,
       "geometry": [
         [
-          46.152815,
-          10.158599
+          46.14043,
+          10.159922
         ],
         [
-          46.152831,
-          10.158996
+          46.140258,
+          10.158964
         ]
       ]
     },
     {
-      "id": "walk_node_5_node_68",
-      "name": "Walk: San Pietro (Base) ↔ Junction: Campetti",
+      "id": "walk_node_4_node_123",
+      "name": "Walk: Salina (Base) ↔ Junction: C del Palabione",
+      "type": "walk",
+      "from": "node_4",
+      "to": "node_123",
+      "distance": 0.06,
+      "duration": 1,
+      "elevation": -1,
+      "bidirectional": true,
+      "geometry": [
+        [
+          46.14043,
+          10.159922
+        ],
+        [
+          46.140031,
+          10.159491
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_5_node_49",
+      "name": "Walk: Junction: Salina ↔ Palabione (Base)",
       "type": "walk",
       "from": "node_5",
-      "to": "node_68",
+      "to": "node_49",
       "distance": 0.04,
       "duration": 1,
-      "elevation": 0,
+      "elevation": -3,
       "bidirectional": true,
       "geometry": [
         [
-          46.152815,
-          10.158599
+          46.140558,
+          10.159291
         ],
         [
-          46.152585,
-          10.158166
+          46.140258,
+          10.158964
         ]
       ]
     },
     {
-      "id": "walk_node_6_node_63",
-      "name": "Walk: San Pietro (Summit / Top) ↔ Junction: Collegamento Campetti - Palabione",
+      "id": "walk_node_5_node_123",
+      "name": "Walk: Junction: Salina ↔ Junction: C del Palabione",
       "type": "walk",
-      "from": "node_6",
-      "to": "node_63",
+      "from": "node_5",
+      "to": "node_123",
       "distance": 0.06,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 4,
       "bidirectional": true,
       "geometry": [
         [
-          46.149483,
-          10.16049
+          46.140558,
+          10.159291
         ],
         [
-          46.149926,
-          10.160082
+          46.140031,
+          10.159491
         ]
       ]
     },
     {
-      "id": "walk_node_8_node_9",
-      "name": "Walk: Fantaski (Base) ↔ Fantaski (Summit / Top)",
+      "id": "walk_node_5_node_126",
+      "name": "Walk: Junction: Salina ↔ Junction: Collegamento A Palabione - Baradello",
       "type": "walk",
-      "from": "node_8",
-      "to": "node_9",
+      "from": "node_5",
+      "to": "node_126",
+      "distance": 0.06,
+      "duration": 1,
+      "elevation": -6,
+      "bidirectional": true,
+      "geometry": [
+        [
+          46.140558,
+          10.159291
+        ],
+        [
+          46.140895,
+          10.159959
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_7_node_123",
+      "name": "Walk: Palabione (Summit / Top) ↔ Junction: C del Palabione",
+      "type": "walk",
+      "from": "node_7",
+      "to": "node_123",
       "distance": 0.05,
       "duration": 1,
-      "elevation": 0,
+      "elevation": -1,
       "bidirectional": true,
       "geometry": [
         [
-          46.152061,
-          10.157759
+          46.139689,
+          10.159074
         ],
         [
-          46.151633,
-          10.158015
+          46.140031,
+          10.159491
         ]
       ]
     },
     {
-      "id": "walk_node_8_node_10",
-      "name": "Walk: Fantaski (Base) ↔ Cucciolo (Summit / Top)",
-      "type": "walk",
-      "from": "node_8",
-      "to": "node_10",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.152061,
-          10.157759
-        ],
-        [
-          46.151984,
-          10.158417
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_8_node_68",
-      "name": "Walk: Fantaski (Base) ↔ Junction: Campetti",
-      "type": "walk",
-      "from": "node_8",
-      "to": "node_68",
-      "distance": 0.07,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.152061,
-          10.157759
-        ],
-        [
-          46.152585,
-          10.158166
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_9_node_10",
-      "name": "Walk: Fantaski (Summit / Top) ↔ Cucciolo (Summit / Top)",
-      "type": "walk",
-      "from": "node_9",
-      "to": "node_10",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.151633,
-          10.158015
-        ],
-        [
-          46.151984,
-          10.158417
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_10_node_68",
-      "name": "Walk: Cucciolo (Summit / Top) ↔ Junction: Campetti",
-      "type": "walk",
-      "from": "node_10",
-      "to": "node_68",
-      "distance": 0.07,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.151984,
-          10.158417
-        ],
-        [
-          46.152585,
-          10.158166
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_12_node_45",
+      "id": "walk_node_8_node_99",
       "name": "Walk: Junction: Collegamento Magnolta - B ↔ Junction: B del Palabione",
       "type": "walk",
-      "from": "node_12",
-      "to": "node_45",
+      "from": "node_8",
+      "to": "node_99",
       "distance": 0.06,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 20,
       "bidirectional": true,
       "geometry": [
         [
@@ -3774,56 +7520,203 @@
       ]
     },
     {
-      "id": "walk_node_13_node_38",
-      "name": "Walk: Junction: Collegamento Magnolta - B ↔ Junction: B del Palabione",
+      "id": "walk_node_12_node_76",
+      "name": "Walk: Alpe Vago (Base) ↔ Cucciolo (Summit / Top)",
+      "type": "walk",
+      "from": "node_12",
+      "to": "node_76",
+      "distance": 0.08,
+      "duration": 1,
+      "elevation": 4,
+      "bidirectional": true,
+      "geometry": [
+        [
+          46.151948,
+          10.157375
+        ],
+        [
+          46.151984,
+          10.158417
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_12_node_72",
+      "name": "Walk: Alpe Vago (Base) ↔ Fantaski (Base)",
+      "type": "walk",
+      "from": "node_12",
+      "to": "node_72",
+      "distance": 0.03,
+      "duration": 1,
+      "elevation": 1,
+      "bidirectional": true,
+      "geometry": [
+        [
+          46.151948,
+          10.157375
+        ],
+        [
+          46.152061,
+          10.157759
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_12_node_70",
+      "name": "Walk: Alpe Vago (Base) ↔ Quadri (Base)",
+      "type": "walk",
+      "from": "node_12",
+      "to": "node_70",
+      "distance": 0.13,
+      "duration": 2,
+      "elevation": -3,
+      "bidirectional": true,
+      "geometry": [
+        [
+          46.151948,
+          10.157375
+        ],
+        [
+          46.15281,
+          10.158553
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_13_node_67",
+      "name": "Walk: Alpe Vago (Summit / Top) ↔ San Pietro (Summit / Top)",
       "type": "walk",
       "from": "node_13",
-      "to": "node_38",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
+      "to": "node_67",
+      "distance": 0.13,
+      "duration": 2,
+      "elevation": 5,
       "bidirectional": true,
       "geometry": [
         [
-          46.14753,
-          10.149401
+          46.149498,
+          10.158861
         ],
         [
-          46.147841,
-          10.150062
+          46.149483,
+          10.16049
         ]
       ]
     },
     {
-      "id": "walk_node_16_node_35",
-      "name": "Walk: Junction: Magnolta Inferiore ↔ Junction: Collegamento Magnolta - B",
+      "id": "walk_node_13_node_71",
+      "name": "Walk: Alpe Vago (Summit / Top) ↔ Quadri (Summit / Top)",
+      "type": "walk",
+      "from": "node_13",
+      "to": "node_71",
+      "distance": 0.12,
+      "duration": 2,
+      "elevation": -26,
+      "bidirectional": true,
+      "geometry": [
+        [
+          46.149498,
+          10.158861
+        ],
+        [
+          46.150532,
+          10.159417
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_14_node_49",
+      "name": "Walk: Stella Alpina (Base) ↔ Palabione (Base)",
+      "type": "walk",
+      "from": "node_14",
+      "to": "node_49",
+      "distance": 0.09,
+      "duration": 1,
+      "elevation": -11,
+      "bidirectional": true,
+      "geometry": [
+        [
+          46.139524,
+          10.159379
+        ],
+        [
+          46.140258,
+          10.158964
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_16_node_95",
+      "name": "Walk: Baradello - Piana Galli (Base) ↔ Kip Baradello (Summit / Top)",
       "type": "walk",
       "from": "node_16",
-      "to": "node_35",
-      "distance": 0.07,
+      "to": "node_95",
+      "distance": 0.1,
+      "duration": 1,
+      "elevation": 13,
+      "bidirectional": true,
+      "geometry": [
+        [
+          46.155379,
+          10.166493
+        ],
+        [
+          46.154604,
+          10.167093
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_23_node_101",
+      "name": "Walk: Junction: Superpanoramica ↔ Junction: Collegamento A Palabione - Baradello",
+      "type": "walk",
+      "from": "node_23",
+      "to": "node_101",
+      "distance": 0.02,
       "duration": 1,
       "elevation": 0,
       "bidirectional": true,
       "geometry": [
         [
-          46.144718,
-          10.144555
+          46.147214,
+          10.172866
         ],
         [
-          46.144773,
-          10.145404
+          46.147124,
+          10.172579
         ]
       ]
     },
     {
-      "id": "walk_node_17_node_49",
+      "id": "walk_node_23_node_130",
+      "name": "Walk: Junction: Superpanoramica ↔ Junction: Collegamento A Palabione - Baradello",
+      "type": "walk",
+      "from": "node_23",
+      "to": "node_130",
+      "distance": 0.07,
+      "duration": 1,
+      "elevation": -3,
+      "bidirectional": true,
+      "geometry": [
+        [
+          46.147214,
+          10.172866
+        ],
+        [
+          46.147007,
+          10.172067
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_42_node_107",
       "name": "Walk: Junction: Magnolta Inferiore ↔ Junction: Collegamento B - Magnolta",
       "type": "walk",
-      "from": "node_17",
-      "to": "node_49",
+      "from": "node_42",
+      "to": "node_107",
       "distance": 0.04,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 4,
       "bidirectional": true,
       "geometry": [
         [
@@ -3837,77 +7730,35 @@
       ]
     },
     {
-      "id": "walk_node_19_node_53",
-      "name": "Walk: Junction: B del Palabione ↔ Junction: B del Palabione",
+      "id": "walk_node_48_node_77",
+      "name": "Walk: Junction: Piana dei Galli ↔ Junction: Collegamento Granvia del Gallo Magnolta - Palabione",
       "type": "walk",
-      "from": "node_19",
-      "to": "node_53",
+      "from": "node_48",
+      "to": "node_77",
       "distance": 0.04,
       "duration": 1,
-      "elevation": 0,
+      "elevation": -2,
       "bidirectional": true,
       "geometry": [
         [
-          46.140605,
-          10.156472
+          46.128217,
+          10.148103
         ],
         [
-          46.140526,
-          10.156979
+          46.128529,
+          10.148238
         ]
       ]
     },
     {
-      "id": "walk_node_20_node_54",
-      "name": "Walk: Junction: B del Palabione ↔ Junction: B del Palabione",
-      "type": "walk",
-      "from": "node_20",
-      "to": "node_54",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.143009,
-          10.151463
-        ],
-        [
-          46.143115,
-          10.150865
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_21_node_55",
+      "id": "walk_node_56_node_118",
       "name": "Walk: Junction: Collegamento B - Magnolta ↔ Junction: B del Palabione",
       "type": "walk",
-      "from": "node_21",
-      "to": "node_55",
-      "distance": 0.07,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.145242,
-          10.147551
-        ],
-        [
-          46.145022,
-          10.148368
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_21_node_56",
-      "name": "Walk: Junction: Collegamento B - Magnolta ↔ Junction: B del Palabione",
-      "type": "walk",
-      "from": "node_21",
-      "to": "node_56",
+      "from": "node_56",
+      "to": "node_118",
       "distance": 0.04,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 2,
       "bidirectional": true,
       "geometry": [
         [
@@ -3921,14 +7772,14 @@
       ]
     },
     {
-      "id": "walk_node_22_node_46",
+      "id": "walk_node_57_node_100",
       "name": "Walk: Junction: Collegamento B - Magnolta ↔ Junction: Collegamento Magnolta - B",
       "type": "walk",
-      "from": "node_22",
-      "to": "node_46",
+      "from": "node_57",
+      "to": "node_100",
       "distance": 0.03,
       "duration": 1,
-      "elevation": 0,
+      "elevation": -1,
       "bidirectional": true,
       "geometry": [
         [
@@ -3942,56 +7793,14 @@
       ]
     },
     {
-      "id": "walk_node_23_node_53",
-      "name": "Walk: Junction: C del Palabione ↔ Junction: B del Palabione",
-      "type": "walk",
-      "from": "node_23",
-      "to": "node_53",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.140682,
-          10.157735
-        ],
-        [
-          46.140526,
-          10.156979
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_23_node_61",
-      "name": "Walk: Junction: C del Palabione ↔ Junction: C del Palabione",
-      "type": "walk",
-      "from": "node_23",
-      "to": "node_61",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.140682,
-          10.157735
-        ],
-        [
-          46.140589,
-          10.158304
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_26_node_51",
+      "id": "walk_node_61_node_113",
       "name": "Walk: Junction: K ↔ Junction: Benedetti",
       "type": "walk",
-      "from": "node_26",
-      "to": "node_51",
+      "from": "node_61",
+      "to": "node_113",
       "distance": 0.04,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 4,
       "bidirectional": true,
       "geometry": [
         [
@@ -4005,40 +7814,82 @@
       ]
     },
     {
-      "id": "walk_node_32_node_63",
-      "name": "Walk: Junction: Campetti ↔ Junction: Collegamento Campetti - Palabione",
+      "id": "walk_node_66_node_76",
+      "name": "Walk: San Pietro (Base) ↔ Cucciolo (Summit / Top)",
       "type": "walk",
-      "from": "node_32",
-      "to": "node_63",
-      "distance": 0.05,
+      "from": "node_66",
+      "to": "node_76",
+      "distance": 0.1,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 6,
       "bidirectional": true,
       "geometry": [
         [
-          46.150135,
-          10.160611
+          46.152837,
+          10.158918
         ],
         [
-          46.149926,
-          10.160082
+          46.151984,
+          10.158417
         ]
       ]
     },
     {
-      "id": "walk_node_34_node_68",
-      "name": "Walk: Junction: Campetti ↔ Junction: Campetti",
+      "id": "walk_node_66_node_72",
+      "name": "Walk: San Pietro (Base) ↔ Fantaski (Base)",
       "type": "walk",
-      "from": "node_34",
-      "to": "node_68",
-      "distance": 0.07,
-      "duration": 1,
-      "elevation": 0,
+      "from": "node_66",
+      "to": "node_72",
+      "distance": 0.12,
+      "duration": 2,
+      "elevation": 3,
       "bidirectional": true,
       "geometry": [
         [
-          46.152831,
-          10.158996
+          46.152837,
+          10.158918
+        ],
+        [
+          46.152061,
+          10.157759
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_66_node_70",
+      "name": "Walk: San Pietro (Base) ↔ Quadri (Base)",
+      "type": "walk",
+      "from": "node_66",
+      "to": "node_70",
+      "distance": 0.03,
+      "duration": 1,
+      "elevation": -1,
+      "bidirectional": true,
+      "geometry": [
+        [
+          46.152837,
+          10.158918
+        ],
+        [
+          46.15281,
+          10.158553
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_66_node_129",
+      "name": "Walk: San Pietro (Base) ↔ Junction: Campetti",
+      "type": "walk",
+      "from": "node_66",
+      "to": "node_129",
+      "distance": 0.06,
+      "duration": 1,
+      "elevation": -1,
+      "bidirectional": true,
+      "geometry": [
+        [
+          46.152837,
+          10.158918
         ],
         [
           46.152585,
@@ -4047,338 +7898,191 @@
       ]
     },
     {
-      "id": "walk_node_36_node_46",
-      "name": "Walk: Junction: Collegamento Magnolta - B ↔ Junction: Collegamento Magnolta - B",
+      "id": "walk_node_68_node_125",
+      "name": "Walk: Junction: Campetti ↔ Junction: Collegamento Campetti - Palabione",
       "type": "walk",
-      "from": "node_36",
-      "to": "node_46",
+      "from": "node_68",
+      "to": "node_125",
       "distance": 0.05,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 2,
       "bidirectional": true,
       "geometry": [
         [
-          46.144862,
-          10.146477
+          46.150155,
+          10.16059
         ],
         [
-          46.144428,
-          10.146786
+          46.149926,
+          10.160082
         ]
       ]
     },
     {
-      "id": "walk_node_40_node_62",
-      "name": "Walk: Junction: C del Palabione ↔ Junction: C del Palabione",
+      "id": "walk_node_70_node_73",
+      "name": "Walk: Quadri (Base) ↔ Fantaski (Summit / Top)",
       "type": "walk",
-      "from": "node_40",
-      "to": "node_62",
+      "from": "node_70",
+      "to": "node_73",
+      "distance": 0.14,
+      "duration": 2,
+      "elevation": 10,
+      "bidirectional": true,
+      "geometry": [
+        [
+          46.15281,
+          10.158553
+        ],
+        [
+          46.151633,
+          10.158015
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_70_node_72",
+      "name": "Walk: Quadri (Base) ↔ Fantaski (Base)",
+      "type": "walk",
+      "from": "node_70",
+      "to": "node_72",
+      "distance": 0.1,
+      "duration": 1,
+      "elevation": 4,
+      "bidirectional": true,
+      "geometry": [
+        [
+          46.15281,
+          10.158553
+        ],
+        [
+          46.152061,
+          10.157759
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_70_node_129",
+      "name": "Walk: Quadri (Base) ↔ Junction: Campetti",
+      "type": "walk",
+      "from": "node_70",
+      "to": "node_129",
       "distance": 0.04,
       "duration": 1,
       "elevation": 0,
       "bidirectional": true,
       "geometry": [
         [
-          46.144473,
-          10.158116
+          46.15281,
+          10.158553
         ],
         [
-          46.144404,
-          10.157647
+          46.152585,
+          10.158166
         ]
       ]
     },
     {
-      "id": "walk_node_42_node_65",
-      "name": "Walk: Junction: Collegamento Campetti - Baradello ↔ Junction: Collegamento Campetti - Baradello",
+      "id": "walk_node_72_node_76",
+      "name": "Walk: Fantaski (Base) ↔ Cucciolo (Summit / Top)",
       "type": "walk",
-      "from": "node_42",
-      "to": "node_65",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.151744,
-          10.162589
-        ],
-        [
-          46.152226,
-          10.162889
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_43_node_50",
-      "name": "Walk: Junction: Collegamento B - Magnolta ↔ Junction: Collegamento B - Magnolta",
-      "type": "walk",
-      "from": "node_43",
-      "to": "node_50",
+      "from": "node_72",
+      "to": "node_76",
       "distance": 0.05,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 3,
       "bidirectional": true,
       "geometry": [
         [
-          46.145608,
-          10.145406
+          46.152061,
+          10.157759
         ],
         [
-          46.146063,
-          10.145432
+          46.151984,
+          10.158417
         ]
       ]
     },
     {
-      "id": "walk_node_44_node_48",
-      "name": "Walk: Junction: Collegamento Baradello - Campetti ↔ Junction: Collegamento Baradello - Campetti",
+      "id": "walk_node_72_node_129",
+      "name": "Walk: Fantaski (Base) ↔ Junction: Campetti",
       "type": "walk",
-      "from": "node_44",
-      "to": "node_48",
+      "from": "node_72",
+      "to": "node_129",
       "distance": 0.07,
       "duration": 1,
-      "elevation": 0,
+      "elevation": -4,
       "bidirectional": true,
       "geometry": [
         [
-          46.150722,
-          10.163035
+          46.152061,
+          10.157759
         ],
         [
-          46.15098,
-          10.163823
+          46.152585,
+          10.158166
         ]
       ]
     },
     {
-      "id": "walk_node_44_node_66",
-      "name": "Walk: Junction: Collegamento Baradello - Campetti ↔ Junction: Collegamento Baradello - Campetti",
+      "id": "walk_node_73_node_76",
+      "name": "Walk: Fantaski (Summit / Top) ↔ Cucciolo (Summit / Top)",
       "type": "walk",
-      "from": "node_44",
-      "to": "node_66",
+      "from": "node_73",
+      "to": "node_76",
       "distance": 0.05,
       "duration": 1,
-      "elevation": 0,
+      "elevation": -3,
       "bidirectional": true,
       "geometry": [
         [
-          46.150722,
-          10.163035
+          46.151633,
+          10.158015
         ],
         [
-          46.150744,
-          10.162326
+          46.151984,
+          10.158417
         ]
       ]
     },
     {
-      "id": "walk_node_45_node_56",
-      "name": "Walk: Junction: B del Palabione ↔ Junction: B del Palabione",
+      "id": "walk_node_81_node_126",
+      "name": "Walk: Junction: Collegamento A Palabione - Baradello ↔ Junction: Collegamento A Palabione - Baradello",
       "type": "walk",
-      "from": "node_45",
-      "to": "node_56",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.145936,
-          10.148224
-        ],
-        [
-          46.145424,
-          10.147967
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_47_node_52",
-      "name": "Walk: Junction: Benedetti ↔ Junction: Medici",
-      "type": "walk",
-      "from": "node_47",
-      "to": "node_52",
+      "from": "node_81",
+      "to": "node_126",
       "distance": 0.04,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 9,
       "bidirectional": true,
       "geometry": [
         [
-          46.140567,
-          10.159344
+          46.140974,
+          10.160488
         ],
         [
-          46.140483,
-          10.159913
+          46.140895,
+          10.159959
         ]
       ]
     },
     {
-      "id": "walk_node_47_node_64",
-      "name": "Walk: Junction: Benedetti ↔ Junction: Collegamento A Palabione - Baradello",
+      "id": "walk_node_83_node_96",
+      "name": "Walk: Junction: Benedetti ↔ Junction: Benedetti",
       "type": "walk",
-      "from": "node_47",
-      "to": "node_64",
-      "distance": 0.07,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.140567,
-          10.159344
-        ],
-        [
-          46.140944,
-          10.160025
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_49_node_50",
-      "name": "Walk: Junction: Collegamento B - Magnolta ↔ Junction: Collegamento B - Magnolta",
-      "type": "walk",
-      "from": "node_49",
-      "to": "node_50",
+      "from": "node_83",
+      "to": "node_96",
       "distance": 0.04,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 2,
       "bidirectional": true,
       "geometry": [
         [
-          46.146395,
-          10.145297
+          46.124323,
+          10.167764
         ],
         [
-          46.146063,
-          10.145432
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_52_node_64",
-      "name": "Walk: Junction: Medici ↔ Junction: Collegamento A Palabione - Baradello",
-      "type": "walk",
-      "from": "node_52",
-      "to": "node_64",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.140483,
-          10.159913
-        ],
-        [
-          46.140944,
-          10.160025
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_55_node_56",
-      "name": "Walk: Junction: B del Palabione ↔ Junction: B del Palabione",
-      "type": "walk",
-      "from": "node_55",
-      "to": "node_56",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.145022,
-          10.148368
-        ],
-        [
-          46.145424,
-          10.147967
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_57_node_58",
-      "name": "Walk: Junction: B del Palabione ↔ Junction: B del Palabione",
-      "type": "walk",
-      "from": "node_57",
-      "to": "node_58",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.149157,
-          10.15321
-        ],
-        [
-          46.149615,
-          10.153477
-        ]
-      ]
-    },
-    {
-      "id": "summit_access_node_11_node_65",
-      "name": "Piste Access: Kip Baradello (Mid-Station / Hub) ➔ Junction: Collegamento Campetti - Baradello",
-      "type": "slope",
-      "difficulty": "blue",
-      "from": "node_11",
-      "to": "node_65",
-      "distance": 0.42,
-      "duration": 1,
-      "elevation": -20,
-      "geometry": [
-        [
-          46.154735,
-          10.167041
-        ],
-        [
-          46.152226,
-          10.162889
-        ]
-      ]
-    },
-    {
-      "id": "base_access_node_65_node_11",
-      "name": "Piste Access to Kip Baradello (Mid-Station / Hub)",
-      "type": "slope",
-      "difficulty": "blue",
-      "from": "node_65",
-      "to": "node_11",
-      "distance": 0.42,
-      "duration": 1,
-      "elevation": -15,
-      "geometry": [
-        [
-          46.152226,
-          10.162889
-        ],
-        [
-          46.154735,
-          10.167041
-        ]
-      ]
-    },
-    {
-      "id": "slope_return_node_11_node_48",
-      "name": "Skiway: Kip Baradello (Mid-Station / Hub) ➔ Junction: Collegamento Baradello - Campetti",
-      "type": "slope",
-      "difficulty": "blue",
-      "from": "node_11",
-      "to": "node_48",
-      "distance": 0.49,
-      "duration": 1,
-      "elevation": -15,
-      "geometry": [
-        [
-          46.154735,
-          10.167041
-        ],
-        [
-          46.15098,
-          10.163823
+          46.124134,
+          10.167392
         ]
       ]
     }

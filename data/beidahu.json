@@ -1,0 +1,9202 @@
+{
+  "id": "beidahu",
+  "name": "Beidahu",
+  "country": "China",
+  "countryCode": "CN",
+  "flag": "🇨🇳",
+  "timezone": "Asia/Shanghai",
+  "season": {
+    "start": "11-13",
+    "end": "04-15",
+    "source": "Apertura de la temporada 2026-2027 el 13 de noviembre, según CCTV (http://news.cctv.com/2026/11/14/ARTICOJjWzFt4CdYSK7NueBY261114.shtml); cierre genérico"
+  },
+  "bounds": [
+    [
+      43.3945,
+      126.5759
+    ],
+    [
+      43.4288,
+      126.6598
+    ]
+  ],
+  "center": [
+    43.411,
+    126.6145
+  ],
+  "stats": {
+    "slopes": "59.6 km",
+    "lifts": 16,
+    "elevation": "506m - 1398m",
+    "drop": "892m"
+  },
+  "sources": {
+    "osm": "2026-12-03T00:35:45Z",
+    "elevation": "Copernicus GLO-30",
+    "elevationNotice": "produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.",
+    "generated": "2026-12-03"
+  },
+  "nodes": [
+    {
+      "id": "node_0",
+      "name": "G (Base)",
+      "lat": 43.417148,
+      "lng": 126.613353,
+      "type": "station",
+      "ele": 533
+    },
+    {
+      "id": "node_1",
+      "name": "G (Summit / Top)",
+      "lat": 43.399499,
+      "lng": 126.604891,
+      "type": "station",
+      "ele": 1211
+    },
+    {
+      "id": "node_2",
+      "name": "Junction: D5昆仑大道",
+      "lat": 43.401479,
+      "lng": 126.613292,
+      "type": "intersection",
+      "ele": 1077
+    },
+    {
+      "id": "node_3",
+      "name": "Junction: D5昆仑大道",
+      "lat": 43.407044,
+      "lng": 126.620134,
+      "type": "intersection",
+      "ele": 702
+    },
+    {
+      "id": "node_4",
+      "name": "5 (Base)",
+      "lat": 43.408147,
+      "lng": 126.620694,
+      "type": "station",
+      "ele": 663
+    },
+    {
+      "id": "node_5",
+      "name": "Junction: 星光大道",
+      "lat": 43.403128,
+      "lng": 126.620619,
+      "type": "intersection",
+      "ele": 836
+    },
+    {
+      "id": "node_6",
+      "name": "Junction: 星光大道",
+      "lat": 43.403177,
+      "lng": 126.622127,
+      "type": "intersection",
+      "ele": 805
+    },
+    {
+      "id": "node_7",
+      "name": "Junction: 星光大道",
+      "lat": 43.403685,
+      "lng": 126.625141,
+      "type": "intersection",
+      "ele": 777
+    },
+    {
+      "id": "node_8",
+      "name": "Junction: 星光大道",
+      "lat": 43.409167,
+      "lng": 126.622054,
+      "type": "intersection",
+      "ele": 660
+    },
+    {
+      "id": "node_9",
+      "name": "Junction: 星光大道",
+      "lat": 43.411375,
+      "lng": 126.620582,
+      "type": "intersection",
+      "ele": 619
+    },
+    {
+      "id": "node_10",
+      "name": "Junction: 星光大道",
+      "lat": 43.412136,
+      "lng": 126.619905,
+      "type": "intersection",
+      "ele": 605
+    },
+    {
+      "id": "node_11",
+      "name": "Junction: 星光大道",
+      "lat": 43.41685,
+      "lng": 126.615715,
+      "type": "intersection",
+      "ele": 543
+    },
+    {
+      "id": "node_12",
+      "name": "M3 (Base)",
+      "lat": 43.417742,
+      "lng": 126.615282,
+      "type": "station",
+      "ele": 534
+    },
+    {
+      "id": "node_13",
+      "name": "C (Base)",
+      "lat": 43.417475,
+      "lng": 126.614616,
+      "type": "station",
+      "ele": 534
+    },
+    {
+      "id": "node_14",
+      "name": "C (Summit / Top)",
+      "lat": 43.413924,
+      "lng": 126.626447,
+      "type": "station",
+      "ele": 721
+    },
+    {
+      "id": "node_15",
+      "name": "Junction: 阳光大道",
+      "lat": 43.414395,
+      "lng": 126.62626,
+      "type": "intersection",
+      "ele": 713
+    },
+    {
+      "id": "node_16",
+      "name": "Junction: 阳光大道",
+      "lat": 43.414603,
+      "lng": 126.625161,
+      "type": "intersection",
+      "ele": 687
+    },
+    {
+      "id": "node_17",
+      "name": "M3 (Summit / Top)",
+      "lat": 43.417381,
+      "lng": 126.61638,
+      "type": "station",
+      "ele": 543
+    },
+    {
+      "id": "node_18",
+      "name": "D (Base)",
+      "lat": 43.412284,
+      "lng": 126.618325,
+      "type": "station",
+      "ele": 585
+    },
+    {
+      "id": "node_19",
+      "name": "D (Summit / Top)",
+      "lat": 43.408636,
+      "lng": 126.642139,
+      "type": "station",
+      "ele": 1220
+    },
+    {
+      "id": "node_20",
+      "name": "Junction: H6岗梁道",
+      "lat": 43.406714,
+      "lng": 126.638379,
+      "type": "intersection",
+      "ele": 1128
+    },
+    {
+      "id": "node_21",
+      "name": "Junction: H6岗梁道",
+      "lat": 43.405234,
+      "lng": 126.631417,
+      "type": "intersection",
+      "ele": 985
+    },
+    {
+      "id": "node_22",
+      "name": "Junction: H6岗梁道",
+      "lat": 43.405498,
+      "lng": 126.631062,
+      "type": "intersection",
+      "ele": 966
+    },
+    {
+      "id": "node_23",
+      "name": "Junction: H6岗梁道",
+      "lat": 43.406607,
+      "lng": 126.630785,
+      "type": "intersection",
+      "ele": 930
+    },
+    {
+      "id": "node_24",
+      "name": "Junction: H6岗梁道",
+      "lat": 43.408588,
+      "lng": 126.629854,
+      "type": "intersection",
+      "ele": 861
+    },
+    {
+      "id": "node_25",
+      "name": "Junction: H6岗梁道",
+      "lat": 43.408811,
+      "lng": 126.629474,
+      "type": "intersection",
+      "ele": 847
+    },
+    {
+      "id": "node_26",
+      "name": "Junction: H6岗梁道",
+      "lat": 43.41006,
+      "lng": 126.627244,
+      "type": "intersection",
+      "ele": 759
+    },
+    {
+      "id": "node_27",
+      "name": "Junction: H6岗梁道",
+      "lat": 43.410909,
+      "lng": 126.622414,
+      "type": "intersection",
+      "ele": 653
+    },
+    {
+      "id": "node_28",
+      "name": "Junction: H7",
+      "lat": 43.406949,
+      "lng": 126.632871,
+      "type": "intersection",
+      "ele": 1005
+    },
+    {
+      "id": "node_29",
+      "name": "Junction: H7",
+      "lat": 43.40691,
+      "lng": 126.632565,
+      "type": "intersection",
+      "ele": 996
+    },
+    {
+      "id": "node_30",
+      "name": "Junction: 凌云大道",
+      "lat": 43.410514,
+      "lng": 126.639859,
+      "type": "intersection",
+      "ele": 1161
+    },
+    {
+      "id": "node_31",
+      "name": "Junction: 凌云大道",
+      "lat": 43.411207,
+      "lng": 126.639107,
+      "type": "intersection",
+      "ele": 1138
+    },
+    {
+      "id": "node_32",
+      "name": "Junction: 凌云大道",
+      "lat": 43.413142,
+      "lng": 126.633901,
+      "type": "intersection",
+      "ele": 964
+    },
+    {
+      "id": "node_33",
+      "name": "Junction: 凌云大道",
+      "lat": 43.413345,
+      "lng": 126.633084,
+      "type": "intersection",
+      "ele": 940
+    },
+    {
+      "id": "node_34",
+      "name": "B (Summit / Top)",
+      "lat": 43.411283,
+      "lng": 126.654765,
+      "type": "station",
+      "ele": 1398
+    },
+    {
+      "id": "node_35",
+      "name": "Junction: H10追风大道",
+      "lat": 43.41164,
+      "lng": 126.654115,
+      "type": "intersection",
+      "ele": 1394
+    },
+    {
+      "id": "node_36",
+      "name": "Junction: H10追风大道",
+      "lat": 43.411642,
+      "lng": 126.653736,
+      "type": "intersection",
+      "ele": 1392
+    },
+    {
+      "id": "node_37",
+      "name": "Junction: H10追风大道",
+      "lat": 43.41035,
+      "lng": 126.650281,
+      "type": "intersection",
+      "ele": 1304
+    },
+    {
+      "id": "node_38",
+      "name": "Junction: H10追风大道",
+      "lat": 43.409415,
+      "lng": 126.645286,
+      "type": "intersection",
+      "ele": 1215
+    },
+    {
+      "id": "node_39",
+      "name": "Junction: H10追风大道",
+      "lat": 43.409894,
+      "lng": 126.642467,
+      "type": "intersection",
+      "ele": 1195
+    },
+    {
+      "id": "node_40",
+      "name": "Junction: H10追风大道",
+      "lat": 43.410212,
+      "lng": 126.64032,
+      "type": "intersection",
+      "ele": 1172
+    },
+    {
+      "id": "node_41",
+      "name": "Junction: H10追风大道",
+      "lat": 43.410491,
+      "lng": 126.629896,
+      "type": "intersection",
+      "ele": 805
+    },
+    {
+      "id": "node_42",
+      "name": "Junction: H10追风大道",
+      "lat": 43.411003,
+      "lng": 126.626578,
+      "type": "intersection",
+      "ele": 726
+    },
+    {
+      "id": "node_43",
+      "name": "Junction: H10追风大道",
+      "lat": 43.411405,
+      "lng": 126.623543,
+      "type": "intersection",
+      "ele": 671
+    },
+    {
+      "id": "node_44",
+      "name": "Junction: D14青云大道",
+      "lat": 43.403101,
+      "lng": 126.60285,
+      "type": "intersection",
+      "ele": 1135
+    },
+    {
+      "id": "node_45",
+      "name": "Junction: D14青云大道",
+      "lat": 43.403983,
+      "lng": 126.602386,
+      "type": "intersection",
+      "ele": 1117
+    },
+    {
+      "id": "node_46",
+      "name": "Junction: D14青云大道",
+      "lat": 43.406033,
+      "lng": 126.602018,
+      "type": "intersection",
+      "ele": 1056
+    },
+    {
+      "id": "node_47",
+      "name": "Junction: D14青云大道",
+      "lat": 43.406647,
+      "lng": 126.601664,
+      "type": "intersection",
+      "ele": 1039
+    },
+    {
+      "id": "node_48",
+      "name": "Junction: D14青云大道",
+      "lat": 43.409039,
+      "lng": 126.600436,
+      "type": "intersection",
+      "ele": 968
+    },
+    {
+      "id": "node_49",
+      "name": "Junction: D14青云大道",
+      "lat": 43.409174,
+      "lng": 126.599855,
+      "type": "intersection",
+      "ele": 957
+    },
+    {
+      "id": "node_50",
+      "name": "Junction: D14青云大道",
+      "lat": 43.40977,
+      "lng": 126.599441,
+      "type": "intersection",
+      "ele": 930
+    },
+    {
+      "id": "node_51",
+      "name": "Junction: D14青云大道",
+      "lat": 43.41083,
+      "lng": 126.599844,
+      "type": "intersection",
+      "ele": 883
+    },
+    {
+      "id": "node_52",
+      "name": "Junction: D14青云大道",
+      "lat": 43.411653,
+      "lng": 126.599846,
+      "type": "intersection",
+      "ele": 854
+    },
+    {
+      "id": "node_53",
+      "name": "Junction: D14青云大道",
+      "lat": 43.412095,
+      "lng": 126.599817,
+      "type": "intersection",
+      "ele": 838
+    },
+    {
+      "id": "node_54",
+      "name": "Junction: D14青云大道",
+      "lat": 43.412541,
+      "lng": 126.599801,
+      "type": "intersection",
+      "ele": 822
+    },
+    {
+      "id": "node_55",
+      "name": "Junction: D14青云大道",
+      "lat": 43.413979,
+      "lng": 126.601483,
+      "type": "intersection",
+      "ele": 748
+    },
+    {
+      "id": "node_56",
+      "name": "Junction: D14青云大道",
+      "lat": 43.414374,
+      "lng": 126.604246,
+      "type": "intersection",
+      "ele": 682
+    },
+    {
+      "id": "node_57",
+      "name": "Junction: D14青云大道",
+      "lat": 43.414332,
+      "lng": 126.605131,
+      "type": "intersection",
+      "ele": 667
+    },
+    {
+      "id": "node_58",
+      "name": "Junction: D14青云大道",
+      "lat": 43.415331,
+      "lng": 126.610419,
+      "type": "intersection",
+      "ele": 576
+    },
+    {
+      "id": "node_59",
+      "name": "UU (Base)",
+      "lat": 43.417344,
+      "lng": 126.614096,
+      "type": "station",
+      "ele": 533
+    },
+    {
+      "id": "node_60",
+      "name": "Junction: D9",
+      "lat": 43.405838,
+      "lng": 126.606506,
+      "type": "intersection",
+      "ele": 955
+    },
+    {
+      "id": "node_61",
+      "name": "Junction: D9",
+      "lat": 43.407777,
+      "lng": 126.608116,
+      "type": "intersection",
+      "ele": 848
+    },
+    {
+      "id": "node_62",
+      "name": "Junction: D9",
+      "lat": 43.409171,
+      "lng": 126.609827,
+      "type": "intersection",
+      "ele": 768
+    },
+    {
+      "id": "node_63",
+      "name": "Junction: D9",
+      "lat": 43.409749,
+      "lng": 126.612515,
+      "type": "intersection",
+      "ele": 690
+    },
+    {
+      "id": "node_64",
+      "name": "Junction: D9",
+      "lat": 43.410858,
+      "lng": 126.613911,
+      "type": "intersection",
+      "ele": 642
+    },
+    {
+      "id": "node_65",
+      "name": "Junction: D9",
+      "lat": 43.415903,
+      "lng": 126.614325,
+      "type": "intersection",
+      "ele": 548
+    },
+    {
+      "id": "node_66",
+      "name": "Junction: D12",
+      "lat": 43.406708,
+      "lng": 126.602406,
+      "type": "intersection",
+      "ele": 1030
+    },
+    {
+      "id": "node_67",
+      "name": "Junction: D12",
+      "lat": 43.410296,
+      "lng": 126.605716,
+      "type": "intersection",
+      "ele": 829
+    },
+    {
+      "id": "node_68",
+      "name": "Junction: D12",
+      "lat": 43.410765,
+      "lng": 126.606145,
+      "type": "intersection",
+      "ele": 808
+    },
+    {
+      "id": "node_69",
+      "name": "Junction: D12",
+      "lat": 43.411555,
+      "lng": 126.606834,
+      "type": "intersection",
+      "ele": 761
+    },
+    {
+      "id": "node_70",
+      "name": "Junction: D12",
+      "lat": 43.411866,
+      "lng": 126.607018,
+      "type": "intersection",
+      "ele": 748
+    },
+    {
+      "id": "node_71",
+      "name": "Junction: D12",
+      "lat": 43.41306,
+      "lng": 126.607703,
+      "type": "intersection",
+      "ele": 692
+    },
+    {
+      "id": "node_72",
+      "name": "Junction: D10",
+      "lat": 43.413653,
+      "lng": 126.61102,
+      "type": "intersection",
+      "ele": 613
+    },
+    {
+      "id": "node_73",
+      "name": "Junction: D11",
+      "lat": 43.410998,
+      "lng": 126.606944,
+      "type": "intersection",
+      "ele": 773
+    },
+    {
+      "id": "node_74",
+      "name": "M (Summit / Top)",
+      "lat": 43.399784,
+      "lng": 126.604274,
+      "type": "station",
+      "ele": 1208
+    },
+    {
+      "id": "node_75",
+      "name": "Junction: D13闪电道",
+      "lat": 43.401243,
+      "lng": 126.603125,
+      "type": "intersection",
+      "ele": 1187
+    },
+    {
+      "id": "node_76",
+      "name": "Junction: D13闪电道",
+      "lat": 43.406077,
+      "lng": 126.605279,
+      "type": "intersection",
+      "ele": 981
+    },
+    {
+      "id": "node_77",
+      "name": "Junction: D15逍遥大道",
+      "lat": 43.411539,
+      "lng": 126.602721,
+      "type": "intersection",
+      "ele": 795
+    },
+    {
+      "id": "node_78",
+      "name": "UU (Summit / Top)",
+      "lat": 43.411145,
+      "lng": 126.614787,
+      "type": "station",
+      "ele": 632
+    },
+    {
+      "id": "node_79",
+      "name": "Junction: D16",
+      "lat": 43.414285,
+      "lng": 126.599578,
+      "type": "intersection",
+      "ele": 787
+    },
+    {
+      "id": "node_80",
+      "name": "Junction: D16",
+      "lat": 43.415394,
+      "lng": 126.600169,
+      "type": "intersection",
+      "ele": 760
+    },
+    {
+      "id": "node_81",
+      "name": "Junction: D16",
+      "lat": 43.416061,
+      "lng": 126.600898,
+      "type": "intersection",
+      "ele": 732
+    },
+    {
+      "id": "node_82",
+      "name": "Junction: D16",
+      "lat": 43.416284,
+      "lng": 126.605745,
+      "type": "intersection",
+      "ele": 609
+    },
+    {
+      "id": "node_83",
+      "name": "Junction: D16",
+      "lat": 43.418276,
+      "lng": 126.607477,
+      "type": "intersection",
+      "ele": 553
+    },
+    {
+      "id": "node_84",
+      "name": "H (Base)",
+      "lat": 43.418935,
+      "lng": 126.608843,
+      "type": "station",
+      "ele": 535
+    },
+    {
+      "id": "node_85",
+      "name": "Junction: D17",
+      "lat": 43.417273,
+      "lng": 126.605946,
+      "type": "intersection",
+      "ele": 588
+    },
+    {
+      "id": "node_86",
+      "name": "Junction: D18",
+      "lat": 43.418498,
+      "lng": 126.602332,
+      "type": "intersection",
+      "ele": 672
+    },
+    {
+      "id": "node_87",
+      "name": "H (Summit / Top)",
+      "lat": 43.410623,
+      "lng": 126.59926,
+      "type": "station",
+      "ele": 897
+    },
+    {
+      "id": "node_88",
+      "name": "K (Base)",
+      "lat": 43.421363,
+      "lng": 126.606595,
+      "type": "station",
+      "ele": 506
+    },
+    {
+      "id": "node_89",
+      "name": "K (Summit / Top)",
+      "lat": 43.403623,
+      "lng": 126.601054,
+      "type": "station",
+      "ele": 1110
+    },
+    {
+      "id": "node_90",
+      "name": "B (Base)",
+      "lat": 43.408779,
+      "lng": 126.645163,
+      "type": "station",
+      "ele": 1202
+    },
+    {
+      "id": "node_91",
+      "name": "E (Base)",
+      "lat": 43.41697,
+      "lng": 126.614829,
+      "type": "station",
+      "ele": 539
+    },
+    {
+      "id": "node_92",
+      "name": "E (Summit / Top)",
+      "lat": 43.403538,
+      "lng": 126.620263,
+      "type": "station",
+      "ele": 828
+    },
+    {
+      "id": "node_93",
+      "name": "J (Base)",
+      "lat": 43.423522,
+      "lng": 126.601885,
+      "type": "station",
+      "ele": 507
+    },
+    {
+      "id": "node_94",
+      "name": "J (Summit / Top)",
+      "lat": 43.410872,
+      "lng": 126.59907,
+      "type": "station",
+      "ele": 892
+    },
+    {
+      "id": "node_95",
+      "name": "M (Base)",
+      "lat": 43.416495,
+      "lng": 126.588039,
+      "type": "station",
+      "ele": 538
+    },
+    {
+      "id": "node_96",
+      "name": "5 (Summit / Top)",
+      "lat": 43.399778,
+      "lng": 126.610343,
+      "type": "station",
+      "ele": 1180
+    },
+    {
+      "id": "node_97",
+      "name": "Junction: H18南楼大道",
+      "lat": 43.413199,
+      "lng": 126.643976,
+      "type": "intersection",
+      "ele": 1067
+    },
+    {
+      "id": "node_98",
+      "name": "Junction: H18南楼大道",
+      "lat": 43.414432,
+      "lng": 126.642501,
+      "type": "intersection",
+      "ele": 992
+    },
+    {
+      "id": "node_99",
+      "name": "Junction: H18南楼大道",
+      "lat": 43.417419,
+      "lng": 126.637182,
+      "type": "intersection",
+      "ele": 815
+    },
+    {
+      "id": "node_100",
+      "name": "Junction: H18南楼大道",
+      "lat": 43.416671,
+      "lng": 126.628512,
+      "type": "intersection",
+      "ele": 747
+    },
+    {
+      "id": "node_101",
+      "name": "Junction: H5",
+      "lat": 43.40454,
+      "lng": 126.629913,
+      "type": "intersection",
+      "ele": 922
+    },
+    {
+      "id": "node_102",
+      "name": "Junction: D3",
+      "lat": 43.40673,
+      "lng": 126.621664,
+      "type": "intersection",
+      "ele": 708
+    },
+    {
+      "id": "node_103",
+      "name": "Junction: D3",
+      "lat": 43.40754,
+      "lng": 126.621561,
+      "type": "intersection",
+      "ele": 684
+    },
+    {
+      "id": "node_104",
+      "name": "Junction: D4",
+      "lat": 43.399838,
+      "lng": 126.611089,
+      "type": "intersection",
+      "ele": 1175
+    },
+    {
+      "id": "node_105",
+      "name": "Junction: D4",
+      "lat": 43.403047,
+      "lng": 126.618824,
+      "type": "intersection",
+      "ele": 887
+    },
+    {
+      "id": "node_106",
+      "name": "Junction: D4",
+      "lat": 43.404196,
+      "lng": 126.619911,
+      "type": "intersection",
+      "ele": 812
+    },
+    {
+      "id": "node_107",
+      "name": "Junction: D4",
+      "lat": 43.404657,
+      "lng": 126.620037,
+      "type": "intersection",
+      "ele": 798
+    },
+    {
+      "id": "node_108",
+      "name": "Junction: D4",
+      "lat": 43.409031,
+      "lng": 126.620001,
+      "type": "intersection",
+      "ele": 647
+    },
+    {
+      "id": "node_109",
+      "name": "Junction #110",
+      "lat": 43.40909,
+      "lng": 126.644785,
+      "type": "intersection",
+      "ele": 1208
+    },
+    {
+      "id": "node_110",
+      "name": "Junction: D14青云大道",
+      "lat": 43.400126,
+      "lng": 126.604379,
+      "type": "intersection",
+      "ele": 1204
+    },
+    {
+      "id": "node_111",
+      "name": "Junction: D索连接道",
+      "lat": 43.411283,
+      "lng": 126.61601,
+      "type": "intersection",
+      "ele": 621
+    },
+    {
+      "id": "node_112",
+      "name": "Junction: D索连接道",
+      "lat": 43.411897,
+      "lng": 126.618131,
+      "type": "intersection",
+      "ele": 594
+    },
+    {
+      "id": "node_113",
+      "name": "Junction: D19",
+      "lat": 43.420907,
+      "lng": 126.606866,
+      "type": "intersection",
+      "ele": 511
+    },
+    {
+      "id": "node_114",
+      "name": "Junction: D20",
+      "lat": 43.419833,
+      "lng": 126.599685,
+      "type": "intersection",
+      "ele": 609
+    },
+    {
+      "id": "node_115",
+      "name": "Junction: D20",
+      "lat": 43.42045,
+      "lng": 126.599595,
+      "type": "intersection",
+      "ele": 585
+    },
+    {
+      "id": "node_116",
+      "name": "Junction: D20",
+      "lat": 43.421588,
+      "lng": 126.599724,
+      "type": "intersection",
+      "ele": 551
+    },
+    {
+      "id": "node_117",
+      "name": "Junction: D21",
+      "lat": 43.415759,
+      "lng": 126.598694,
+      "type": "intersection",
+      "ele": 747
+    },
+    {
+      "id": "node_118",
+      "name": "Junction: D21",
+      "lat": 43.420575,
+      "lng": 126.598801,
+      "type": "intersection",
+      "ele": 579
+    },
+    {
+      "id": "node_119",
+      "name": "Junction: D22",
+      "lat": 43.417027,
+      "lng": 126.5958,
+      "type": "intersection",
+      "ele": 652
+    },
+    {
+      "id": "node_120",
+      "name": "Junction: D22",
+      "lat": 43.41814,
+      "lng": 126.596212,
+      "type": "intersection",
+      "ele": 639
+    },
+    {
+      "id": "node_121",
+      "name": "Junction: H13",
+      "lat": 43.414723,
+      "lng": 126.633096,
+      "type": "intersection",
+      "ele": 895
+    },
+    {
+      "id": "node_122",
+      "name": "Junction: H12",
+      "lat": 43.413208,
+      "lng": 126.642194,
+      "type": "intersection",
+      "ele": 1037
+    },
+    {
+      "id": "node_123",
+      "name": "Junction: H11",
+      "lat": 43.412709,
+      "lng": 126.643556,
+      "type": "intersection",
+      "ele": 1073
+    },
+    {
+      "id": "node_124",
+      "name": "Junction: 公园雪道",
+      "lat": 43.413393,
+      "lng": 126.616608,
+      "type": "intersection",
+      "ele": 571
+    },
+    {
+      "id": "node_125",
+      "name": "Junction: D28",
+      "lat": 43.402974,
+      "lng": 126.60079,
+      "type": "intersection",
+      "ele": 1111
+    },
+    {
+      "id": "node_126",
+      "name": "Junction: D28",
+      "lat": 43.403305,
+      "lng": 126.600381,
+      "type": "intersection",
+      "ele": 1093
+    },
+    {
+      "id": "node_127",
+      "name": "Junction: D28",
+      "lat": 43.404936,
+      "lng": 126.59665,
+      "type": "intersection",
+      "ele": 927
+    },
+    {
+      "id": "node_128",
+      "name": "Junction: D28",
+      "lat": 43.406925,
+      "lng": 126.596683,
+      "type": "intersection",
+      "ele": 885
+    },
+    {
+      "id": "node_129",
+      "name": "Junction: D28",
+      "lat": 43.409626,
+      "lng": 126.587814,
+      "type": "intersection",
+      "ele": 621
+    },
+    {
+      "id": "node_130",
+      "name": "Junction: D27",
+      "lat": 43.408501,
+      "lng": 126.596761,
+      "type": "intersection",
+      "ele": 861
+    },
+    {
+      "id": "node_131",
+      "name": "Junction: D27",
+      "lat": 43.413748,
+      "lng": 126.590418,
+      "type": "intersection",
+      "ele": 620
+    },
+    {
+      "id": "node_132",
+      "name": "Junction: D27",
+      "lat": 43.416668,
+      "lng": 126.587315,
+      "type": "intersection",
+      "ele": 527
+    },
+    {
+      "id": "node_133",
+      "name": "Junction: D25",
+      "lat": 43.4102,
+      "lng": 126.598396,
+      "type": "intersection",
+      "ele": 892
+    },
+    {
+      "id": "node_134",
+      "name": "Junction: D25",
+      "lat": 43.411758,
+      "lng": 126.595508,
+      "type": "intersection",
+      "ele": 767
+    },
+    {
+      "id": "node_135",
+      "name": "Junction: D25",
+      "lat": 43.416868,
+      "lng": 126.588225,
+      "type": "intersection",
+      "ele": 535
+    },
+    {
+      "id": "node_136",
+      "name": "Junction: 直9",
+      "lat": 43.407944,
+      "lng": 126.608881,
+      "type": "intersection",
+      "ele": 830
+    },
+    {
+      "id": "node_137",
+      "name": "Junction: D30",
+      "lat": 43.403891,
+      "lng": 126.596823,
+      "type": "intersection",
+      "ele": 943
+    },
+    {
+      "id": "node_138",
+      "name": "Junction: 连接道",
+      "lat": 43.404829,
+      "lng": 126.630201,
+      "type": "intersection",
+      "ele": 935
+    },
+    {
+      "id": "node_139",
+      "name": "Junction: 林海雪原",
+      "lat": 43.399798,
+      "lng": 126.605384,
+      "type": "intersection",
+      "ele": 1208
+    },
+    {
+      "id": "node_140",
+      "name": "Junction #141",
+      "lat": 43.408489,
+      "lng": 126.620305,
+      "type": "intersection",
+      "ele": 658
+    },
+    {
+      "id": "node_141",
+      "name": "Junction: D29",
+      "lat": 43.409968,
+      "lng": 126.584897,
+      "type": "intersection",
+      "ele": 578
+    },
+    {
+      "id": "node_142",
+      "name": "Junction: D29",
+      "lat": 43.410717,
+      "lng": 126.580882,
+      "type": "intersection",
+      "ele": 554
+    },
+    {
+      "id": "node_143",
+      "name": "Junction: D23",
+      "lat": 43.423824,
+      "lng": 126.59772,
+      "type": "intersection",
+      "ele": 522
+    },
+    {
+      "id": "node_144",
+      "name": "M6 (Mid-Station / Hub)",
+      "lat": 43.415358,
+      "lng": 126.614761,
+      "type": "station",
+      "ele": 555
+    },
+    {
+      "id": "node_145",
+      "name": "M6 (Summit / Top)",
+      "lat": 43.413545,
+      "lng": 126.614932,
+      "type": "station",
+      "ele": 583
+    },
+    {
+      "id": "node_146",
+      "name": "M2 (Base)",
+      "lat": 43.418181,
+      "lng": 126.61562,
+      "type": "station",
+      "ele": 533
+    },
+    {
+      "id": "node_147",
+      "name": "M2 (Summit / Top)",
+      "lat": 43.417872,
+      "lng": 126.616036,
+      "type": "station",
+      "ele": 537
+    }
+  ],
+  "edges": [
+    {
+      "id": "lift_917201337",
+      "name": "G",
+      "type": "lift",
+      "from": "node_0",
+      "to": "node_1",
+      "distance": 2.08,
+      "duration": 6,
+      "elevation": 678,
+      "geometry": [
+        [
+          43.417217,
+          126.613139
+        ],
+        [
+          43.416299,
+          126.612688
+        ],
+        [
+          43.414345,
+          126.611765
+        ],
+        [
+          43.412464,
+          126.610877
+        ],
+        [
+          43.410637,
+          126.610014
+        ],
+        [
+          43.408554,
+          126.60903
+        ],
+        [
+          43.407765,
+          126.608658
+        ],
+        [
+          43.407221,
+          126.6084
+        ],
+        [
+          43.406698,
+          126.608154
+        ],
+        [
+          43.40537,
+          126.607527
+        ],
+        [
+          43.403703,
+          126.60674
+        ],
+        [
+          43.402216,
+          126.606037
+        ],
+        [
+          43.400558,
+          126.605255
+        ],
+        [
+          43.399526,
+          126.604767
+        ]
+      ],
+      "subtype": "gondola",
+      "bidirectional": true,
+      "operatingHours": "08:30-17:00"
+    },
+    {
+      "id": "piste_917201338_0",
+      "name": "D5昆仑大道",
+      "type": "slope",
+      "from": "node_2",
+      "to": "node_3",
+      "distance": 0.83,
+      "duration": 1,
+      "elevation": -375,
+      "geometry": [
+        [
+          43.401479,
+          126.613292
+        ],
+        [
+          43.402228,
+          126.614451
+        ],
+        [
+          43.402889,
+          126.615542
+        ],
+        [
+          43.403751,
+          126.616522
+        ],
+        [
+          43.404545,
+          126.617213
+        ],
+        [
+          43.405166,
+          126.617933
+        ],
+        [
+          43.405936,
+          126.61892
+        ],
+        [
+          43.406616,
+          126.619792
+        ],
+        [
+          43.407044,
+          126.620134
+        ]
+      ],
+      "difficulty": "black"
+    },
+    {
+      "id": "piste_917201338_1",
+      "name": "D5昆仑大道",
+      "type": "slope",
+      "from": "node_3",
+      "to": "node_4",
+      "distance": 0.12,
+      "duration": 1,
+      "elevation": -39,
+      "geometry": [
+        [
+          43.407044,
+          126.620134
+        ],
+        [
+          43.407439,
+          126.620418
+        ],
+        [
+          43.407768,
+          126.620651
+        ],
+        [
+          43.408029,
+          126.620841
+        ]
+      ],
+      "difficulty": "black"
+    },
+    {
+      "id": "piste_917201339_0",
+      "name": "星光大道",
+      "type": "slope",
+      "from": "node_5",
+      "to": "node_6",
+      "distance": 0.12,
+      "duration": 1,
+      "elevation": -31,
+      "geometry": [
+        [
+          43.403051,
+          126.620712
+        ],
+        [
+          43.403177,
+          126.622127
+        ]
+      ],
+      "difficulty": "green"
+    },
+    {
+      "id": "piste_917201339_1",
+      "name": "星光大道",
+      "type": "slope",
+      "from": "node_6",
+      "to": "node_7",
+      "distance": 0.26,
+      "duration": 1,
+      "elevation": -28,
+      "geometry": [
+        [
+          43.403177,
+          126.622127
+        ],
+        [
+          43.403249,
+          126.62371
+        ],
+        [
+          43.403369,
+          126.624676
+        ],
+        [
+          43.403685,
+          126.625141
+        ]
+      ],
+      "difficulty": "green"
+    },
+    {
+      "id": "piste_917201339_2",
+      "name": "星光大道",
+      "type": "slope",
+      "from": "node_7",
+      "to": "node_8",
+      "distance": 0.65,
+      "duration": 2,
+      "elevation": -117,
+      "geometry": [
+        [
+          43.403685,
+          126.625141
+        ],
+        [
+          43.404479,
+          126.624513
+        ],
+        [
+          43.405193,
+          126.624122
+        ],
+        [
+          43.405939,
+          126.623691
+        ],
+        [
+          43.406731,
+          126.623286
+        ],
+        [
+          43.407349,
+          126.623055
+        ],
+        [
+          43.407915,
+          126.622722
+        ],
+        [
+          43.408332,
+          126.622406
+        ],
+        [
+          43.408806,
+          126.622208
+        ],
+        [
+          43.409114,
+          126.622077
+        ]
+      ],
+      "difficulty": "green"
+    },
+    {
+      "id": "piste_917201339_4",
+      "name": "星光大道",
+      "type": "slope",
+      "from": "node_8",
+      "to": "node_9",
+      "distance": 0.26,
+      "duration": 1,
+      "elevation": -41,
+      "geometry": [
+        [
+          43.409248,
+          126.62202
+        ],
+        [
+          43.40973,
+          126.621683
+        ],
+        [
+          43.410042,
+          126.621588
+        ],
+        [
+          43.410939,
+          126.620944
+        ],
+        [
+          43.411375,
+          126.620582
+        ]
+      ],
+      "difficulty": "green"
+    },
+    {
+      "id": "piste_917201339_5",
+      "name": "星光大道",
+      "type": "slope",
+      "from": "node_9",
+      "to": "node_10",
+      "distance": 0.07,
+      "duration": 1,
+      "elevation": -14,
+      "geometry": [
+        [
+          43.411375,
+          126.620582
+        ],
+        [
+          43.411921,
+          126.620129
+        ]
+      ],
+      "difficulty": "green"
+    },
+    {
+      "id": "piste_917201339_8",
+      "name": "星光大道",
+      "type": "slope",
+      "from": "node_10",
+      "to": "node_11",
+      "distance": 0.6,
+      "duration": 2,
+      "elevation": -62,
+      "geometry": [
+        [
+          43.41227,
+          126.619766
+        ],
+        [
+          43.412603,
+          126.619419
+        ],
+        [
+          43.413592,
+          126.618278
+        ],
+        [
+          43.41454,
+          126.61727
+        ],
+        [
+          43.415528,
+          126.616523
+        ],
+        [
+          43.41619,
+          126.61606
+        ],
+        [
+          43.416761,
+          126.615753
+        ]
+      ],
+      "difficulty": "green"
+    },
+    {
+      "id": "piste_917201339_10",
+      "name": "星光大道",
+      "type": "slope",
+      "from": "node_11",
+      "to": "node_12",
+      "distance": 0.09,
+      "duration": 1,
+      "elevation": -9,
+      "geometry": [
+        [
+          43.416908,
+          126.615689
+        ],
+        [
+          43.417384,
+          126.615483
+        ],
+        [
+          43.417665,
+          126.615247
+        ]
+      ],
+      "difficulty": "green"
+    },
+    {
+      "id": "piste_917201339_11",
+      "name": "星光大道",
+      "type": "slope",
+      "from": "node_12",
+      "to": "node_13",
+      "distance": 0.05,
+      "duration": 1,
+      "elevation": 0,
+      "geometry": [
+        [
+          43.417665,
+          126.615247
+        ],
+        [
+          43.41782,
+          126.6147
+        ]
+      ],
+      "difficulty": "green"
+    },
+    {
+      "id": "lift_917201340",
+      "name": "C",
+      "type": "lift",
+      "from": "node_13",
+      "to": "node_14",
+      "distance": 1.03,
+      "duration": 4,
+      "elevation": 187,
+      "geometry": [
+        [
+          43.417498,
+          126.614648
+        ],
+        [
+          43.417275,
+          126.615375
+        ],
+        [
+          43.416951,
+          126.616426
+        ],
+        [
+          43.416543,
+          126.617754
+        ],
+        [
+          43.416123,
+          126.619118
+        ],
+        [
+          43.415583,
+          126.62087
+        ],
+        [
+          43.414922,
+          126.623018
+        ],
+        [
+          43.414429,
+          126.624619
+        ],
+        [
+          43.414145,
+          126.625542
+        ],
+        [
+          43.413893,
+          126.626362
+        ]
+      ],
+      "subtype": "chair_lift",
+      "operatingHours": "08:45-16:45"
+    },
+    {
+      "id": "piste_917201341_0",
+      "name": "阳光大道",
+      "type": "slope",
+      "from": "node_14",
+      "to": "node_15",
+      "distance": 0.03,
+      "duration": 1,
+      "elevation": -8,
+      "geometry": [
+        [
+          43.414072,
+          126.62632
+        ],
+        [
+          43.414313,
+          126.626094
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_917201341_1",
+      "name": "阳光大道",
+      "type": "slope",
+      "from": "node_15",
+      "to": "node_16",
+      "distance": 0.07,
+      "duration": 1,
+      "elevation": -26,
+      "geometry": [
+        [
+          43.414313,
+          126.626094
+        ],
+        [
+          43.41454,
+          126.625332
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_917201341_4",
+      "name": "阳光大道",
+      "type": "slope",
+      "from": "node_16",
+      "to": "node_17",
+      "distance": 0.75,
+      "duration": 2,
+      "elevation": -144,
+      "geometry": [
+        [
+          43.41468,
+          126.624936
+        ],
+        [
+          43.414976,
+          126.623734
+        ],
+        [
+          43.415482,
+          126.622361
+        ],
+        [
+          43.415973,
+          126.620462
+        ],
+        [
+          43.416402,
+          126.619035
+        ],
+        [
+          43.41687,
+          126.617661
+        ],
+        [
+          43.417298,
+          126.616353
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_917201341_5",
+      "name": "阳光大道",
+      "type": "slope",
+      "from": "node_17",
+      "to": "node_12",
+      "distance": 0.1,
+      "duration": 1,
+      "elevation": -9,
+      "geometry": [
+        [
+          43.417298,
+          126.616353
+        ],
+        [
+          43.417665,
+          126.615247
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "lift_917201342",
+      "name": "D",
+      "type": "lift",
+      "from": "node_18",
+      "to": "node_19",
+      "distance": 1.93,
+      "duration": 5,
+      "elevation": 635,
+      "geometry": [
+        [
+          43.412263,
+          126.618514
+        ],
+        [
+          43.411863,
+          126.621117
+        ],
+        [
+          43.411532,
+          126.623269
+        ],
+        [
+          43.411155,
+          126.625716
+        ],
+        [
+          43.410756,
+          126.628309
+        ],
+        [
+          43.410509,
+          126.629913
+        ],
+        [
+          43.410261,
+          126.631529
+        ],
+        [
+          43.409838,
+          126.634276
+        ],
+        [
+          43.40948,
+          126.636601
+        ],
+        [
+          43.40907,
+          126.639267
+        ],
+        [
+          43.408845,
+          126.64073
+        ],
+        [
+          43.40878,
+          126.641148
+        ],
+        [
+          43.408732,
+          126.641465
+        ],
+        [
+          43.40866,
+          126.641933
+        ]
+      ],
+      "subtype": "gondola",
+      "bidirectional": true,
+      "operatingHours": "08:30-17:00"
+    },
+    {
+      "id": "piste_917201344_0",
+      "name": "H6岗梁道",
+      "type": "slope",
+      "from": "node_19",
+      "to": "node_20",
+      "distance": 0.39,
+      "duration": 1,
+      "elevation": -92,
+      "geometry": [
+        [
+          43.408624,
+          126.642241
+        ],
+        [
+          43.408207,
+          126.641902
+        ],
+        [
+          43.40783,
+          126.641496
+        ],
+        [
+          43.407538,
+          126.64106
+        ],
+        [
+          43.407129,
+          126.640035
+        ],
+        [
+          43.407069,
+          126.639433
+        ],
+        [
+          43.407053,
+          126.638956
+        ],
+        [
+          43.406988,
+          126.638635
+        ],
+        [
+          43.406839,
+          126.638467
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_917201344_2",
+      "name": "H6岗梁道",
+      "type": "slope",
+      "from": "node_20",
+      "to": "node_21",
+      "distance": 0.65,
+      "duration": 1,
+      "elevation": -143,
+      "geometry": [
+        [
+          43.406631,
+          126.63832
+        ],
+        [
+          43.406347,
+          126.638097
+        ],
+        [
+          43.40614,
+          126.638183
+        ],
+        [
+          43.406009,
+          126.63809
+        ],
+        [
+          43.405956,
+          126.637839
+        ],
+        [
+          43.405936,
+          126.637329
+        ],
+        [
+          43.405818,
+          126.63648
+        ],
+        [
+          43.405778,
+          126.635707
+        ],
+        [
+          43.405856,
+          126.634566
+        ],
+        [
+          43.405722,
+          126.634121
+        ],
+        [
+          43.405425,
+          126.633715
+        ],
+        [
+          43.40513,
+          126.633284
+        ],
+        [
+          43.405074,
+          126.633037
+        ],
+        [
+          43.405098,
+          126.632666
+        ],
+        [
+          43.405172,
+          126.632095
+        ],
+        [
+          43.405234,
+          126.631417
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_917201344_3",
+      "name": "H6岗梁道",
+      "type": "slope",
+      "from": "node_21",
+      "to": "node_22",
+      "distance": 0.04,
+      "duration": 1,
+      "elevation": -19,
+      "geometry": [
+        [
+          43.405234,
+          126.631417
+        ],
+        [
+          43.405498,
+          126.631062
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_917201344_4",
+      "name": "H6岗梁道",
+      "type": "slope",
+      "from": "node_22",
+      "to": "node_23",
+      "distance": 0.11,
+      "duration": 1,
+      "elevation": -36,
+      "geometry": [
+        [
+          43.405498,
+          126.631062
+        ],
+        [
+          43.405865,
+          126.630933
+        ],
+        [
+          43.406457,
+          126.630804
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_917201344_6",
+      "name": "H6岗梁道",
+      "type": "slope",
+      "from": "node_23",
+      "to": "node_24",
+      "distance": 0.21,
+      "duration": 1,
+      "elevation": -69,
+      "geometry": [
+        [
+          43.406706,
+          126.630772
+        ],
+        [
+          43.407073,
+          126.630472
+        ],
+        [
+          43.407665,
+          126.63015
+        ],
+        [
+          43.408,
+          126.630096
+        ],
+        [
+          43.408452,
+          126.629957
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_917201344_8",
+      "name": "H6岗梁道",
+      "type": "slope",
+      "from": "node_24",
+      "to": "node_25",
+      "distance": 0.03,
+      "duration": 1,
+      "elevation": -14,
+      "geometry": [
+        [
+          43.408679,
+          126.629785
+        ],
+        [
+          43.408811,
+          126.629474
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_917201344_9",
+      "name": "H6岗梁道",
+      "type": "slope",
+      "from": "node_25",
+      "to": "node_26",
+      "distance": 0.22,
+      "duration": 1,
+      "elevation": -88,
+      "geometry": [
+        [
+          43.408811,
+          126.629474
+        ],
+        [
+          43.408943,
+          126.628895
+        ],
+        [
+          43.409092,
+          126.628294
+        ],
+        [
+          43.409271,
+          126.627875
+        ],
+        [
+          43.409598,
+          126.627607
+        ],
+        [
+          43.409957,
+          126.627425
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_917201344_11",
+      "name": "H6岗梁道",
+      "type": "slope",
+      "from": "node_26",
+      "to": "node_27",
+      "distance": 0.39,
+      "duration": 1,
+      "elevation": -106,
+      "geometry": [
+        [
+          43.410128,
+          126.627124
+        ],
+        [
+          43.410214,
+          126.626641
+        ],
+        [
+          43.410206,
+          126.626041
+        ],
+        [
+          43.41019,
+          126.625204
+        ],
+        [
+          43.410315,
+          126.624292
+        ],
+        [
+          43.410611,
+          126.623444
+        ],
+        [
+          43.410884,
+          126.622511
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_917201344_13",
+      "name": "H6岗梁道",
+      "type": "slope",
+      "from": "node_27",
+      "to": "node_9",
+      "distance": 0.15,
+      "duration": 1,
+      "elevation": -34,
+      "geometry": [
+        [
+          43.410925,
+          126.62235
+        ],
+        [
+          43.411375,
+          126.620582
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_917201345_0",
+      "name": "H7",
+      "type": "slope",
+      "from": "node_20",
+      "to": "node_28",
+      "distance": 0.45,
+      "duration": 1,
+      "elevation": -123,
+      "geometry": [
+        [
+          43.406631,
+          126.63832
+        ],
+        [
+          43.406613,
+          126.637681
+        ],
+        [
+          43.40652,
+          126.636609
+        ],
+        [
+          43.406598,
+          126.635944
+        ],
+        [
+          43.406791,
+          126.635117
+        ],
+        [
+          43.407038,
+          126.634629
+        ],
+        [
+          43.407178,
+          126.634099
+        ],
+        [
+          43.407158,
+          126.633552
+        ],
+        [
+          43.406969,
+          126.633026
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_917201345_2",
+      "name": "H7",
+      "type": "slope",
+      "from": "node_28",
+      "to": "node_29",
+      "distance": 0.02,
+      "duration": 1,
+      "elevation": -9,
+      "geometry": [
+        [
+          43.406929,
+          126.632717
+        ],
+        [
+          43.4069,
+          126.632489
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_917201345_3",
+      "name": "H7",
+      "type": "slope",
+      "from": "node_29",
+      "to": "node_23",
+      "distance": 0.14,
+      "duration": 1,
+      "elevation": -66,
+      "geometry": [
+        [
+          43.4069,
+          126.632489
+        ],
+        [
+          43.406916,
+          126.631823
+        ],
+        [
+          43.406706,
+          126.630772
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_917201346_0",
+      "name": "凌云大道",
+      "type": "slope",
+      "from": "node_30",
+      "to": "node_31",
+      "distance": 0.11,
+      "duration": 1,
+      "elevation": -23,
+      "geometry": [
+        [
+          43.410475,
+          126.639961
+        ],
+        [
+          43.411207,
+          126.639107
+        ]
+      ],
+      "difficulty": "black"
+    },
+    {
+      "id": "piste_917201346_1",
+      "name": "凌云大道",
+      "type": "slope",
+      "from": "node_31",
+      "to": "node_32",
+      "distance": 0.48,
+      "duration": 1,
+      "elevation": -174,
+      "geometry": [
+        [
+          43.411207,
+          126.639107
+        ],
+        [
+          43.411679,
+          126.638239
+        ],
+        [
+          43.411866,
+          126.63752
+        ],
+        [
+          43.412108,
+          126.636651
+        ],
+        [
+          43.412513,
+          126.635847
+        ],
+        [
+          43.413152,
+          126.633905
+        ]
+      ],
+      "difficulty": "black"
+    },
+    {
+      "id": "piste_917201346_2",
+      "name": "凌云大道",
+      "type": "slope",
+      "from": "node_32",
+      "to": "node_33",
+      "distance": 0.07,
+      "duration": 1,
+      "elevation": -24,
+      "geometry": [
+        [
+          43.413152,
+          126.633905
+        ],
+        [
+          43.413345,
+          126.633084
+        ]
+      ],
+      "difficulty": "black"
+    },
+    {
+      "id": "piste_917201346_3",
+      "name": "凌云大道",
+      "type": "slope",
+      "from": "node_33",
+      "to": "node_15",
+      "distance": 0.56,
+      "duration": 1,
+      "elevation": -227,
+      "geometry": [
+        [
+          43.413345,
+          126.633084
+        ],
+        [
+          43.413503,
+          126.632413
+        ],
+        [
+          43.413815,
+          126.630954
+        ],
+        [
+          43.414103,
+          126.629538
+        ],
+        [
+          43.41429,
+          126.62824
+        ],
+        [
+          43.414376,
+          126.626996
+        ],
+        [
+          43.41445,
+          126.62637
+        ]
+      ],
+      "difficulty": "black"
+    },
+    {
+      "id": "piste_917201346_4",
+      "name": "凌云大道",
+      "type": "slope",
+      "from": "node_15",
+      "to": "node_16",
+      "distance": 0.08,
+      "duration": 1,
+      "elevation": -26,
+      "geometry": [
+        [
+          43.41445,
+          126.62637
+        ],
+        [
+          43.41454,
+          126.625332
+        ]
+      ],
+      "difficulty": "black"
+    },
+    {
+      "id": "piste_917201347_0",
+      "name": "H10追风大道",
+      "type": "slope",
+      "from": "node_34",
+      "to": "node_35",
+      "distance": 0.04,
+      "duration": 1,
+      "elevation": -4,
+      "geometry": [
+        [
+          43.411433,
+          126.654679
+        ],
+        [
+          43.411639,
+          126.654255
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_917201347_2",
+      "name": "H10追风大道",
+      "type": "slope",
+      "from": "node_35",
+      "to": "node_36",
+      "distance": 0.03,
+      "duration": 1,
+      "elevation": -2,
+      "geometry": [
+        [
+          43.411641,
+          126.653976
+        ],
+        [
+          43.411643,
+          126.653617
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_917201347_3",
+      "name": "H10追风大道",
+      "type": "slope",
+      "from": "node_36",
+      "to": "node_37",
+      "distance": 0.29,
+      "duration": 1,
+      "elevation": -88,
+      "geometry": [
+        [
+          43.411643,
+          126.653617
+        ],
+        [
+          43.411363,
+          126.652899
+        ],
+        [
+          43.41088,
+          126.651836
+        ],
+        [
+          43.410412,
+          126.650474
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_917201347_5",
+      "name": "H10追风大道",
+      "type": "slope",
+      "from": "node_37",
+      "to": "node_38",
+      "distance": 0.4,
+      "duration": 1,
+      "elevation": -89,
+      "geometry": [
+        [
+          43.410308,
+          126.650153
+        ],
+        [
+          43.410009,
+          126.649232
+        ],
+        [
+          43.409586,
+          126.646944
+        ],
+        [
+          43.40946,
+          126.645328
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_917201347_6",
+      "name": "H10追风大道",
+      "type": "slope",
+      "from": "node_38",
+      "to": "node_39",
+      "distance": 0.23,
+      "duration": 1,
+      "elevation": -20,
+      "geometry": [
+        [
+          43.40946,
+          126.645328
+        ],
+        [
+          43.409501,
+          126.644825
+        ],
+        [
+          43.409702,
+          126.643409
+        ],
+        [
+          43.40986,
+          126.642481
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_917201347_7",
+      "name": "H10追风大道",
+      "type": "slope",
+      "from": "node_39",
+      "to": "node_40",
+      "distance": 0.18,
+      "duration": 1,
+      "elevation": -23,
+      "geometry": [
+        [
+          43.40986,
+          126.642481
+        ],
+        [
+          43.409984,
+          126.641427
+        ],
+        [
+          43.410078,
+          126.640695
+        ],
+        [
+          43.410212,
+          126.640321
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_917201347_8",
+      "name": "H10追风大道",
+      "type": "slope",
+      "from": "node_40",
+      "to": "node_30",
+      "distance": 0.04,
+      "duration": 1,
+      "elevation": -11,
+      "geometry": [
+        [
+          43.410212,
+          126.640321
+        ],
+        [
+          43.410475,
+          126.639961
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_917201347_10",
+      "name": "H10追风大道",
+      "type": "slope",
+      "from": "node_30",
+      "to": "node_32",
+      "distance": 0.72,
+      "duration": 2,
+      "elevation": -197,
+      "geometry": [
+        [
+          43.410573,
+          126.639708
+        ],
+        [
+          43.410594,
+          126.638935
+        ],
+        [
+          43.410236,
+          126.63837
+        ],
+        [
+          43.409809,
+          126.63794
+        ],
+        [
+          43.409573,
+          126.637537
+        ],
+        [
+          43.409628,
+          126.637199
+        ],
+        [
+          43.410744,
+          126.63626
+        ],
+        [
+          43.411786,
+          126.635336
+        ],
+        [
+          43.41255,
+          126.634626
+        ],
+        [
+          43.413127,
+          126.633895
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_917201347_11",
+      "name": "H10追风大道",
+      "type": "slope",
+      "from": "node_32",
+      "to": "node_33",
+      "distance": 0.07,
+      "duration": 1,
+      "elevation": -24,
+      "geometry": [
+        [
+          43.413127,
+          126.633895
+        ],
+        [
+          43.413345,
+          126.633084
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_917201347_12",
+      "name": "H10追风大道",
+      "type": "slope",
+      "from": "node_33",
+      "to": "node_41",
+      "distance": 0.46,
+      "duration": 1,
+      "elevation": -135,
+      "geometry": [
+        [
+          43.413345,
+          126.633084
+        ],
+        [
+          43.413222,
+          126.632403
+        ],
+        [
+          43.412973,
+          126.631889
+        ],
+        [
+          43.412318,
+          126.631523
+        ],
+        [
+          43.411679,
+          126.631448
+        ],
+        [
+          43.411017,
+          126.631147
+        ],
+        [
+          43.410721,
+          126.630878
+        ],
+        [
+          43.41049,
+          126.630441
+        ],
+        [
+          43.410491,
+          126.629896
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_917201347_13",
+      "name": "H10追风大道",
+      "type": "slope",
+      "from": "node_41",
+      "to": "node_42",
+      "distance": 0.26,
+      "duration": 1,
+      "elevation": -79,
+      "geometry": [
+        [
+          43.410491,
+          126.629896
+        ],
+        [
+          43.410831,
+          126.627801
+        ],
+        [
+          43.410983,
+          126.626721
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_917201347_15",
+      "name": "H10追风大道",
+      "type": "slope",
+      "from": "node_42",
+      "to": "node_43",
+      "distance": 0.22,
+      "duration": 1,
+      "elevation": -55,
+      "geometry": [
+        [
+          43.411033,
+          126.626363
+        ],
+        [
+          43.411236,
+          126.62485
+        ],
+        [
+          43.411384,
+          126.623684
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_917201348_0",
+      "name": "H16暮雪道",
+      "type": "slope",
+      "from": "node_14",
+      "to": "node_43",
+      "distance": 0.37,
+      "duration": 1,
+      "elevation": -50,
+      "geometry": [
+        [
+          43.413846,
+          126.626588
+        ],
+        [
+          43.413519,
+          126.626459
+        ],
+        [
+          43.41309,
+          126.626202
+        ],
+        [
+          43.412552,
+          126.625784
+        ],
+        [
+          43.412287,
+          126.62543
+        ],
+        [
+          43.411936,
+          126.624829
+        ],
+        [
+          43.411384,
+          126.623684
+        ]
+      ],
+      "difficulty": "green"
+    },
+    {
+      "id": "piste_917201348_2",
+      "name": "H16暮雪道",
+      "type": "slope",
+      "from": "node_43",
+      "to": "node_10",
+      "distance": 0.3,
+      "duration": 1,
+      "elevation": -66,
+      "geometry": [
+        [
+          43.411425,
+          126.623402
+        ],
+        [
+          43.411485,
+          126.622997
+        ],
+        [
+          43.411587,
+          126.622298
+        ],
+        [
+          43.411774,
+          126.621042
+        ],
+        [
+          43.412146,
+          126.619895
+        ]
+      ],
+      "difficulty": "green"
+    },
+    {
+      "id": "piste_917201349_0",
+      "name": "D14青云大道",
+      "type": "slope",
+      "from": "node_44",
+      "to": "node_45",
+      "distance": 0.11,
+      "duration": 1,
+      "elevation": -18,
+      "geometry": [
+        [
+          43.403101,
+          126.60285
+        ],
+        [
+          43.403568,
+          126.602648
+        ],
+        [
+          43.403983,
+          126.602386
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_917201349_1",
+      "name": "D14青云大道",
+      "type": "slope",
+      "from": "node_45",
+      "to": "node_46",
+      "distance": 0.23,
+      "duration": 1,
+      "elevation": -61,
+      "geometry": [
+        [
+          43.403983,
+          126.602386
+        ],
+        [
+          43.404439,
+          126.602079
+        ],
+        [
+          43.405241,
+          126.602019
+        ],
+        [
+          43.405646,
+          126.602094
+        ],
+        [
+          43.406033,
+          126.602018
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_917201349_2",
+      "name": "D14青云大道",
+      "type": "slope",
+      "from": "node_46",
+      "to": "node_47",
+      "distance": 0.07,
+      "duration": 1,
+      "elevation": -17,
+      "geometry": [
+        [
+          43.406033,
+          126.602018
+        ],
+        [
+          43.406408,
+          126.601787
+        ],
+        [
+          43.406647,
+          126.601664
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_917201349_3",
+      "name": "D14青云大道",
+      "type": "slope",
+      "from": "node_47",
+      "to": "node_48",
+      "distance": 0.27,
+      "duration": 1,
+      "elevation": -71,
+      "geometry": [
+        [
+          43.406647,
+          126.601664
+        ],
+        [
+          43.406917,
+          126.601524
+        ],
+        [
+          43.407813,
+          126.601275
+        ],
+        [
+          43.408453,
+          126.600907
+        ],
+        [
+          43.40896,
+          126.600578
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_917201349_5",
+      "name": "D14青云大道",
+      "type": "slope",
+      "from": "node_48",
+      "to": "node_49",
+      "distance": 0.03,
+      "duration": 1,
+      "elevation": -11,
+      "geometry": [
+        [
+          43.409158,
+          126.600223
+        ],
+        [
+          43.409174,
+          126.599855
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_917201349_6",
+      "name": "D14青云大道",
+      "type": "slope",
+      "from": "node_49",
+      "to": "node_50",
+      "distance": 0.08,
+      "duration": 1,
+      "elevation": -27,
+      "geometry": [
+        [
+          43.409174,
+          126.599855
+        ],
+        [
+          43.409409,
+          126.599599
+        ],
+        [
+          43.40977,
+          126.599441
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_917201349_7",
+      "name": "D14青云大道",
+      "type": "slope",
+      "from": "node_50",
+      "to": "node_51",
+      "distance": 0.1,
+      "duration": 1,
+      "elevation": -47,
+      "geometry": [
+        [
+          43.40977,
+          126.599441
+        ],
+        [
+          43.410284,
+          126.599418
+        ],
+        [
+          43.410623,
+          126.599569
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_917201349_10",
+      "name": "D14青云大道",
+      "type": "slope",
+      "from": "node_51",
+      "to": "node_52",
+      "distance": 0.07,
+      "duration": 1,
+      "elevation": -29,
+      "geometry": [
+        [
+          43.410937,
+          126.599987
+        ],
+        [
+          43.411532,
+          126.599855
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_917201349_12",
+      "name": "D14青云大道",
+      "type": "slope",
+      "from": "node_52",
+      "to": "node_53",
+      "distance": 0.04,
+      "duration": 1,
+      "elevation": -16,
+      "geometry": [
+        [
+          43.411735,
+          126.599841
+        ],
+        [
+          43.412095,
+          126.599817
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_917201349_13",
+      "name": "D14青云大道",
+      "type": "slope",
+      "from": "node_53",
+      "to": "node_54",
+      "distance": 0.05,
+      "duration": 1,
+      "elevation": -16,
+      "geometry": [
+        [
+          43.412095,
+          126.599817
+        ],
+        [
+          43.412541,
+          126.599801
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_917201349_14",
+      "name": "D14青云大道",
+      "type": "slope",
+      "from": "node_54",
+      "to": "node_55",
+      "distance": 0.22,
+      "duration": 1,
+      "elevation": -74,
+      "geometry": [
+        [
+          43.412541,
+          126.599801
+        ],
+        [
+          43.413165,
+          126.60015
+        ],
+        [
+          43.413726,
+          126.600694
+        ],
+        [
+          43.413933,
+          126.601188
+        ],
+        [
+          43.413979,
+          126.601483
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_917201349_15",
+      "name": "D14青云大道",
+      "type": "slope",
+      "from": "node_55",
+      "to": "node_56",
+      "distance": 0.22,
+      "duration": 1,
+      "elevation": -66,
+      "geometry": [
+        [
+          43.413979,
+          126.601483
+        ],
+        [
+          43.414142,
+          126.602528
+        ],
+        [
+          43.414269,
+          126.603692
+        ],
+        [
+          43.414301,
+          126.604131
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_917201349_16",
+      "name": "D14青云大道",
+      "type": "slope",
+      "from": "node_56",
+      "to": "node_57",
+      "distance": 0.07,
+      "duration": 1,
+      "elevation": -15,
+      "geometry": [
+        [
+          43.414301,
+          126.604131
+        ],
+        [
+          43.414364,
+          126.604978
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_917201349_18",
+      "name": "D14青云大道",
+      "type": "slope",
+      "from": "node_57",
+      "to": "node_58",
+      "distance": 0.45,
+      "duration": 1,
+      "elevation": -91,
+      "geometry": [
+        [
+          43.4144,
+          126.605158
+        ],
+        [
+          43.414516,
+          126.605726
+        ],
+        [
+          43.414871,
+          126.606396
+        ],
+        [
+          43.415024,
+          126.606949
+        ],
+        [
+          43.415085,
+          126.607608
+        ],
+        [
+          43.415165,
+          126.608236
+        ],
+        [
+          43.4153,
+          126.608939
+        ],
+        [
+          43.415291,
+          126.60985
+        ],
+        [
+          43.415331,
+          126.610419
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_917201349_19",
+      "name": "D14青云大道",
+      "type": "slope",
+      "from": "node_58",
+      "to": "node_59",
+      "distance": 0.39,
+      "duration": 1,
+      "elevation": -43,
+      "geometry": [
+        [
+          43.415331,
+          126.610419
+        ],
+        [
+          43.415545,
+          126.610838
+        ],
+        [
+          43.415927,
+          126.611535
+        ],
+        [
+          43.416308,
+          126.61234
+        ],
+        [
+          43.416542,
+          126.613059
+        ],
+        [
+          43.416612,
+          126.613542
+        ],
+        [
+          43.416799,
+          126.613936
+        ],
+        [
+          43.417319,
+          126.61394
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_917201350_0",
+      "name": "D9",
+      "type": "slope",
+      "from": "node_45",
+      "to": "node_60",
+      "distance": 0.43,
+      "duration": 1,
+      "elevation": -162,
+      "geometry": [
+        [
+          43.403983,
+          126.602386
+        ],
+        [
+          43.404321,
+          126.60248
+        ],
+        [
+          43.404758,
+          126.602802
+        ],
+        [
+          43.40514,
+          126.603245
+        ],
+        [
+          43.405257,
+          126.603725
+        ],
+        [
+          43.405296,
+          126.60439
+        ],
+        [
+          43.405389,
+          126.605334
+        ],
+        [
+          43.405662,
+          126.606257
+        ],
+        [
+          43.405838,
+          126.606506
+        ]
+      ],
+      "difficulty": "black"
+    },
+    {
+      "id": "piste_917201350_1",
+      "name": "D9",
+      "type": "slope",
+      "from": "node_60",
+      "to": "node_61",
+      "distance": 0.24,
+      "duration": 1,
+      "elevation": -107,
+      "geometry": [
+        [
+          43.405838,
+          126.606506
+        ],
+        [
+          43.406208,
+          126.607029
+        ],
+        [
+          43.406802,
+          126.607489
+        ],
+        [
+          43.407299,
+          126.607698
+        ],
+        [
+          43.407672,
+          126.608006
+        ]
+      ],
+      "difficulty": "black"
+    },
+    {
+      "id": "piste_917201350_3",
+      "name": "D9",
+      "type": "slope",
+      "from": "node_61",
+      "to": "node_62",
+      "distance": 0.22,
+      "duration": 1,
+      "elevation": -80,
+      "geometry": [
+        [
+          43.407865,
+          126.608165
+        ],
+        [
+          43.408414,
+          126.608306
+        ],
+        [
+          43.408747,
+          126.608543
+        ],
+        [
+          43.409067,
+          126.60916
+        ],
+        [
+          43.409171,
+          126.609827
+        ]
+      ],
+      "difficulty": "black"
+    },
+    {
+      "id": "piste_917201350_4",
+      "name": "D9",
+      "type": "slope",
+      "from": "node_62",
+      "to": "node_63",
+      "distance": 0.22,
+      "duration": 1,
+      "elevation": -78,
+      "geometry": [
+        [
+          43.409171,
+          126.609827
+        ],
+        [
+          43.409279,
+          126.610516
+        ],
+        [
+          43.409706,
+          126.612416
+        ]
+      ],
+      "difficulty": "black"
+    },
+    {
+      "id": "piste_917201350_6",
+      "name": "D9",
+      "type": "slope",
+      "from": "node_63",
+      "to": "node_64",
+      "distance": 0.16,
+      "duration": 1,
+      "elevation": -48,
+      "geometry": [
+        [
+          43.409777,
+          126.612582
+        ],
+        [
+          43.410018,
+          126.61314
+        ],
+        [
+          43.410858,
+          126.613911
+        ]
+      ],
+      "difficulty": "black"
+    },
+    {
+      "id": "piste_917201350_7",
+      "name": "D9",
+      "type": "slope",
+      "from": "node_64",
+      "to": "node_65",
+      "distance": 0.58,
+      "duration": 1,
+      "elevation": -94,
+      "geometry": [
+        [
+          43.410858,
+          126.613911
+        ],
+        [
+          43.412164,
+          126.614693
+        ],
+        [
+          43.412643,
+          126.614772
+        ],
+        [
+          43.415903,
+          126.614325
+        ]
+      ],
+      "difficulty": "black"
+    },
+    {
+      "id": "piste_917201351_0",
+      "name": "D12",
+      "type": "slope",
+      "from": "node_46",
+      "to": "node_66",
+      "distance": 0.08,
+      "duration": 1,
+      "elevation": -26,
+      "geometry": [
+        [
+          43.406033,
+          126.602018
+        ],
+        [
+          43.406593,
+          126.602346
+        ],
+        [
+          43.406708,
+          126.602406
+        ]
+      ],
+      "difficulty": "black"
+    },
+    {
+      "id": "piste_917201351_1",
+      "name": "D12",
+      "type": "slope",
+      "from": "node_66",
+      "to": "node_67",
+      "distance": 0.5,
+      "duration": 1,
+      "elevation": -201,
+      "geometry": [
+        [
+          43.406708,
+          126.602406
+        ],
+        [
+          43.407693,
+          126.603279
+        ],
+        [
+          43.407975,
+          126.603947
+        ],
+        [
+          43.408123,
+          126.604379
+        ],
+        [
+          43.408468,
+          126.604733
+        ],
+        [
+          43.409068,
+          126.605076
+        ],
+        [
+          43.409512,
+          126.605205
+        ],
+        [
+          43.409972,
+          126.60542
+        ],
+        [
+          43.410296,
+          126.605716
+        ]
+      ],
+      "difficulty": "black"
+    },
+    {
+      "id": "piste_917201351_2",
+      "name": "D12",
+      "type": "slope",
+      "from": "node_67",
+      "to": "node_68",
+      "distance": 0.06,
+      "duration": 1,
+      "elevation": -21,
+      "geometry": [
+        [
+          43.410296,
+          126.605716
+        ],
+        [
+          43.410765,
+          126.606145
+        ]
+      ],
+      "difficulty": "black"
+    },
+    {
+      "id": "piste_917201351_3",
+      "name": "D12",
+      "type": "slope",
+      "from": "node_68",
+      "to": "node_69",
+      "distance": 0.09,
+      "duration": 1,
+      "elevation": -47,
+      "geometry": [
+        [
+          43.410765,
+          126.606145
+        ],
+        [
+          43.411414,
+          126.60675
+        ]
+      ],
+      "difficulty": "black"
+    },
+    {
+      "id": "piste_917201351_5",
+      "name": "D12",
+      "type": "slope",
+      "from": "node_69",
+      "to": "node_70",
+      "distance": 0.03,
+      "duration": 1,
+      "elevation": -13,
+      "geometry": [
+        [
+          43.41165,
+          126.60689
+        ],
+        [
+          43.411866,
+          126.607018
+        ]
+      ],
+      "difficulty": "black"
+    },
+    {
+      "id": "piste_917201351_6",
+      "name": "D12",
+      "type": "slope",
+      "from": "node_70",
+      "to": "node_71",
+      "distance": 0.14,
+      "duration": 1,
+      "elevation": -56,
+      "geometry": [
+        [
+          43.411866,
+          126.607018
+        ],
+        [
+          43.412381,
+          126.607265
+        ],
+        [
+          43.412926,
+          126.607598
+        ],
+        [
+          43.41306,
+          126.607703
+        ]
+      ],
+      "difficulty": "black"
+    },
+    {
+      "id": "piste_917201351_7",
+      "name": "D12",
+      "type": "slope",
+      "from": "node_71",
+      "to": "node_58",
+      "distance": 0.34,
+      "duration": 1,
+      "elevation": -116,
+      "geometry": [
+        [
+          43.41306,
+          126.607703
+        ],
+        [
+          43.413666,
+          126.608177
+        ],
+        [
+          43.414329,
+          126.608767
+        ],
+        [
+          43.41489,
+          126.609711
+        ],
+        [
+          43.415331,
+          126.610419
+        ]
+      ],
+      "difficulty": "black"
+    },
+    {
+      "id": "piste_917201352_0",
+      "name": "D10",
+      "type": "slope",
+      "from": "node_62",
+      "to": "node_72",
+      "distance": 0.53,
+      "duration": 1,
+      "elevation": -155,
+      "geometry": [
+        [
+          43.409171,
+          126.609827
+        ],
+        [
+          43.409583,
+          126.61013
+        ],
+        [
+          43.410292,
+          126.610495
+        ],
+        [
+          43.411258,
+          126.61102
+        ],
+        [
+          43.412006,
+          126.611396
+        ],
+        [
+          43.412365,
+          126.611385
+        ],
+        [
+          43.413222,
+          126.610956
+        ],
+        [
+          43.413653,
+          126.61102
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_917201352_1",
+      "name": "D10",
+      "type": "slope",
+      "from": "node_72",
+      "to": "node_65",
+      "distance": 0.37,
+      "duration": 1,
+      "elevation": -65,
+      "geometry": [
+        [
+          43.413653,
+          126.61102
+        ],
+        [
+          43.414048,
+          126.611396
+        ],
+        [
+          43.414797,
+          126.612522
+        ],
+        [
+          43.415233,
+          126.613284
+        ],
+        [
+          43.415545,
+          126.613756
+        ],
+        [
+          43.415903,
+          126.614325
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_917201352_2",
+      "name": "D10",
+      "type": "slope",
+      "from": "node_65",
+      "to": "node_59",
+      "distance": 0.17,
+      "duration": 1,
+      "elevation": -15,
+      "geometry": [
+        [
+          43.415903,
+          126.614325
+        ],
+        [
+          43.416379,
+          126.614217
+        ],
+        [
+          43.416901,
+          126.614153
+        ],
+        [
+          43.417415,
+          126.614132
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_917201354_0",
+      "name": "D11",
+      "type": "slope",
+      "from": "node_68",
+      "to": "node_73",
+      "distance": 0.07,
+      "duration": 1,
+      "elevation": -35,
+      "geometry": [
+        [
+          43.410765,
+          126.606145
+        ],
+        [
+          43.410967,
+          126.606865
+        ],
+        [
+          43.410998,
+          126.606944
+        ]
+      ],
+      "difficulty": "black"
+    },
+    {
+      "id": "piste_917201354_1",
+      "name": "D11",
+      "type": "slope",
+      "from": "node_73",
+      "to": "node_72",
+      "distance": 0.45,
+      "duration": 1,
+      "elevation": -160,
+      "geometry": [
+        [
+          43.410998,
+          126.606944
+        ],
+        [
+          43.411316,
+          126.607764
+        ],
+        [
+          43.41185,
+          126.609004
+        ],
+        [
+          43.412412,
+          126.609794
+        ],
+        [
+          43.412808,
+          126.610185
+        ],
+        [
+          43.413653,
+          126.61102
+        ]
+      ],
+      "difficulty": "black"
+    },
+    {
+      "id": "piste_917201354_2",
+      "name": "D11",
+      "type": "slope",
+      "from": "node_72",
+      "to": "node_58",
+      "distance": 0.2,
+      "duration": 1,
+      "elevation": -37,
+      "geometry": [
+        [
+          43.413653,
+          126.61102
+        ],
+        [
+          43.413994,
+          126.611052
+        ],
+        [
+          43.414438,
+          126.610956
+        ],
+        [
+          43.414984,
+          126.610688
+        ],
+        [
+          43.415331,
+          126.610419
+        ]
+      ],
+      "difficulty": "black"
+    },
+    {
+      "id": "piste_917201355_0",
+      "name": "D13闪电道",
+      "type": "slope",
+      "from": "node_1",
+      "to": "node_74",
+      "distance": 0.05,
+      "duration": 1,
+      "elevation": -3,
+      "geometry": [
+        [
+          43.399356,
+          126.60467
+        ],
+        [
+          43.399663,
+          126.604238
+        ]
+      ],
+      "difficulty": "green"
+    },
+    {
+      "id": "piste_917201355_2",
+      "name": "D13闪电道",
+      "type": "slope",
+      "from": "node_74",
+      "to": "node_75",
+      "distance": 0.19,
+      "duration": 1,
+      "elevation": -21,
+      "geometry": [
+        [
+          43.399787,
+          126.604062
+        ],
+        [
+          43.400159,
+          126.603521
+        ],
+        [
+          43.400777,
+          126.603207
+        ],
+        [
+          43.401243,
+          126.603125
+        ]
+      ],
+      "difficulty": "green"
+    },
+    {
+      "id": "piste_917201355_3",
+      "name": "D13闪电道",
+      "type": "slope",
+      "from": "node_75",
+      "to": "node_44",
+      "distance": 0.21,
+      "duration": 1,
+      "elevation": -52,
+      "geometry": [
+        [
+          43.401243,
+          126.603125
+        ],
+        [
+          43.401587,
+          126.603065
+        ],
+        [
+          43.402132,
+          126.602995
+        ],
+        [
+          43.402539,
+          126.602944
+        ],
+        [
+          43.403101,
+          126.60285
+        ]
+      ],
+      "difficulty": "green"
+    },
+    {
+      "id": "piste_917201355_4",
+      "name": "D13闪电道",
+      "type": "slope",
+      "from": "node_44",
+      "to": "node_45",
+      "distance": 0.11,
+      "duration": 1,
+      "elevation": -18,
+      "geometry": [
+        [
+          43.403101,
+          126.60285
+        ],
+        [
+          43.403534,
+          126.602581
+        ],
+        [
+          43.403983,
+          126.602386
+        ]
+      ],
+      "difficulty": "green"
+    },
+    {
+      "id": "piste_917201355_5",
+      "name": "D13闪电道",
+      "type": "slope",
+      "from": "node_45",
+      "to": "node_47",
+      "distance": 0.52,
+      "duration": 1,
+      "elevation": -78,
+      "geometry": [
+        [
+          43.403983,
+          126.602386
+        ],
+        [
+          43.404438,
+          126.601914
+        ],
+        [
+          43.404368,
+          126.601705
+        ],
+        [
+          43.404184,
+          126.601347
+        ],
+        [
+          43.403992,
+          126.600993
+        ],
+        [
+          43.403974,
+          126.600588
+        ],
+        [
+          43.404178,
+          126.600334
+        ],
+        [
+          43.404426,
+          126.600352
+        ],
+        [
+          43.405097,
+          126.600523
+        ],
+        [
+          43.405892,
+          126.60091
+        ],
+        [
+          43.406531,
+          126.601403
+        ],
+        [
+          43.406647,
+          126.601664
+        ]
+      ],
+      "difficulty": "green"
+    },
+    {
+      "id": "piste_917201355_6",
+      "name": "D13闪电道",
+      "type": "slope",
+      "from": "node_47",
+      "to": "node_66",
+      "distance": 0.06,
+      "duration": 1,
+      "elevation": -9,
+      "geometry": [
+        [
+          43.406647,
+          126.601664
+        ],
+        [
+          43.406708,
+          126.602406
+        ]
+      ],
+      "difficulty": "green"
+    },
+    {
+      "id": "piste_917201355_7",
+      "name": "D13闪电道",
+      "type": "slope",
+      "from": "node_66",
+      "to": "node_76",
+      "distance": 0.23,
+      "duration": 1,
+      "elevation": -49,
+      "geometry": [
+        [
+          43.406708,
+          126.602406
+        ],
+        [
+          43.40671,
+          126.602882
+        ],
+        [
+          43.406621,
+          126.603376
+        ],
+        [
+          43.406449,
+          126.604025
+        ],
+        [
+          43.406274,
+          126.604615
+        ],
+        [
+          43.40613,
+          126.60506
+        ]
+      ],
+      "difficulty": "green"
+    },
+    {
+      "id": "piste_917201355_10",
+      "name": "D13闪电道",
+      "type": "slope",
+      "from": "node_76",
+      "to": "node_60",
+      "distance": 0.08,
+      "duration": 1,
+      "elevation": -26,
+      "geometry": [
+        [
+          43.406013,
+          126.605543
+        ],
+        [
+          43.405935,
+          126.60586
+        ],
+        [
+          43.405892,
+          126.606144
+        ],
+        [
+          43.405865,
+          126.606297
+        ],
+        [
+          43.405838,
+          126.606506
+        ]
+      ],
+      "difficulty": "green"
+    },
+    {
+      "id": "piste_917201355_11",
+      "name": "D13闪电道",
+      "type": "slope",
+      "from": "node_60",
+      "to": "node_61",
+      "distance": 0.58,
+      "duration": 2,
+      "elevation": -107,
+      "geometry": [
+        [
+          43.405838,
+          126.606506
+        ],
+        [
+          43.40604,
+          126.606353
+        ],
+        [
+          43.406515,
+          126.606101
+        ],
+        [
+          43.407057,
+          126.605806
+        ],
+        [
+          43.407283,
+          126.605666
+        ],
+        [
+          43.407521,
+          126.605495
+        ],
+        [
+          43.407634,
+          126.60543
+        ],
+        [
+          43.4077,
+          126.605388
+        ],
+        [
+          43.407814,
+          126.605334
+        ],
+        [
+          43.407946,
+          126.60527
+        ],
+        [
+          43.408156,
+          126.605157
+        ],
+        [
+          43.408308,
+          126.605066
+        ],
+        [
+          43.40841,
+          126.605028
+        ],
+        [
+          43.408463,
+          126.605088
+        ],
+        [
+          43.408347,
+          126.605468
+        ],
+        [
+          43.408176,
+          126.605897
+        ],
+        [
+          43.407973,
+          126.606284
+        ],
+        [
+          43.407774,
+          126.606691
+        ],
+        [
+          43.407677,
+          126.607061
+        ],
+        [
+          43.407642,
+          126.607383
+        ],
+        [
+          43.407645,
+          126.60756
+        ],
+        [
+          43.407672,
+          126.608006
+        ]
+      ],
+      "difficulty": "green"
+    },
+    {
+      "id": "piste_917201355_12",
+      "name": "D13闪电道",
+      "type": "slope",
+      "from": "node_61",
+      "to": "node_67",
+      "distance": 0.35,
+      "duration": 1,
+      "elevation": -19,
+      "geometry": [
+        [
+          43.407672,
+          126.608006
+        ],
+        [
+          43.407808,
+          126.607712
+        ],
+        [
+          43.407958,
+          126.60748
+        ],
+        [
+          43.408191,
+          126.607195
+        ],
+        [
+          43.408675,
+          126.606895
+        ],
+        [
+          43.408943,
+          126.606766
+        ],
+        [
+          43.409197,
+          126.606589
+        ],
+        [
+          43.40929,
+          126.606423
+        ],
+        [
+          43.409781,
+          126.606037
+        ],
+        [
+          43.410042,
+          126.605908
+        ],
+        [
+          43.410296,
+          126.605716
+        ]
+      ],
+      "difficulty": "green"
+    },
+    {
+      "id": "piste_917201356_0",
+      "name": "D15逍遥大道",
+      "type": "slope",
+      "from": "node_51",
+      "to": "node_67",
+      "distance": 0.47,
+      "duration": 1,
+      "elevation": -54,
+      "geometry": [
+        [
+          43.410937,
+          126.599987
+        ],
+        [
+          43.410855,
+          126.600975
+        ],
+        [
+          43.410741,
+          126.601737
+        ],
+        [
+          43.410481,
+          126.602905
+        ],
+        [
+          43.410313,
+          126.603673
+        ],
+        [
+          43.410207,
+          126.604599
+        ],
+        [
+          43.410264,
+          126.605163
+        ],
+        [
+          43.410296,
+          126.605716
+        ]
+      ],
+      "difficulty": "green"
+    },
+    {
+      "id": "piste_917201356_1",
+      "name": "D15逍遥大道",
+      "type": "slope",
+      "from": "node_67",
+      "to": "node_77",
+      "distance": 0.28,
+      "duration": 1,
+      "elevation": -34,
+      "geometry": [
+        [
+          43.410296,
+          126.605716
+        ],
+        [
+          43.41051,
+          126.605223
+        ],
+        [
+          43.410635,
+          126.60476
+        ],
+        [
+          43.410869,
+          126.603859
+        ],
+        [
+          43.411149,
+          126.603236
+        ],
+        [
+          43.411539,
+          126.602722
+        ]
+      ],
+      "difficulty": "green"
+    },
+    {
+      "id": "piste_917201356_2",
+      "name": "D15逍遥大道",
+      "type": "slope",
+      "from": "node_77",
+      "to": "node_55",
+      "distance": 0.3,
+      "duration": 1,
+      "elevation": -47,
+      "geometry": [
+        [
+          43.411539,
+          126.602722
+        ],
+        [
+          43.412014,
+          126.602239
+        ],
+        [
+          43.412607,
+          126.601938
+        ],
+        [
+          43.413113,
+          126.601584
+        ],
+        [
+          43.41362,
+          126.601423
+        ],
+        [
+          43.413799,
+          126.601434
+        ],
+        [
+          43.413979,
+          126.601483
+        ]
+      ],
+      "difficulty": "green"
+    },
+    {
+      "id": "piste_917201356_3",
+      "name": "D15逍遥大道",
+      "type": "slope",
+      "from": "node_55",
+      "to": "node_71",
+      "distance": 0.56,
+      "duration": 2,
+      "elevation": -56,
+      "geometry": [
+        [
+          43.413979,
+          126.601483
+        ],
+        [
+          43.413893,
+          126.601659
+        ],
+        [
+          43.413674,
+          126.601895
+        ],
+        [
+          43.413292,
+          126.602314
+        ],
+        [
+          43.413012,
+          126.602904
+        ],
+        [
+          43.41284,
+          126.603655
+        ],
+        [
+          43.412778,
+          126.604159
+        ],
+        [
+          43.412677,
+          126.604545
+        ],
+        [
+          43.412731,
+          126.604717
+        ],
+        [
+          43.412872,
+          126.605125
+        ],
+        [
+          43.412918,
+          126.605661
+        ],
+        [
+          43.412918,
+          126.606455
+        ],
+        [
+          43.412957,
+          126.606938
+        ],
+        [
+          43.412996,
+          126.607195
+        ],
+        [
+          43.412999,
+          126.607381
+        ],
+        [
+          43.41306,
+          126.607703
+        ]
+      ],
+      "difficulty": "green"
+    },
+    {
+      "id": "piste_917201356_4",
+      "name": "D15逍遥大道",
+      "type": "slope",
+      "from": "node_71",
+      "to": "node_57",
+      "distance": 0.24,
+      "duration": 1,
+      "elevation": -25,
+      "geometry": [
+        [
+          43.41306,
+          126.607703
+        ],
+        [
+          43.413222,
+          126.607378
+        ],
+        [
+          43.413308,
+          126.606992
+        ],
+        [
+          43.41355,
+          126.60623
+        ],
+        [
+          43.413885,
+          126.605693
+        ],
+        [
+          43.414197,
+          126.605243
+        ]
+      ],
+      "difficulty": "green"
+    },
+    {
+      "id": "lift_917201357",
+      "name": "UU",
+      "type": "lift",
+      "from": "node_59",
+      "to": "node_78",
+      "distance": 0.66,
+      "duration": 2,
+      "elevation": 99,
+      "geometry": [
+        [
+          43.417128,
+          126.613754
+        ],
+        [
+          43.4161,
+          126.613894
+        ],
+        [
+          43.414972,
+          126.614053
+        ],
+        [
+          43.414141,
+          126.614189
+        ],
+        [
+          43.412941,
+          126.614338
+        ],
+        [
+          43.412437,
+          126.614407
+        ],
+        [
+          43.411247,
+          126.614669
+        ]
+      ],
+      "subtype": "gondola",
+      "bidirectional": true,
+      "operatingHours": "08:30-17:00"
+    },
+    {
+      "id": "piste_917201362_0",
+      "name": "D16",
+      "type": "slope",
+      "from": "node_54",
+      "to": "node_79",
+      "distance": 0.2,
+      "duration": 1,
+      "elevation": -35,
+      "geometry": [
+        [
+          43.412541,
+          126.599801
+        ],
+        [
+          43.413386,
+          126.599576
+        ],
+        [
+          43.414285,
+          126.599578
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_917201362_1",
+      "name": "D16",
+      "type": "slope",
+      "from": "node_79",
+      "to": "node_80",
+      "distance": 0.14,
+      "duration": 1,
+      "elevation": -27,
+      "geometry": [
+        [
+          43.414285,
+          126.599578
+        ],
+        [
+          43.414876,
+          126.599701
+        ],
+        [
+          43.415394,
+          126.600169
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_917201362_2",
+      "name": "D16",
+      "type": "slope",
+      "from": "node_80",
+      "to": "node_81",
+      "distance": 0.09,
+      "duration": 1,
+      "elevation": -28,
+      "geometry": [
+        [
+          43.415394,
+          126.600169
+        ],
+        [
+          43.415788,
+          126.600566
+        ],
+        [
+          43.416061,
+          126.600898
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_917201362_3",
+      "name": "D16",
+      "type": "slope",
+      "from": "node_81",
+      "to": "node_82",
+      "distance": 0.4,
+      "duration": 1,
+      "elevation": -123,
+      "geometry": [
+        [
+          43.416061,
+          126.600898
+        ],
+        [
+          43.416004,
+          126.602142
+        ],
+        [
+          43.416036,
+          126.603537
+        ],
+        [
+          43.416067,
+          126.605125
+        ],
+        [
+          43.416285,
+          126.605745
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_917201362_4",
+      "name": "D16",
+      "type": "slope",
+      "from": "node_82",
+      "to": "node_83",
+      "distance": 0.28,
+      "duration": 1,
+      "elevation": -56,
+      "geometry": [
+        [
+          43.416285,
+          126.605745
+        ],
+        [
+          43.416519,
+          126.606412
+        ],
+        [
+          43.417173,
+          126.607099
+        ],
+        [
+          43.417719,
+          126.607399
+        ],
+        [
+          43.418276,
+          126.607477
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_917201362_5",
+      "name": "D16",
+      "type": "slope",
+      "from": "node_83",
+      "to": "node_84",
+      "distance": 0.17,
+      "duration": 1,
+      "elevation": -18,
+      "geometry": [
+        [
+          43.418276,
+          126.607477
+        ],
+        [
+          43.418544,
+          126.607857
+        ],
+        [
+          43.418996,
+          126.608191
+        ],
+        [
+          43.41915,
+          126.608578
+        ],
+        [
+          43.418935,
+          126.608843
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_917201364_0",
+      "name": "D17",
+      "type": "slope",
+      "from": "node_81",
+      "to": "node_85",
+      "distance": 0.42,
+      "duration": 1,
+      "elevation": -144,
+      "geometry": [
+        [
+          43.416061,
+          126.600898
+        ],
+        [
+          43.416394,
+          126.601799
+        ],
+        [
+          43.41655,
+          126.603258
+        ],
+        [
+          43.416761,
+          126.604513
+        ],
+        [
+          43.417181,
+          126.605801
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_917201364_2",
+      "name": "D17",
+      "type": "slope",
+      "from": "node_85",
+      "to": "node_83",
+      "distance": 0.16,
+      "duration": 1,
+      "elevation": -35,
+      "geometry": [
+        [
+          43.417333,
+          126.606043
+        ],
+        [
+          43.417587,
+          126.606444
+        ],
+        [
+          43.418,
+          126.607013
+        ],
+        [
+          43.418276,
+          126.607477
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_917201365_0",
+      "name": "D18",
+      "type": "slope",
+      "from": "node_81",
+      "to": "node_86",
+      "distance": 0.29,
+      "duration": 1,
+      "elevation": -60,
+      "geometry": [
+        [
+          43.416061,
+          126.600898
+        ],
+        [
+          43.416843,
+          126.6014
+        ],
+        [
+          43.417302,
+          126.601645
+        ],
+        [
+          43.417559,
+          126.601782
+        ],
+        [
+          43.417966,
+          126.60195
+        ],
+        [
+          43.418185,
+          126.60204
+        ],
+        [
+          43.418514,
+          126.602259
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_917201365_2",
+      "name": "D18",
+      "type": "slope",
+      "from": "node_86",
+      "to": "node_85",
+      "distance": 0.32,
+      "duration": 1,
+      "elevation": -84,
+      "geometry": [
+        [
+          43.418475,
+          126.602442
+        ],
+        [
+          43.418155,
+          126.603054
+        ],
+        [
+          43.41782,
+          126.603837
+        ],
+        [
+          43.417563,
+          126.604331
+        ],
+        [
+          43.417431,
+          126.604964
+        ],
+        [
+          43.417361,
+          126.605565
+        ],
+        [
+          43.417333,
+          126.606043
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "lift_917201366",
+      "name": "H",
+      "type": "lift",
+      "from": "node_84",
+      "to": "node_87",
+      "distance": 1.21,
+      "duration": 5,
+      "elevation": 362,
+      "geometry": [
+        [
+          43.418935,
+          126.608843
+        ],
+        [
+          43.417859,
+          126.607636
+        ],
+        [
+          43.416592,
+          126.606115
+        ],
+        [
+          43.415697,
+          126.604988
+        ],
+        [
+          43.415093,
+          126.604427
+        ],
+        [
+          43.414765,
+          126.604018
+        ],
+        [
+          43.413992,
+          126.603139
+        ],
+        [
+          43.41231,
+          126.601163
+        ],
+        [
+          43.410956,
+          126.599647
+        ],
+        [
+          43.410623,
+          126.59926
+        ]
+      ],
+      "subtype": "chair_lift",
+      "operatingHours": "08:45-16:45"
+    },
+    {
+      "id": "lift_917201368",
+      "name": "K",
+      "type": "lift",
+      "from": "node_88",
+      "to": "node_89",
+      "distance": 2.02,
+      "duration": 6,
+      "elevation": 604,
+      "geometry": [
+        [
+          43.421363,
+          126.606595
+        ],
+        [
+          43.420636,
+          126.606368
+        ],
+        [
+          43.419033,
+          126.605867
+        ],
+        [
+          43.417316,
+          126.605331
+        ],
+        [
+          43.415741,
+          126.604839
+        ],
+        [
+          43.413912,
+          126.604268
+        ],
+        [
+          43.412193,
+          126.603731
+        ],
+        [
+          43.411459,
+          126.603501
+        ],
+        [
+          43.409012,
+          126.602737
+        ],
+        [
+          43.407568,
+          126.602286
+        ],
+        [
+          43.40718,
+          126.602165
+        ],
+        [
+          43.405463,
+          126.601629
+        ],
+        [
+          43.40453,
+          126.601337
+        ],
+        [
+          43.403623,
+          126.601054
+        ]
+      ],
+      "subtype": "gondola",
+      "bidirectional": true,
+      "operatingHours": "08:30-17:00"
+    },
+    {
+      "id": "lift_917204617",
+      "name": "B",
+      "type": "lift",
+      "from": "node_90",
+      "to": "node_34",
+      "distance": 0.83,
+      "duration": 3,
+      "elevation": 196,
+      "geometry": [
+        [
+          43.408779,
+          126.645163
+        ],
+        [
+          43.408913,
+          126.645714
+        ],
+        [
+          43.409151,
+          126.646692
+        ],
+        [
+          43.409365,
+          126.647577
+        ],
+        [
+          43.409952,
+          126.649991
+        ],
+        [
+          43.410543,
+          126.652425
+        ],
+        [
+          43.411001,
+          126.654308
+        ],
+        [
+          43.411031,
+          126.654436
+        ],
+        [
+          43.411132,
+          126.65485
+        ]
+      ],
+      "subtype": "chair_lift",
+      "operatingHours": "08:45-16:45"
+    },
+    {
+      "id": "lift_1145016961",
+      "name": "E",
+      "type": "lift",
+      "from": "node_91",
+      "to": "node_92",
+      "distance": 1.56,
+      "duration": 4,
+      "elevation": 289,
+      "geometry": [
+        [
+          43.41697,
+          126.614829
+        ],
+        [
+          43.416249,
+          126.615125
+        ],
+        [
+          43.414534,
+          126.615829
+        ],
+        [
+          43.411958,
+          126.616887
+        ],
+        [
+          43.410549,
+          126.617466
+        ],
+        [
+          43.409052,
+          126.618081
+        ],
+        [
+          43.407075,
+          126.618893
+        ],
+        [
+          43.404922,
+          126.619777
+        ],
+        [
+          43.403969,
+          126.620168
+        ],
+        [
+          43.403545,
+          126.620342
+        ]
+      ],
+      "subtype": "gondola",
+      "bidirectional": true,
+      "operatingHours": "08:30-17:00"
+    },
+    {
+      "id": "lift_1241796718",
+      "name": "J",
+      "type": "lift",
+      "from": "node_93",
+      "to": "node_94",
+      "distance": 1.44,
+      "duration": 4,
+      "elevation": 385,
+      "geometry": [
+        [
+          43.423522,
+          126.601885
+        ],
+        [
+          43.422682,
+          126.601683
+        ],
+        [
+          43.421,
+          126.601278
+        ],
+        [
+          43.419306,
+          126.60087
+        ],
+        [
+          43.41756,
+          126.60045
+        ],
+        [
+          43.415293,
+          126.599904
+        ],
+        [
+          43.413393,
+          126.599447
+        ],
+        [
+          43.411202,
+          126.598919
+        ],
+        [
+          43.411097,
+          126.598894
+        ],
+        [
+          43.410783,
+          126.598819
+        ]
+      ],
+      "subtype": "gondola",
+      "bidirectional": true,
+      "operatingHours": "08:30-17:00"
+    },
+    {
+      "id": "lift_1241796719",
+      "name": "M",
+      "type": "lift",
+      "from": "node_95",
+      "to": "node_74",
+      "distance": 2.24,
+      "duration": 10,
+      "elevation": 670,
+      "geometry": [
+        [
+          43.416495,
+          126.588039
+        ],
+        [
+          43.415476,
+          126.589029
+        ],
+        [
+          43.414288,
+          126.590185
+        ],
+        [
+          43.412953,
+          126.591482
+        ],
+        [
+          43.411222,
+          126.593165
+        ],
+        [
+          43.409414,
+          126.594922
+        ],
+        [
+          43.408255,
+          126.596049
+        ],
+        [
+          43.407103,
+          126.597168
+        ],
+        [
+          43.405901,
+          126.598337
+        ],
+        [
+          43.404727,
+          126.599478
+        ],
+        [
+          43.403322,
+          126.600843
+        ],
+        [
+          43.401497,
+          126.602616
+        ],
+        [
+          43.400355,
+          126.603727
+        ],
+        [
+          43.400017,
+          126.604055
+        ]
+      ],
+      "subtype": "gondola",
+      "bidirectional": true,
+      "operatingHours": "08:30-17:00"
+    },
+    {
+      "id": "lift_1241796720",
+      "name": "5",
+      "type": "lift",
+      "from": "node_4",
+      "to": "node_96",
+      "distance": 1.25,
+      "duration": 5,
+      "elevation": 517,
+      "geometry": [
+        [
+          43.408264,
+          126.620547
+        ],
+        [
+          43.406092,
+          126.617937
+        ],
+        [
+          43.405587,
+          126.61733
+        ],
+        [
+          43.404888,
+          126.616487
+        ],
+        [
+          43.403978,
+          126.61539
+        ],
+        [
+          43.402582,
+          126.613708
+        ],
+        [
+          43.401124,
+          126.611952
+        ],
+        [
+          43.399778,
+          126.610343
+        ]
+      ],
+      "subtype": "chair_lift",
+      "operatingHours": "08:45-16:45"
+    },
+    {
+      "id": "piste_1245451194_0",
+      "name": "H18南楼大道",
+      "type": "slope",
+      "from": "node_36",
+      "to": "node_97",
+      "distance": 2.02,
+      "duration": 6,
+      "elevation": -325,
+      "geometry": [
+        [
+          43.411641,
+          126.653976
+        ],
+        [
+          43.412351,
+          126.653565
+        ],
+        [
+          43.413303,
+          126.653382
+        ],
+        [
+          43.415098,
+          126.652943
+        ],
+        [
+          43.416,
+          126.652761
+        ],
+        [
+          43.416527,
+          126.652564
+        ],
+        [
+          43.416868,
+          126.652111
+        ],
+        [
+          43.417165,
+          126.651415
+        ],
+        [
+          43.417571,
+          126.650673
+        ],
+        [
+          43.418088,
+          126.649932
+        ],
+        [
+          43.418549,
+          126.6491
+        ],
+        [
+          43.418868,
+          126.648524
+        ],
+        [
+          43.419154,
+          126.647798
+        ],
+        [
+          43.41955,
+          126.647541
+        ],
+        [
+          43.419759,
+          126.646966
+        ],
+        [
+          43.419583,
+          126.646346
+        ],
+        [
+          43.41922,
+          126.645952
+        ],
+        [
+          43.418692,
+          126.646421
+        ],
+        [
+          43.418154,
+          126.646921
+        ],
+        [
+          43.41733,
+          126.647027
+        ],
+        [
+          43.416319,
+          126.646527
+        ],
+        [
+          43.415121,
+          126.646164
+        ],
+        [
+          43.414219,
+          126.645468
+        ],
+        [
+          43.413516,
+          126.644727
+        ],
+        [
+          43.413138,
+          126.644039
+        ]
+      ],
+      "difficulty": "green"
+    },
+    {
+      "id": "piste_1245451194_2",
+      "name": "H18南楼大道",
+      "type": "slope",
+      "from": "node_97",
+      "to": "node_98",
+      "distance": 0.31,
+      "duration": 1,
+      "elevation": -75,
+      "geometry": [
+        [
+          43.413291,
+          126.643882
+        ],
+        [
+          43.413513,
+          126.643977
+        ],
+        [
+          43.413895,
+          126.64415
+        ],
+        [
+          43.414073,
+          126.644277
+        ],
+        [
+          43.414196,
+          126.644269
+        ],
+        [
+          43.414295,
+          126.644099
+        ],
+        [
+          43.41423,
+          126.643901
+        ],
+        [
+          43.414078,
+          126.643612
+        ],
+        [
+          43.413806,
+          126.643285
+        ],
+        [
+          43.413738,
+          126.642874
+        ],
+        [
+          43.413854,
+          126.642603
+        ],
+        [
+          43.414216,
+          126.642381
+        ]
+      ],
+      "difficulty": "green"
+    },
+    {
+      "id": "piste_1245451194_5",
+      "name": "H18南楼大道",
+      "type": "slope",
+      "from": "node_98",
+      "to": "node_99",
+      "distance": 0.96,
+      "duration": 3,
+      "elevation": -177,
+      "geometry": [
+        [
+          43.414571,
+          126.642561
+        ],
+        [
+          43.414641,
+          126.642484
+        ],
+        [
+          43.414587,
+          126.642182
+        ],
+        [
+          43.414693,
+          126.641721
+        ],
+        [
+          43.414912,
+          126.641146
+        ],
+        [
+          43.415138,
+          126.64037
+        ],
+        [
+          43.4153,
+          126.639757
+        ],
+        [
+          43.415499,
+          126.638878
+        ],
+        [
+          43.415623,
+          126.637959
+        ],
+        [
+          43.41562,
+          126.63698
+        ],
+        [
+          43.415586,
+          126.636825
+        ],
+        [
+          43.415599,
+          126.636252
+        ],
+        [
+          43.415644,
+          126.635664
+        ],
+        [
+          43.415775,
+          126.63553
+        ],
+        [
+          43.415967,
+          126.635702
+        ],
+        [
+          43.416308,
+          126.636245
+        ],
+        [
+          43.416512,
+          126.636671
+        ],
+        [
+          43.416782,
+          126.637157
+        ],
+        [
+          43.416898,
+          126.637576
+        ],
+        [
+          43.416985,
+          126.637863
+        ],
+        [
+          43.417077,
+          126.638175
+        ],
+        [
+          43.417203,
+          126.638179
+        ],
+        [
+          43.417305,
+          126.637771
+        ],
+        [
+          43.417419,
+          126.637182
+        ]
+      ],
+      "difficulty": "green"
+    },
+    {
+      "id": "piste_1245451194_6",
+      "name": "H18南楼大道",
+      "type": "slope",
+      "from": "node_99",
+      "to": "node_100",
+      "distance": 0.72,
+      "duration": 2,
+      "elevation": -68,
+      "geometry": [
+        [
+          43.417419,
+          126.637182
+        ],
+        [
+          43.417335,
+          126.635912
+        ],
+        [
+          43.417255,
+          126.634092
+        ],
+        [
+          43.417282,
+          126.633169
+        ],
+        [
+          43.417282,
+          126.632026
+        ],
+        [
+          43.417416,
+          126.630739
+        ],
+        [
+          43.417286,
+          126.629873
+        ],
+        [
+          43.416917,
+          126.628861
+        ],
+        [
+          43.416671,
+          126.628512
+        ]
+      ],
+      "difficulty": "green"
+    },
+    {
+      "id": "piste_1245451194_7",
+      "name": "H18南楼大道",
+      "type": "slope",
+      "from": "node_100",
+      "to": "node_16",
+      "distance": 0.37,
+      "duration": 1,
+      "elevation": -60,
+      "geometry": [
+        [
+          43.416671,
+          126.628512
+        ],
+        [
+          43.416281,
+          126.627844
+        ],
+        [
+          43.415575,
+          126.626841
+        ],
+        [
+          43.415224,
+          126.626333
+        ],
+        [
+          43.414942,
+          126.625557
+        ],
+        [
+          43.41468,
+          126.624936
+        ]
+      ],
+      "difficulty": "green"
+    },
+    {
+      "id": "piste_1245451195_1",
+      "name": "H5",
+      "type": "slope",
+      "from": "node_101",
+      "to": "node_7",
+      "distance": 0.4,
+      "duration": 1,
+      "elevation": -145,
+      "geometry": [
+        [
+          43.404438,
+          126.629763
+        ],
+        [
+          43.404181,
+          126.628723
+        ],
+        [
+          43.403869,
+          126.6275
+        ],
+        [
+          43.403628,
+          126.626749
+        ],
+        [
+          43.403526,
+          126.625976
+        ],
+        [
+          43.403527,
+          126.625523
+        ],
+        [
+          43.403685,
+          126.625141
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_1245451196_0",
+      "name": "",
+      "type": "slope",
+      "from": "node_24",
+      "to": "node_41",
+      "distance": 0.2,
+      "duration": 1,
+      "elevation": -56,
+      "geometry": [
+        [
+          43.408679,
+          126.629785
+        ],
+        [
+          43.410491,
+          126.629896
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_1245451197_0",
+      "name": "D3",
+      "type": "slope",
+      "from": "node_6",
+      "to": "node_102",
+      "distance": 0.4,
+      "duration": 1,
+      "elevation": -97,
+      "geometry": [
+        [
+          43.403177,
+          126.622127
+        ],
+        [
+          43.404854,
+          126.622233
+        ],
+        [
+          43.40619,
+          126.622017
+        ],
+        [
+          43.40673,
+          126.621664
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_1245451197_1",
+      "name": "D3",
+      "type": "slope",
+      "from": "node_102",
+      "to": "node_103",
+      "distance": 0.09,
+      "duration": 1,
+      "elevation": -24,
+      "geometry": [
+        [
+          43.40673,
+          126.621664
+        ],
+        [
+          43.40754,
+          126.621561
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_1245451197_2",
+      "name": "D3",
+      "type": "slope",
+      "from": "node_103",
+      "to": "node_8",
+      "distance": 0.18,
+      "duration": 1,
+      "elevation": -24,
+      "geometry": [
+        [
+          43.40754,
+          126.621561
+        ],
+        [
+          43.408137,
+          126.621645
+        ],
+        [
+          43.409114,
+          126.622077
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_1245451198_0",
+      "name": "D4",
+      "type": "slope",
+      "from": "node_104",
+      "to": "node_2",
+      "distance": 0.26,
+      "duration": 1,
+      "elevation": -98,
+      "geometry": [
+        [
+          43.399838,
+          126.611089
+        ],
+        [
+          43.400023,
+          126.611491
+        ],
+        [
+          43.400311,
+          126.611865
+        ],
+        [
+          43.400771,
+          126.612351
+        ],
+        [
+          43.401243,
+          126.612869
+        ],
+        [
+          43.401479,
+          126.613292
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_1245451198_1",
+      "name": "D4",
+      "type": "slope",
+      "from": "node_2",
+      "to": "node_105",
+      "distance": 0.49,
+      "duration": 1,
+      "elevation": -190,
+      "geometry": [
+        [
+          43.401479,
+          126.613292
+        ],
+        [
+          43.401625,
+          126.614737
+        ],
+        [
+          43.402152,
+          126.616652
+        ],
+        [
+          43.402599,
+          126.617857
+        ],
+        [
+          43.403047,
+          126.618824
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_1245451198_2",
+      "name": "D4",
+      "type": "slope",
+      "from": "node_105",
+      "to": "node_106",
+      "distance": 0.16,
+      "duration": 1,
+      "elevation": -75,
+      "geometry": [
+        [
+          43.403047,
+          126.618824
+        ],
+        [
+          43.403486,
+          126.619452
+        ],
+        [
+          43.404196,
+          126.619911
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_1245451198_3",
+      "name": "D4",
+      "type": "slope",
+      "from": "node_106",
+      "to": "node_107",
+      "distance": 0.05,
+      "duration": 1,
+      "elevation": -14,
+      "geometry": [
+        [
+          43.404196,
+          126.619911
+        ],
+        [
+          43.404657,
+          126.620037
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_1245451198_4",
+      "name": "D4",
+      "type": "slope",
+      "from": "node_107",
+      "to": "node_3",
+      "distance": 0.27,
+      "duration": 1,
+      "elevation": -96,
+      "geometry": [
+        [
+          43.404657,
+          126.620037
+        ],
+        [
+          43.40507,
+          126.620052
+        ],
+        [
+          43.40599,
+          126.620008
+        ],
+        [
+          43.407044,
+          126.620134
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_1245451198_5",
+      "name": "D4",
+      "type": "slope",
+      "from": "node_3",
+      "to": "node_108",
+      "distance": 0.22,
+      "duration": 1,
+      "elevation": -55,
+      "geometry": [
+        [
+          43.407044,
+          126.620134
+        ],
+        [
+          43.407562,
+          126.620202
+        ],
+        [
+          43.408408,
+          126.620176
+        ],
+        [
+          43.409031,
+          126.620001
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_1245451199_0",
+      "name": "",
+      "type": "slope",
+      "from": "node_105",
+      "to": "node_5",
+      "distance": 0.15,
+      "duration": 1,
+      "elevation": -51,
+      "geometry": [
+        [
+          43.403047,
+          126.618824
+        ],
+        [
+          43.402977,
+          126.619882
+        ],
+        [
+          43.403051,
+          126.620712
+        ]
+      ]
+    },
+    {
+      "id": "piste_1245451201_0",
+      "name": "",
+      "type": "slope",
+      "from": "node_19",
+      "to": "node_109",
+      "distance": 0.22,
+      "duration": 1,
+      "elevation": -12,
+      "geometry": [
+        [
+          43.408624,
+          126.642241
+        ],
+        [
+          43.40888,
+          126.642675
+        ],
+        [
+          43.409127,
+          126.643231
+        ],
+        [
+          43.40916,
+          126.643733
+        ],
+        [
+          43.40909,
+          126.644785
+        ]
+      ]
+    },
+    {
+      "id": "piste_1245451203_0",
+      "name": "",
+      "type": "slope",
+      "from": "node_10",
+      "to": "node_18",
+      "distance": 0.12,
+      "duration": 1,
+      "elevation": -20,
+      "geometry": [
+        [
+          43.41227,
+          126.619766
+        ],
+        [
+          43.412471,
+          126.61893
+        ],
+        [
+          43.412312,
+          126.618323
+        ]
+      ]
+    },
+    {
+      "id": "piste_1245451204_1",
+      "name": "D14青云大道",
+      "type": "slope",
+      "from": "node_74",
+      "to": "node_110",
+      "distance": 0.03,
+      "duration": 1,
+      "elevation": -4,
+      "geometry": [
+        [
+          43.399879,
+          126.604247
+        ],
+        [
+          43.400126,
+          126.604379
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_1245451204_2",
+      "name": "D14青云大道",
+      "type": "slope",
+      "from": "node_110",
+      "to": "node_44",
+      "distance": 0.36,
+      "duration": 1,
+      "elevation": -69,
+      "geometry": [
+        [
+          43.400126,
+          126.604379
+        ],
+        [
+          43.400439,
+          126.604444
+        ],
+        [
+          43.401011,
+          126.604247
+        ],
+        [
+          43.401429,
+          126.603869
+        ],
+        [
+          43.401879,
+          126.603642
+        ],
+        [
+          43.402363,
+          126.603294
+        ],
+        [
+          43.403101,
+          126.60285
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_1245451205_0",
+      "name": "D索连接道",
+      "type": "slope",
+      "from": "node_64",
+      "to": "node_78",
+      "distance": 0.08,
+      "duration": 1,
+      "elevation": -10,
+      "geometry": [
+        [
+          43.410858,
+          126.613911
+        ],
+        [
+          43.411043,
+          126.614904
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_1245451205_1",
+      "name": "D索连接道",
+      "type": "slope",
+      "from": "node_78",
+      "to": "node_111",
+      "distance": 0.09,
+      "duration": 1,
+      "elevation": -11,
+      "geometry": [
+        [
+          43.411043,
+          126.614904
+        ],
+        [
+          43.411172,
+          126.615501
+        ],
+        [
+          43.411283,
+          126.61601
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_1245451205_2",
+      "name": "D索连接道",
+      "type": "slope",
+      "from": "node_111",
+      "to": "node_112",
+      "distance": 0.19,
+      "duration": 1,
+      "elevation": -27,
+      "geometry": [
+        [
+          43.411283,
+          126.61601
+        ],
+        [
+          43.41138,
+          126.616455
+        ],
+        [
+          43.411592,
+          126.617298
+        ],
+        [
+          43.411728,
+          126.617955
+        ],
+        [
+          43.411897,
+          126.618131
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_1245451205_3",
+      "name": "D索连接道",
+      "type": "slope",
+      "from": "node_112",
+      "to": "node_18",
+      "distance": 0.04,
+      "duration": 1,
+      "elevation": -9,
+      "geometry": [
+        [
+          43.411897,
+          126.618131
+        ],
+        [
+          43.412264,
+          126.618139
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_1245451206_1",
+      "name": "",
+      "type": "slope",
+      "from": "node_56",
+      "to": "node_82",
+      "distance": 0.23,
+      "duration": 1,
+      "elevation": -73,
+      "geometry": [
+        [
+          43.414483,
+          126.604418
+        ],
+        [
+          43.414893,
+          126.604561
+        ],
+        [
+          43.415335,
+          126.60466
+        ],
+        [
+          43.415713,
+          126.605027
+        ],
+        [
+          43.415999,
+          126.605395
+        ],
+        [
+          43.416285,
+          126.605745
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_1245451207_0",
+      "name": "挑战者之路",
+      "type": "slope",
+      "from": "node_48",
+      "to": "node_51",
+      "distance": 0.23,
+      "duration": 1,
+      "elevation": -85,
+      "geometry": [
+        [
+          43.40896,
+          126.600578
+        ],
+        [
+          43.409366,
+          126.60057
+        ],
+        [
+          43.409776,
+          126.600525
+        ],
+        [
+          43.410108,
+          126.600408
+        ],
+        [
+          43.410473,
+          126.600202
+        ],
+        [
+          43.410937,
+          126.599987
+        ]
+      ],
+      "difficulty": "black"
+    },
+    {
+      "id": "piste_1245451208_0",
+      "name": "",
+      "type": "slope",
+      "from": "node_83",
+      "to": "node_113",
+      "distance": 0.3,
+      "duration": 1,
+      "elevation": -42,
+      "geometry": [
+        [
+          43.418276,
+          126.607477
+        ],
+        [
+          43.418613,
+          126.607416
+        ],
+        [
+          43.419364,
+          126.607317
+        ],
+        [
+          43.420158,
+          126.607102
+        ],
+        [
+          43.420907,
+          126.606866
+        ]
+      ]
+    },
+    {
+      "id": "piste_1245451208_1",
+      "name": "",
+      "type": "slope",
+      "from": "node_113",
+      "to": "node_88",
+      "distance": 0.06,
+      "duration": 1,
+      "elevation": -5,
+      "geometry": [
+        [
+          43.420907,
+          126.606866
+        ],
+        [
+          43.421363,
+          126.606595
+        ]
+      ]
+    },
+    {
+      "id": "piste_1245451209_0",
+      "name": "D20",
+      "type": "slope",
+      "from": "node_80",
+      "to": "node_114",
+      "distance": 0.5,
+      "duration": 1,
+      "elevation": -151,
+      "geometry": [
+        [
+          43.415394,
+          126.600169
+        ],
+        [
+          43.416267,
+          126.600338
+        ],
+        [
+          43.417772,
+          126.600051
+        ],
+        [
+          43.41897,
+          126.59981
+        ],
+        [
+          43.419833,
+          126.599685
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_1245451209_1",
+      "name": "D20",
+      "type": "slope",
+      "from": "node_114",
+      "to": "node_115",
+      "distance": 0.07,
+      "duration": 1,
+      "elevation": -24,
+      "geometry": [
+        [
+          43.419833,
+          126.599685
+        ],
+        [
+          43.42045,
+          126.599595
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_1245451209_2",
+      "name": "D20",
+      "type": "slope",
+      "from": "node_115",
+      "to": "node_116",
+      "distance": 0.13,
+      "duration": 1,
+      "elevation": -34,
+      "geometry": [
+        [
+          43.42045,
+          126.599595
+        ],
+        [
+          43.421588,
+          126.599724
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_1245451209_3",
+      "name": "D20",
+      "type": "slope",
+      "from": "node_116",
+      "to": "node_93",
+      "distance": 0.29,
+      "duration": 1,
+      "elevation": -44,
+      "geometry": [
+        [
+          43.421588,
+          126.599724
+        ],
+        [
+          43.423115,
+          126.600668
+        ],
+        [
+          43.423522,
+          126.601885
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_1245451210_0",
+      "name": "D21",
+      "type": "slope",
+      "from": "node_79",
+      "to": "node_117",
+      "distance": 0.18,
+      "duration": 1,
+      "elevation": -40,
+      "geometry": [
+        [
+          43.414285,
+          126.599578
+        ],
+        [
+          43.41512,
+          126.599059
+        ],
+        [
+          43.415759,
+          126.598694
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_1245451210_1",
+      "name": "D21",
+      "type": "slope",
+      "from": "node_117",
+      "to": "node_118",
+      "distance": 0.54,
+      "duration": 1,
+      "elevation": -168,
+      "geometry": [
+        [
+          43.415759,
+          126.598694
+        ],
+        [
+          43.417255,
+          126.598523
+        ],
+        [
+          43.419204,
+          126.59863
+        ],
+        [
+          43.420575,
+          126.598801
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_1245451210_2",
+      "name": "D21",
+      "type": "slope",
+      "from": "node_118",
+      "to": "node_116",
+      "distance": 0.14,
+      "duration": 1,
+      "elevation": -28,
+      "geometry": [
+        [
+          43.420575,
+          126.598801
+        ],
+        [
+          43.421588,
+          126.599724
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_1245451211_0",
+      "name": "D22",
+      "type": "slope",
+      "from": "node_117",
+      "to": "node_119",
+      "distance": 0.33,
+      "duration": 1,
+      "elevation": -95,
+      "geometry": [
+        [
+          43.415759,
+          126.598694
+        ],
+        [
+          43.415697,
+          126.597814
+        ],
+        [
+          43.415759,
+          126.596699
+        ],
+        [
+          43.416097,
+          126.595903
+        ],
+        [
+          43.416959,
+          126.595776
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_1245451211_2",
+      "name": "D22",
+      "type": "slope",
+      "from": "node_119",
+      "to": "node_120",
+      "distance": 0.12,
+      "duration": 1,
+      "elevation": -13,
+      "geometry": [
+        [
+          43.417073,
+          126.595816
+        ],
+        [
+          43.418112,
+          126.596184
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_1245451211_4",
+      "name": "D22",
+      "type": "slope",
+      "from": "node_120",
+      "to": "node_118",
+      "distance": 0.34,
+      "duration": 1,
+      "elevation": -60,
+      "geometry": [
+        [
+          43.418159,
+          126.596231
+        ],
+        [
+          43.419375,
+          126.597471
+        ],
+        [
+          43.420575,
+          126.598801
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_1245451212_0",
+      "name": "H13",
+      "type": "slope",
+      "from": "node_31",
+      "to": "node_121",
+      "distance": 0.66,
+      "duration": 1,
+      "elevation": -243,
+      "geometry": [
+        [
+          43.411207,
+          126.639107
+        ],
+        [
+          43.412027,
+          126.638825
+        ],
+        [
+          43.412635,
+          126.63846
+        ],
+        [
+          43.413133,
+          126.637559
+        ],
+        [
+          43.413741,
+          126.635993
+        ],
+        [
+          43.414256,
+          126.63434
+        ],
+        [
+          43.414723,
+          126.633096
+        ]
+      ],
+      "difficulty": "black"
+    },
+    {
+      "id": "piste_1245451212_1",
+      "name": "H13",
+      "type": "slope",
+      "from": "node_121",
+      "to": "node_100",
+      "distance": 0.46,
+      "duration": 1,
+      "elevation": -148,
+      "geometry": [
+        [
+          43.414723,
+          126.633096
+        ],
+        [
+          43.415705,
+          126.632238
+        ],
+        [
+          43.416204,
+          126.631315
+        ],
+        [
+          43.41664,
+          126.630049
+        ],
+        [
+          43.416671,
+          126.628512
+        ]
+      ],
+      "difficulty": "black"
+    },
+    {
+      "id": "piste_1245451213_0",
+      "name": "H15",
+      "type": "slope",
+      "from": "node_32",
+      "to": "node_121",
+      "distance": 0.19,
+      "duration": 1,
+      "elevation": -69,
+      "geometry": [
+        [
+          43.413152,
+          126.633905
+        ],
+        [
+          43.413534,
+          126.633613
+        ],
+        [
+          43.41392,
+          126.633444
+        ],
+        [
+          43.414317,
+          126.633291
+        ],
+        [
+          43.414723,
+          126.633096
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_1245451213_1",
+      "name": "H15",
+      "type": "slope",
+      "from": "node_121",
+      "to": "node_15",
+      "distance": 0.56,
+      "duration": 1,
+      "elevation": -182,
+      "geometry": [
+        [
+          43.414723,
+          126.633096
+        ],
+        [
+          43.414889,
+          126.632655
+        ],
+        [
+          43.414993,
+          126.63167
+        ],
+        [
+          43.415019,
+          126.630326
+        ],
+        [
+          43.414932,
+          126.628948
+        ],
+        [
+          43.414745,
+          126.62764
+        ],
+        [
+          43.41445,
+          126.62637
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_1245451214_1",
+      "name": "H12",
+      "type": "slope",
+      "from": "node_39",
+      "to": "node_122",
+      "distance": 0.36,
+      "duration": 1,
+      "elevation": -158,
+      "geometry": [
+        [
+          43.409944,
+          126.642445
+        ],
+        [
+          43.410661,
+          126.642295
+        ],
+        [
+          43.411768,
+          126.642188
+        ],
+        [
+          43.41275,
+          126.642188
+        ],
+        [
+          43.413208,
+          126.642194
+        ]
+      ],
+      "difficulty": "black"
+    },
+    {
+      "id": "piste_1245451215_0",
+      "name": "H11",
+      "type": "slope",
+      "from": "node_37",
+      "to": "node_123",
+      "distance": 0.63,
+      "duration": 1,
+      "elevation": -231,
+      "geometry": [
+        [
+          43.410308,
+          126.650153
+        ],
+        [
+          43.41063,
+          126.649119
+        ],
+        [
+          43.411004,
+          126.648454
+        ],
+        [
+          43.41179,
+          126.647833
+        ],
+        [
+          43.412497,
+          126.646041
+        ],
+        [
+          43.412586,
+          126.644269
+        ],
+        [
+          43.412709,
+          126.643556
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_1313129882_0",
+      "name": "公园雪道",
+      "type": "slope",
+      "from": "node_111",
+      "to": "node_124",
+      "distance": 0.24,
+      "duration": 1,
+      "elevation": -50,
+      "geometry": [
+        [
+          43.411283,
+          126.61601
+        ],
+        [
+          43.41301,
+          126.616603
+        ],
+        [
+          43.413393,
+          126.616608
+        ]
+      ],
+      "difficulty": "green"
+    },
+    {
+      "id": "piste_1313129882_1",
+      "name": "公园雪道",
+      "type": "slope",
+      "from": "node_124",
+      "to": "node_13",
+      "distance": 0.47,
+      "duration": 1,
+      "elevation": -37,
+      "geometry": [
+        [
+          43.413393,
+          126.616608
+        ],
+        [
+          43.413745,
+          126.616286
+        ],
+        [
+          43.414844,
+          126.615442
+        ],
+        [
+          43.416046,
+          126.614966
+        ],
+        [
+          43.417353,
+          126.614576
+        ]
+      ],
+      "difficulty": "green"
+    },
+    {
+      "id": "piste_1313129883_0",
+      "name": "D28",
+      "type": "slope",
+      "from": "node_75",
+      "to": "node_125",
+      "distance": 0.27,
+      "duration": 1,
+      "elevation": -76,
+      "geometry": [
+        [
+          43.401243,
+          126.603125
+        ],
+        [
+          43.40189,
+          126.602325
+        ],
+        [
+          43.402063,
+          126.60185
+        ],
+        [
+          43.402391,
+          126.601461
+        ],
+        [
+          43.402974,
+          126.60079
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_1313129883_1",
+      "name": "D28",
+      "type": "slope",
+      "from": "node_125",
+      "to": "node_126",
+      "distance": 0.05,
+      "duration": 1,
+      "elevation": -18,
+      "geometry": [
+        [
+          43.402974,
+          126.60079
+        ],
+        [
+          43.403305,
+          126.600381
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_1313129883_2",
+      "name": "D28",
+      "type": "slope",
+      "from": "node_126",
+      "to": "node_127",
+      "distance": 0.42,
+      "duration": 1,
+      "elevation": -166,
+      "geometry": [
+        [
+          43.403305,
+          126.600381
+        ],
+        [
+          43.403514,
+          126.600105
+        ],
+        [
+          43.404693,
+          126.599058
+        ],
+        [
+          43.404812,
+          126.598693
+        ],
+        [
+          43.404704,
+          126.598325
+        ],
+        [
+          43.404434,
+          126.597825
+        ],
+        [
+          43.404428,
+          126.597235
+        ],
+        [
+          43.404936,
+          126.59665
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_1313129883_3",
+      "name": "D28",
+      "type": "slope",
+      "from": "node_127",
+      "to": "node_128",
+      "distance": 0.21,
+      "duration": 1,
+      "elevation": -42,
+      "geometry": [
+        [
+          43.404936,
+          126.59665
+        ],
+        [
+          43.406845,
+          126.596681
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_1313129883_5",
+      "name": "D28",
+      "type": "slope",
+      "from": "node_128",
+      "to": "node_129",
+      "distance": 0.83,
+      "duration": 2,
+      "elevation": -264,
+      "geometry": [
+        [
+          43.407044,
+          126.596684
+        ],
+        [
+          43.408683,
+          126.594882
+        ],
+        [
+          43.409743,
+          126.591702
+        ],
+        [
+          43.409626,
+          126.587814
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_1313129884_0",
+      "name": "D27",
+      "type": "slope",
+      "from": "node_49",
+      "to": "node_130",
+      "distance": 0.29,
+      "duration": 1,
+      "elevation": -96,
+      "geometry": [
+        [
+          43.409174,
+          126.599855
+        ],
+        [
+          43.408699,
+          126.599376
+        ],
+        [
+          43.408431,
+          126.59886
+        ],
+        [
+          43.408501,
+          126.596761
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_1313129884_1",
+      "name": "D27",
+      "type": "slope",
+      "from": "node_130",
+      "to": "node_131",
+      "distance": 0.89,
+      "duration": 2,
+      "elevation": -241,
+      "geometry": [
+        [
+          43.408501,
+          126.596761
+        ],
+        [
+          43.408543,
+          126.595484
+        ],
+        [
+          43.40868,
+          126.595078
+        ],
+        [
+          43.408755,
+          126.594895
+        ],
+        [
+          43.409813,
+          126.591732
+        ],
+        [
+          43.410886,
+          126.59122
+        ],
+        [
+          43.412118,
+          126.590992
+        ],
+        [
+          43.413748,
+          126.590418
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_1313129884_2",
+      "name": "D27",
+      "type": "slope",
+      "from": "node_131",
+      "to": "node_132",
+      "distance": 0.41,
+      "duration": 1,
+      "elevation": -93,
+      "geometry": [
+        [
+          43.413748,
+          126.590418
+        ],
+        [
+          43.416668,
+          126.587315
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_1313129885_0",
+      "name": "D25",
+      "type": "slope",
+      "from": "node_50",
+      "to": "node_133",
+      "distance": 0.1,
+      "duration": 1,
+      "elevation": -38,
+      "geometry": [
+        [
+          43.40977,
+          126.599441
+        ],
+        [
+          43.4102,
+          126.598396
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_1313129885_1",
+      "name": "D25",
+      "type": "slope",
+      "from": "node_133",
+      "to": "node_134",
+      "distance": 0.29,
+      "duration": 1,
+      "elevation": -125,
+      "geometry": [
+        [
+          43.4102,
+          126.598396
+        ],
+        [
+          43.411758,
+          126.595508
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_1313129885_2",
+      "name": "D25",
+      "type": "slope",
+      "from": "node_134",
+      "to": "node_135",
+      "distance": 0.86,
+      "duration": 2,
+      "elevation": -232,
+      "geometry": [
+        [
+          43.411758,
+          126.595508
+        ],
+        [
+          43.414345,
+          126.593002
+        ],
+        [
+          43.414831,
+          126.590179
+        ],
+        [
+          43.416868,
+          126.588225
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_1313129886_0",
+      "name": "D26",
+      "type": "slope",
+      "from": "node_133",
+      "to": "node_134",
+      "distance": 0.37,
+      "duration": 1,
+      "elevation": -125,
+      "geometry": [
+        [
+          43.4102,
+          126.598396
+        ],
+        [
+          43.410198,
+          126.597706
+        ],
+        [
+          43.410071,
+          126.597051
+        ],
+        [
+          43.410001,
+          126.596611
+        ],
+        [
+          43.410091,
+          126.596225
+        ],
+        [
+          43.410274,
+          126.596079
+        ],
+        [
+          43.410774,
+          126.595858
+        ],
+        [
+          43.411758,
+          126.595508
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_1313129886_1",
+      "name": "D26",
+      "type": "slope",
+      "from": "node_134",
+      "to": "node_131",
+      "distance": 0.48,
+      "duration": 1,
+      "elevation": -147,
+      "geometry": [
+        [
+          43.411758,
+          126.595508
+        ],
+        [
+          43.411829,
+          126.594435
+        ],
+        [
+          43.412222,
+          126.593559
+        ],
+        [
+          43.412743,
+          126.592767
+        ],
+        [
+          43.413748,
+          126.590418
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_1313129887_0",
+      "name": "",
+      "type": "slope",
+      "from": "node_133",
+      "to": "node_130",
+      "distance": 0.23,
+      "duration": 1,
+      "elevation": -31,
+      "geometry": [
+        [
+          43.4102,
+          126.598396
+        ],
+        [
+          43.408501,
+          126.596761
+        ]
+      ]
+    },
+    {
+      "id": "piste_1313129888_0",
+      "name": "D24",
+      "type": "slope",
+      "from": "node_119",
+      "to": "node_135",
+      "distance": 0.63,
+      "duration": 1,
+      "elevation": -117,
+      "geometry": [
+        [
+          43.417073,
+          126.595816
+        ],
+        [
+          43.416416,
+          126.593396
+        ],
+        [
+          43.416868,
+          126.588225
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_1313129889_0",
+      "name": "D19",
+      "type": "slope",
+      "from": "node_86",
+      "to": "node_114",
+      "distance": 0.25,
+      "duration": 1,
+      "elevation": -63,
+      "geometry": [
+        [
+          43.418514,
+          126.602259
+        ],
+        [
+          43.419833,
+          126.599685
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_1313129889_1",
+      "name": "D19",
+      "type": "slope",
+      "from": "node_114",
+      "to": "node_115",
+      "distance": 0.07,
+      "duration": 1,
+      "elevation": -24,
+      "geometry": [
+        [
+          43.419833,
+          126.599685
+        ],
+        [
+          43.42045,
+          126.599595
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_1313129889_2",
+      "name": "D19",
+      "type": "slope",
+      "from": "node_115",
+      "to": "node_113",
+      "distance": 0.62,
+      "duration": 1,
+      "elevation": -74,
+      "geometry": [
+        [
+          43.42045,
+          126.599595
+        ],
+        [
+          43.421315,
+          126.601525
+        ],
+        [
+          43.421317,
+          126.603756
+        ],
+        [
+          43.42133,
+          126.605299
+        ],
+        [
+          43.420907,
+          126.606866
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_1313129890_0",
+      "name": "老闪电道",
+      "type": "slope",
+      "from": "node_76",
+      "to": "node_61",
+      "distance": 0.53,
+      "duration": 1,
+      "elevation": -133,
+      "geometry": [
+        [
+          43.406084,
+          126.60525
+        ],
+        [
+          43.407921,
+          126.604298
+        ],
+        [
+          43.407441,
+          126.607472
+        ],
+        [
+          43.407672,
+          126.608006
+        ]
+      ],
+      "difficulty": "green"
+    },
+    {
+      "id": "piste_1313129890_1",
+      "name": "老闪电道",
+      "type": "slope",
+      "from": "node_61",
+      "to": "node_73",
+      "distance": 0.39,
+      "duration": 1,
+      "elevation": -75,
+      "geometry": [
+        [
+          43.407672,
+          126.608006
+        ],
+        [
+          43.409412,
+          126.607084
+        ],
+        [
+          43.410504,
+          126.606778
+        ],
+        [
+          43.410998,
+          126.606944
+        ]
+      ],
+      "difficulty": "green"
+    },
+    {
+      "id": "piste_1313129890_2",
+      "name": "老闪电道",
+      "type": "slope",
+      "from": "node_73",
+      "to": "node_69",
+      "distance": 0.07,
+      "duration": 1,
+      "elevation": -12,
+      "geometry": [
+        [
+          43.410998,
+          126.606944
+        ],
+        [
+          43.41165,
+          126.60689
+        ]
+      ],
+      "difficulty": "green"
+    },
+    {
+      "id": "lift_1313129891",
+      "name": "大G",
+      "type": "lift",
+      "from": "node_0",
+      "to": "node_1",
+      "distance": 2.07,
+      "duration": 6,
+      "elevation": 678,
+      "geometry": [
+        [
+          43.41708,
+          126.613568
+        ],
+        [
+          43.415808,
+          126.61296
+        ],
+        [
+          43.414131,
+          126.612158
+        ],
+        [
+          43.413021,
+          126.611627
+        ],
+        [
+          43.411877,
+          126.61108
+        ],
+        [
+          43.40992,
+          126.610145
+        ],
+        [
+          43.408496,
+          126.609464
+        ],
+        [
+          43.407469,
+          126.608973
+        ],
+        [
+          43.40532,
+          126.607946
+        ],
+        [
+          43.40363,
+          126.607137
+        ],
+        [
+          43.40186,
+          126.606292
+        ],
+        [
+          43.400537,
+          126.605659
+        ],
+        [
+          43.400058,
+          126.60543
+        ],
+        [
+          43.399898,
+          126.605354
+        ],
+        [
+          43.399493,
+          126.60516
+        ]
+      ],
+      "subtype": "gondola",
+      "bidirectional": true,
+      "operatingHours": "08:30-17:00"
+    },
+    {
+      "id": "piste_1313917062_0",
+      "name": "",
+      "type": "slope",
+      "from": "node_11",
+      "to": "node_13",
+      "distance": 0.1,
+      "duration": 1,
+      "elevation": -9,
+      "geometry": [
+        [
+          43.416908,
+          126.615689
+        ],
+        [
+          43.417353,
+          126.614576
+        ]
+      ],
+      "difficulty": "green"
+    },
+    {
+      "id": "piste_1313917062_1",
+      "name": "",
+      "type": "slope",
+      "from": "node_13",
+      "to": "node_59",
+      "distance": 0.02,
+      "duration": 1,
+      "elevation": -1,
+      "geometry": [
+        [
+          43.417353,
+          126.614576
+        ],
+        [
+          43.417458,
+          126.614314
+        ]
+      ],
+      "difficulty": "green"
+    },
+    {
+      "id": "piste_1313917069_0",
+      "name": "",
+      "type": "slope",
+      "from": "node_135",
+      "to": "node_95",
+      "distance": 0.04,
+      "duration": 1,
+      "elevation": 3,
+      "geometry": [
+        [
+          43.416868,
+          126.588225
+        ],
+        [
+          43.416495,
+          126.588039
+        ]
+      ]
+    },
+    {
+      "id": "piste_1313917069_1",
+      "name": "",
+      "type": "slope",
+      "from": "node_95",
+      "to": "node_132",
+      "distance": 0.06,
+      "duration": 1,
+      "elevation": -11,
+      "geometry": [
+        [
+          43.416495,
+          126.588039
+        ],
+        [
+          43.416668,
+          126.587315
+        ]
+      ]
+    },
+    {
+      "id": "piste_1313917072_0",
+      "name": "",
+      "type": "slope",
+      "from": "node_89",
+      "to": "node_45",
+      "distance": 0.11,
+      "duration": 1,
+      "elevation": 7,
+      "geometry": [
+        [
+          43.403623,
+          126.601054
+        ],
+        [
+          43.403983,
+          126.602386
+        ]
+      ]
+    },
+    {
+      "id": "piste_1313917073_0",
+      "name": "",
+      "type": "slope",
+      "from": "node_89",
+      "to": "node_125",
+      "distance": 0.08,
+      "duration": 1,
+      "elevation": 1,
+      "geometry": [
+        [
+          43.403623,
+          126.601054
+        ],
+        [
+          43.402974,
+          126.60079
+        ]
+      ]
+    },
+    {
+      "id": "piste_1313917080_0",
+      "name": "",
+      "type": "slope",
+      "from": "node_109",
+      "to": "node_90",
+      "distance": 0.05,
+      "duration": 1,
+      "elevation": -6,
+      "geometry": [
+        [
+          43.40909,
+          126.644785
+        ],
+        [
+          43.408779,
+          126.645163
+        ]
+      ]
+    },
+    {
+      "id": "piste_1316322023_0",
+      "name": "",
+      "type": "slope",
+      "from": "node_92",
+      "to": "node_5",
+      "distance": 0.04,
+      "duration": 1,
+      "elevation": 8,
+      "geometry": [
+        [
+          43.403545,
+          126.620342
+        ],
+        [
+          43.403243,
+          126.620481
+        ]
+      ]
+    },
+    {
+      "id": "piste_1333158325_0",
+      "name": "直9",
+      "type": "slope",
+      "from": "node_1",
+      "to": "node_136",
+      "distance": 0.97,
+      "duration": 2,
+      "elevation": -381,
+      "geometry": [
+        [
+          43.399726,
+          126.605013
+        ],
+        [
+          43.407932,
+          126.608956
+        ]
+      ],
+      "difficulty": "black"
+    },
+    {
+      "id": "piste_1344746374_0",
+      "name": "D30",
+      "type": "slope",
+      "from": "node_126",
+      "to": "node_137",
+      "distance": 0.3,
+      "duration": 1,
+      "elevation": -150,
+      "geometry": [
+        [
+          43.403305,
+          126.600381
+        ],
+        [
+          43.403357,
+          126.598432
+        ],
+        [
+          43.403891,
+          126.596823
+        ]
+      ],
+      "difficulty": "black"
+    },
+    {
+      "id": "piste_1344746374_1",
+      "name": "D30",
+      "type": "slope",
+      "from": "node_137",
+      "to": "node_127",
+      "distance": 0.12,
+      "duration": 1,
+      "elevation": -16,
+      "geometry": [
+        [
+          43.403891,
+          126.596823
+        ],
+        [
+          43.404936,
+          126.59665
+        ]
+      ],
+      "difficulty": "black"
+    },
+    {
+      "id": "piste_1344746375_0",
+      "name": "D29",
+      "type": "slope",
+      "from": "node_128",
+      "to": "node_129",
+      "distance": 0.8,
+      "duration": 2,
+      "elevation": -264,
+      "geometry": [
+        [
+          43.406845,
+          126.596681
+        ],
+        [
+          43.407338,
+          126.595506
+        ],
+        [
+          43.407544,
+          126.593726
+        ],
+        [
+          43.407593,
+          126.592072
+        ],
+        [
+          43.409626,
+          126.587814
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_1347036595_0",
+      "name": "追光道",
+      "type": "slope",
+      "from": "node_97",
+      "to": "node_123",
+      "distance": 0.06,
+      "duration": 1,
+      "elevation": 6,
+      "geometry": [
+        [
+          43.413138,
+          126.644039
+        ],
+        [
+          43.412709,
+          126.643556
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_1347036595_1",
+      "name": "追光道",
+      "type": "slope",
+      "from": "node_123",
+      "to": "node_122",
+      "distance": 0.13,
+      "duration": 1,
+      "elevation": -36,
+      "geometry": [
+        [
+          43.412709,
+          126.643556
+        ],
+        [
+          43.412725,
+          126.643159
+        ],
+        [
+          43.412935,
+          126.642569
+        ],
+        [
+          43.413208,
+          126.642194
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_1347036595_2",
+      "name": "追光道",
+      "type": "slope",
+      "from": "node_122",
+      "to": "node_98",
+      "distance": 0.11,
+      "duration": 1,
+      "elevation": -45,
+      "geometry": [
+        [
+          43.413208,
+          126.642194
+        ],
+        [
+          43.413699,
+          126.642258
+        ],
+        [
+          43.414216,
+          126.642381
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_1347036595_5",
+      "name": "追光道",
+      "type": "slope",
+      "from": "node_98",
+      "to": "node_99",
+      "distance": 0.65,
+      "duration": 1,
+      "elevation": -177,
+      "geometry": [
+        [
+          43.414571,
+          126.642561
+        ],
+        [
+          43.415492,
+          126.642932
+        ],
+        [
+          43.415702,
+          126.642887
+        ],
+        [
+          43.416202,
+          126.641816
+        ],
+        [
+          43.416787,
+          126.641189
+        ],
+        [
+          43.417163,
+          126.639206
+        ],
+        [
+          43.417411,
+          126.63839
+        ],
+        [
+          43.417419,
+          126.637182
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_1347036596_1",
+      "name": "",
+      "type": "slope",
+      "from": "node_38",
+      "to": "node_109",
+      "distance": 0.05,
+      "duration": 1,
+      "elevation": -7,
+      "geometry": [
+        [
+          43.409347,
+          126.645223
+        ],
+        [
+          43.40909,
+          126.644785
+        ]
+      ]
+    },
+    {
+      "id": "piste_1350562366_0",
+      "name": "连接道",
+      "type": "slope",
+      "from": "node_29",
+      "to": "node_22",
+      "distance": 0.22,
+      "duration": 1,
+      "elevation": -30,
+      "geometry": [
+        [
+          43.406929,
+          126.632717
+        ],
+        [
+          43.406451,
+          126.632593
+        ],
+        [
+          43.406011,
+          126.63214
+        ],
+        [
+          43.405726,
+          126.631704
+        ],
+        [
+          43.405498,
+          126.631062
+        ]
+      ]
+    },
+    {
+      "id": "piste_1350562366_1",
+      "name": "连接道",
+      "type": "slope",
+      "from": "node_22",
+      "to": "node_138",
+      "distance": 0.11,
+      "duration": 1,
+      "elevation": -31,
+      "geometry": [
+        [
+          43.405498,
+          126.631062
+        ],
+        [
+          43.405476,
+          126.6308
+        ],
+        [
+          43.404878,
+          126.630134
+        ]
+      ]
+    },
+    {
+      "id": "piste_1350562366_2",
+      "name": "连接道",
+      "type": "slope",
+      "from": "node_138",
+      "to": "node_101",
+      "distance": 0.03,
+      "duration": 1,
+      "elevation": -13,
+      "geometry": [
+        [
+          43.404878,
+          126.630134
+        ],
+        [
+          43.404608,
+          126.630013
+        ]
+      ]
+    },
+    {
+      "id": "piste_1354174040_1",
+      "name": "林海雪原",
+      "type": "slope",
+      "from": "node_1",
+      "to": "node_139",
+      "distance": 0.04,
+      "duration": 1,
+      "elevation": -3,
+      "geometry": [
+        [
+          43.399435,
+          126.605054
+        ],
+        [
+          43.399723,
+          126.605287
+        ]
+      ]
+    },
+    {
+      "id": "piste_1354174040_3",
+      "name": "林海雪原",
+      "type": "slope",
+      "from": "node_139",
+      "to": "node_96",
+      "distance": 0.4,
+      "duration": 1,
+      "elevation": -28,
+      "geometry": [
+        [
+          43.39991,
+          126.605529
+        ],
+        [
+          43.399819,
+          126.60621
+        ],
+        [
+          43.399704,
+          126.606913
+        ],
+        [
+          43.399601,
+          126.607631
+        ],
+        [
+          43.399503,
+          126.608291
+        ],
+        [
+          43.399587,
+          126.608884
+        ],
+        [
+          43.39964,
+          126.609667
+        ],
+        [
+          43.399778,
+          126.610343
+        ]
+      ]
+    },
+    {
+      "id": "piste_1354174040_4",
+      "name": "林海雪原",
+      "type": "slope",
+      "from": "node_96",
+      "to": "node_104",
+      "distance": 0.06,
+      "duration": 1,
+      "elevation": -5,
+      "geometry": [
+        [
+          43.399778,
+          126.610343
+        ],
+        [
+          43.399838,
+          126.611089
+        ]
+      ]
+    },
+    {
+      "id": "piste_1354178161_2",
+      "name": "",
+      "type": "slope",
+      "from": "node_74",
+      "to": "node_1",
+      "distance": 0.01,
+      "duration": 1,
+      "elevation": 3,
+      "geometry": [
+        [
+          43.399761,
+          126.604605
+        ],
+        [
+          43.399738,
+          126.604771
+        ]
+      ]
+    },
+    {
+      "id": "piste_1354178161_4",
+      "name": "",
+      "type": "slope",
+      "from": "node_1",
+      "to": "node_139",
+      "distance": 0.02,
+      "duration": 1,
+      "elevation": -3,
+      "geometry": [
+        [
+          43.399726,
+          126.605013
+        ],
+        [
+          43.399723,
+          126.605287
+        ]
+      ]
+    },
+    {
+      "id": "piste_1354178162_0",
+      "name": "",
+      "type": "slope",
+      "from": "node_43",
+      "to": "node_27",
+      "distance": 0.1,
+      "duration": 1,
+      "elevation": -18,
+      "geometry": [
+        [
+          43.411425,
+          126.623402
+        ],
+        [
+          43.410925,
+          126.62235
+        ]
+      ]
+    },
+    {
+      "id": "piste_1354178163_0",
+      "name": "",
+      "type": "slope",
+      "from": "node_26",
+      "to": "node_42",
+      "distance": 0.1,
+      "duration": 1,
+      "elevation": -33,
+      "geometry": [
+        [
+          43.410128,
+          126.627124
+        ],
+        [
+          43.410983,
+          126.626721
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_1354178164_0",
+      "name": "",
+      "type": "slope",
+      "from": "node_94",
+      "to": "node_133",
+      "distance": 0.1,
+      "duration": 1,
+      "elevation": 0,
+      "geometry": [
+        [
+          43.410916,
+          126.599195
+        ],
+        [
+          43.4102,
+          126.598396
+        ]
+      ]
+    },
+    {
+      "id": "piste_1354179998_0",
+      "name": "",
+      "type": "slope",
+      "from": "node_103",
+      "to": "node_4",
+      "distance": 0.08,
+      "duration": 1,
+      "elevation": -21,
+      "geometry": [
+        [
+          43.40754,
+          126.621561
+        ],
+        [
+          43.408029,
+          126.620841
+        ]
+      ]
+    },
+    {
+      "id": "piste_1354179998_2",
+      "name": "",
+      "type": "slope",
+      "from": "node_4",
+      "to": "node_140",
+      "distance": 0.03,
+      "duration": 1,
+      "elevation": -5,
+      "geometry": [
+        [
+          43.408264,
+          126.620547
+        ],
+        [
+          43.408489,
+          126.620305
+        ]
+      ]
+    },
+    {
+      "id": "piste_1354179998_3",
+      "name": "",
+      "type": "slope",
+      "from": "node_140",
+      "to": "node_108",
+      "distance": 0.07,
+      "duration": 1,
+      "elevation": -11,
+      "geometry": [
+        [
+          43.408489,
+          126.620305
+        ],
+        [
+          43.409031,
+          126.620001
+        ]
+      ]
+    },
+    {
+      "id": "piste_1354179999_0",
+      "name": "",
+      "type": "slope",
+      "from": "node_107",
+      "to": "node_102",
+      "distance": 0.27,
+      "duration": 1,
+      "elevation": -90,
+      "geometry": [
+        [
+          43.404657,
+          126.620037
+        ],
+        [
+          43.405083,
+          126.620732
+        ],
+        [
+          43.405761,
+          126.621049
+        ],
+        [
+          43.40644,
+          126.621367
+        ],
+        [
+          43.40673,
+          126.621664
+        ]
+      ]
+    },
+    {
+      "id": "piste_1354333290_0",
+      "name": "",
+      "type": "slope",
+      "from": "node_19",
+      "to": "node_40",
+      "distance": 0.24,
+      "duration": 1,
+      "elevation": -48,
+      "geometry": [
+        [
+          43.408624,
+          126.642241
+        ],
+        [
+          43.409456,
+          126.641367
+        ],
+        [
+          43.409902,
+          126.640721
+        ],
+        [
+          43.410212,
+          126.640321
+        ]
+      ]
+    },
+    {
+      "id": "piste_1354334459_0",
+      "name": "D4",
+      "type": "slope",
+      "from": "node_108",
+      "to": "node_112",
+      "distance": 0.35,
+      "duration": 1,
+      "elevation": -53,
+      "geometry": [
+        [
+          43.409031,
+          126.620001
+        ],
+        [
+          43.409791,
+          126.619606
+        ],
+        [
+          43.410474,
+          126.619083
+        ],
+        [
+          43.411119,
+          126.618688
+        ],
+        [
+          43.411897,
+          126.618131
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_1354334459_1",
+      "name": "D4",
+      "type": "slope",
+      "from": "node_112",
+      "to": "node_124",
+      "distance": 0.21,
+      "duration": 1,
+      "elevation": -23,
+      "geometry": [
+        [
+          43.411897,
+          126.618131
+        ],
+        [
+          43.412348,
+          126.61761
+        ],
+        [
+          43.412846,
+          126.617086
+        ],
+        [
+          43.413393,
+          126.616608
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_1363031654_0",
+      "name": "",
+      "type": "slope",
+      "from": "node_53",
+      "to": "node_77",
+      "distance": 0.25,
+      "duration": 1,
+      "elevation": -43,
+      "geometry": [
+        [
+          43.412095,
+          126.599817
+        ],
+        [
+          43.41147,
+          126.60195
+        ],
+        [
+          43.411539,
+          126.602722
+        ]
+      ]
+    },
+    {
+      "id": "piste_1363031657_0",
+      "name": "H5",
+      "type": "slope",
+      "from": "node_21",
+      "to": "node_138",
+      "distance": 0.11,
+      "duration": 1,
+      "elevation": -50,
+      "geometry": [
+        [
+          43.405234,
+          126.631417
+        ],
+        [
+          43.405,
+          126.630718
+        ],
+        [
+          43.404781,
+          126.630268
+        ]
+      ],
+      "difficulty": "black"
+    },
+    {
+      "id": "piste_1363031657_1",
+      "name": "H5",
+      "type": "slope",
+      "from": "node_138",
+      "to": "node_101",
+      "distance": 0.03,
+      "duration": 1,
+      "elevation": -13,
+      "geometry": [
+        [
+          43.404781,
+          126.630268
+        ],
+        [
+          43.404608,
+          126.630013
+        ]
+      ],
+      "difficulty": "black"
+    },
+    {
+      "id": "piste_1363031663_0",
+      "name": "D29",
+      "type": "slope",
+      "from": "node_129",
+      "to": "node_141",
+      "distance": 0.24,
+      "duration": 1,
+      "elevation": -43,
+      "geometry": [
+        [
+          43.409626,
+          126.587814
+        ],
+        [
+          43.409968,
+          126.584897
+        ]
+      ],
+      "difficulty": "green"
+    },
+    {
+      "id": "piste_1363031663_1",
+      "name": "D29",
+      "type": "slope",
+      "from": "node_141",
+      "to": "node_142",
+      "distance": 0.34,
+      "duration": 1,
+      "elevation": -24,
+      "geometry": [
+        [
+          43.409968,
+          126.584897
+        ],
+        [
+          43.410112,
+          126.583667
+        ],
+        [
+          43.410717,
+          126.580882
+        ]
+      ],
+      "difficulty": "green"
+    },
+    {
+      "id": "piste_1564657043_0",
+      "name": "D30",
+      "type": "slope",
+      "from": "node_137",
+      "to": "node_141",
+      "distance": 1.21,
+      "duration": 3,
+      "elevation": -365,
+      "geometry": [
+        [
+          43.403891,
+          126.596823
+        ],
+        [
+          43.404438,
+          126.594868
+        ],
+        [
+          43.405801,
+          126.593385
+        ],
+        [
+          43.406802,
+          126.589309
+        ],
+        [
+          43.408403,
+          126.58751
+        ],
+        [
+          43.409968,
+          126.584897
+        ]
+      ]
+    },
+    {
+      "id": "piste_1564657044_0",
+      "name": "D23",
+      "type": "slope",
+      "from": "node_120",
+      "to": "node_143",
+      "distance": 0.64,
+      "duration": 1,
+      "elevation": -117,
+      "geometry": [
+        [
+          43.418159,
+          126.596231
+        ],
+        [
+          43.423824,
+          126.59772
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_1564657045_0",
+      "name": "初级道",
+      "type": "slope",
+      "from": "node_78",
+      "to": "node_59",
+      "distance": 0.69,
+      "duration": 2,
+      "elevation": -99,
+      "geometry": [
+        [
+          43.411247,
+          126.614669
+        ],
+        [
+          43.412656,
+          126.614978
+        ],
+        [
+          43.414779,
+          126.614717
+        ],
+        [
+          43.416495,
+          126.614396
+        ],
+        [
+          43.417415,
+          126.614132
+        ]
+      ],
+      "difficulty": "green"
+    },
+    {
+      "id": "lift_1564657046",
+      "name": "M5",
+      "type": "lift",
+      "from": "node_59",
+      "to": "node_144",
+      "distance": 0.22,
+      "duration": 2,
+      "elevation": 22,
+      "geometry": [
+        [
+          43.417326,
+          126.614306
+        ],
+        [
+          43.415398,
+          126.614728
+        ]
+      ],
+      "subtype": "magic_carpet",
+      "operatingHours": "08:45-16:45"
+    },
+    {
+      "id": "lift_1564657047",
+      "name": "M6",
+      "type": "lift",
+      "from": "node_144",
+      "to": "node_145",
+      "distance": 0.2,
+      "duration": 2,
+      "elevation": 28,
+      "geometry": [
+        [
+          43.415318,
+          126.614794
+        ],
+        [
+          43.413545,
+          126.614932
+        ]
+      ],
+      "subtype": "magic_carpet",
+      "operatingHours": "08:45-16:45"
+    },
+    {
+      "id": "lift_1564657048",
+      "name": "M3",
+      "type": "lift",
+      "from": "node_12",
+      "to": "node_17",
+      "distance": 0.1,
+      "duration": 2,
+      "elevation": 9,
+      "geometry": [
+        [
+          43.417976,
+          126.615387
+        ],
+        [
+          43.417545,
+          126.616434
+        ]
+      ],
+      "subtype": "magic_carpet",
+      "operatingHours": "08:45-16:45"
+    },
+    {
+      "id": "lift_1564657049",
+      "name": "M2",
+      "type": "lift",
+      "from": "node_146",
+      "to": "node_147",
+      "distance": 0.05,
+      "duration": 2,
+      "elevation": 4,
+      "geometry": [
+        [
+          43.418181,
+          126.61562
+        ],
+        [
+          43.417872,
+          126.616036
+        ]
+      ],
+      "subtype": "magic_carpet",
+      "operatingHours": "08:45-16:45"
+    },
+    {
+      "id": "piste_1567009032_1",
+      "name": "D8",
+      "type": "slope",
+      "from": "node_61",
+      "to": "node_136",
+      "distance": 0.02,
+      "duration": 1,
+      "elevation": -18,
+      "geometry": [
+        [
+          43.40796,
+          126.608376
+        ],
+        [
+          43.407986,
+          126.608627
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_1567009032_4",
+      "name": "D8",
+      "type": "slope",
+      "from": "node_136",
+      "to": "node_63",
+      "distance": 0.43,
+      "duration": 1,
+      "elevation": -140,
+      "geometry": [
+        [
+          43.407921,
+          126.609021
+        ],
+        [
+          43.407765,
+          126.609416
+        ],
+        [
+          43.407615,
+          126.609891
+        ],
+        [
+          43.407576,
+          126.610285
+        ],
+        [
+          43.407713,
+          126.610733
+        ],
+        [
+          43.408083,
+          126.61119
+        ],
+        [
+          43.408552,
+          126.611682
+        ],
+        [
+          43.408988,
+          126.612202
+        ],
+        [
+          43.409379,
+          126.61256
+        ],
+        [
+          43.409777,
+          126.612582
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_1567534068_0",
+      "name": "",
+      "type": "slope",
+      "from": "node_94",
+      "to": "node_52",
+      "distance": 0.1,
+      "duration": 1,
+      "elevation": -38,
+      "geometry": [
+        [
+          43.410916,
+          126.599195
+        ],
+        [
+          43.411735,
+          126.599841
+        ]
+      ]
+    },
+    {
+      "id": "piste_1570679840_1",
+      "name": "",
+      "type": "slope",
+      "from": "node_92",
+      "to": "node_106",
+      "distance": 0.08,
+      "duration": 1,
+      "elevation": -16,
+      "geometry": [
+        [
+          43.403527,
+          126.620143
+        ],
+        [
+          43.404196,
+          126.619911
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_0_node_13",
+      "name": "Walk: G (Base) ↔ C (Base)",
+      "type": "walk",
+      "from": "node_0",
+      "to": "node_13",
+      "distance": 0.11,
+      "duration": 1,
+      "elevation": 1,
+      "bidirectional": true,
+      "geometry": [
+        [
+          43.417148,
+          126.613353
+        ],
+        [
+          43.417475,
+          126.614616
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_0_node_59",
+      "name": "Walk: G (Base) ↔ UU (Base)",
+      "type": "walk",
+      "from": "node_0",
+      "to": "node_59",
+      "distance": 0.06,
+      "duration": 1,
+      "elevation": 0,
+      "bidirectional": true,
+      "geometry": [
+        [
+          43.417148,
+          126.613353
+        ],
+        [
+          43.417344,
+          126.614096
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_0_node_91",
+      "name": "Walk: G (Base) ↔ E (Base)",
+      "type": "walk",
+      "from": "node_0",
+      "to": "node_91",
+      "distance": 0.12,
+      "duration": 2,
+      "elevation": 6,
+      "bidirectional": true,
+      "geometry": [
+        [
+          43.417148,
+          126.613353
+        ],
+        [
+          43.41697,
+          126.614829
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_12_node_59",
+      "name": "Walk: M3 (Base) ↔ UU (Base)",
+      "type": "walk",
+      "from": "node_12",
+      "to": "node_59",
+      "distance": 0.11,
+      "duration": 1,
+      "elevation": -1,
+      "bidirectional": true,
+      "geometry": [
+        [
+          43.417742,
+          126.615282
+        ],
+        [
+          43.417344,
+          126.614096
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_12_node_91",
+      "name": "Walk: M3 (Base) ↔ E (Base)",
+      "type": "walk",
+      "from": "node_12",
+      "to": "node_91",
+      "distance": 0.09,
+      "duration": 1,
+      "elevation": 5,
+      "bidirectional": true,
+      "geometry": [
+        [
+          43.417742,
+          126.615282
+        ],
+        [
+          43.41697,
+          126.614829
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_12_node_146",
+      "name": "Walk: M3 (Base) ↔ M2 (Base)",
+      "type": "walk",
+      "from": "node_12",
+      "to": "node_146",
+      "distance": 0.06,
+      "duration": 1,
+      "elevation": -1,
+      "bidirectional": true,
+      "geometry": [
+        [
+          43.417742,
+          126.615282
+        ],
+        [
+          43.418181,
+          126.61562
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_12_node_147",
+      "name": "Walk: M3 (Base) ↔ M2 (Summit / Top)",
+      "type": "walk",
+      "from": "node_12",
+      "to": "node_147",
+      "distance": 0.06,
+      "duration": 1,
+      "elevation": 3,
+      "bidirectional": true,
+      "geometry": [
+        [
+          43.417742,
+          126.615282
+        ],
+        [
+          43.417872,
+          126.616036
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_13_node_91",
+      "name": "Walk: C (Base) ↔ E (Base)",
+      "type": "walk",
+      "from": "node_13",
+      "to": "node_91",
+      "distance": 0.06,
+      "duration": 1,
+      "elevation": 5,
+      "bidirectional": true,
+      "geometry": [
+        [
+          43.417475,
+          126.614616
+        ],
+        [
+          43.41697,
+          126.614829
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_13_node_146",
+      "name": "Walk: C (Base) ↔ M2 (Base)",
+      "type": "walk",
+      "from": "node_13",
+      "to": "node_146",
+      "distance": 0.11,
+      "duration": 1,
+      "elevation": -1,
+      "bidirectional": true,
+      "geometry": [
+        [
+          43.417475,
+          126.614616
+        ],
+        [
+          43.418181,
+          126.61562
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_13_node_147",
+      "name": "Walk: C (Base) ↔ M2 (Summit / Top)",
+      "type": "walk",
+      "from": "node_13",
+      "to": "node_147",
+      "distance": 0.12,
+      "duration": 2,
+      "elevation": 3,
+      "bidirectional": true,
+      "geometry": [
+        [
+          43.417475,
+          126.614616
+        ],
+        [
+          43.417872,
+          126.616036
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_17_node_91",
+      "name": "Walk: M3 (Summit / Top) ↔ E (Base)",
+      "type": "walk",
+      "from": "node_17",
+      "to": "node_91",
+      "distance": 0.13,
+      "duration": 2,
+      "elevation": -4,
+      "bidirectional": true,
+      "geometry": [
+        [
+          43.417381,
+          126.61638
+        ],
+        [
+          43.41697,
+          126.614829
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_17_node_146",
+      "name": "Walk: M3 (Summit / Top) ↔ M2 (Base)",
+      "type": "walk",
+      "from": "node_17",
+      "to": "node_146",
+      "distance": 0.11,
+      "duration": 1,
+      "elevation": -10,
+      "bidirectional": true,
+      "geometry": [
+        [
+          43.417381,
+          126.61638
+        ],
+        [
+          43.418181,
+          126.61562
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_17_node_147",
+      "name": "Walk: M3 (Summit / Top) ↔ M2 (Summit / Top)",
+      "type": "walk",
+      "from": "node_17",
+      "to": "node_147",
+      "distance": 0.06,
+      "duration": 1,
+      "elevation": -6,
+      "bidirectional": true,
+      "geometry": [
+        [
+          43.417381,
+          126.61638
+        ],
+        [
+          43.417872,
+          126.616036
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_51_node_87",
+      "name": "Walk: Junction: D14青云大道 ↔ H (Summit / Top)",
+      "type": "walk",
+      "from": "node_51",
+      "to": "node_87",
+      "distance": 0.05,
+      "duration": 1,
+      "elevation": 14,
+      "bidirectional": true,
+      "geometry": [
+        [
+          43.41083,
+          126.599844
+        ],
+        [
+          43.410623,
+          126.59926
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_51_node_94",
+      "name": "Walk: Junction: D14青云大道 ↔ J (Summit / Top)",
+      "type": "walk",
+      "from": "node_51",
+      "to": "node_94",
+      "distance": 0.06,
+      "duration": 1,
+      "elevation": 9,
+      "bidirectional": true,
+      "geometry": [
+        [
+          43.41083,
+          126.599844
+        ],
+        [
+          43.410872,
+          126.59907
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_59_node_91",
+      "name": "Walk: UU (Base) ↔ E (Base)",
+      "type": "walk",
+      "from": "node_59",
+      "to": "node_91",
+      "distance": 0.07,
+      "duration": 1,
+      "elevation": 6,
+      "bidirectional": true,
+      "geometry": [
+        [
+          43.417344,
+          126.614096
+        ],
+        [
+          43.41697,
+          126.614829
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_87_node_94",
+      "name": "Walk: H (Summit / Top) ↔ J (Summit / Top)",
+      "type": "walk",
+      "from": "node_87",
+      "to": "node_94",
+      "distance": 0.03,
+      "duration": 1,
+      "elevation": -5,
+      "bidirectional": true,
+      "geometry": [
+        [
+          43.410623,
+          126.59926
+        ],
+        [
+          43.410872,
+          126.59907
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_89_node_126",
+      "name": "Walk: K (Summit / Top) ↔ Junction: D28",
+      "type": "walk",
+      "from": "node_89",
+      "to": "node_126",
+      "distance": 0.06,
+      "duration": 1,
+      "elevation": -17,
+      "bidirectional": true,
+      "geometry": [
+        [
+          43.403623,
+          126.601054
+        ],
+        [
+          43.403305,
+          126.600381
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_91_node_147",
+      "name": "Walk: E (Base) ↔ M2 (Summit / Top)",
+      "type": "walk",
+      "from": "node_91",
+      "to": "node_147",
+      "distance": 0.14,
+      "duration": 2,
+      "elevation": -2,
+      "bidirectional": true,
+      "geometry": [
+        [
+          43.41697,
+          126.614829
+        ],
+        [
+          43.417872,
+          126.616036
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_115_node_118",
+      "name": "Walk: Junction: D20 ↔ Junction: D21",
+      "type": "walk",
+      "from": "node_115",
+      "to": "node_118",
+      "distance": 0.07,
+      "duration": 1,
+      "elevation": -6,
+      "bidirectional": true,
+      "geometry": [
+        [
+          43.42045,
+          126.599595
+        ],
+        [
+          43.420575,
+          126.598801
+        ]
+      ]
+    }
+  ]
+}

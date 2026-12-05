@@ -2,15 +2,22 @@
   "id": "tavascan",
   "name": "Tavascan",
   "country": "Spain",
+  "countryCode": "ES",
   "flag": "🇪🇸",
+  "timezone": "Europe/Madrid",
+  "season": {
+    "start": "12-01",
+    "end": "04-15",
+    "source": "Ventana genérica del 1 de diciembre al 15 de abril, sin fechas propias de la estación"
+  },
   "bounds": [
     [
       42.6612,
       1.2027
     ],
     [
-      42.6828,
-      1.2244
+      42.6827,
+      1.2243
     ]
   ],
   "center": [
@@ -18,293 +25,189 @@
     1.2135
   ],
   "stats": {
-    "slopes": "3.8 km",
+    "slopes": "3.6 km",
     "lifts": 3,
-    "elevation": "1750m - 2250m",
-    "drop": "500m"
+    "elevation": "1711m - 2198m",
+    "drop": "487m"
+  },
+  "sources": {
+    "osm": "2026-11-23T02:15:18Z",
+    "elevation": "Copernicus GLO-30",
+    "elevationNotice": "produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.",
+    "generated": "2026-12-03"
   },
   "nodes": [
     {
       "id": "node_0",
-      "name": "Telecadira La Pleta del Prat (Base)",
-      "lat": 42.67784,
-      "lng": 1.219381,
-      "type": "station"
-    },
-    {
-      "id": "node_1",
-      "name": "Telecadira La Pleta del Prat (Summit / Top)",
-      "lat": 42.666185,
-      "lng": 1.207687,
-      "type": "station"
-    },
-    {
-      "id": "node_2",
-      "name": "Telesquí Mascarida (Base)",
-      "lat": 42.672356,
-      "lng": 1.213663,
-      "type": "station"
-    },
-    {
-      "id": "node_3",
-      "name": "Telesquí Mascarida (Summit / Top)",
-      "lat": 42.671393,
-      "lng": 1.212776,
-      "type": "station"
-    },
-    {
-      "id": "node_4",
-      "name": "Cinta Debutants (Base)",
-      "lat": 42.67754,
-      "lng": 1.218995,
-      "type": "station"
-    },
-    {
-      "id": "node_5",
-      "name": "Cinta Debutants (Summit / Top)",
-      "lat": 42.677033,
-      "lng": 1.218686,
-      "type": "station"
-    },
-    {
-      "id": "node_6",
       "name": "Junction: Bosc",
       "lat": 42.672619,
       "lng": 1.214882,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1901
     },
     {
-      "id": "node_7",
+      "id": "node_1",
       "name": "Junction: Bosc",
       "lat": 42.674045,
       "lng": 1.215661,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1839
     },
     {
-      "id": "node_8",
+      "id": "node_2",
       "name": "Junction: Bosc",
       "lat": 42.67424,
       "lng": 1.216044,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1828
     },
     {
-      "id": "node_9",
+      "id": "node_3",
       "name": "Junction: Bosc",
       "lat": 42.675921,
       "lng": 1.218911,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1764
     },
     {
-      "id": "node_10",
+      "id": "node_4",
       "name": "Junction: Bosc",
       "lat": 42.677222,
       "lng": 1.219019,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1716
+    },
+    {
+      "id": "node_5",
+      "name": "Telecadira La Pleta del Prat (Base)",
+      "lat": 42.677708,
+      "lng": 1.219277,
+      "type": "station",
+      "ele": 1711
+    },
+    {
+      "id": "node_6",
+      "name": "Telecadira La Pleta del Prat (Summit / Top)",
+      "lat": 42.666185,
+      "lng": 1.207687,
+      "type": "station",
+      "ele": 2193
+    },
+    {
+      "id": "node_7",
+      "name": "Junction: Mascarida",
+      "lat": 42.667904,
+      "lng": 1.207778,
+      "type": "intersection",
+      "ele": 2145
+    },
+    {
+      "id": "node_8",
+      "name": "Junction: Mascarida",
+      "lat": 42.667557,
+      "lng": 1.209591,
+      "type": "intersection",
+      "ele": 2120
+    },
+    {
+      "id": "node_9",
+      "name": "Junction: Mascarida",
+      "lat": 42.668721,
+      "lng": 1.211454,
+      "type": "intersection",
+      "ele": 2065
+    },
+    {
+      "id": "node_10",
+      "name": "Junction: Mascarida",
+      "lat": 42.669117,
+      "lng": 1.210131,
+      "type": "intersection",
+      "ele": 2031
     },
     {
       "id": "node_11",
       "name": "Junction: Mascarida",
-      "lat": 42.667904,
-      "lng": 1.207778,
-      "type": "intersection"
+      "lat": 42.670146,
+      "lng": 1.21145,
+      "type": "intersection",
+      "ele": 1994
     },
     {
       "id": "node_12",
       "name": "Junction: Mascarida",
-      "lat": 42.667557,
-      "lng": 1.209591,
-      "type": "intersection"
+      "lat": 42.670826,
+      "lng": 1.212636,
+      "type": "intersection",
+      "ele": 1957
     },
     {
       "id": "node_13",
-      "name": "Junction: Mascarida",
-      "lat": 42.668721,
-      "lng": 1.211454,
-      "type": "intersection"
+      "name": "Telesquí Mascarida (Summit / Top)",
+      "lat": 42.671393,
+      "lng": 1.212776,
+      "type": "station",
+      "ele": 1940
     },
     {
       "id": "node_14",
-      "name": "Junction: Mascarida",
-      "lat": 42.669117,
-      "lng": 1.210131,
-      "type": "intersection"
+      "name": "Junction #15",
+      "lat": 42.666193,
+      "lng": 1.208185,
+      "type": "intersection",
+      "ele": 2198
     },
     {
       "id": "node_15",
-      "name": "Junction: Mascarida",
-      "lat": 42.670146,
-      "lng": 1.21145,
-      "type": "intersection"
+      "name": "Telesquí Mascarida (Base)",
+      "lat": 42.672356,
+      "lng": 1.213663,
+      "type": "station",
+      "ele": 1913
     },
     {
       "id": "node_16",
-      "name": "Junction: Mascarida",
-      "lat": 42.670826,
-      "lng": 1.212636,
-      "type": "intersection"
-    },
-    {
-      "id": "node_17",
-      "name": "Junction #18",
-      "lat": 42.666193,
-      "lng": 1.208185,
-      "type": "intersection"
-    },
-    {
-      "id": "node_18",
       "name": "Junction: Telesquí",
       "lat": 42.672508,
       "lng": 1.214565,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1903
+    },
+    {
+      "id": "node_17",
+      "name": "Cinta Debutants (Base)",
+      "lat": 42.677528,
+      "lng": 1.218936,
+      "type": "station",
+      "ele": 1716
+    },
+    {
+      "id": "node_18",
+      "name": "Cinta Debutants (Summit / Top)",
+      "lat": 42.677033,
+      "lng": 1.218686,
+      "type": "station",
+      "ele": 1723
     },
     {
       "id": "node_19",
       "name": "Junction: Canals 1",
       "lat": 42.668907,
       "lng": 1.20786,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2124
     }
   ],
   "edges": [
     {
-      "id": "lift_189323023",
-      "name": "Telecadira La Pleta del Prat",
-      "type": "lift",
-      "from": "node_0",
-      "to": "node_1",
-      "distance": 1.6,
-      "duration": 6,
-      "elevation": 352,
-      "geometry": [
-        [
-          42.67784,
-          1.219335
-        ],
-        [
-          42.677461,
-          1.218953
-        ],
-        [
-          42.676501,
-          1.218009
-        ],
-        [
-          42.675761,
-          1.217281
-        ],
-        [
-          42.674561,
-          1.2161
-        ],
-        [
-          42.673555,
-          1.215111
-        ],
-        [
-          42.672732,
-          1.214301
-        ],
-        [
-          42.672259,
-          1.213836
-        ],
-        [
-          42.672159,
-          1.213737
-        ],
-        [
-          42.671749,
-          1.213334
-        ],
-        [
-          42.670753,
-          1.212354
-        ],
-        [
-          42.669795,
-          1.211412
-        ],
-        [
-          42.668631,
-          1.210268
-        ],
-        [
-          42.667723,
-          1.20939
-        ],
-        [
-          42.666988,
-          1.208666
-        ],
-        [
-          42.666342,
-          1.208034
-        ],
-        [
-          42.666203,
-          1.207894
-        ]
-      ],
-      "subtype": "chair_lift",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_189323025",
-      "name": "Telesquí Mascarida",
-      "type": "lift",
-      "from": "node_2",
-      "to": "node_3",
-      "distance": 0.14,
-      "duration": 2,
-      "elevation": 30,
-      "geometry": [
-        [
-          42.672407,
-          1.213574
-        ],
-        [
-          42.672086,
-          1.213318
-        ],
-        [
-          42.671341,
-          1.212711
-        ]
-      ],
-      "subtype": "drag_lift",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_259972111",
-      "name": "Cinta Debutants",
-      "type": "lift",
-      "from": "node_4",
-      "to": "node_5",
-      "distance": 0.06,
-      "duration": 2,
-      "elevation": 13,
-      "geometry": [
-        [
-          42.677538,
-          1.218865
-        ],
-        [
-          42.677036,
-          1.218666
-        ]
-      ],
-      "subtype": "magic_carpet",
-      "operatingHours": "08:45-16:45"
-    },
-    {
       "id": "piste_189323018_0",
       "name": "Bosc",
       "type": "slope",
-      "from": "node_6",
-      "to": "node_7",
+      "from": "node_0",
+      "to": "node_1",
       "distance": 0.3,
       "duration": 1,
-      "elevation": -48,
+      "elevation": -62,
       "geometry": [
         [
           42.672731,
@@ -361,11 +264,11 @@
       "id": "piste_189323018_2",
       "name": "Bosc",
       "type": "slope",
-      "from": "node_7",
-      "to": "node_8",
-      "distance": 0.05,
+      "from": "node_1",
+      "to": "node_2",
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -11,
       "geometry": [
         [
           42.674108,
@@ -382,11 +285,11 @@
       "id": "piste_189323018_3",
       "name": "Bosc",
       "type": "slope",
-      "from": "node_8",
-      "to": "node_9",
+      "from": "node_2",
+      "to": "node_3",
       "distance": 0.27,
       "duration": 1,
-      "elevation": -43,
+      "elevation": -64,
       "geometry": [
         [
           42.67424,
@@ -427,11 +330,11 @@
       "id": "piste_189323018_6",
       "name": "Bosc",
       "type": "slope",
-      "from": "node_9",
-      "to": "node_10",
+      "from": "node_3",
+      "to": "node_4",
       "distance": 0.33,
       "duration": 1,
-      "elevation": -52,
+      "elevation": -48,
       "geometry": [
         [
           42.67593,
@@ -512,11 +415,11 @@
       "id": "piste_189323018_9",
       "name": "Bosc",
       "type": "slope",
-      "from": "node_10",
-      "to": "node_4",
-      "distance": 0.05,
+      "from": "node_4",
+      "to": "node_5",
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -5,
       "geometry": [
         [
           42.677412,
@@ -530,35 +433,14 @@
       "difficulty": "blue"
     },
     {
-      "id": "piste_189323018_10",
-      "name": "Bosc",
-      "type": "slope",
-      "from": "node_4",
-      "to": "node_0",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": -8,
-      "geometry": [
-        [
-          42.677575,
-          1.219172
-        ],
-        [
-          42.677841,
-          1.219427
-        ]
-      ],
-      "difficulty": "blue"
-    },
-    {
       "id": "piste_189323019_0",
       "name": "Tubo Negre",
       "type": "slope",
-      "from": "node_6",
-      "to": "node_7",
+      "from": "node_0",
+      "to": "node_1",
       "distance": 0.15,
       "duration": 1,
-      "elevation": -24,
+      "elevation": -62,
       "geometry": [
         [
           42.672731,
@@ -579,11 +461,11 @@
       "id": "piste_189323020_2",
       "name": "Mascarida",
       "type": "slope",
-      "from": "node_1",
-      "to": "node_11",
+      "from": "node_6",
+      "to": "node_7",
       "distance": 0.2,
       "duration": 1,
-      "elevation": -32,
+      "elevation": -48,
       "geometry": [
         [
           42.666229,
@@ -648,11 +530,11 @@
       "id": "piste_189323020_7",
       "name": "Mascarida",
       "type": "slope",
-      "from": "node_11",
-      "to": "node_12",
+      "from": "node_7",
+      "to": "node_8",
       "distance": 0.13,
       "duration": 1,
-      "elevation": -20,
+      "elevation": -25,
       "geometry": [
         [
           42.667987,
@@ -697,11 +579,11 @@
       "id": "piste_189323020_10",
       "name": "Mascarida",
       "type": "slope",
-      "from": "node_12",
-      "to": "node_13",
+      "from": "node_8",
+      "to": "node_9",
       "distance": 0.17,
       "duration": 1,
-      "elevation": -27,
+      "elevation": -55,
       "geometry": [
         [
           42.667656,
@@ -738,11 +620,11 @@
       "id": "piste_189323020_11",
       "name": "Mascarida",
       "type": "slope",
-      "from": "node_13",
-      "to": "node_14",
+      "from": "node_9",
+      "to": "node_10",
       "distance": 0.11,
       "duration": 1,
-      "elevation": -17,
+      "elevation": -34,
       "geometry": [
         [
           42.668694,
@@ -763,11 +645,11 @@
       "id": "piste_189323020_13",
       "name": "Mascarida",
       "type": "slope",
-      "from": "node_14",
-      "to": "node_15",
+      "from": "node_10",
+      "to": "node_11",
       "distance": 0.15,
       "duration": 1,
-      "elevation": -24,
+      "elevation": -37,
       "geometry": [
         [
           42.669202,
@@ -788,11 +670,11 @@
       "id": "piste_189323020_14",
       "name": "Mascarida",
       "type": "slope",
-      "from": "node_15",
-      "to": "node_16",
+      "from": "node_11",
+      "to": "node_12",
       "distance": 0.11,
       "duration": 1,
-      "elevation": -17,
+      "elevation": -37,
       "geometry": [
         [
           42.670146,
@@ -809,11 +691,11 @@
       "id": "piste_189323020_17",
       "name": "Mascarida",
       "type": "slope",
-      "from": "node_16",
-      "to": "node_3",
-      "distance": 0.05,
+      "from": "node_12",
+      "to": "node_13",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -17,
       "geometry": [
         [
           42.67103,
@@ -828,13 +710,13 @@
     },
     {
       "id": "piste_189323022_0",
-      "name": "Piste 189323022",
+      "name": "",
       "type": "slope",
-      "from": "node_1",
-      "to": "node_17",
-      "distance": 0.05,
+      "from": "node_6",
+      "to": "node_14",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": 5,
       "geometry": [
         [
           42.66615,
@@ -849,13 +731,13 @@
     },
     {
       "id": "piste_189323022_1",
-      "name": "Piste 189323022",
+      "name": "",
       "type": "slope",
-      "from": "node_17",
-      "to": "node_12",
+      "from": "node_14",
+      "to": "node_8",
       "distance": 0.17,
       "duration": 1,
-      "elevation": -27,
+      "elevation": -78,
       "geometry": [
         [
           42.666193,
@@ -893,14 +775,96 @@
       "difficulty": "black"
     },
     {
+      "id": "lift_189323023",
+      "name": "Telecadira La Pleta del Prat",
+      "type": "lift",
+      "from": "node_5",
+      "to": "node_6",
+      "distance": 1.6,
+      "duration": 6,
+      "elevation": 482,
+      "geometry": [
+        [
+          42.67784,
+          1.219335
+        ],
+        [
+          42.677461,
+          1.218953
+        ],
+        [
+          42.676501,
+          1.218009
+        ],
+        [
+          42.675761,
+          1.217281
+        ],
+        [
+          42.674561,
+          1.2161
+        ],
+        [
+          42.673555,
+          1.215111
+        ],
+        [
+          42.672732,
+          1.214301
+        ],
+        [
+          42.672259,
+          1.213836
+        ],
+        [
+          42.672159,
+          1.213737
+        ],
+        [
+          42.671749,
+          1.213334
+        ],
+        [
+          42.670753,
+          1.212354
+        ],
+        [
+          42.669795,
+          1.211412
+        ],
+        [
+          42.668631,
+          1.210268
+        ],
+        [
+          42.667723,
+          1.20939
+        ],
+        [
+          42.666988,
+          1.208666
+        ],
+        [
+          42.666342,
+          1.208034
+        ],
+        [
+          42.666203,
+          1.207894
+        ]
+      ],
+      "subtype": "chair_lift",
+      "operatingHours": "08:45-16:45"
+    },
+    {
       "id": "piste_189323024_1",
       "name": "Telesquí",
       "type": "slope",
-      "from": "node_3",
-      "to": "node_2",
+      "from": "node_13",
+      "to": "node_15",
       "distance": 0.1,
       "duration": 1,
-      "elevation": -16,
+      "elevation": -27,
       "geometry": [
         [
           42.671495,
@@ -925,11 +889,11 @@
       "id": "piste_189323024_4",
       "name": "Telesquí",
       "type": "slope",
-      "from": "node_2",
-      "to": "node_18",
+      "from": "node_15",
+      "to": "node_16",
       "distance": 0.06,
       "duration": 1,
-      "elevation": -9,
+      "elevation": -10,
       "geometry": [
         [
           42.67242,
@@ -950,11 +914,11 @@
       "id": "piste_189323024_5",
       "name": "Telesquí",
       "type": "slope",
-      "from": "node_18",
-      "to": "node_6",
-      "distance": 0.05,
+      "from": "node_16",
+      "to": "node_0",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -2,
       "geometry": [
         [
           42.672508,
@@ -968,14 +932,62 @@
       "difficulty": "green"
     },
     {
+      "id": "lift_189323025",
+      "name": "Telesquí Mascarida",
+      "type": "lift",
+      "from": "node_15",
+      "to": "node_13",
+      "distance": 0.14,
+      "duration": 2,
+      "elevation": 27,
+      "geometry": [
+        [
+          42.672407,
+          1.213574
+        ],
+        [
+          42.672086,
+          1.213318
+        ],
+        [
+          42.671341,
+          1.212711
+        ]
+      ],
+      "subtype": "drag_lift",
+      "operatingHours": "08:45-16:45"
+    },
+    {
+      "id": "lift_259972111",
+      "name": "Cinta Debutants",
+      "type": "lift",
+      "from": "node_17",
+      "to": "node_18",
+      "distance": 0.06,
+      "duration": 2,
+      "elevation": 7,
+      "geometry": [
+        [
+          42.677538,
+          1.218865
+        ],
+        [
+          42.677036,
+          1.218666
+        ]
+      ],
+      "subtype": "magic_carpet",
+      "operatingHours": "08:45-16:45"
+    },
+    {
       "id": "piste_375788949_1",
-      "name": "Piste 375788949",
+      "name": "",
       "type": "slope",
-      "from": "node_13",
-      "to": "node_16",
+      "from": "node_9",
+      "to": "node_12",
       "distance": 0.23,
       "duration": 1,
-      "elevation": -36,
+      "elevation": -108,
       "geometry": [
         [
           42.668763,
@@ -1013,10 +1025,10 @@
       "name": "Canals 1",
       "type": "slope",
       "from": "node_19",
-      "to": "node_14",
+      "to": "node_10",
       "distance": 0.18,
       "duration": 1,
-      "elevation": -28,
+      "elevation": -93,
       "geometry": [
         [
           42.668917,
@@ -1045,11 +1057,11 @@
       "id": "piste_375788952_0",
       "name": "Canals 2",
       "type": "slope",
-      "from": "node_11",
+      "from": "node_7",
       "to": "node_19",
       "distance": 0.1,
       "duration": 1,
-      "elevation": -16,
+      "elevation": -21,
       "geometry": [
         [
           42.667938,
@@ -1071,10 +1083,10 @@
       "name": "Canals 2",
       "type": "slope",
       "from": "node_19",
-      "to": "node_15",
+      "to": "node_11",
       "distance": 0.35,
       "duration": 1,
-      "elevation": -56,
+      "elevation": -130,
       "geometry": [
         [
           42.669072,
@@ -1119,11 +1131,11 @@
       "id": "piste_375788954_1",
       "name": "Debutants",
       "type": "slope",
-      "from": "node_5",
-      "to": "node_10",
-      "distance": 0.05,
+      "from": "node_18",
+      "to": "node_4",
+      "distance": 0.01,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -7,
       "geometry": [
         [
           42.67703,
@@ -1140,11 +1152,11 @@
       "id": "piste_375788954_5",
       "name": "Debutants",
       "type": "slope",
-      "from": "node_10",
-      "to": "node_4",
-      "distance": 0.05,
+      "from": "node_4",
+      "to": "node_17",
+      "distance": 0.01,
       "duration": 1,
-      "elevation": -8,
+      "elevation": 0,
       "geometry": [
         [
           42.677426,
@@ -1161,11 +1173,11 @@
       "id": "piste_375788955_1",
       "name": "Mascarida",
       "type": "slope",
-      "from": "node_9",
-      "to": "node_10",
+      "from": "node_3",
+      "to": "node_4",
       "distance": 0.1,
       "duration": 1,
-      "elevation": -16,
+      "elevation": -48,
       "geometry": [
         [
           42.676098,
@@ -1186,11 +1198,11 @@
       "id": "piste_375788957_0",
       "name": "Telesquí",
       "type": "slope",
-      "from": "node_3",
-      "to": "node_6",
+      "from": "node_13",
+      "to": "node_0",
       "distance": 0.21,
       "duration": 1,
-      "elevation": -33,
+      "elevation": -39,
       "geometry": [
         [
           42.671341,
@@ -1232,212 +1244,44 @@
       "difficulty": "green"
     },
     {
-      "id": "walk_node_0_node_4",
+      "id": "walk_node_5_node_17",
       "name": "Walk: Telecadira La Pleta del Prat (Base) ↔ Cinta Debutants (Base)",
       "type": "walk",
-      "from": "node_0",
-      "to": "node_4",
-      "distance": 0.05,
+      "from": "node_5",
+      "to": "node_17",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 5,
       "bidirectional": true,
       "geometry": [
         [
-          42.67784,
-          1.219381
+          42.677708,
+          1.219277
         ],
         [
-          42.67754,
-          1.218995
+          42.677528,
+          1.218936
         ]
       ]
     },
     {
-      "id": "walk_node_0_node_5",
+      "id": "walk_node_5_node_18",
       "name": "Walk: Telecadira La Pleta del Prat (Base) ↔ Cinta Debutants (Summit / Top)",
       "type": "walk",
-      "from": "node_0",
-      "to": "node_5",
-      "distance": 0.11,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.67784,
-          1.219381
-        ],
-        [
-          42.677033,
-          1.218686
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_1_node_17",
-      "name": "Walk: Telecadira La Pleta del Prat (Summit / Top) ↔ Junction #18",
-      "type": "walk",
-      "from": "node_1",
-      "to": "node_17",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.666185,
-          1.207687
-        ],
-        [
-          42.666193,
-          1.208185
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_2_node_3",
-      "name": "Walk: Telesquí Mascarida (Base) ↔ Telesquí Mascarida (Summit / Top)",
-      "type": "walk",
-      "from": "node_2",
-      "to": "node_3",
-      "distance": 0.13,
-      "duration": 2,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.672356,
-          1.213663
-        ],
-        [
-          42.671393,
-          1.212776
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_3_node_16",
-      "name": "Walk: Telesquí Mascarida (Summit / Top) ↔ Junction: Mascarida",
-      "type": "walk",
-      "from": "node_3",
-      "to": "node_16",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.671393,
-          1.212776
-        ],
-        [
-          42.670826,
-          1.212636
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_4_node_5",
-      "name": "Walk: Cinta Debutants (Base) ↔ Cinta Debutants (Summit / Top)",
-      "type": "walk",
-      "from": "node_4",
-      "to": "node_5",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.67754,
-          1.218995
-        ],
-        [
-          42.677033,
-          1.218686
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_4_node_10",
-      "name": "Walk: Cinta Debutants (Base) ↔ Junction: Bosc",
-      "type": "walk",
-      "from": "node_4",
-      "to": "node_10",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.67754,
-          1.218995
-        ],
-        [
-          42.677222,
-          1.219019
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_5_node_10",
-      "name": "Walk: Cinta Debutants (Summit / Top) ↔ Junction: Bosc",
-      "type": "walk",
       "from": "node_5",
-      "to": "node_10",
-      "distance": 0.03,
+      "to": "node_18",
+      "distance": 0.09,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 12,
       "bidirectional": true,
       "geometry": [
+        [
+          42.677708,
+          1.219277
+        ],
         [
           42.677033,
           1.218686
-        ],
-        [
-          42.677222,
-          1.219019
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_6_node_18",
-      "name": "Walk: Junction: Bosc ↔ Junction: Telesquí",
-      "type": "walk",
-      "from": "node_6",
-      "to": "node_18",
-      "distance": 0.03,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.672619,
-          1.214882
-        ],
-        [
-          42.672508,
-          1.214565
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_7_node_8",
-      "name": "Walk: Junction: Bosc ↔ Junction: Bosc",
-      "type": "walk",
-      "from": "node_7",
-      "to": "node_8",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.674045,
-          1.215661
-        ],
-        [
-          42.67424,
-          1.216044
         ]
       ]
     }

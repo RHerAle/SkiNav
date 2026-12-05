@@ -2,10 +2,17 @@
   "id": "belpiano",
   "name": "Belpiano - Passo Resia (Schöneben)",
   "country": "Italy",
+  "countryCode": "IT",
   "flag": "🇮🇹",
+  "timezone": "Europe/Rome",
+  "season": {
+    "start": "12-01",
+    "end": "04-15",
+    "source": "Ventana genérica del 1 de diciembre al 15 de abril, sin fechas propias de la estación"
+  },
   "bounds": [
     [
-      46.7563,
+      46.7564,
       10.4711
     ],
     [
@@ -14,587 +21,737 @@
     ]
   ],
   "center": [
-    46.793,
-    10.4971
+    46.7925,
+    10.4985
   ],
   "stats": {
-    "slopes": "26.5 km",
+    "slopes": "25.4 km",
     "lifts": 14,
-    "elevation": "1460m - 2390m",
-    "drop": "930m"
+    "elevation": "1461m - 2381m",
+    "drop": "920m"
+  },
+  "sources": {
+    "osm": "2026-12-03T01:52:08Z",
+    "elevation": "Copernicus GLO-30",
+    "elevationNotice": "produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.",
+    "generated": "2026-12-03"
   },
   "nodes": [
     {
       "id": "node_0",
-      "name": "Bergbahn Schöneben - Cabinovia Belpiano (Base)",
+      "name": "Reschen-Piz Schöneben / Cabinovia Piz-Belpiano (Base)",
       "lat": 46.821685,
       "lng": 10.509012,
-      "type": "station"
+      "type": "station",
+      "ele": 1505
     },
     {
       "id": "node_1",
-      "name": "Bergbahn Schöneben - Cabinovia Belpiano (Summit / Top)",
+      "name": "Reschen-Piz Schöneben / Cabinovia Piz-Belpiano (Summit / Top)",
       "lat": 46.805117,
       "lng": 10.491613,
-      "type": "station"
+      "type": "station",
+      "ele": 2117
     },
     {
       "id": "node_2",
       "name": "Jochbahn - Cabinovia Jochbahn (Base)",
       "lat": 46.80725,
       "lng": 10.494708,
-      "type": "station"
+      "type": "station",
+      "ele": 2064
     },
     {
       "id": "node_3",
       "name": "Jochbahn - Cabinovia Jochbahn (Summit / Top)",
       "lat": 46.795527,
       "lng": 10.492911,
-      "type": "station"
+      "type": "station",
+      "ele": 2333
     },
     {
       "id": "node_4",
       "name": "Fraiten (Base)",
       "lat": 46.804184,
       "lng": 10.488058,
-      "type": "station"
+      "type": "station",
+      "ele": 2109
     },
     {
       "id": "node_5",
       "name": "Fraiten (Summit / Top)",
       "lat": 46.795441,
       "lng": 10.491732,
-      "type": "station"
+      "type": "station",
+      "ele": 2338
     },
     {
       "id": "node_6",
       "name": "Rojensesselbahn - Seggiovia Rojen (Base)",
       "lat": 46.801233,
       "lng": 10.476374,
-      "type": "station"
+      "type": "station",
+      "ele": 1941
     },
     {
       "id": "node_7",
       "name": "Rojensesselbahn - Seggiovia Rojen (Summit / Top)",
       "lat": 46.794059,
       "lng": 10.489909,
-      "type": "station"
+      "type": "station",
+      "ele": 2381
     },
     {
       "id": "node_8",
       "name": "Zwölferkopfbahn – Seggiovia Zwölferkopf (Summit / Top)",
       "lat": 46.791436,
       "lng": 10.479854,
-      "type": "station"
+      "type": "station",
+      "ele": 2303
     },
     {
       "id": "node_9",
-      "name": "Bergbahn Haideralm (Base)",
-      "lat": 46.765278,
-      "lng": 10.53185,
-      "type": "station"
+      "name": "Junction: Zwölferkopf II",
+      "lat": 46.800586,
+      "lng": 10.477341,
+      "type": "intersection",
+      "ele": 1957
     },
     {
       "id": "node_10",
-      "name": "Bergbahn Haideralm (Summit / Top)",
-      "lat": 46.761299,
-      "lng": 10.504688,
-      "type": "station"
-    },
-    {
-      "id": "node_11",
-      "name": "Valatschlift (Base)",
-      "lat": 46.762357,
-      "lng": 10.504765,
-      "type": "station"
-    },
-    {
-      "id": "node_12",
-      "name": "Valatschlift (Summit / Top)",
-      "lat": 46.762303,
-      "lng": 10.501823,
-      "type": "station"
-    },
-    {
-      "id": "node_15",
-      "name": "Junction: 2: Jochabfahrt",
-      "lat": 46.804804,
-      "lng": 10.491605,
-      "type": "intersection"
-    },
-    {
-      "id": "node_16",
-      "name": "Junction #17",
-      "lat": 46.804179,
-      "lng": 10.492142,
-      "type": "intersection"
-    },
-    {
-      "id": "node_17",
-      "name": "Junction #18",
-      "lat": 46.80439,
-      "lng": 10.491334,
-      "type": "intersection"
-    },
-    {
-      "id": "node_18",
-      "name": "Junction #19",
-      "lat": 46.804157,
-      "lng": 10.490958,
-      "type": "intersection"
-    },
-    {
-      "id": "node_19",
-      "name": "Junction #20",
-      "lat": 46.803074,
-      "lng": 10.491454,
-      "type": "intersection"
-    },
-    {
-      "id": "node_20",
-      "name": "Junction: Valatschabfahrt",
-      "lat": 46.761331,
-      "lng": 10.504137,
-      "type": "intersection"
-    },
-    {
-      "id": "node_21",
-      "name": "Junction: Valatschabfahrt",
-      "lat": 46.761808,
-      "lng": 10.503503,
-      "type": "intersection"
-    },
-    {
-      "id": "node_22",
-      "name": "Höllental (Mid-Station / Hub)",
-      "lat": 46.801436,
-      "lng": 10.51062,
-      "type": "station"
-    },
-    {
-      "id": "node_23",
-      "name": "Höllental (Summit / Top)",
-      "lat": 46.795525,
-      "lng": 10.495529,
-      "type": "station"
-    },
-    {
-      "id": "node_24",
-      "name": "Haideralm – Schöneben (Base)",
-      "lat": 46.765538,
-      "lng": 10.53085,
-      "type": "station"
-    },
-    {
-      "id": "node_25",
-      "name": "Junction: Jochabfahrt",
-      "lat": 46.804129,
-      "lng": 10.492978,
-      "type": "intersection"
-    },
-    {
-      "id": "node_26",
       "name": "Junction: Zwölferkopf II",
       "lat": 46.80113,
       "lng": 10.477235,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1950
     },
     {
-      "id": "node_27",
+      "id": "node_11",
       "name": "Junction: Hütteltal",
       "lat": 46.795583,
       "lng": 10.489788,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2319
     },
     {
-      "id": "node_28",
+      "id": "node_12",
       "name": "Junction: Hütteltal",
       "lat": 46.798764,
       "lng": 10.485933,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2189
     },
     {
-      "id": "node_29",
+      "id": "node_13",
       "name": "Junction: Hütteltal",
       "lat": 46.799027,
       "lng": 10.48496,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2158
     },
     {
-      "id": "node_30",
+      "id": "node_14",
       "name": "Junction: Hütteltal",
       "lat": 46.799615,
       "lng": 10.482778,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2089
     },
     {
-      "id": "node_31",
+      "id": "node_15",
       "name": "Junction: Hütteltal",
       "lat": 46.800522,
       "lng": 10.478359,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1975
     },
     {
-      "id": "node_32",
+      "id": "node_16",
       "name": "Junction: Rojenabfahrt",
       "lat": 46.79934,
       "lng": 10.485557,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2166
     },
     {
-      "id": "node_33",
+      "id": "node_17",
       "name": "Junction: Rojenabfahrt",
       "lat": 46.800058,
       "lng": 10.482228,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2092
     },
     {
-      "id": "node_34",
+      "id": "node_18",
       "name": "Junction: Zehnerabfahrt",
       "lat": 46.796715,
       "lng": 10.490425,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2300
     },
     {
-      "id": "node_35",
+      "id": "node_19",
       "name": "Junction: Zehnerabfahrt",
       "lat": 46.799132,
       "lng": 10.48955,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2239
     },
     {
-      "id": "node_36",
+      "id": "node_20",
       "name": "Junction: Zehnerabfahrt",
       "lat": 46.800081,
       "lng": 10.489363,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2204
     },
     {
-      "id": "node_37",
+      "id": "node_21",
       "name": "Junction: Aussichtsabfahrt",
       "lat": 46.795731,
       "lng": 10.492309,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2329
     },
     {
-      "id": "node_38",
+      "id": "node_22",
       "name": "Junction: Aussichtsabfahrt",
       "lat": 46.799935,
       "lng": 10.490389,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2221
     },
     {
-      "id": "node_39",
+      "id": "node_23",
       "name": "Junction: Aussichtsabfahrt",
       "lat": 46.800728,
       "lng": 10.490175,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2203
     },
     {
-      "id": "node_40",
+      "id": "node_24",
       "name": "Junction: Aussichtsabfahrt",
       "lat": 46.801749,
       "lng": 10.489693,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2183
     },
     {
-      "id": "node_41",
+      "id": "node_25",
       "name": "Junction: Aussichtsabfahrt",
       "lat": 46.803216,
       "lng": 10.489121,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2140
     },
     {
-      "id": "node_42",
+      "id": "node_26",
       "name": "Junction: Aussichtsabfahrt",
       "lat": 46.80408,
       "lng": 10.488775,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2116
     },
     {
-      "id": "node_43",
+      "id": "node_27",
       "name": "Junction: Jochabfahrt",
       "lat": 46.797707,
       "lng": 10.49276,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2287
     },
     {
-      "id": "node_44",
+      "id": "node_28",
       "name": "Junction: Jochabfahrt",
       "lat": 46.79996,
       "lng": 10.493129,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2237
     },
     {
-      "id": "node_45",
+      "id": "node_29",
       "name": "Junction: Jochabfahrt",
       "lat": 46.800355,
       "lng": 10.493084,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2225
     },
     {
-      "id": "node_46",
+      "id": "node_30",
+      "name": "Junction: Jochabfahrt",
+      "lat": 46.804129,
+      "lng": 10.492978,
+      "type": "intersection",
+      "ele": 2139
+    },
+    {
+      "id": "node_31",
       "name": "Junction: Jochabfahrt",
       "lat": 46.80621,
       "lng": 10.493372,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2087
     },
     {
-      "id": "node_47",
+      "id": "node_32",
       "name": "Junction: Jochabfahrt",
       "lat": 46.807061,
       "lng": 10.494334,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2065
     },
     {
-      "id": "node_48",
+      "id": "node_33",
       "name": "Junction: 2: Jochabfahrt;Abzweig 1:Talabfahrt Schöneben",
       "lat": 46.805372,
       "lng": 10.492355,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2109
     },
     {
-      "id": "node_49",
+      "id": "node_34",
       "name": "Junction: Jochabfahrt",
       "lat": 46.796053,
       "lng": 10.492632,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2320
     },
     {
-      "id": "node_50",
+      "id": "node_35",
       "name": "Junction: Talabfahrt Schöneben",
-      "lat": 46.806904,
-      "lng": 10.492459,
-      "type": "intersection"
+      "lat": 46.806875,
+      "lng": 10.492531,
+      "type": "intersection",
+      "ele": 2072
     },
     {
-      "id": "node_51",
+      "id": "node_36",
       "name": "Junction: Talabfahrt Schöneben",
       "lat": 46.807921,
       "lng": 10.492883,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2048
     },
     {
-      "id": "node_52",
+      "id": "node_37",
       "name": "Junction: Schönebenabfahrt",
       "lat": 46.796504,
       "lng": 10.493934,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2304
     },
     {
-      "id": "node_53",
+      "id": "node_38",
       "name": "Junction: Schönebenabfahrt",
       "lat": 46.797379,
       "lng": 10.493939,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2282
     },
     {
-      "id": "node_54",
+      "id": "node_39",
       "name": "Junction: Schönebenabfahrt",
       "lat": 46.800549,
       "lng": 10.494271,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2223
     },
     {
-      "id": "node_55",
+      "id": "node_40",
       "name": "Junction: Erlebnisabfahrt Haideralm",
-      "lat": 46.787254,
-      "lng": 10.516416,
-      "type": "intersection"
+      "lat": 46.787197,
+      "lng": 10.516448,
+      "type": "intersection",
+      "ele": 1880
     },
     {
-      "id": "node_56",
+      "id": "node_41",
       "name": "Junction: Erlebnisabfahrt Haideralm",
-      "lat": 46.783447,
-      "lng": 10.519042,
-      "type": "intersection"
+      "lat": 46.786798,
+      "lng": 10.516626,
+      "type": "intersection",
+      "ele": 1873
     },
     {
-      "id": "node_57",
+      "id": "node_42",
+      "name": "Junction: Erlebnisabfahrt Haideralm",
+      "lat": 46.786211,
+      "lng": 10.51715,
+      "type": "intersection",
+      "ele": 1867
+    },
+    {
+      "id": "node_43",
+      "name": "Junction: Erlebnisabfahrt Haideralm",
+      "lat": 46.785743,
+      "lng": 10.517799,
+      "type": "intersection",
+      "ele": 1862
+    },
+    {
+      "id": "node_44",
+      "name": "Junction: Erlebnisabfahrt Haideralm",
+      "lat": 46.785234,
+      "lng": 10.518171,
+      "type": "intersection",
+      "ele": 1858
+    },
+    {
+      "id": "node_45",
+      "name": "Junction: Erlebnisabfahrt Haideralm",
+      "lat": 46.784626,
+      "lng": 10.518418,
+      "type": "intersection",
+      "ele": 1843
+    },
+    {
+      "id": "node_46",
+      "name": "Junction: Erlebnisabfahrt Haideralm",
+      "lat": 46.784008,
+      "lng": 10.518696,
+      "type": "intersection",
+      "ele": 1840
+    },
+    {
+      "id": "node_47",
+      "name": "Junction: Erlebnisabfahrt Haideralm",
+      "lat": 46.783499,
+      "lng": 10.51901,
+      "type": "intersection",
+      "ele": 1826
+    },
+    {
+      "id": "node_48",
+      "name": "Bergbahn Haideralm (Base)",
+      "lat": 46.765278,
+      "lng": 10.53185,
+      "type": "station",
+      "ele": 1464
+    },
+    {
+      "id": "node_49",
+      "name": "Bergbahn Haideralm (Summit / Top)",
+      "lat": 46.76137,
+      "lng": 10.504779,
+      "type": "station",
+      "ele": 2150
+    },
+    {
+      "id": "node_50",
       "name": "Junction: Talabfahrt Haideralm",
       "lat": 46.762505,
       "lng": 10.523271,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1657
     },
     {
-      "id": "node_58",
+      "id": "node_51",
       "name": "Junction: Talabfahrt Haideralm",
       "lat": 46.765344,
       "lng": 10.530189,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1488
     },
     {
-      "id": "node_59",
+      "id": "node_52",
       "name": "Junction: Talabfahrt Haideralm",
       "lat": 46.765128,
       "lng": 10.531423,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1461
+    },
+    {
+      "id": "node_53",
+      "name": "Valatschlift (Base)",
+      "lat": 46.762357,
+      "lng": 10.504765,
+      "type": "station",
+      "ele": 2137
+    },
+    {
+      "id": "node_54",
+      "name": "Valatschlift (Summit / Top)",
+      "lat": 46.762303,
+      "lng": 10.501823,
+      "type": "station",
+      "ele": 2184
+    },
+    {
+      "id": "node_55",
+      "name": "Junction: 2: Jochabfahrt",
+      "lat": 46.804804,
+      "lng": 10.491605,
+      "type": "intersection",
+      "ele": 2119
+    },
+    {
+      "id": "node_56",
+      "name": "Junction #57",
+      "lat": 46.804179,
+      "lng": 10.492142,
+      "type": "intersection",
+      "ele": 2131
+    },
+    {
+      "id": "node_57",
+      "name": "Junction #58",
+      "lat": 46.80439,
+      "lng": 10.491334,
+      "type": "intersection",
+      "ele": 2133
+    },
+    {
+      "id": "node_58",
+      "name": "Junction #59",
+      "lat": 46.804157,
+      "lng": 10.490958,
+      "type": "intersection",
+      "ele": 2137
+    },
+    {
+      "id": "node_59",
+      "name": "Junction #60",
+      "lat": 46.803074,
+      "lng": 10.491454,
+      "type": "intersection",
+      "ele": 2162
     },
     {
       "id": "node_60",
       "name": "Junction: Valatschabfahrt",
-      "lat": 46.762174,
-      "lng": 10.502749,
-      "type": "intersection"
+      "lat": 46.761377,
+      "lng": 10.504088,
+      "type": "intersection",
+      "ele": 2153
     },
     {
       "id": "node_61",
-      "name": "Junction: Höllental",
-      "lat": 46.79596,
-      "lng": 10.495313,
-      "type": "intersection"
+      "name": "Junction: Valatschabfahrt",
+      "lat": 46.761808,
+      "lng": 10.503503,
+      "type": "intersection",
+      "ele": 2159
     },
     {
       "id": "node_62",
-      "name": "Junction: Höllental",
-      "lat": 46.799151,
-      "lng": 10.49957,
-      "type": "intersection"
+      "name": "Junction: Valatschabfahrt",
+      "lat": 46.762174,
+      "lng": 10.502749,
+      "type": "intersection",
+      "ele": 2164
     },
     {
       "id": "node_63",
-      "name": "Junction: Höllental",
-      "lat": 46.800991,
-      "lng": 10.501541,
-      "type": "intersection"
+      "name": "Höllental (Mid-Station / Hub)",
+      "lat": 46.801436,
+      "lng": 10.51062,
+      "type": "station",
+      "ele": 1898
     },
     {
       "id": "node_64",
-      "name": "Junction: Höllental",
-      "lat": 46.801143,
-      "lng": 10.504772,
-      "type": "intersection"
+      "name": "Höllental (Summit / Top)",
+      "lat": 46.795525,
+      "lng": 10.495529,
+      "type": "station",
+      "ele": 2304
     },
     {
       "id": "node_65",
-      "name": "Junction: Erlebnisabfahrt Haideralm",
-      "lat": 46.799595,
-      "lng": 10.504322,
-      "type": "intersection"
+      "name": "Haideralm – Schöneben (Base)",
+      "lat": 46.765538,
+      "lng": 10.53085,
+      "type": "station",
+      "ele": 1469
     },
     {
       "id": "node_66",
-      "name": "Junction: Erlebnisabfahrt Haideralm",
-      "lat": 46.787518,
-      "lng": 10.516217,
-      "type": "intersection"
+      "name": "Junction: Höllental",
+      "lat": 46.79596,
+      "lng": 10.495313,
+      "type": "intersection",
+      "ele": 2299
     },
     {
       "id": "node_67",
-      "name": "Junction: Erlebnisabfahrt Haideralm",
-      "lat": 46.782656,
-      "lng": 10.51958,
-      "type": "intersection"
+      "name": "Junction: Höllental",
+      "lat": 46.799151,
+      "lng": 10.49957,
+      "type": "intersection",
+      "ele": 2169
     },
     {
       "id": "node_68",
-      "name": "Junction: Erlebnisabfahrt Haideralm",
-      "lat": 46.773558,
-      "lng": 10.521646,
-      "type": "intersection"
+      "name": "Junction: Höllental",
+      "lat": 46.800991,
+      "lng": 10.501541,
+      "type": "intersection",
+      "ele": 2102
     },
     {
       "id": "node_69",
+      "name": "Junction: Höllental",
+      "lat": 46.801143,
+      "lng": 10.504772,
+      "type": "intersection",
+      "ele": 2012
+    },
+    {
+      "id": "node_70",
       "name": "Junction: Erlebnisabfahrt Haideralm",
-      "lat": 46.772534,
-      "lng": 10.522438,
-      "type": "intersection"
+      "lat": 46.799595,
+      "lng": 10.504322,
+      "type": "intersection",
+      "ele": 2038
     },
     {
       "id": "node_71",
-      "name": "Junction: Valatschabfahrt",
-      "lat": 46.762112,
-      "lng": 10.503953,
-      "type": "intersection"
+      "name": "Junction: Erlebnisabfahrt Haideralm",
+      "lat": 46.787518,
+      "lng": 10.516217,
+      "type": "intersection",
+      "ele": 1883
     },
     {
       "id": "node_72",
-      "name": "Junction: Valatschabfahrt",
-      "lat": 46.761855,
-      "lng": 10.505012,
-      "type": "intersection"
+      "name": "Junction: Erlebnisabfahrt Haideralm",
+      "lat": 46.782758,
+      "lng": 10.51949,
+      "type": "intersection",
+      "ele": 1825
     },
     {
       "id": "node_73",
-      "name": "Junction: 2: Jochabfahrt",
-      "lat": 46.806926,
-      "lng": 10.494007,
-      "type": "intersection"
+      "name": "Junction: Erlebnisabfahrt Haideralm",
+      "lat": 46.773558,
+      "lng": 10.521646,
+      "type": "intersection",
+      "ele": 1661
     },
     {
       "id": "node_74",
-      "name": "Junction: Funpark",
-      "lat": 46.799117,
-      "lng": 10.492585,
-      "type": "intersection"
+      "name": "Junction: Erlebnisabfahrt Haideralm",
+      "lat": 46.772534,
+      "lng": 10.522438,
+      "type": "intersection",
+      "ele": 1641
     },
     {
       "id": "node_75",
-      "name": "Junction: Funpark",
-      "lat": 46.800624,
-      "lng": 10.491091,
-      "type": "intersection"
-    },
-    {
-      "id": "node_76",
-      "name": "Junction: Schönebenabfahrt",
-      "lat": 46.799583,
-      "lng": 10.492707,
-      "type": "intersection"
+      "name": "Junction #76",
+      "lat": 46.783084,
+      "lng": 10.519195,
+      "type": "intersection",
+      "ele": 1829
     },
     {
       "id": "node_77",
-      "name": "Junction: Verbindung Bergbahn Schöneben Lift Fraiten",
-      "lat": 46.804715,
-      "lng": 10.490934,
-      "type": "intersection"
+      "name": "Junction: Valatschabfahrt",
+      "lat": 46.762112,
+      "lng": 10.503953,
+      "type": "intersection",
+      "ele": 2153
     },
     {
       "id": "node_78",
-      "name": "Junction: Verbindung Bergbahn Schöneben Lift Fraiten",
-      "lat": 46.804617,
-      "lng": 10.49048,
-      "type": "intersection"
+      "name": "Junction: Valatschabfahrt",
+      "lat": 46.761855,
+      "lng": 10.505012,
+      "type": "intersection",
+      "ele": 2145
     },
     {
       "id": "node_79",
-      "name": "Junction: Valatschabfahrt",
-      "lat": 46.762174,
-      "lng": 10.503617,
-      "type": "intersection"
+      "name": "Junction: 2: Jochabfahrt",
+      "lat": 46.806926,
+      "lng": 10.494007,
+      "type": "intersection",
+      "ele": 2069
     },
     {
       "id": "node_80",
-      "name": "Junction #81",
-      "lat": 46.804485,
-      "lng": 10.492404,
-      "type": "intersection"
+      "name": "Junction: Funpark",
+      "lat": 46.799117,
+      "lng": 10.492585,
+      "type": "intersection",
+      "ele": 2257
     },
     {
       "id": "node_81",
-      "name": "Junction #82",
-      "lat": 46.800576,
-      "lng": 10.477956,
-      "type": "intersection"
+      "name": "Junction: Funpark",
+      "lat": 46.800624,
+      "lng": 10.491091,
+      "type": "intersection",
+      "ele": 2210
     },
     {
       "id": "node_82",
-      "name": "Junction #83",
+      "name": "Junction: Schönebenabfahrt",
+      "lat": 46.799583,
+      "lng": 10.492707,
+      "type": "intersection",
+      "ele": 2249
+    },
+    {
+      "id": "node_83",
+      "name": "Junction: Verbindung Bergbahn Schöneben Lift Fraiten",
+      "lat": 46.804715,
+      "lng": 10.490934,
+      "type": "intersection",
+      "ele": 2118
+    },
+    {
+      "id": "node_84",
+      "name": "Junction: Verbindung Bergbahn Schöneben Lift Fraiten",
+      "lat": 46.804617,
+      "lng": 10.49048,
+      "type": "intersection",
+      "ele": 2118
+    },
+    {
+      "id": "node_85",
+      "name": "Junction: Valatschabfahrt",
+      "lat": 46.762174,
+      "lng": 10.503617,
+      "type": "intersection",
+      "ele": 2155
+    },
+    {
+      "id": "node_86",
+      "name": "Junction #87",
+      "lat": 46.804485,
+      "lng": 10.492404,
+      "type": "intersection",
+      "ele": 2129
+    },
+    {
+      "id": "node_87",
+      "name": "Junction #88",
+      "lat": 46.800576,
+      "lng": 10.477956,
+      "type": "intersection",
+      "ele": 1967
+    },
+    {
+      "id": "node_88",
+      "name": "Junction #89",
       "lat": 46.801039,
       "lng": 10.47607,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1940
     }
   ],
   "edges": [
     {
       "id": "lift_34714184",
-      "name": "Bergbahn Schöneben - Cabinovia Belpiano",
+      "name": "Reschen-Piz Schöneben / Cabinovia Piz-Belpiano",
       "type": "lift",
       "from": "node_0",
       "to": "node_1",
       "distance": 2.27,
-      "duration": 6,
-      "elevation": 499,
+      "duration": 7,
+      "elevation": 612,
       "geometry": [
         [
           46.821702,
@@ -697,7 +854,7 @@
       "to": "node_3",
       "distance": 1.32,
       "duration": 5,
-      "elevation": 290,
+      "elevation": 269,
       "geometry": [
         [
           46.80725,
@@ -775,7 +932,7 @@
       "to": "node_5",
       "distance": 1.01,
       "duration": 4,
-      "elevation": 222,
+      "elevation": 229,
       "geometry": [
         [
           46.804198,
@@ -833,7 +990,7 @@
       "to": "node_7",
       "distance": 1.3,
       "duration": 5,
-      "elevation": 286,
+      "elevation": 440,
       "geometry": [
         [
           46.801185,
@@ -911,7 +1068,7 @@
       "to": "node_8",
       "distance": 1.09,
       "duration": 4,
-      "elevation": 239,
+      "elevation": 362,
       "geometry": [
         [
           46.800984,
@@ -982,411 +1139,14 @@
       "operatingHours": "08:45-16:45"
     },
     {
-      "id": "lift_176967484",
-      "name": "Bergbahn Haideralm",
-      "type": "lift",
-      "from": "node_9",
-      "to": "node_10",
-      "distance": 2.13,
-      "duration": 5,
-      "elevation": 468,
-      "geometry": [
-        [
-          46.765278,
-          10.53185
-        ],
-        [
-          46.765217,
-          10.531454
-        ],
-        [
-          46.765059,
-          10.530413
-        ],
-        [
-          46.764783,
-          10.528607
-        ],
-        [
-          46.764574,
-          10.527239
-        ],
-        [
-          46.764322,
-          10.52559
-        ],
-        [
-          46.764021,
-          10.523614
-        ],
-        [
-          46.763696,
-          10.521488
-        ],
-        [
-          46.763366,
-          10.519326
-        ],
-        [
-          46.763141,
-          10.51785
-        ],
-        [
-          46.76302,
-          10.517052
-        ],
-        [
-          46.762765,
-          10.515381
-        ],
-        [
-          46.762443,
-          10.513272
-        ],
-        [
-          46.762244,
-          10.511969
-        ],
-        [
-          46.762044,
-          10.510662
-        ],
-        [
-          46.761815,
-          10.509156
-        ],
-        [
-          46.761503,
-          10.507114
-        ],
-        [
-          46.761494,
-          10.507054
-        ],
-        [
-          46.761205,
-          10.505164
-        ],
-        [
-          46.76112,
-          10.504602
-        ]
-      ],
-      "subtype": "gondola",
-      "bidirectional": true,
-      "operatingHours": "08:30-17:00"
-    },
-    {
-      "id": "lift_305032632",
-      "name": "Valatschlift",
-      "type": "lift",
-      "from": "node_11",
-      "to": "node_12",
-      "distance": 0.23,
-      "duration": 2,
-      "elevation": 50,
-      "geometry": [
-        [
-          46.762465,
-          10.504771
-        ],
-        [
-          46.762339,
-          10.502484
-        ],
-        [
-          46.762303,
-          10.501823
-        ]
-      ],
-      "subtype": "platter",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_326639942",
-      "name": "Lift 326639942",
-      "type": "lift",
-      "from": "node_15",
-      "to": "node_16",
-      "distance": 0.08,
-      "duration": 2,
-      "elevation": 17,
-      "geometry": [
-        [
-          46.804754,
-          10.491315
-        ],
-        [
-          46.804148,
-          10.491964
-        ]
-      ],
-      "subtype": "magic_carpet",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_326639943",
-      "name": "Lift 326639943",
-      "type": "lift",
-      "from": "node_16",
-      "to": "node_17",
-      "distance": 0.05,
-      "duration": 2,
-      "elevation": 11,
-      "geometry": [
-        [
-          46.804146,
-          10.491891
-        ],
-        [
-          46.80439,
-          10.491334
-        ]
-      ],
-      "subtype": "magic_carpet",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_326639944",
-      "name": "Lift 326639944",
-      "type": "lift",
-      "from": "node_18",
-      "to": "node_19",
-      "distance": 0.13,
-      "duration": 2,
-      "elevation": 28,
-      "geometry": [
-        [
-          46.804157,
-          10.490958
-        ],
-        [
-          46.803848,
-          10.4911
-        ],
-        [
-          46.803074,
-          10.491454
-        ]
-      ],
-      "subtype": "magic_carpet",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_326641566",
-      "name": "Lift 326641566",
-      "type": "lift",
-      "from": "node_20",
-      "to": "node_21",
-      "distance": 0.05,
-      "duration": 2,
-      "elevation": 11,
-      "geometry": [
-        [
-          46.761389,
-          10.503988
-        ],
-        [
-          46.761678,
-          10.503426
-        ]
-      ],
-      "subtype": "magic_carpet",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_622144578",
-      "name": "Höllental",
-      "type": "lift",
-      "from": "node_22",
-      "to": "node_23",
-      "distance": 1.32,
-      "duration": 3,
-      "elevation": 290,
-      "geometry": [
-        [
-          46.801419,
-          10.51052
-        ],
-        [
-          46.800958,
-          10.509347
-        ],
-        [
-          46.800331,
-          10.507751
-        ],
-        [
-          46.799467,
-          10.505554
-        ],
-        [
-          46.79813,
-          10.502153
-        ],
-        [
-          46.797207,
-          10.499806
-        ],
-        [
-          46.796195,
-          10.497233
-        ],
-        [
-          46.795763,
-          10.496134
-        ],
-        [
-          46.795525,
-          10.495529
-        ]
-      ],
-      "subtype": "gondola",
-      "bidirectional": true,
-      "operatingHours": "08:30-17:00"
-    },
-    {
-      "id": "lift_622144579",
-      "name": "Haideralm – Schöneben",
-      "type": "lift",
-      "from": "node_24",
-      "to": "node_22",
-      "distance": 4.31,
-      "duration": 11,
-      "elevation": 948,
-      "geometry": [
-        [
-          46.765645,
-          10.530801
-        ],
-        [
-          46.766455,
-          10.52981
-        ],
-        [
-          46.768383,
-          10.527446
-        ],
-        [
-          46.770074,
-          10.525372
-        ],
-        [
-          46.771056,
-          10.524168
-        ],
-        [
-          46.772132,
-          10.522849
-        ],
-        [
-          46.772438,
-          10.522474
-        ],
-        [
-          46.773438,
-          10.52212
-        ],
-        [
-          46.775332,
-          10.521349
-        ],
-        [
-          46.777127,
-          10.520617
-        ],
-        [
-          46.779036,
-          10.51984
-        ],
-        [
-          46.780487,
-          10.519249
-        ],
-        [
-          46.781866,
-          10.518688
-        ],
-        [
-          46.783702,
-          10.51794
-        ],
-        [
-          46.785586,
-          10.517173
-        ],
-        [
-          46.787316,
-          10.516468
-        ],
-        [
-          46.788805,
-          10.515862
-        ],
-        [
-          46.790643,
-          10.515113
-        ],
-        [
-          46.792826,
-          10.514223
-        ],
-        [
-          46.793871,
-          10.513798
-        ],
-        [
-          46.795789,
-          10.513017
-        ],
-        [
-          46.798355,
-          10.511971
-        ],
-        [
-          46.801032,
-          10.510881
-        ],
-        [
-          46.801276,
-          10.510782
-        ]
-      ],
-      "subtype": "gondola",
-      "bidirectional": true,
-      "operatingHours": "08:30-17:00"
-    },
-    {
-      "id": "lift_1464314589",
-      "name": "Lift 1464314589",
-      "type": "lift",
-      "from": "node_16",
-      "to": "node_25",
-      "distance": 0.06,
-      "duration": 2,
-      "elevation": 13,
-      "geometry": [
-        [
-          46.804283,
-          10.492325
-        ],
-        [
-          46.803925,
-          10.492909
-        ]
-      ],
-      "subtype": "magic_carpet",
-      "operatingHours": "08:45-16:45"
-    },
-    {
       "id": "piste_34714189_2",
       "name": "Zwölferkopf II",
       "type": "slope",
       "from": "node_8",
-      "to": "node_26",
-      "distance": 1.18,
+      "to": "node_9",
+      "distance": 1.12,
       "duration": 2,
-      "elevation": -188,
+      "elevation": -346,
       "geometry": [
         [
           46.791368,
@@ -1499,6 +1259,23 @@
         [
           46.800586,
           10.477341
+        ]
+      ],
+      "difficulty": "black"
+    },
+    {
+      "id": "piste_34714189_3",
+      "name": "Zwölferkopf II",
+      "type": "slope",
+      "from": "node_9",
+      "to": "node_10",
+      "distance": 0.06,
+      "duration": 1,
+      "elevation": -7,
+      "geometry": [
+        [
+          46.800586,
+          10.477341
         ],
         [
           46.80113,
@@ -1508,10 +1285,10 @@
       "difficulty": "black"
     },
     {
-      "id": "piste_34714189_3",
+      "id": "piste_34714189_4",
       "name": "Zwölferkopf II",
       "type": "slope",
-      "from": "node_26",
+      "from": "node_10",
       "to": "node_6",
       "distance": 0.06,
       "duration": 1,
@@ -1537,10 +1314,10 @@
       "name": "Hütteltal",
       "type": "slope",
       "from": "node_7",
-      "to": "node_27",
+      "to": "node_11",
       "distance": 0.17,
       "duration": 1,
-      "elevation": -27,
+      "elevation": -62,
       "geometry": [
         [
           46.79409,
@@ -1557,11 +1334,11 @@
       "id": "piste_34714191_2",
       "name": "Hütteltal",
       "type": "slope",
-      "from": "node_27",
-      "to": "node_28",
+      "from": "node_11",
+      "to": "node_12",
       "distance": 0.46,
       "duration": 1,
-      "elevation": -73,
+      "elevation": -130,
       "geometry": [
         [
           46.795583,
@@ -1590,11 +1367,11 @@
       "id": "piste_34714191_3",
       "name": "Hütteltal",
       "type": "slope",
-      "from": "node_28",
-      "to": "node_29",
+      "from": "node_12",
+      "to": "node_13",
       "distance": 0.08,
       "duration": 1,
-      "elevation": -12,
+      "elevation": -31,
       "geometry": [
         [
           46.798764,
@@ -1611,11 +1388,11 @@
       "id": "piste_34714191_4",
       "name": "Hütteltal",
       "type": "slope",
-      "from": "node_29",
-      "to": "node_30",
+      "from": "node_13",
+      "to": "node_14",
       "distance": 0.18,
       "duration": 1,
-      "elevation": -28,
+      "elevation": -69,
       "geometry": [
         [
           46.799027,
@@ -1636,11 +1413,11 @@
       "id": "piste_34714191_5",
       "name": "Hütteltal",
       "type": "slope",
-      "from": "node_30",
-      "to": "node_31",
+      "from": "node_14",
+      "to": "node_15",
       "distance": 0.33,
       "duration": 1,
-      "elevation": -52,
+      "elevation": -114,
       "geometry": [
         [
           46.799494,
@@ -1673,11 +1450,11 @@
       "id": "piste_34714191_7",
       "name": "Hütteltal",
       "type": "slope",
-      "from": "node_31",
-      "to": "node_26",
+      "from": "node_15",
+      "to": "node_10",
       "distance": 0.1,
       "duration": 1,
-      "elevation": -16,
+      "elevation": -25,
       "geometry": [
         [
           46.800569,
@@ -1694,11 +1471,11 @@
       "id": "piste_34714192_0",
       "name": "Rojenabfahrt",
       "type": "slope",
-      "from": "node_28",
-      "to": "node_32",
+      "from": "node_12",
+      "to": "node_16",
       "distance": 0.06,
       "duration": 1,
-      "elevation": -9,
+      "elevation": -23,
       "geometry": [
         [
           46.798764,
@@ -1715,11 +1492,11 @@
       "id": "piste_34714192_2",
       "name": "Rojenabfahrt",
       "type": "slope",
-      "from": "node_32",
-      "to": "node_33",
+      "from": "node_16",
+      "to": "node_17",
       "distance": 0.26,
       "duration": 1,
-      "elevation": -41,
+      "elevation": -74,
       "geometry": [
         [
           46.799416,
@@ -1748,11 +1525,11 @@
       "id": "piste_34714192_3",
       "name": "Rojenabfahrt",
       "type": "slope",
-      "from": "node_33",
-      "to": "node_26",
+      "from": "node_17",
+      "to": "node_10",
       "distance": 0.41,
       "duration": 1,
-      "elevation": -65,
+      "elevation": -142,
       "geometry": [
         [
           46.800202,
@@ -1793,7 +1570,7 @@
       "id": "piste_34714192_4",
       "name": "Rojenabfahrt",
       "type": "slope",
-      "from": "node_26",
+      "from": "node_10",
       "to": "node_6",
       "distance": 0.06,
       "duration": 1,
@@ -1819,10 +1596,10 @@
       "name": "Zehnerabfahrt",
       "type": "slope",
       "from": "node_5",
-      "to": "node_34",
+      "to": "node_18",
       "distance": 0.17,
       "duration": 1,
-      "elevation": -27,
+      "elevation": -38,
       "geometry": [
         [
           46.795385,
@@ -1839,11 +1616,11 @@
       "id": "piste_34714193_2",
       "name": "Zehnerabfahrt",
       "type": "slope",
-      "from": "node_34",
-      "to": "node_35",
+      "from": "node_18",
+      "to": "node_19",
       "distance": 0.28,
       "duration": 1,
-      "elevation": -44,
+      "elevation": -61,
       "geometry": [
         [
           46.796715,
@@ -1860,11 +1637,11 @@
       "id": "piste_34714193_3",
       "name": "Zehnerabfahrt",
       "type": "slope",
-      "from": "node_35",
-      "to": "node_36",
+      "from": "node_19",
+      "to": "node_20",
       "distance": 0.1,
       "duration": 1,
-      "elevation": -16,
+      "elevation": -35,
       "geometry": [
         [
           46.799132,
@@ -1885,11 +1662,11 @@
       "id": "piste_34714193_5",
       "name": "Zehnerabfahrt",
       "type": "slope",
-      "from": "node_36",
+      "from": "node_20",
       "to": "node_4",
       "distance": 0.45,
       "duration": 1,
-      "elevation": -72,
+      "elevation": -95,
       "geometry": [
         [
           46.800191,
@@ -1915,10 +1692,10 @@
       "name": "Aussichtsabfahrt",
       "type": "slope",
       "from": "node_5",
-      "to": "node_37",
-      "distance": 0.05,
+      "to": "node_21",
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -9,
       "geometry": [
         [
           46.795477,
@@ -1935,11 +1712,11 @@
       "id": "piste_34714194_2",
       "name": "Aussichtsabfahrt",
       "type": "slope",
-      "from": "node_37",
-      "to": "node_38",
+      "from": "node_21",
+      "to": "node_22",
       "distance": 0.5,
       "duration": 1,
-      "elevation": -80,
+      "elevation": -108,
       "geometry": [
         [
           46.795636,
@@ -1968,11 +1745,11 @@
       "id": "piste_34714194_3",
       "name": "Aussichtsabfahrt",
       "type": "slope",
-      "from": "node_38",
-      "to": "node_39",
+      "from": "node_22",
+      "to": "node_23",
       "distance": 0.1,
       "duration": 1,
-      "elevation": -16,
+      "elevation": -18,
       "geometry": [
         [
           46.799935,
@@ -1989,11 +1766,11 @@
       "id": "piste_34714194_4",
       "name": "Aussichtsabfahrt",
       "type": "slope",
-      "from": "node_39",
-      "to": "node_40",
+      "from": "node_23",
+      "to": "node_24",
       "distance": 0.11,
       "duration": 1,
-      "elevation": -17,
+      "elevation": -20,
       "geometry": [
         [
           46.800769,
@@ -2010,11 +1787,11 @@
       "id": "piste_34714194_5",
       "name": "Aussichtsabfahrt",
       "type": "slope",
-      "from": "node_40",
-      "to": "node_41",
+      "from": "node_24",
+      "to": "node_25",
       "distance": 0.16,
       "duration": 1,
-      "elevation": -25,
+      "elevation": -43,
       "geometry": [
         [
           46.801749,
@@ -2035,11 +1812,11 @@
       "id": "piste_34714194_6",
       "name": "Aussichtsabfahrt",
       "type": "slope",
-      "from": "node_41",
-      "to": "node_42",
+      "from": "node_25",
+      "to": "node_26",
       "distance": 0.09,
       "duration": 1,
-      "elevation": -14,
+      "elevation": -24,
       "geometry": [
         [
           46.803156,
@@ -2056,11 +1833,11 @@
       "id": "piste_34714194_7",
       "name": "Aussichtsabfahrt",
       "type": "slope",
-      "from": "node_42",
+      "from": "node_26",
       "to": "node_4",
       "distance": 0.05,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -7,
       "geometry": [
         [
           46.803937,
@@ -2077,11 +1854,11 @@
       "id": "piste_34714195_0",
       "name": "Jochabfahrt",
       "type": "slope",
-      "from": "node_43",
-      "to": "node_44",
+      "from": "node_27",
+      "to": "node_28",
       "distance": 0.24,
       "duration": 1,
-      "elevation": -38,
+      "elevation": -50,
       "geometry": [
         [
           46.797648,
@@ -2102,11 +1879,11 @@
       "id": "piste_34714195_3",
       "name": "Jochabfahrt",
       "type": "slope",
-      "from": "node_44",
-      "to": "node_45",
-      "distance": 0.05,
+      "from": "node_28",
+      "to": "node_29",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -12,
       "geometry": [
         [
           46.800096,
@@ -2123,11 +1900,11 @@
       "id": "piste_34714195_4",
       "name": "Jochabfahrt",
       "type": "slope",
-      "from": "node_45",
-      "to": "node_25",
+      "from": "node_29",
+      "to": "node_30",
       "distance": 0.44,
       "duration": 1,
-      "elevation": -70,
+      "elevation": -86,
       "geometry": [
         [
           46.800355,
@@ -2156,11 +1933,11 @@
       "id": "piste_34714195_5",
       "name": "Jochabfahrt",
       "type": "slope",
-      "from": "node_25",
-      "to": "node_46",
+      "from": "node_30",
+      "to": "node_31",
       "distance": 0.23,
       "duration": 1,
-      "elevation": -36,
+      "elevation": -52,
       "geometry": [
         [
           46.804155,
@@ -2181,11 +1958,11 @@
       "id": "piste_34714195_7",
       "name": "Jochabfahrt",
       "type": "slope",
-      "from": "node_46",
-      "to": "node_47",
+      "from": "node_31",
+      "to": "node_32",
       "distance": 0.06,
       "duration": 1,
-      "elevation": -9,
+      "elevation": -22,
       "geometry": [
         [
           46.806361,
@@ -2202,11 +1979,11 @@
       "id": "piste_34714196_0",
       "name": "2: Jochabfahrt;Abzweig 1:Talabfahrt Schöneben",
       "type": "slope",
-      "from": "node_25",
-      "to": "node_48",
+      "from": "node_30",
+      "to": "node_33",
       "distance": 0.13,
       "duration": 1,
-      "elevation": -20,
+      "elevation": -30,
       "geometry": [
         [
           46.804155,
@@ -2223,11 +2000,11 @@
       "id": "piste_34714198_1",
       "name": "Jochabfahrt",
       "type": "slope",
-      "from": "node_37",
-      "to": "node_49",
-      "distance": 0.05,
+      "from": "node_21",
+      "to": "node_34",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -9,
       "geometry": [
         [
           46.795826,
@@ -2244,11 +2021,11 @@
       "id": "piste_34714198_2",
       "name": "Jochabfahrt",
       "type": "slope",
-      "from": "node_49",
-      "to": "node_43",
+      "from": "node_34",
+      "to": "node_27",
       "distance": 0.18,
       "duration": 1,
-      "elevation": -28,
+      "elevation": -33,
       "geometry": [
         [
           46.796053,
@@ -2277,7 +2054,7 @@
       "to": "node_3",
       "distance": 0.28,
       "duration": 1,
-      "elevation": -44,
+      "elevation": -48,
       "geometry": [
         [
           46.79409,
@@ -2303,10 +2080,10 @@
       "name": "Jochabfahrt",
       "type": "slope",
       "from": "node_3",
-      "to": "node_49",
+      "to": "node_34",
       "distance": 0.05,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -13,
       "geometry": [
         [
           46.795599,
@@ -2323,11 +2100,11 @@
       "id": "piste_34714200_0",
       "name": "Zehnerabfahrt",
       "type": "slope",
-      "from": "node_27",
-      "to": "node_34",
+      "from": "node_11",
+      "to": "node_18",
       "distance": 0.14,
       "duration": 1,
-      "elevation": -22,
+      "elevation": -19,
       "geometry": [
         [
           46.795583,
@@ -2348,11 +2125,11 @@
       "id": "piste_34714202_2",
       "name": "Talabfahrt Schöneben",
       "type": "slope",
-      "from": "node_50",
-      "to": "node_51",
+      "from": "node_35",
+      "to": "node_36",
       "distance": 0.09,
       "duration": 1,
-      "elevation": -14,
+      "elevation": -24,
       "geometry": [
         [
           46.807176,
@@ -2373,11 +2150,11 @@
       "id": "piste_34714202_3",
       "name": "Talabfahrt Schöneben",
       "type": "slope",
-      "from": "node_51",
+      "from": "node_36",
       "to": "node_0",
       "distance": 3.08,
       "duration": 5,
-      "elevation": -492,
+      "elevation": -543,
       "geometry": [
         [
           46.807921,
@@ -2647,10 +2424,10 @@
       "name": "Schönebenabfahrt",
       "type": "slope",
       "from": "node_3",
-      "to": "node_52",
+      "to": "node_37",
       "distance": 0.13,
       "duration": 1,
-      "elevation": -20,
+      "elevation": -29,
       "geometry": [
         [
           46.795474,
@@ -2667,11 +2444,11 @@
       "id": "piste_34749190_1",
       "name": "Schönebenabfahrt",
       "type": "slope",
-      "from": "node_52",
-      "to": "node_53",
+      "from": "node_37",
+      "to": "node_38",
       "distance": 0.1,
       "duration": 1,
-      "elevation": -16,
+      "elevation": -22,
       "geometry": [
         [
           46.796504,
@@ -2688,11 +2465,11 @@
       "id": "piste_34749190_2",
       "name": "Schönebenabfahrt",
       "type": "slope",
-      "from": "node_53",
-      "to": "node_54",
+      "from": "node_38",
+      "to": "node_39",
       "distance": 0.35,
       "duration": 1,
-      "elevation": -56,
+      "elevation": -59,
       "geometry": [
         [
           46.797379,
@@ -2713,11 +2490,11 @@
       "id": "piste_34749190_3",
       "name": "Schönebenabfahrt",
       "type": "slope",
-      "from": "node_54",
-      "to": "node_47",
+      "from": "node_39",
+      "to": "node_32",
       "distance": 0.73,
-      "duration": 1,
-      "elevation": -116,
+      "duration": 2,
+      "elevation": -158,
       "geometry": [
         [
           46.800549,
@@ -2771,19 +2548,15 @@
       "difficulty": "blue"
     },
     {
-      "id": "piste_76845930_1",
-      "name": "Piste 76845930",
+      "id": "piste_76845930_2",
+      "name": "",
       "type": "slope",
-      "from": "node_55",
-      "to": "node_56",
-      "distance": 0.45,
+      "from": "node_40",
+      "to": "node_41",
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -72,
+      "elevation": -7,
       "geometry": [
-        [
-          46.787151,
-          10.516471
-        ],
         [
           46.786938,
           10.51659
@@ -2791,19 +2564,41 @@
         [
           46.786728,
           10.516644
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_76845930_3",
+      "name": "",
+      "type": "slope",
+      "from": "node_41",
+      "to": "node_42",
+      "distance": 0.04,
+      "duration": 1,
+      "elevation": -6,
+      "geometry": [
+        [
+          46.786728,
+          10.516644
         ],
         [
           46.786372,
           10.516899
-        ],
-        [
-          46.786262,
-          10.517026
-        ],
-        [
-          46.786153,
-          10.517262
-        ],
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_76845930_7",
+      "name": "",
+      "type": "slope",
+      "from": "node_42",
+      "to": "node_43",
+      "distance": 0.03,
+      "duration": 1,
+      "elevation": -5,
+      "geometry": [
         [
           46.786057,
           10.517414
@@ -2811,11 +2606,20 @@
         [
           46.785858,
           10.517648
-        ],
-        [
-          46.785751,
-          10.517805
-        ],
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_76845930_10",
+      "name": "",
+      "type": "slope",
+      "from": "node_43",
+      "to": "node_44",
+      "distance": 0.02,
+      "duration": 1,
+      "elevation": -4,
+      "geometry": [
         [
           46.78562,
           10.517944
@@ -2823,11 +2627,20 @@
         [
           46.785429,
           10.518088
-        ],
-        [
-          46.785238,
-          10.518181
-        ],
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_76845930_13",
+      "name": "",
+      "type": "slope",
+      "from": "node_44",
+      "to": "node_45",
+      "distance": 0.02,
+      "duration": 1,
+      "elevation": -15,
+      "geometry": [
         [
           46.785035,
           10.518244
@@ -2835,19 +2648,20 @@
         [
           46.784868,
           10.518365
-        ],
-        [
-          46.784779,
-          10.518446
-        ],
-        [
-          46.78462,
-          10.518415
-        ],
-        [
-          46.784499,
-          10.518398
-        ],
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_76845930_18",
+      "name": "",
+      "type": "slope",
+      "from": "node_45",
+      "to": "node_46",
+      "distance": 0.02,
+      "duration": 1,
+      "elevation": -3,
+      "geometry": [
         [
           46.784364,
           10.518468
@@ -2855,15 +2669,20 @@
         [
           46.784211,
           10.518578
-        ],
-        [
-          46.784023,
-          10.518683
-        ],
-        [
-          46.783889,
-          10.518764
-        ],
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_76845930_22",
+      "name": "",
+      "type": "slope",
+      "from": "node_46",
+      "to": "node_47",
+      "distance": 0.03,
+      "duration": 1,
+      "elevation": -14,
+      "geometry": [
         [
           46.783808,
           10.518822
@@ -2876,14 +2695,109 @@
       "difficulty": "blue"
     },
     {
+      "id": "lift_176967484",
+      "name": "Bergbahn Haideralm",
+      "type": "lift",
+      "from": "node_48",
+      "to": "node_49",
+      "distance": 2.13,
+      "duration": 6,
+      "elevation": 686,
+      "geometry": [
+        [
+          46.765278,
+          10.53185
+        ],
+        [
+          46.765217,
+          10.531454
+        ],
+        [
+          46.765059,
+          10.530413
+        ],
+        [
+          46.764783,
+          10.528607
+        ],
+        [
+          46.764574,
+          10.527239
+        ],
+        [
+          46.764322,
+          10.52559
+        ],
+        [
+          46.764021,
+          10.523614
+        ],
+        [
+          46.763696,
+          10.521488
+        ],
+        [
+          46.763366,
+          10.519326
+        ],
+        [
+          46.763141,
+          10.51785
+        ],
+        [
+          46.76302,
+          10.517052
+        ],
+        [
+          46.762765,
+          10.515381
+        ],
+        [
+          46.762443,
+          10.513272
+        ],
+        [
+          46.762244,
+          10.511969
+        ],
+        [
+          46.762044,
+          10.510662
+        ],
+        [
+          46.761815,
+          10.509156
+        ],
+        [
+          46.761503,
+          10.507114
+        ],
+        [
+          46.761494,
+          10.507054
+        ],
+        [
+          46.761205,
+          10.505164
+        ],
+        [
+          46.76112,
+          10.504602
+        ]
+      ],
+      "subtype": "gondola",
+      "bidirectional": true,
+      "operatingHours": "08:30-17:00"
+    },
+    {
       "id": "piste_244840614_2",
       "name": "Talabfahrt Haideralm",
       "type": "slope",
-      "from": "node_10",
-      "to": "node_57",
+      "from": "node_49",
+      "to": "node_50",
       "distance": 2.25,
-      "duration": 3,
-      "elevation": -360,
+      "duration": 4,
+      "elevation": -493,
       "geometry": [
         [
           46.761251,
@@ -3108,11 +3022,11 @@
       "id": "piste_244840614_5",
       "name": "Talabfahrt Haideralm",
       "type": "slope",
-      "from": "node_57",
-      "to": "node_58",
+      "from": "node_50",
+      "to": "node_51",
       "distance": 0.64,
       "duration": 1,
-      "elevation": -102,
+      "elevation": -169,
       "geometry": [
         [
           46.76253,
@@ -3157,11 +3071,11 @@
       "id": "piste_244840614_6",
       "name": "Talabfahrt Haideralm",
       "type": "slope",
-      "from": "node_58",
-      "to": "node_59",
+      "from": "node_51",
+      "to": "node_52",
       "distance": 0.09,
       "duration": 1,
-      "elevation": -14,
+      "elevation": -27,
       "geometry": [
         [
           46.765326,
@@ -3175,14 +3089,132 @@
       "difficulty": "red"
     },
     {
+      "id": "lift_305032632",
+      "name": "Valatschlift",
+      "type": "lift",
+      "from": "node_53",
+      "to": "node_54",
+      "distance": 0.23,
+      "duration": 2,
+      "elevation": 47,
+      "geometry": [
+        [
+          46.762465,
+          10.504771
+        ],
+        [
+          46.762339,
+          10.502484
+        ],
+        [
+          46.762303,
+          10.501823
+        ]
+      ],
+      "subtype": "platter",
+      "operatingHours": "08:45-16:45"
+    },
+    {
+      "id": "lift_326639942",
+      "name": "",
+      "type": "lift",
+      "from": "node_55",
+      "to": "node_56",
+      "distance": 0.08,
+      "duration": 2,
+      "elevation": 12,
+      "geometry": [
+        [
+          46.804754,
+          10.491315
+        ],
+        [
+          46.804148,
+          10.491964
+        ]
+      ],
+      "subtype": "magic_carpet",
+      "operatingHours": "08:45-16:45"
+    },
+    {
+      "id": "lift_326639943",
+      "name": "",
+      "type": "lift",
+      "from": "node_56",
+      "to": "node_57",
+      "distance": 0.05,
+      "duration": 2,
+      "elevation": 2,
+      "geometry": [
+        [
+          46.804146,
+          10.491891
+        ],
+        [
+          46.80439,
+          10.491334
+        ]
+      ],
+      "subtype": "magic_carpet",
+      "operatingHours": "08:45-16:45"
+    },
+    {
+      "id": "lift_326639944",
+      "name": "",
+      "type": "lift",
+      "from": "node_58",
+      "to": "node_59",
+      "distance": 0.13,
+      "duration": 2,
+      "elevation": 25,
+      "geometry": [
+        [
+          46.804157,
+          10.490958
+        ],
+        [
+          46.803848,
+          10.4911
+        ],
+        [
+          46.803074,
+          10.491454
+        ]
+      ],
+      "subtype": "magic_carpet",
+      "operatingHours": "08:45-16:45"
+    },
+    {
+      "id": "lift_326641566",
+      "name": "",
+      "type": "lift",
+      "from": "node_60",
+      "to": "node_61",
+      "distance": 0.05,
+      "duration": 2,
+      "elevation": 6,
+      "geometry": [
+        [
+          46.761389,
+          10.503988
+        ],
+        [
+          46.761678,
+          10.503426
+        ]
+      ],
+      "subtype": "magic_carpet",
+      "operatingHours": "08:45-16:45"
+    },
+    {
       "id": "piste_584687463_2",
       "name": "Valatschabfahrt",
       "type": "slope",
-      "from": "node_60",
-      "to": "node_21",
-      "distance": 0.05,
+      "from": "node_62",
+      "to": "node_61",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -5,
       "geometry": [
         [
           46.762073,
@@ -3196,14 +3228,176 @@
       "difficulty": "blue"
     },
     {
+      "id": "lift_622144578",
+      "name": "Höllental",
+      "type": "lift",
+      "from": "node_63",
+      "to": "node_64",
+      "distance": 1.32,
+      "duration": 4,
+      "elevation": 406,
+      "geometry": [
+        [
+          46.801419,
+          10.51052
+        ],
+        [
+          46.800958,
+          10.509347
+        ],
+        [
+          46.800331,
+          10.507751
+        ],
+        [
+          46.799467,
+          10.505554
+        ],
+        [
+          46.79813,
+          10.502153
+        ],
+        [
+          46.797207,
+          10.499806
+        ],
+        [
+          46.796195,
+          10.497233
+        ],
+        [
+          46.795763,
+          10.496134
+        ],
+        [
+          46.795525,
+          10.495529
+        ]
+      ],
+      "subtype": "gondola",
+      "bidirectional": true,
+      "operatingHours": "08:30-17:00"
+    },
+    {
+      "id": "lift_622144579",
+      "name": "Haideralm – Schöneben",
+      "type": "lift",
+      "from": "node_65",
+      "to": "node_63",
+      "distance": 4.31,
+      "duration": 12,
+      "elevation": 429,
+      "geometry": [
+        [
+          46.765645,
+          10.530801
+        ],
+        [
+          46.766455,
+          10.52981
+        ],
+        [
+          46.768383,
+          10.527446
+        ],
+        [
+          46.770074,
+          10.525372
+        ],
+        [
+          46.771056,
+          10.524168
+        ],
+        [
+          46.772132,
+          10.522849
+        ],
+        [
+          46.772438,
+          10.522474
+        ],
+        [
+          46.773438,
+          10.52212
+        ],
+        [
+          46.775332,
+          10.521349
+        ],
+        [
+          46.777127,
+          10.520617
+        ],
+        [
+          46.779036,
+          10.51984
+        ],
+        [
+          46.780487,
+          10.519249
+        ],
+        [
+          46.781866,
+          10.518688
+        ],
+        [
+          46.783702,
+          10.51794
+        ],
+        [
+          46.785586,
+          10.517173
+        ],
+        [
+          46.787316,
+          10.516468
+        ],
+        [
+          46.788805,
+          10.515862
+        ],
+        [
+          46.790643,
+          10.515113
+        ],
+        [
+          46.792826,
+          10.514223
+        ],
+        [
+          46.793871,
+          10.513798
+        ],
+        [
+          46.795789,
+          10.513017
+        ],
+        [
+          46.798355,
+          10.511971
+        ],
+        [
+          46.801032,
+          10.510881
+        ],
+        [
+          46.801276,
+          10.510782
+        ]
+      ],
+      "subtype": "gondola",
+      "bidirectional": true,
+      "operatingHours": "08:30-17:00"
+    },
+    {
       "id": "piste_641547334_0",
       "name": "Höllental",
       "type": "slope",
       "from": "node_3",
-      "to": "node_61",
+      "to": "node_66",
       "distance": 0.18,
       "duration": 1,
-      "elevation": -28,
+      "elevation": -34,
       "geometry": [
         [
           46.795474,
@@ -3220,11 +3414,11 @@
       "id": "piste_641547334_1",
       "name": "Höllental",
       "type": "slope",
-      "from": "node_61",
-      "to": "node_62",
+      "from": "node_66",
+      "to": "node_67",
       "distance": 0.51,
       "duration": 1,
-      "elevation": -81,
+      "elevation": -130,
       "geometry": [
         [
           46.79596,
@@ -3257,11 +3451,11 @@
       "id": "piste_641547334_2",
       "name": "Höllental",
       "type": "slope",
-      "from": "node_62",
-      "to": "node_63",
+      "from": "node_67",
+      "to": "node_68",
       "distance": 0.26,
       "duration": 1,
-      "elevation": -41,
+      "elevation": -67,
       "geometry": [
         [
           46.799151,
@@ -3286,11 +3480,11 @@
       "id": "piste_641547334_3",
       "name": "Höllental",
       "type": "slope",
-      "from": "node_63",
-      "to": "node_64",
+      "from": "node_68",
+      "to": "node_69",
       "distance": 0.25,
       "duration": 1,
-      "elevation": -40,
+      "elevation": -90,
       "geometry": [
         [
           46.800991,
@@ -3315,11 +3509,11 @@
       "id": "piste_641547334_4",
       "name": "Höllental",
       "type": "slope",
-      "from": "node_64",
-      "to": "node_22",
+      "from": "node_69",
+      "to": "node_63",
       "distance": 0.5,
       "duration": 1,
-      "elevation": -80,
+      "elevation": -114,
       "geometry": [
         [
           46.801143,
@@ -3368,11 +3562,11 @@
       "id": "piste_659916230_0",
       "name": "Erlebnisabfahrt Haideralm",
       "type": "slope",
-      "from": "node_63",
-      "to": "node_65",
+      "from": "node_68",
+      "to": "node_70",
       "distance": 0.25,
       "duration": 1,
-      "elevation": -40,
+      "elevation": -64,
       "geometry": [
         [
           46.800991,
@@ -3425,11 +3619,11 @@
       "id": "piste_659916230_3",
       "name": "Erlebnisabfahrt Haideralm",
       "type": "slope",
-      "from": "node_65",
-      "to": "node_66",
+      "from": "node_70",
+      "to": "node_71",
       "distance": 1.71,
-      "duration": 3,
-      "elevation": -273,
+      "duration": 4,
+      "elevation": -155,
       "geometry": [
         [
           46.799416,
@@ -3686,11 +3880,11 @@
       "id": "piste_659916230_4",
       "name": "Erlebnisabfahrt Haideralm",
       "type": "slope",
-      "from": "node_66",
-      "to": "node_55",
-      "distance": 0.05,
+      "from": "node_71",
+      "to": "node_40",
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -3,
       "geometry": [
         [
           46.787518,
@@ -3707,11 +3901,11 @@
       "id": "piste_659916230_7",
       "name": "Erlebnisabfahrt Haideralm",
       "type": "slope",
-      "from": "node_55",
-      "to": "node_56",
-      "distance": 0.45,
+      "from": "node_40",
+      "to": "node_41",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -72,
+      "elevation": -7,
       "geometry": [
         [
           46.787151,
@@ -3720,7 +3914,20 @@
         [
           46.786938,
           10.51659
-        ],
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_659916230_9",
+      "name": "Erlebnisabfahrt Haideralm",
+      "type": "slope",
+      "from": "node_41",
+      "to": "node_42",
+      "distance": 0.04,
+      "duration": 1,
+      "elevation": -6,
+      "geometry": [
         [
           46.786728,
           10.516644
@@ -3728,111 +3935,6 @@
         [
           46.786372,
           10.516899
-        ],
-        [
-          46.786262,
-          10.517026
-        ],
-        [
-          46.786153,
-          10.517262
-        ],
-        [
-          46.786057,
-          10.517414
-        ],
-        [
-          46.785858,
-          10.517648
-        ],
-        [
-          46.785751,
-          10.517805
-        ],
-        [
-          46.78562,
-          10.517944
-        ],
-        [
-          46.785429,
-          10.518088
-        ],
-        [
-          46.785238,
-          10.518181
-        ],
-        [
-          46.785035,
-          10.518244
-        ],
-        [
-          46.784868,
-          10.518365
-        ],
-        [
-          46.784779,
-          10.518446
-        ],
-        [
-          46.78462,
-          10.518415
-        ],
-        [
-          46.784499,
-          10.518398
-        ],
-        [
-          46.784364,
-          10.518468
-        ],
-        [
-          46.784211,
-          10.518578
-        ],
-        [
-          46.784023,
-          10.518683
-        ],
-        [
-          46.783889,
-          10.518764
-        ],
-        [
-          46.783808,
-          10.518822
-        ],
-        [
-          46.78358,
-          10.518991
-        ]
-      ],
-      "difficulty": "blue"
-    },
-    {
-      "id": "piste_659916230_10",
-      "name": "Erlebnisabfahrt Haideralm",
-      "type": "slope",
-      "from": "node_56",
-      "to": "node_67",
-      "distance": 0.07,
-      "duration": 1,
-      "elevation": -11,
-      "geometry": [
-        [
-          46.783281,
-          10.519132
-        ],
-        [
-          46.783084,
-          10.519195
-        ],
-        [
-          46.782877,
-          10.519391
-        ],
-        [
-          46.782749,
-          10.519513
         ]
       ],
       "difficulty": "blue"
@@ -3841,11 +3943,137 @@
       "id": "piste_659916230_13",
       "name": "Erlebnisabfahrt Haideralm",
       "type": "slope",
-      "from": "node_67",
-      "to": "node_68",
+      "from": "node_42",
+      "to": "node_43",
+      "distance": 0.03,
+      "duration": 1,
+      "elevation": -5,
+      "geometry": [
+        [
+          46.786057,
+          10.517414
+        ],
+        [
+          46.785858,
+          10.517648
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_659916230_16",
+      "name": "Erlebnisabfahrt Haideralm",
+      "type": "slope",
+      "from": "node_43",
+      "to": "node_44",
+      "distance": 0.02,
+      "duration": 1,
+      "elevation": -4,
+      "geometry": [
+        [
+          46.78562,
+          10.517944
+        ],
+        [
+          46.785429,
+          10.518088
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_659916230_19",
+      "name": "Erlebnisabfahrt Haideralm",
+      "type": "slope",
+      "from": "node_44",
+      "to": "node_45",
+      "distance": 0.02,
+      "duration": 1,
+      "elevation": -15,
+      "geometry": [
+        [
+          46.785035,
+          10.518244
+        ],
+        [
+          46.784868,
+          10.518365
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_659916230_24",
+      "name": "Erlebnisabfahrt Haideralm",
+      "type": "slope",
+      "from": "node_45",
+      "to": "node_46",
+      "distance": 0.02,
+      "duration": 1,
+      "elevation": -3,
+      "geometry": [
+        [
+          46.784364,
+          10.518468
+        ],
+        [
+          46.784211,
+          10.518578
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_659916230_27",
+      "name": "Erlebnisabfahrt Haideralm",
+      "type": "slope",
+      "from": "node_46",
+      "to": "node_47",
+      "distance": 0.01,
+      "duration": 1,
+      "elevation": -14,
+      "geometry": [
+        [
+          46.783889,
+          10.518764
+        ],
+        [
+          46.783808,
+          10.518822
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_659916230_31",
+      "name": "Erlebnisabfahrt Haideralm",
+      "type": "slope",
+      "from": "node_47",
+      "to": "node_72",
+      "distance": 0.02,
+      "duration": 1,
+      "elevation": -1,
+      "geometry": [
+        [
+          46.783281,
+          10.519132
+        ],
+        [
+          46.783084,
+          10.519195
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_659916230_36",
+      "name": "Erlebnisabfahrt Haideralm",
+      "type": "slope",
+      "from": "node_72",
+      "to": "node_73",
       "distance": 1.04,
       "duration": 2,
-      "elevation": -166,
+      "elevation": -164,
       "geometry": [
         [
           46.782568,
@@ -3943,14 +4171,14 @@
       "difficulty": "blue"
     },
     {
-      "id": "piste_659916230_15",
+      "id": "piste_659916230_38",
       "name": "Erlebnisabfahrt Haideralm",
       "type": "slope",
-      "from": "node_68",
-      "to": "node_69",
+      "from": "node_73",
+      "to": "node_74",
       "distance": 0.11,
       "duration": 1,
-      "elevation": -17,
+      "elevation": -20,
       "geometry": [
         [
           46.773476,
@@ -3971,11 +4199,11 @@
       "id": "piste_659916231_0",
       "name": "Schönebenabfahrt",
       "type": "slope",
-      "from": "node_61",
-      "to": "node_52",
+      "from": "node_66",
+      "to": "node_37",
       "distance": 0.12,
       "duration": 1,
-      "elevation": -19,
+      "elevation": 5,
       "geometry": [
         [
           46.79596,
@@ -3992,11 +4220,11 @@
       "id": "piste_659916232_0",
       "name": "12: Erlebnisabfahrt Haideralm",
       "type": "slope",
-      "from": "node_68",
-      "to": "node_69",
+      "from": "node_73",
+      "to": "node_74",
       "distance": 0.12,
       "duration": 1,
-      "elevation": -19,
+      "elevation": -20,
       "geometry": [
         [
           46.773476,
@@ -4017,19 +4245,19 @@
       "id": "piste_669540179_1",
       "name": "2: Jochabfahrt",
       "type": "slope",
-      "from": "node_1",
-      "to": "node_15",
-      "distance": 0.05,
+      "from": "node_55",
+      "to": "node_1",
+      "distance": 0.04,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -2,
       "geometry": [
-        [
-          46.805189,
-          10.491559
-        ],
         [
           46.804872,
           10.491551
+        ],
+        [
+          46.805189,
+          10.491559
         ]
       ],
       "difficulty": "blue"
@@ -4039,7 +4267,7 @@
       "name": "2: Jochabfahrt",
       "type": "slope",
       "from": "node_1",
-      "to": "node_48",
+      "to": "node_33",
       "distance": 0.05,
       "duration": 1,
       "elevation": -8,
@@ -4065,13 +4293,13 @@
     },
     {
       "id": "piste_1036043492_1",
-      "name": "Piste 1036043492",
+      "name": "",
       "type": "slope",
-      "from": "node_56",
-      "to": "node_67",
-      "distance": 0.07,
+      "from": "node_47",
+      "to": "node_75",
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -11,
+      "elevation": 3,
       "geometry": [
         [
           46.783281,
@@ -4080,14 +4308,27 @@
         [
           46.783084,
           10.519195
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_1036043492_2",
+      "name": "",
+      "type": "slope",
+      "from": "node_75",
+      "to": "node_72",
+      "distance": 0.03,
+      "duration": 1,
+      "elevation": -4,
+      "geometry": [
+        [
+          46.783084,
+          10.519195
         ],
         [
           46.782877,
           10.519391
-        ],
-        [
-          46.782749,
-          10.519513
         ]
       ],
       "difficulty": "blue"
@@ -4096,11 +4337,11 @@
       "id": "piste_1054180971_1",
       "name": "10:Talabfahrt Haideralm",
       "type": "slope",
-      "from": "node_58",
-      "to": "node_24",
-      "distance": 0.05,
+      "from": "node_51",
+      "to": "node_65",
+      "distance": 0.04,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -19,
       "geometry": [
         [
           46.76537,
@@ -4122,10 +4363,10 @@
       "name": "Hütteltal",
       "type": "slope",
       "from": "node_5",
-      "to": "node_27",
+      "to": "node_11",
       "distance": 0.13,
       "duration": 1,
-      "elevation": -20,
+      "elevation": -19,
       "geometry": [
         [
           46.795385,
@@ -4142,11 +4383,11 @@
       "id": "piste_1130752057_0",
       "name": "Hütteltal",
       "type": "slope",
-      "from": "node_32",
-      "to": "node_29",
+      "from": "node_16",
+      "to": "node_13",
       "distance": 0.06,
       "duration": 1,
-      "elevation": -9,
+      "elevation": -8,
       "geometry": [
         [
           46.799303,
@@ -4163,11 +4404,11 @@
       "id": "piste_1130752058_0",
       "name": "Hütteltal",
       "type": "slope",
-      "from": "node_36",
-      "to": "node_32",
+      "from": "node_20",
+      "to": "node_16",
       "distance": 0.31,
       "duration": 1,
-      "elevation": -49,
+      "elevation": -38,
       "geometry": [
         [
           46.800025,
@@ -4216,11 +4457,11 @@
       "id": "piste_1130752061_0",
       "name": "Hütteltal",
       "type": "slope",
-      "from": "node_38",
-      "to": "node_36",
+      "from": "node_22",
+      "to": "node_20",
       "distance": 0.07,
       "duration": 1,
-      "elevation": -11,
+      "elevation": -17,
       "geometry": [
         [
           46.799935,
@@ -4237,11 +4478,11 @@
       "id": "piste_1130752067_0",
       "name": "Valatschabfahrt",
       "type": "slope",
-      "from": "node_21",
-      "to": "node_20",
+      "from": "node_61",
+      "to": "node_60",
       "distance": 0.05,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -6,
       "geometry": [
         [
           46.761678,
@@ -4258,8 +4499,8 @@
       "id": "piste_1130752068_3",
       "name": "Valatschabfahrt",
       "type": "slope",
-      "from": "node_71",
-      "to": "node_72",
+      "from": "node_77",
+      "to": "node_78",
       "distance": 0.05,
       "duration": 1,
       "elevation": -8,
@@ -4283,9 +4524,9 @@
       "id": "piste_1130752068_10",
       "name": "Valatschabfahrt",
       "type": "slope",
-      "from": "node_72",
-      "to": "node_11",
-      "distance": 0.05,
+      "from": "node_78",
+      "to": "node_53",
+      "distance": 0.03,
       "duration": 1,
       "elevation": -8,
       "geometry": [
@@ -4308,11 +4549,11 @@
       "id": "piste_1130752071_2",
       "name": "Hölltentl",
       "type": "slope",
-      "from": "node_65",
-      "to": "node_64",
+      "from": "node_70",
+      "to": "node_69",
       "distance": 0.15,
       "duration": 1,
-      "elevation": -24,
+      "elevation": -26,
       "geometry": [
         [
           46.799818,
@@ -4345,11 +4586,11 @@
       "id": "piste_1130752074_0",
       "name": "Höllental",
       "type": "slope",
-      "from": "node_53",
-      "to": "node_62",
+      "from": "node_38",
+      "to": "node_67",
       "distance": 0.69,
       "duration": 1,
-      "elevation": -110,
+      "elevation": -113,
       "geometry": [
         [
           46.797379,
@@ -4422,11 +4663,11 @@
       "id": "piste_1130752079_2",
       "name": "2: Jochabfahrt",
       "type": "slope",
-      "from": "node_15",
-      "to": "node_48",
+      "from": "node_55",
+      "to": "node_33",
       "distance": 0.07,
       "duration": 1,
-      "elevation": -11,
+      "elevation": -10,
       "geometry": [
         [
           46.804781,
@@ -4447,11 +4688,11 @@
       "id": "piste_1130752080_0",
       "name": "2: Jochabfahrt",
       "type": "slope",
-      "from": "node_48",
-      "to": "node_46",
+      "from": "node_33",
+      "to": "node_31",
       "distance": 0.09,
       "duration": 1,
-      "elevation": -14,
+      "elevation": -22,
       "geometry": [
         [
           46.805529,
@@ -4469,19 +4710,15 @@
       "difficulty": "blue"
     },
     {
-      "id": "piste_1130752081_2",
+      "id": "piste_1130752081_3",
       "name": "2: Jochabfahrt",
       "type": "slope",
-      "from": "node_50",
-      "to": "node_73",
-      "distance": 0.09,
+      "from": "node_35",
+      "to": "node_79",
+      "distance": 0.08,
       "duration": 1,
-      "elevation": -14,
+      "elevation": -3,
       "geometry": [
-        [
-          46.806765,
-          10.492675
-        ],
         [
           46.806771,
           10.492783
@@ -4509,11 +4746,11 @@
       "id": "piste_1130752082_0",
       "name": "1: Talabfahrt Schöneben",
       "type": "slope",
-      "from": "node_46",
-      "to": "node_50",
-      "distance": 0.12,
+      "from": "node_31",
+      "to": "node_35",
+      "distance": 0.08,
       "duration": 1,
-      "elevation": -19,
+      "elevation": -15,
       "geometry": [
         [
           46.806191,
@@ -4530,14 +4767,6 @@
         [
           46.806771,
           10.492783
-        ],
-        [
-          46.806839,
-          10.492739
-        ],
-        [
-          46.807051,
-          10.492471
         ]
       ],
       "difficulty": "red"
@@ -4546,11 +4775,11 @@
       "id": "piste_1130752083_0",
       "name": "2: Jochabfahrt;Abzweig 1: Talabfahrt Schöneben",
       "type": "slope",
-      "from": "node_48",
-      "to": "node_50",
+      "from": "node_33",
+      "to": "node_35",
       "distance": 0.13,
       "duration": 1,
-      "elevation": -20,
+      "elevation": -37,
       "geometry": [
         [
           46.805529,
@@ -4571,11 +4800,11 @@
       "id": "piste_1130752084_0",
       "name": "Talabfahrt Schöneben",
       "type": "slope",
-      "from": "node_73",
-      "to": "node_51",
+      "from": "node_79",
+      "to": "node_36",
       "distance": 0.15,
       "duration": 1,
-      "elevation": -24,
+      "elevation": -21,
       "geometry": [
         [
           46.806976,
@@ -4600,11 +4829,11 @@
       "id": "piste_1130752092_0",
       "name": "Funpark",
       "type": "slope",
-      "from": "node_49",
-      "to": "node_43",
+      "from": "node_34",
+      "to": "node_27",
       "distance": 0.18,
       "duration": 1,
-      "elevation": -28,
+      "elevation": -33,
       "geometry": [
         [
           46.796053,
@@ -4634,18 +4863,17 @@
           46.79758,
           10.492614
         ]
-      ],
-      "difficulty": "red"
+      ]
     },
     {
       "id": "piste_1130752092_3",
       "name": "Funpark",
       "type": "slope",
-      "from": "node_43",
-      "to": "node_74",
+      "from": "node_27",
+      "to": "node_80",
       "distance": 0.14,
       "duration": 1,
-      "elevation": -22,
+      "elevation": -30,
       "geometry": [
         [
           46.797869,
@@ -4667,18 +4895,17 @@
           46.799117,
           10.492585
         ]
-      ],
-      "difficulty": "red"
+      ]
     },
     {
       "id": "piste_1130752094_0",
       "name": "Funpark",
       "type": "slope",
-      "from": "node_74",
-      "to": "node_75",
+      "from": "node_80",
+      "to": "node_81",
       "distance": 0.22,
       "duration": 1,
-      "elevation": -35,
+      "elevation": -47,
       "geometry": [
         [
           46.799117,
@@ -4699,11 +4926,11 @@
       "id": "piste_1130752094_1",
       "name": "Funpark",
       "type": "slope",
-      "from": "node_75",
-      "to": "node_40",
+      "from": "node_81",
+      "to": "node_24",
       "distance": 0.16,
       "duration": 1,
-      "elevation": -25,
+      "elevation": -27,
       "geometry": [
         [
           46.800624,
@@ -4720,11 +4947,11 @@
       "id": "piste_1130752095_0",
       "name": "Aussichtsabfahrt",
       "type": "slope",
-      "from": "node_75",
-      "to": "node_39",
+      "from": "node_81",
+      "to": "node_23",
       "distance": 0.05,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -7,
       "geometry": [
         [
           46.800624,
@@ -4745,11 +4972,11 @@
       "id": "piste_1130752096_0",
       "name": "Snowpark",
       "type": "slope",
-      "from": "node_37",
-      "to": "node_75",
+      "from": "node_21",
+      "to": "node_81",
       "distance": 0.55,
       "duration": 1,
-      "elevation": -88,
+      "elevation": -119,
       "geometry": [
         [
           46.795826,
@@ -4791,16 +5018,15 @@
           46.800624,
           10.491091
         ]
-      ],
-      "difficulty": "red"
+      ]
     },
     {
       "id": "piste_1130752097_0",
       "name": "Schönebenabfahrt",
       "type": "slope",
-      "from": "node_74",
-      "to": "node_76",
-      "distance": 0.05,
+      "from": "node_80",
+      "to": "node_82",
+      "distance": 0.04,
       "duration": 1,
       "elevation": -8,
       "geometry": [
@@ -4819,11 +5045,11 @@
       "id": "piste_1130752097_2",
       "name": "Schönebenabfahrt",
       "type": "slope",
-      "from": "node_76",
-      "to": "node_44",
-      "distance": 0.05,
+      "from": "node_82",
+      "to": "node_28",
+      "distance": 0.04,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -12,
       "geometry": [
         [
           46.799695,
@@ -4840,11 +5066,11 @@
       "id": "piste_1130752097_4",
       "name": "Schönebenabfahrt",
       "type": "slope",
-      "from": "node_44",
-      "to": "node_54",
+      "from": "node_28",
+      "to": "node_39",
       "distance": 0.08,
       "duration": 1,
-      "elevation": -12,
+      "elevation": -14,
       "geometry": [
         [
           46.800071,
@@ -4865,11 +5091,11 @@
       "id": "piste_1130752098_2",
       "name": "Verbindung Bergbahn Schöneben Lift Fraiten",
       "type": "slope",
-      "from": "node_15",
-      "to": "node_77",
-      "distance": 0.05,
+      "from": "node_55",
+      "to": "node_83",
+      "distance": 0.01,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -1,
       "geometry": [
         [
           46.804797,
@@ -4886,11 +5112,11 @@
       "id": "piste_1130752098_4",
       "name": "Verbindung Bergbahn Schöneben Lift Fraiten",
       "type": "slope",
-      "from": "node_77",
-      "to": "node_78",
-      "distance": 0.05,
+      "from": "node_83",
+      "to": "node_84",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": 0,
       "geometry": [
         [
           46.804695,
@@ -4907,11 +5133,11 @@
       "id": "piste_1130752098_5",
       "name": "Verbindung Bergbahn Schöneben Lift Fraiten",
       "type": "slope",
-      "from": "node_78",
-      "to": "node_42",
+      "from": "node_84",
+      "to": "node_26",
       "distance": 0.13,
       "duration": 1,
-      "elevation": -20,
+      "elevation": -2,
       "geometry": [
         [
           46.804582,
@@ -4932,11 +5158,11 @@
       "id": "piste_1130752101_0",
       "name": "4: Aussichtsabfahrt",
       "type": "slope",
-      "from": "node_42",
+      "from": "node_26",
       "to": "node_4",
       "distance": 0.06,
       "duration": 1,
-      "elevation": -9,
+      "elevation": -7,
       "geometry": [
         [
           46.804223,
@@ -4953,11 +5179,11 @@
       "id": "piste_1149681902_0",
       "name": "Valatschabfahrt",
       "type": "slope",
-      "from": "node_60",
-      "to": "node_79",
+      "from": "node_62",
+      "to": "node_85",
       "distance": 0.05,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -9,
       "geometry": [
         [
           46.762187,
@@ -4978,11 +5204,11 @@
       "id": "piste_1149681902_2",
       "name": "Valatschabfahrt",
       "type": "slope",
-      "from": "node_79",
-      "to": "node_11",
+      "from": "node_85",
+      "to": "node_53",
       "distance": 0.07,
       "duration": 1,
-      "elevation": -11,
+      "elevation": -18,
       "geometry": [
         [
           46.762194,
@@ -4997,13 +5223,13 @@
     },
     {
       "id": "piste_1200050158_0",
-      "name": "Piste 1200050158",
+      "name": "",
       "type": "slope",
-      "from": "node_45",
-      "to": "node_40",
+      "from": "node_29",
+      "to": "node_24",
       "distance": 0.32,
       "duration": 1,
-      "elevation": -51,
+      "elevation": -42,
       "geometry": [
         [
           46.800355,
@@ -5021,18 +5247,17 @@
           46.801749,
           10.489693
         ]
-      ],
-      "difficulty": "red"
+      ]
     },
     {
       "id": "piste_1352576441_3",
       "name": "Valatschabfahrt",
       "type": "slope",
-      "from": "node_10",
-      "to": "node_72",
-      "distance": 0.05,
+      "from": "node_49",
+      "to": "node_78",
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -5,
       "geometry": [
         [
           46.761594,
@@ -5047,34 +5272,34 @@
     },
     {
       "id": "piste_1362328933_3",
-      "name": "Piste 1362328933",
+      "name": "",
       "type": "slope",
-      "from": "node_10",
-      "to": "node_20",
-      "distance": 0.05,
+      "from": "node_60",
+      "to": "node_49",
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -3,
       "geometry": [
-        [
-          46.761283,
-          10.504508
-        ],
         [
           46.761278,
           10.50429
+        ],
+        [
+          46.761283,
+          10.504508
         ]
       ],
       "difficulty": "green"
     },
     {
       "id": "piste_1362338848_5",
-      "name": "Piste 1362338848",
+      "name": "",
       "type": "slope",
-      "from": "node_33",
-      "to": "node_30",
+      "from": "node_17",
+      "to": "node_14",
       "distance": 0.05,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -3,
       "geometry": [
         [
           46.799966,
@@ -5101,13 +5326,13 @@
     },
     {
       "id": "piste_1362343170_1",
-      "name": "Piste 1362343170",
+      "name": "",
       "type": "slope",
-      "from": "node_25",
-      "to": "node_80",
-      "distance": 0.05,
+      "from": "node_30",
+      "to": "node_86",
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -10,
       "geometry": [
         [
           46.80429,
@@ -5122,13 +5347,13 @@
     },
     {
       "id": "piste_1362343170_3",
-      "name": "Piste 1362343170",
+      "name": "",
       "type": "slope",
-      "from": "node_80",
-      "to": "node_15",
-      "distance": 0.05,
+      "from": "node_86",
+      "to": "node_55",
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -10,
       "geometry": [
         [
           46.804547,
@@ -5143,13 +5368,13 @@
     },
     {
       "id": "piste_1362345626_1",
-      "name": "Piste 1362345626",
+      "name": "",
       "type": "slope",
-      "from": "node_41",
-      "to": "node_78",
+      "from": "node_25",
+      "to": "node_84",
       "distance": 0.17,
       "duration": 1,
-      "elevation": -27,
+      "elevation": -22,
       "geometry": [
         [
           46.803306,
@@ -5190,9 +5415,9 @@
       "id": "piste_1363135194_2",
       "name": "10:Talabfahrt Haideralm",
       "type": "slope",
-      "from": "node_24",
-      "to": "node_59",
-      "distance": 0.05,
+      "from": "node_65",
+      "to": "node_52",
+      "distance": 0.03,
       "duration": 1,
       "elevation": -8,
       "geometry": [
@@ -5209,11 +5434,11 @@
     },
     {
       "id": "piste_1363990360_1",
-      "name": "Piste 1363990360",
+      "name": "",
       "type": "slope",
-      "from": "node_31",
-      "to": "node_81",
-      "distance": 0.05,
+      "from": "node_15",
+      "to": "node_87",
+      "distance": 0.01,
       "duration": 1,
       "elevation": -8,
       "geometry": [
@@ -5230,13 +5455,13 @@
     },
     {
       "id": "piste_1363990360_2",
-      "name": "Piste 1363990360",
+      "name": "",
       "type": "slope",
-      "from": "node_81",
-      "to": "node_82",
-      "distance": 0.14,
+      "from": "node_87",
+      "to": "node_9",
+      "distance": 0.05,
       "duration": 1,
-      "elevation": -22,
+      "elevation": -10,
       "geometry": [
         [
           46.800576,
@@ -5254,6 +5479,23 @@
           46.800579,
           10.477446
         ],
+        [
+          46.800586,
+          10.477341
+        ]
+      ],
+      "difficulty": "black"
+    },
+    {
+      "id": "piste_1363990360_3",
+      "name": "",
+      "type": "slope",
+      "from": "node_9",
+      "to": "node_88",
+      "distance": 0.09,
+      "duration": 1,
+      "elevation": -17,
+      "geometry": [
         [
           46.800586,
           10.477341
@@ -5287,13 +5529,13 @@
     },
     {
       "id": "piste_1363990717_3",
-      "name": "Piste 1363990717",
+      "name": "",
       "type": "slope",
-      "from": "node_21",
-      "to": "node_79",
-      "distance": 0.05,
+      "from": "node_61",
+      "to": "node_85",
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -4,
       "geometry": [
         [
           46.761996,
@@ -5307,11 +5549,33 @@
       "difficulty": "blue"
     },
     {
+      "id": "lift_1464314589",
+      "name": "",
+      "type": "lift",
+      "from": "node_56",
+      "to": "node_30",
+      "distance": 0.06,
+      "duration": 2,
+      "elevation": 8,
+      "geometry": [
+        [
+          46.804283,
+          10.492325
+        ],
+        [
+          46.803925,
+          10.492909
+        ]
+      ],
+      "subtype": "magic_carpet",
+      "operatingHours": "08:45-16:45"
+    },
+    {
       "id": "piste_1464316080_0",
-      "name": "Piste 1464316080",
+      "name": "",
       "type": "slope",
-      "from": "node_25",
-      "to": "node_16",
+      "from": "node_30",
+      "to": "node_56",
       "distance": 0.05,
       "duration": 1,
       "elevation": -8,
@@ -5324,18 +5588,17 @@
           46.804076,
           10.492276
         ]
-      ],
-      "difficulty": "red"
+      ]
     },
     {
       "id": "piste_1486365530_0",
-      "name": "Piste 1486365530",
+      "name": "",
       "type": "slope",
-      "from": "node_35",
-      "to": "node_39",
+      "from": "node_19",
+      "to": "node_23",
       "distance": 0.19,
       "duration": 1,
-      "elevation": -30,
+      "elevation": -36,
       "geometry": [
         [
           46.799132,
@@ -5362,13 +5625,13 @@
     },
     {
       "id": "piste_1486365531_0",
-      "name": "Piste 1486365531",
+      "name": "",
       "type": "slope",
-      "from": "node_23",
-      "to": "node_61",
+      "from": "node_64",
+      "to": "node_66",
       "distance": 0.05,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -5,
       "geometry": [
         [
           46.795525,
@@ -5382,98 +5645,14 @@
       "difficulty": "blue"
     },
     {
-      "id": "piste_1486365532_2",
-      "name": "Piste 1486365532",
-      "type": "slope",
-      "from": "node_10",
-      "to": "node_20",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": -8,
-      "geometry": [
-        [
-          46.761097,
-          10.504376
-        ],
-        [
-          46.761136,
-          10.504311
-        ]
-      ],
-      "difficulty": "blue"
-    },
-    {
-      "id": "walk_node_1_node_15",
-      "name": "Walk: Bergbahn Schöneben - Cabinovia Belpiano (Summit / Top) ↔ Junction: 2: Jochabfahrt",
+      "id": "walk_node_1_node_58",
+      "name": "Walk: Reschen-Piz Schöneben / Cabinovia Piz-Belpiano (Summit / Top) ↔ Junction #59",
       "type": "walk",
       "from": "node_1",
-      "to": "node_15",
-      "distance": 0.03,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.805117,
-          10.491613
-        ],
-        [
-          46.804804,
-          10.491605
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_1_node_16",
-      "name": "Walk: Bergbahn Schöneben - Cabinovia Belpiano (Summit / Top) ↔ Junction #17",
-      "type": "walk",
-      "from": "node_1",
-      "to": "node_16",
-      "distance": 0.11,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.805117,
-          10.491613
-        ],
-        [
-          46.804179,
-          10.492142
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_1_node_17",
-      "name": "Walk: Bergbahn Schöneben - Cabinovia Belpiano (Summit / Top) ↔ Junction #18",
-      "type": "walk",
-      "from": "node_1",
-      "to": "node_17",
-      "distance": 0.08,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.805117,
-          10.491613
-        ],
-        [
-          46.80439,
-          10.491334
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_1_node_18",
-      "name": "Walk: Bergbahn Schöneben - Cabinovia Belpiano (Summit / Top) ↔ Junction #19",
-      "type": "walk",
-      "from": "node_1",
-      "to": "node_18",
+      "to": "node_58",
       "distance": 0.12,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 20,
       "bidirectional": true,
       "geometry": [
         [
@@ -5487,14 +5666,14 @@
       ]
     },
     {
-      "id": "walk_node_1_node_48",
-      "name": "Walk: Bergbahn Schöneben - Cabinovia Belpiano (Summit / Top) ↔ Junction: 2: Jochabfahrt;Abzweig 1:Talabfahrt Schöneben",
+      "id": "walk_node_1_node_56",
+      "name": "Walk: Reschen-Piz Schöneben / Cabinovia Piz-Belpiano (Summit / Top) ↔ Junction #57",
       "type": "walk",
       "from": "node_1",
-      "to": "node_48",
-      "distance": 0.06,
+      "to": "node_56",
+      "distance": 0.11,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 14,
       "bidirectional": true,
       "geometry": [
         [
@@ -5502,20 +5681,41 @@
           10.491613
         ],
         [
-          46.805372,
-          10.492355
+          46.804179,
+          10.492142
         ]
       ]
     },
     {
-      "id": "walk_node_1_node_77",
-      "name": "Walk: Bergbahn Schöneben - Cabinovia Belpiano (Summit / Top) ↔ Junction: Verbindung Bergbahn Schöneben Lift Fraiten",
+      "id": "walk_node_1_node_57",
+      "name": "Walk: Reschen-Piz Schöneben / Cabinovia Piz-Belpiano (Summit / Top) ↔ Junction #58",
       "type": "walk",
       "from": "node_1",
-      "to": "node_77",
+      "to": "node_57",
+      "distance": 0.08,
+      "duration": 1,
+      "elevation": 16,
+      "bidirectional": true,
+      "geometry": [
+        [
+          46.805117,
+          10.491613
+        ],
+        [
+          46.80439,
+          10.491334
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_1_node_83",
+      "name": "Walk: Reschen-Piz Schöneben / Cabinovia Piz-Belpiano (Summit / Top) ↔ Junction: Verbindung Bergbahn Schöneben Lift Fraiten",
+      "type": "walk",
+      "from": "node_1",
+      "to": "node_83",
       "distance": 0.07,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 1,
       "bidirectional": true,
       "geometry": [
         [
@@ -5529,14 +5729,14 @@
       ]
     },
     {
-      "id": "walk_node_2_node_47",
+      "id": "walk_node_2_node_32",
       "name": "Walk: Jochbahn - Cabinovia Jochbahn (Base) ↔ Junction: Jochabfahrt",
       "type": "walk",
       "from": "node_2",
-      "to": "node_47",
+      "to": "node_32",
       "distance": 0.04,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 1,
       "bidirectional": true,
       "geometry": [
         [
@@ -5550,14 +5750,14 @@
       ]
     },
     {
-      "id": "walk_node_2_node_73",
+      "id": "walk_node_2_node_79",
       "name": "Walk: Jochbahn - Cabinovia Jochbahn (Base) ↔ Junction: 2: Jochabfahrt",
       "type": "walk",
       "from": "node_2",
-      "to": "node_73",
+      "to": "node_79",
       "distance": 0.06,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 5,
       "bidirectional": true,
       "geometry": [
         [
@@ -5578,7 +5778,7 @@
       "to": "node_5",
       "distance": 0.09,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 5,
       "bidirectional": true,
       "geometry": [
         [
@@ -5592,14 +5792,14 @@
       ]
     },
     {
-      "id": "walk_node_3_node_37",
+      "id": "walk_node_3_node_21",
       "name": "Walk: Jochbahn - Cabinovia Jochbahn (Summit / Top) ↔ Junction: Aussichtsabfahrt",
       "type": "walk",
       "from": "node_3",
-      "to": "node_37",
+      "to": "node_21",
       "distance": 0.05,
       "duration": 1,
-      "elevation": 0,
+      "elevation": -4,
       "bidirectional": true,
       "geometry": [
         [
@@ -5613,98 +5813,14 @@
       ]
     },
     {
-      "id": "walk_node_3_node_49",
-      "name": "Walk: Jochbahn - Cabinovia Jochbahn (Summit / Top) ↔ Junction: Jochabfahrt",
-      "type": "walk",
-      "from": "node_3",
-      "to": "node_49",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.795527,
-          10.492911
-        ],
-        [
-          46.796053,
-          10.492632
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_4_node_42",
-      "name": "Walk: Fraiten (Base) ↔ Junction: Aussichtsabfahrt",
-      "type": "walk",
-      "from": "node_4",
-      "to": "node_42",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.804184,
-          10.488058
-        ],
-        [
-          46.80408,
-          10.488775
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_5_node_37",
-      "name": "Walk: Fraiten (Summit / Top) ↔ Junction: Aussichtsabfahrt",
-      "type": "walk",
-      "from": "node_5",
-      "to": "node_37",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.795441,
-          10.491732
-        ],
-        [
-          46.795731,
-          10.492309
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_6_node_26",
-      "name": "Walk: Rojensesselbahn - Seggiovia Rojen (Base) ↔ Junction: Zwölferkopf II",
+      "id": "walk_node_6_node_88",
+      "name": "Walk: Rojensesselbahn - Seggiovia Rojen (Base) ↔ Junction #89",
       "type": "walk",
       "from": "node_6",
-      "to": "node_26",
-      "distance": 0.07,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.801233,
-          10.476374
-        ],
-        [
-          46.80113,
-          10.477235
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_6_node_82",
-      "name": "Walk: Rojensesselbahn - Seggiovia Rojen (Base) ↔ Junction #83",
-      "type": "walk",
-      "from": "node_6",
-      "to": "node_82",
+      "to": "node_88",
       "distance": 0.03,
       "duration": 1,
-      "elevation": 0,
+      "elevation": -1,
       "bidirectional": true,
       "geometry": [
         [
@@ -5718,875 +5834,56 @@
       ]
     },
     {
-      "id": "walk_node_9_node_24",
-      "name": "Walk: Bergbahn Haideralm (Base) ↔ Haideralm – Schöneben (Base)",
-      "type": "walk",
-      "from": "node_9",
-      "to": "node_24",
-      "distance": 0.08,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.765278,
-          10.53185
-        ],
-        [
-          46.765538,
-          10.53085
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_9_node_59",
-      "name": "Walk: Bergbahn Haideralm (Base) ↔ Junction: Talabfahrt Haideralm",
-      "type": "walk",
-      "from": "node_9",
-      "to": "node_59",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.765278,
-          10.53185
-        ],
-        [
-          46.765128,
-          10.531423
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_10_node_11",
-      "name": "Walk: Bergbahn Haideralm (Summit / Top) ↔ Valatschlift (Base)",
-      "type": "walk",
-      "from": "node_10",
-      "to": "node_11",
-      "distance": 0.12,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.761299,
-          10.504688
-        ],
-        [
-          46.762357,
-          10.504765
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_10_node_20",
-      "name": "Walk: Bergbahn Haideralm (Summit / Top) ↔ Junction: Valatschabfahrt",
-      "type": "walk",
-      "from": "node_10",
-      "to": "node_20",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.761299,
-          10.504688
-        ],
-        [
-          46.761331,
-          10.504137
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_10_node_21",
-      "name": "Walk: Bergbahn Haideralm (Summit / Top) ↔ Junction: Valatschabfahrt",
-      "type": "walk",
-      "from": "node_10",
-      "to": "node_21",
-      "distance": 0.11,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.761299,
-          10.504688
-        ],
-        [
-          46.761808,
-          10.503503
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_10_node_72",
-      "name": "Walk: Bergbahn Haideralm (Summit / Top) ↔ Junction: Valatschabfahrt",
-      "type": "walk",
-      "from": "node_10",
-      "to": "node_72",
-      "distance": 0.07,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.761299,
-          10.504688
-        ],
-        [
-          46.761855,
-          10.505012
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_11_node_20",
-      "name": "Walk: Valatschlift (Base) ↔ Junction: Valatschabfahrt",
-      "type": "walk",
-      "from": "node_11",
-      "to": "node_20",
-      "distance": 0.12,
-      "duration": 2,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.762357,
-          10.504765
-        ],
-        [
-          46.761331,
-          10.504137
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_11_node_21",
-      "name": "Walk: Valatschlift (Base) ↔ Junction: Valatschabfahrt",
-      "type": "walk",
-      "from": "node_11",
-      "to": "node_21",
-      "distance": 0.11,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.762357,
-          10.504765
-        ],
-        [
-          46.761808,
-          10.503503
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_11_node_71",
-      "name": "Walk: Valatschlift (Base) ↔ Junction: Valatschabfahrt",
-      "type": "walk",
-      "from": "node_11",
-      "to": "node_71",
-      "distance": 0.07,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.762357,
-          10.504765
-        ],
-        [
-          46.762112,
-          10.503953
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_11_node_72",
-      "name": "Walk: Valatschlift (Base) ↔ Junction: Valatschabfahrt",
-      "type": "walk",
-      "from": "node_11",
-      "to": "node_72",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.762357,
-          10.504765
-        ],
-        [
-          46.761855,
-          10.505012
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_12_node_21",
-      "name": "Walk: Valatschlift (Summit / Top) ↔ Junction: Valatschabfahrt",
-      "type": "walk",
-      "from": "node_12",
-      "to": "node_21",
-      "distance": 0.14,
-      "duration": 2,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.762303,
-          10.501823
-        ],
-        [
-          46.761808,
-          10.503503
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_15_node_16",
-      "name": "Walk: Junction: 2: Jochabfahrt ↔ Junction #17",
-      "type": "walk",
-      "from": "node_15",
-      "to": "node_16",
-      "distance": 0.08,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.804804,
-          10.491605
-        ],
-        [
-          46.804179,
-          10.492142
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_15_node_17",
-      "name": "Walk: Junction: 2: Jochabfahrt ↔ Junction #18",
-      "type": "walk",
-      "from": "node_15",
-      "to": "node_17",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.804804,
-          10.491605
-        ],
-        [
-          46.80439,
-          10.491334
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_15_node_18",
-      "name": "Walk: Junction: 2: Jochabfahrt ↔ Junction #19",
-      "type": "walk",
-      "from": "node_15",
-      "to": "node_18",
-      "distance": 0.09,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.804804,
-          10.491605
-        ],
-        [
-          46.804157,
-          10.490958
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_15_node_25",
-      "name": "Walk: Junction: 2: Jochabfahrt ↔ Junction: Jochabfahrt",
-      "type": "walk",
-      "from": "node_15",
-      "to": "node_25",
-      "distance": 0.13,
-      "duration": 2,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.804804,
-          10.491605
-        ],
-        [
-          46.804129,
-          10.492978
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_15_node_77",
-      "name": "Walk: Junction: 2: Jochabfahrt ↔ Junction: Verbindung Bergbahn Schöneben Lift Fraiten",
-      "type": "walk",
-      "from": "node_15",
-      "to": "node_77",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.804804,
-          10.491605
-        ],
-        [
-          46.804715,
-          10.490934
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_16_node_17",
-      "name": "Walk: Junction #17 ↔ Junction #18",
-      "type": "walk",
-      "from": "node_16",
-      "to": "node_17",
-      "distance": 0.07,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.804179,
-          10.492142
-        ],
-        [
-          46.80439,
-          10.491334
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_16_node_18",
-      "name": "Walk: Junction #17 ↔ Junction #19",
-      "type": "walk",
-      "from": "node_16",
-      "to": "node_18",
-      "distance": 0.09,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.804179,
-          10.492142
-        ],
-        [
-          46.804157,
-          10.490958
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_16_node_19",
-      "name": "Walk: Junction #17 ↔ Junction #20",
-      "type": "walk",
-      "from": "node_16",
-      "to": "node_19",
-      "distance": 0.13,
-      "duration": 2,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.804179,
-          10.492142
-        ],
-        [
-          46.803074,
-          10.491454
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_16_node_25",
-      "name": "Walk: Junction #17 ↔ Junction: Jochabfahrt",
-      "type": "walk",
-      "from": "node_16",
-      "to": "node_25",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.804179,
-          10.492142
-        ],
-        [
-          46.804129,
-          10.492978
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_16_node_80",
-      "name": "Walk: Junction #17 ↔ Junction #81",
-      "type": "walk",
-      "from": "node_16",
-      "to": "node_80",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.804179,
-          10.492142
-        ],
-        [
-          46.804485,
-          10.492404
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_17_node_18",
-      "name": "Walk: Junction #18 ↔ Junction #19",
-      "type": "walk",
-      "from": "node_17",
-      "to": "node_18",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.80439,
-          10.491334
-        ],
-        [
-          46.804157,
-          10.490958
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_17_node_25",
-      "name": "Walk: Junction #18 ↔ Junction: Jochabfahrt",
-      "type": "walk",
-      "from": "node_17",
-      "to": "node_25",
-      "distance": 0.13,
-      "duration": 2,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.80439,
-          10.491334
-        ],
-        [
-          46.804129,
-          10.492978
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_17_node_77",
-      "name": "Walk: Junction #18 ↔ Junction: Verbindung Bergbahn Schöneben Lift Fraiten",
-      "type": "walk",
-      "from": "node_17",
-      "to": "node_77",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.80439,
-          10.491334
-        ],
-        [
-          46.804715,
-          10.490934
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_17_node_78",
-      "name": "Walk: Junction #18 ↔ Junction: Verbindung Bergbahn Schöneben Lift Fraiten",
-      "type": "walk",
-      "from": "node_17",
-      "to": "node_78",
-      "distance": 0.07,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.80439,
-          10.491334
-        ],
-        [
-          46.804617,
-          10.49048
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_18_node_19",
-      "name": "Walk: Junction #19 ↔ Junction #20",
-      "type": "walk",
-      "from": "node_18",
-      "to": "node_19",
-      "distance": 0.13,
-      "duration": 2,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.804157,
-          10.490958
-        ],
-        [
-          46.803074,
-          10.491454
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_18_node_77",
-      "name": "Walk: Junction #19 ↔ Junction: Verbindung Bergbahn Schöneben Lift Fraiten",
-      "type": "walk",
-      "from": "node_18",
-      "to": "node_77",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.804157,
-          10.490958
-        ],
-        [
-          46.804715,
-          10.490934
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_18_node_78",
-      "name": "Walk: Junction #19 ↔ Junction: Verbindung Bergbahn Schöneben Lift Fraiten",
-      "type": "walk",
-      "from": "node_18",
-      "to": "node_78",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.804157,
-          10.490958
-        ],
-        [
-          46.804617,
-          10.49048
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_20_node_21",
-      "name": "Walk: Junction: Valatschabfahrt ↔ Junction: Valatschabfahrt",
-      "type": "walk",
-      "from": "node_20",
-      "to": "node_21",
-      "distance": 0.07,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.761331,
-          10.504137
-        ],
-        [
-          46.761808,
-          10.503503
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_21_node_71",
-      "name": "Walk: Junction: Valatschabfahrt ↔ Junction: Valatschabfahrt",
-      "type": "walk",
-      "from": "node_21",
-      "to": "node_71",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.761808,
-          10.503503
-        ],
-        [
-          46.762112,
-          10.503953
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_21_node_79",
-      "name": "Walk: Junction: Valatschabfahrt ↔ Junction: Valatschabfahrt",
-      "type": "walk",
-      "from": "node_21",
-      "to": "node_79",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.761808,
-          10.503503
-        ],
-        [
-          46.762174,
-          10.503617
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_23_node_61",
-      "name": "Walk: Höllental (Summit / Top) ↔ Junction: Höllental",
-      "type": "walk",
-      "from": "node_23",
-      "to": "node_61",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.795525,
-          10.495529
-        ],
-        [
-          46.79596,
-          10.495313
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_24_node_58",
-      "name": "Walk: Haideralm – Schöneben (Base) ↔ Junction: Talabfahrt Haideralm",
-      "type": "walk",
-      "from": "node_24",
-      "to": "node_58",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.765538,
-          10.53085
-        ],
-        [
-          46.765344,
-          10.530189
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_24_node_59",
-      "name": "Walk: Haideralm – Schöneben (Base) ↔ Junction: Talabfahrt Haideralm",
-      "type": "walk",
-      "from": "node_24",
-      "to": "node_59",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.765538,
-          10.53085
-        ],
-        [
-          46.765128,
-          10.531423
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_25_node_80",
-      "name": "Walk: Junction: Jochabfahrt ↔ Junction #81",
-      "type": "walk",
-      "from": "node_25",
-      "to": "node_80",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.804129,
-          10.492978
-        ],
-        [
-          46.804485,
-          10.492404
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_29_node_32",
-      "name": "Walk: Junction: Hütteltal ↔ Junction: Rojenabfahrt",
-      "type": "walk",
-      "from": "node_29",
-      "to": "node_32",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.799027,
-          10.48496
-        ],
-        [
-          46.79934,
-          10.485557
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_30_node_33",
-      "name": "Walk: Junction: Hütteltal ↔ Junction: Rojenabfahrt",
+      "id": "walk_node_30_node_57",
+      "name": "Walk: Junction: Jochabfahrt ↔ Junction #58",
       "type": "walk",
       "from": "node_30",
-      "to": "node_33",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
+      "to": "node_57",
+      "distance": 0.13,
+      "duration": 2,
+      "elevation": -6,
       "bidirectional": true,
       "geometry": [
         [
-          46.799615,
-          10.482778
+          46.804129,
+          10.492978
         ],
         [
-          46.800058,
-          10.482228
+          46.80439,
+          10.491334
         ]
       ]
     },
     {
-      "id": "walk_node_31_node_81",
-      "name": "Walk: Junction: Hütteltal ↔ Junction #82",
-      "type": "walk",
-      "from": "node_31",
-      "to": "node_81",
-      "distance": 0.03,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.800522,
-          10.478359
-        ],
-        [
-          46.800576,
-          10.477956
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_37_node_49",
-      "name": "Walk: Junction: Aussichtsabfahrt ↔ Junction: Jochabfahrt",
-      "type": "walk",
-      "from": "node_37",
-      "to": "node_49",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.795731,
-          10.492309
-        ],
-        [
-          46.796053,
-          10.492632
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_44_node_45",
-      "name": "Walk: Junction: Jochabfahrt ↔ Junction: Jochabfahrt",
-      "type": "walk",
-      "from": "node_44",
-      "to": "node_45",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.79996,
-          10.493129
-        ],
-        [
-          46.800355,
-          10.493084
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_44_node_76",
-      "name": "Walk: Junction: Jochabfahrt ↔ Junction: Schönebenabfahrt",
-      "type": "walk",
-      "from": "node_44",
-      "to": "node_76",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.79996,
-          10.493129
-        ],
-        [
-          46.799583,
-          10.492707
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_47_node_73",
+      "id": "walk_node_30_node_55",
       "name": "Walk: Junction: Jochabfahrt ↔ Junction: 2: Jochabfahrt",
       "type": "walk",
-      "from": "node_47",
-      "to": "node_73",
+      "from": "node_30",
+      "to": "node_55",
+      "distance": 0.13,
+      "duration": 2,
+      "elevation": -20,
+      "bidirectional": true,
+      "geometry": [
+        [
+          46.804129,
+          10.492978
+        ],
+        [
+          46.804804,
+          10.491605
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_32_node_79",
+      "name": "Walk: Junction: Jochabfahrt ↔ Junction: 2: Jochabfahrt",
+      "type": "walk",
+      "from": "node_32",
+      "to": "node_79",
       "distance": 0.03,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 4,
       "bidirectional": true,
       "geometry": [
         [
@@ -6600,56 +5897,413 @@
       ]
     },
     {
-      "id": "walk_node_55_node_66",
-      "name": "Walk: Junction: Erlebnisabfahrt Haideralm ↔ Junction: Erlebnisabfahrt Haideralm",
+      "id": "walk_node_48_node_52",
+      "name": "Walk: Bergbahn Haideralm (Base) ↔ Junction: Talabfahrt Haideralm",
       "type": "walk",
-      "from": "node_55",
-      "to": "node_66",
-      "distance": 0.03,
+      "from": "node_48",
+      "to": "node_52",
+      "distance": 0.04,
       "duration": 1,
-      "elevation": 0,
+      "elevation": -3,
       "bidirectional": true,
       "geometry": [
         [
-          46.787254,
-          10.516416
+          46.765278,
+          10.53185
         ],
         [
-          46.787518,
-          10.516217
+          46.765128,
+          10.531423
         ]
       ]
     },
     {
-      "id": "walk_node_60_node_79",
-      "name": "Walk: Junction: Valatschabfahrt ↔ Junction: Valatschabfahrt",
+      "id": "walk_node_48_node_65",
+      "name": "Walk: Bergbahn Haideralm (Base) ↔ Haideralm – Schöneben (Base)",
       "type": "walk",
-      "from": "node_60",
-      "to": "node_79",
+      "from": "node_48",
+      "to": "node_65",
+      "distance": 0.08,
+      "duration": 1,
+      "elevation": 5,
+      "bidirectional": true,
+      "geometry": [
+        [
+          46.765278,
+          10.53185
+        ],
+        [
+          46.765538,
+          10.53085
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_49_node_61",
+      "name": "Walk: Bergbahn Haideralm (Summit / Top) ↔ Junction: Valatschabfahrt",
+      "type": "walk",
+      "from": "node_49",
+      "to": "node_61",
+      "distance": 0.11,
+      "duration": 1,
+      "elevation": 9,
+      "bidirectional": true,
+      "geometry": [
+        [
+          46.76137,
+          10.504779
+        ],
+        [
+          46.761808,
+          10.503503
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_49_node_53",
+      "name": "Walk: Bergbahn Haideralm (Summit / Top) ↔ Valatschlift (Base)",
+      "type": "walk",
+      "from": "node_49",
+      "to": "node_53",
+      "distance": 0.11,
+      "duration": 1,
+      "elevation": -13,
+      "bidirectional": true,
+      "geometry": [
+        [
+          46.76137,
+          10.504779
+        ],
+        [
+          46.762357,
+          10.504765
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_53_node_60",
+      "name": "Walk: Valatschlift (Base) ↔ Junction: Valatschabfahrt",
+      "type": "walk",
+      "from": "node_53",
+      "to": "node_60",
+      "distance": 0.12,
+      "duration": 2,
+      "elevation": 16,
+      "bidirectional": true,
+      "geometry": [
+        [
+          46.762357,
+          10.504765
+        ],
+        [
+          46.761377,
+          10.504088
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_53_node_61",
+      "name": "Walk: Valatschlift (Base) ↔ Junction: Valatschabfahrt",
+      "type": "walk",
+      "from": "node_53",
+      "to": "node_61",
+      "distance": 0.11,
+      "duration": 1,
+      "elevation": 22,
+      "bidirectional": true,
+      "geometry": [
+        [
+          46.762357,
+          10.504765
+        ],
+        [
+          46.761808,
+          10.503503
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_53_node_77",
+      "name": "Walk: Valatschlift (Base) ↔ Junction: Valatschabfahrt",
+      "type": "walk",
+      "from": "node_53",
+      "to": "node_77",
       "distance": 0.07,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 16,
       "bidirectional": true,
       "geometry": [
         [
-          46.762174,
-          10.502749
+          46.762357,
+          10.504765
         ],
         [
-          46.762174,
-          10.503617
+          46.762112,
+          10.503953
         ]
       ]
     },
     {
-      "id": "walk_node_71_node_79",
+      "id": "walk_node_54_node_61",
+      "name": "Walk: Valatschlift (Summit / Top) ↔ Junction: Valatschabfahrt",
+      "type": "walk",
+      "from": "node_54",
+      "to": "node_61",
+      "distance": 0.14,
+      "duration": 2,
+      "elevation": -25,
+      "bidirectional": true,
+      "geometry": [
+        [
+          46.762303,
+          10.501823
+        ],
+        [
+          46.761808,
+          10.503503
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_55_node_58",
+      "name": "Walk: Junction: 2: Jochabfahrt ↔ Junction #59",
+      "type": "walk",
+      "from": "node_55",
+      "to": "node_58",
+      "distance": 0.09,
+      "duration": 1,
+      "elevation": 18,
+      "bidirectional": true,
+      "geometry": [
+        [
+          46.804804,
+          10.491605
+        ],
+        [
+          46.804157,
+          10.490958
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_55_node_57",
+      "name": "Walk: Junction: 2: Jochabfahrt ↔ Junction #58",
+      "type": "walk",
+      "from": "node_55",
+      "to": "node_57",
+      "distance": 0.05,
+      "duration": 1,
+      "elevation": 14,
+      "bidirectional": true,
+      "geometry": [
+        [
+          46.804804,
+          10.491605
+        ],
+        [
+          46.80439,
+          10.491334
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_56_node_58",
+      "name": "Walk: Junction #57 ↔ Junction #59",
+      "type": "walk",
+      "from": "node_56",
+      "to": "node_58",
+      "distance": 0.09,
+      "duration": 1,
+      "elevation": 6,
+      "bidirectional": true,
+      "geometry": [
+        [
+          46.804179,
+          10.492142
+        ],
+        [
+          46.804157,
+          10.490958
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_56_node_59",
+      "name": "Walk: Junction #57 ↔ Junction #60",
+      "type": "walk",
+      "from": "node_56",
+      "to": "node_59",
+      "distance": 0.13,
+      "duration": 2,
+      "elevation": 31,
+      "bidirectional": true,
+      "geometry": [
+        [
+          46.804179,
+          10.492142
+        ],
+        [
+          46.803074,
+          10.491454
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_56_node_86",
+      "name": "Walk: Junction #57 ↔ Junction #87",
+      "type": "walk",
+      "from": "node_56",
+      "to": "node_86",
+      "distance": 0.04,
+      "duration": 1,
+      "elevation": -2,
+      "bidirectional": true,
+      "geometry": [
+        [
+          46.804179,
+          10.492142
+        ],
+        [
+          46.804485,
+          10.492404
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_57_node_58",
+      "name": "Walk: Junction #58 ↔ Junction #59",
+      "type": "walk",
+      "from": "node_57",
+      "to": "node_58",
+      "distance": 0.04,
+      "duration": 1,
+      "elevation": 4,
+      "bidirectional": true,
+      "geometry": [
+        [
+          46.80439,
+          10.491334
+        ],
+        [
+          46.804157,
+          10.490958
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_57_node_83",
+      "name": "Walk: Junction #58 ↔ Junction: Verbindung Bergbahn Schöneben Lift Fraiten",
+      "type": "walk",
+      "from": "node_57",
+      "to": "node_83",
+      "distance": 0.05,
+      "duration": 1,
+      "elevation": -15,
+      "bidirectional": true,
+      "geometry": [
+        [
+          46.80439,
+          10.491334
+        ],
+        [
+          46.804715,
+          10.490934
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_57_node_84",
+      "name": "Walk: Junction #58 ↔ Junction: Verbindung Bergbahn Schöneben Lift Fraiten",
+      "type": "walk",
+      "from": "node_57",
+      "to": "node_84",
+      "distance": 0.07,
+      "duration": 1,
+      "elevation": -15,
+      "bidirectional": true,
+      "geometry": [
+        [
+          46.80439,
+          10.491334
+        ],
+        [
+          46.804617,
+          10.49048
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_58_node_83",
+      "name": "Walk: Junction #59 ↔ Junction: Verbindung Bergbahn Schöneben Lift Fraiten",
+      "type": "walk",
+      "from": "node_58",
+      "to": "node_83",
+      "distance": 0.06,
+      "duration": 1,
+      "elevation": -19,
+      "bidirectional": true,
+      "geometry": [
+        [
+          46.804157,
+          10.490958
+        ],
+        [
+          46.804715,
+          10.490934
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_58_node_84",
+      "name": "Walk: Junction #59 ↔ Junction: Verbindung Bergbahn Schöneben Lift Fraiten",
+      "type": "walk",
+      "from": "node_58",
+      "to": "node_84",
+      "distance": 0.06,
+      "duration": 1,
+      "elevation": -19,
+      "bidirectional": true,
+      "geometry": [
+        [
+          46.804157,
+          10.490958
+        ],
+        [
+          46.804617,
+          10.49048
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_61_node_77",
       "name": "Walk: Junction: Valatschabfahrt ↔ Junction: Valatschabfahrt",
       "type": "walk",
-      "from": "node_71",
-      "to": "node_79",
+      "from": "node_61",
+      "to": "node_77",
+      "distance": 0.05,
+      "duration": 1,
+      "elevation": -6,
+      "bidirectional": true,
+      "geometry": [
+        [
+          46.761808,
+          10.503503
+        ],
+        [
+          46.762112,
+          10.503953
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_77_node_85",
+      "name": "Walk: Junction: Valatschabfahrt ↔ Junction: Valatschabfahrt",
+      "type": "walk",
+      "from": "node_77",
+      "to": "node_85",
       "distance": 0.03,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 2,
       "bidirectional": true,
       "geometry": [
         [
@@ -6659,48 +6313,6 @@
         [
           46.762174,
           10.503617
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_74_node_76",
-      "name": "Walk: Junction: Funpark ↔ Junction: Schönebenabfahrt",
-      "type": "walk",
-      "from": "node_74",
-      "to": "node_76",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.799117,
-          10.492585
-        ],
-        [
-          46.799583,
-          10.492707
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_77_node_78",
-      "name": "Walk: Junction: Verbindung Bergbahn Schöneben Lift Fraiten ↔ Junction: Verbindung Bergbahn Schöneben Lift Fraiten",
-      "type": "walk",
-      "from": "node_77",
-      "to": "node_78",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          46.804715,
-          10.490934
-        ],
-        [
-          46.804617,
-          10.49048
         ]
       ]
     }

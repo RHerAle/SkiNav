@@ -2,7 +2,14 @@
   "id": "navacerrada",
   "name": "Puerto de Navacerrada",
   "country": "Spain",
+  "countryCode": "ES",
   "flag": "🇪🇸",
+  "timezone": "Europe/Madrid",
+  "season": {
+    "start": "12-01",
+    "end": "04-15",
+    "source": "Ventana genérica del 1 de diciembre al 15 de abril, sin fechas propias de la estación"
+  },
   "bounds": [
     [
       40.7804,
@@ -18,10 +25,16 @@
     -4.0042
   ],
   "stats": {
-    "slopes": "2.9 km",
+    "slopes": "0.7 km",
     "lifts": 6,
-    "elevation": "1700m - 2177m",
-    "drop": "477m"
+    "elevation": "1710m - 2172m",
+    "drop": "462m"
+  },
+  "sources": {
+    "osm": "2026-12-03T02:28:35Z",
+    "elevation": "Copernicus GLO-30",
+    "elevationNotice": "produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.",
+    "generated": "2026-12-03"
   },
   "nodes": [
     {
@@ -29,98 +42,112 @@
       "name": "Telégrafo (Base)",
       "lat": 40.78878,
       "lng": -4.004389,
-      "type": "station"
+      "type": "station",
+      "ele": 1870
     },
     {
       "id": "node_1",
       "name": "Telégrafo (Summit / Top)",
       "lat": 40.788447,
       "lng": -4.008084,
-      "type": "station"
+      "type": "station",
+      "ele": 1924
     },
     {
       "id": "node_2",
       "name": "Escaparate (Base)",
       "lat": 40.790608,
       "lng": -4.009047,
-      "type": "station"
+      "type": "station",
+      "ele": 1881
     },
     {
       "id": "node_3",
       "name": "Guarramillas (Base)",
       "lat": 40.788154,
       "lng": -4.001848,
-      "type": "station"
+      "type": "station",
+      "ele": 1875
     },
     {
       "id": "node_4",
       "name": "Guarramillas (Summit / Top)",
       "lat": 40.78537,
       "lng": -3.989968,
-      "type": "station"
+      "type": "station",
+      "ele": 2172
     },
     {
       "id": "node_5",
       "name": "Bosque (Base)",
       "lat": 40.79019,
       "lng": -4.016058,
-      "type": "station"
+      "type": "station",
+      "ele": 1710
     },
     {
       "id": "node_6",
       "name": "Bosque (Summit / Top)",
       "lat": 40.787735,
       "lng": -4.00818,
-      "type": "station"
+      "type": "station",
+      "ele": 1930
     },
     {
       "id": "node_7",
-      "name": "Cinta Alto Telégrafo (Base)",
-      "lat": 40.787107,
-      "lng": -4.007903,
-      "type": "station"
-    },
-    {
-      "id": "node_8",
-      "name": "Cinta Alto Telégrafo (Summit / Top)",
-      "lat": 40.786907,
-      "lng": -4.008685,
-      "type": "station"
-    },
-    {
-      "id": "node_9",
-      "name": "Cinta Alquiler (Base)",
-      "lat": 40.78833,
-      "lng": -4.004366,
-      "type": "station"
-    },
-    {
-      "id": "node_10",
-      "name": "Cinta Alquiler (Summit / Top)",
-      "lat": 40.788214,
-      "lng": -4.005249,
-      "type": "station"
-    },
-    {
-      "id": "node_11",
       "name": "Junction: A",
       "lat": 40.786803,
       "lng": -3.995925,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1977
     },
     {
-      "id": "node_12",
+      "id": "node_8",
       "name": "Junction: A",
       "lat": 40.787334,
       "lng": -3.998075,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1930
     },
     {
-      "id": "node_13",
+      "id": "node_9",
       "name": "Junction: A",
       "lat": 40.788162,
       "lng": -4.001482,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 1879
+    },
+    {
+      "id": "node_10",
+      "name": "Cinta Alto Telégrafo (Base)",
+      "lat": 40.787107,
+      "lng": -4.007903,
+      "type": "station",
+      "ele": 1931
+    },
+    {
+      "id": "node_11",
+      "name": "Cinta Alto Telégrafo (Summit / Top)",
+      "lat": 40.786907,
+      "lng": -4.008685,
+      "type": "station",
+      "ele": 1929
+    },
+    {
+      "id": "node_12",
+      "name": "Cinta Alquiler (Base)",
+      "lat": 40.78833,
+      "lng": -4.004366,
+      "type": "station",
+      "ele": 1871
+    },
+    {
+      "id": "node_13",
+      "name": "Cinta Alquiler (Summit / Top)",
+      "lat": 40.788214,
+      "lng": -4.005249,
+      "type": "station",
+      "ele": 1885
     }
   ],
   "edges": [
@@ -132,7 +159,7 @@
       "to": "node_1",
       "distance": 0.29,
       "duration": 2,
-      "elevation": 63,
+      "elevation": 54,
       "geometry": [
         [
           40.78878,
@@ -170,7 +197,7 @@
       "to": "node_1",
       "distance": 0.28,
       "duration": 2,
-      "elevation": 61,
+      "elevation": 43,
       "geometry": [
         [
           40.790676,
@@ -216,7 +243,7 @@
       "to": "node_4",
       "distance": 1.06,
       "duration": 4,
-      "elevation": 233,
+      "elevation": 297,
       "geometry": [
         [
           40.788025,
@@ -293,8 +320,8 @@
       "from": "node_5",
       "to": "node_6",
       "distance": 0.72,
-      "duration": 2,
-      "elevation": 158,
+      "duration": 5,
+      "elevation": 220,
       "geometry": [
         [
           40.79019,
@@ -337,50 +364,6 @@
       "operatingHours": "08:45-16:45"
     },
     {
-      "id": "lift_254524811",
-      "name": "Cinta Alto Telégrafo",
-      "type": "lift",
-      "from": "node_7",
-      "to": "node_8",
-      "distance": 0.07,
-      "duration": 2,
-      "elevation": 15,
-      "geometry": [
-        [
-          40.787107,
-          -4.007903
-        ],
-        [
-          40.786907,
-          -4.008685
-        ]
-      ],
-      "subtype": "magic_carpet",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_259602605",
-      "name": "Cinta Alquiler",
-      "type": "lift",
-      "from": "node_9",
-      "to": "node_10",
-      "distance": 0.08,
-      "duration": 2,
-      "elevation": 17,
-      "geometry": [
-        [
-          40.78833,
-          -4.004366
-        ],
-        [
-          40.788214,
-          -4.005249
-        ]
-      ],
-      "subtype": "magic_carpet",
-      "operatingHours": "08:45-16:45"
-    },
-    {
       "id": "piste_103406446_2",
       "name": "M",
       "type": "slope",
@@ -388,7 +371,7 @@
       "to": "node_2",
       "distance": 0.22,
       "duration": 1,
-      "elevation": -35,
+      "elevation": -43,
       "geometry": [
         [
           40.788642,
@@ -425,11 +408,11 @@
       "id": "piste_103430501_0",
       "name": "A",
       "type": "slope",
-      "from": "node_11",
-      "to": "node_12",
+      "from": "node_7",
+      "to": "node_8",
       "distance": 0.18,
       "duration": 1,
-      "elevation": -28,
+      "elevation": -47,
       "geometry": [
         [
           40.786803,
@@ -454,11 +437,11 @@
       "id": "piste_103442139_1",
       "name": "A",
       "type": "slope",
-      "from": "node_12",
-      "to": "node_13",
+      "from": "node_8",
+      "to": "node_9",
       "distance": 0.29,
       "duration": 1,
-      "elevation": -46,
+      "elevation": -51,
       "geometry": [
         [
           40.787363,
@@ -503,11 +486,11 @@
       "id": "piste_103442139_2",
       "name": "A",
       "type": "slope",
-      "from": "node_13",
+      "from": "node_9",
       "to": "node_3",
-      "distance": 0.05,
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -4,
       "geometry": [
         [
           40.788162,
@@ -521,35 +504,58 @@
       "difficulty": "red"
     },
     {
-      "id": "walk_node_0_node_9",
-      "name": "Walk: Telégrafo (Base) ↔ Cinta Alquiler (Base)",
-      "type": "walk",
-      "from": "node_0",
-      "to": "node_9",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
+      "id": "lift_254524811",
+      "name": "Cinta Alto Telégrafo",
+      "type": "lift",
+      "from": "node_10",
+      "to": "node_11",
+      "distance": 0.07,
+      "duration": 2,
+      "elevation": -2,
       "geometry": [
         [
-          40.78878,
-          -4.004389
+          40.787107,
+          -4.007903
         ],
+        [
+          40.786907,
+          -4.008685
+        ]
+      ],
+      "subtype": "magic_carpet",
+      "operatingHours": "08:45-16:45"
+    },
+    {
+      "id": "lift_259602605",
+      "name": "Cinta Alquiler",
+      "type": "lift",
+      "from": "node_12",
+      "to": "node_13",
+      "distance": 0.08,
+      "duration": 2,
+      "elevation": 14,
+      "geometry": [
         [
           40.78833,
           -4.004366
+        ],
+        [
+          40.788214,
+          -4.005249
         ]
-      ]
+      ],
+      "subtype": "magic_carpet",
+      "operatingHours": "08:45-16:45"
     },
     {
-      "id": "walk_node_0_node_10",
+      "id": "walk_node_0_node_13",
       "name": "Walk: Telégrafo (Base) ↔ Cinta Alquiler (Summit / Top)",
       "type": "walk",
       "from": "node_0",
-      "to": "node_10",
+      "to": "node_13",
       "distance": 0.1,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 15,
       "bidirectional": true,
       "geometry": [
         [
@@ -559,6 +565,27 @@
         [
           40.788214,
           -4.005249
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_0_node_12",
+      "name": "Walk: Telégrafo (Base) ↔ Cinta Alquiler (Base)",
+      "type": "walk",
+      "from": "node_0",
+      "to": "node_12",
+      "distance": 0.05,
+      "duration": 1,
+      "elevation": 1,
+      "bidirectional": true,
+      "geometry": [
+        [
+          40.78878,
+          -4.004389
+        ],
+        [
+          40.78833,
+          -4.004366
         ]
       ]
     },
@@ -570,7 +597,7 @@
       "to": "node_6",
       "distance": 0.08,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 6,
       "bidirectional": true,
       "geometry": [
         [
@@ -584,56 +611,14 @@
       ]
     },
     {
-      "id": "walk_node_3_node_13",
-      "name": "Walk: Guarramillas (Base) ↔ Junction: A",
-      "type": "walk",
-      "from": "node_3",
-      "to": "node_13",
-      "distance": 0.03,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          40.788154,
-          -4.001848
-        ],
-        [
-          40.788162,
-          -4.001482
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_6_node_7",
-      "name": "Walk: Bosque (Summit / Top) ↔ Cinta Alto Telégrafo (Base)",
-      "type": "walk",
-      "from": "node_6",
-      "to": "node_7",
-      "distance": 0.07,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          40.787735,
-          -4.00818
-        ],
-        [
-          40.787107,
-          -4.007903
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_6_node_8",
+      "id": "walk_node_6_node_11",
       "name": "Walk: Bosque (Summit / Top) ↔ Cinta Alto Telégrafo (Summit / Top)",
       "type": "walk",
       "from": "node_6",
-      "to": "node_8",
+      "to": "node_11",
       "distance": 0.1,
       "duration": 1,
-      "elevation": 0,
+      "elevation": -1,
       "bidirectional": true,
       "geometry": [
         [
@@ -647,151 +632,23 @@
       ]
     },
     {
-      "id": "walk_node_7_node_8",
-      "name": "Walk: Cinta Alto Telégrafo (Base) ↔ Cinta Alto Telégrafo (Summit / Top)",
+      "id": "walk_node_6_node_10",
+      "name": "Walk: Bosque (Summit / Top) ↔ Cinta Alto Telégrafo (Base)",
       "type": "walk",
-      "from": "node_7",
-      "to": "node_8",
+      "from": "node_6",
+      "to": "node_10",
       "distance": 0.07,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 1,
       "bidirectional": true,
       "geometry": [
+        [
+          40.787735,
+          -4.00818
+        ],
         [
           40.787107,
           -4.007903
-        ],
-        [
-          40.786907,
-          -4.008685
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_9_node_10",
-      "name": "Walk: Cinta Alquiler (Base) ↔ Cinta Alquiler (Summit / Top)",
-      "type": "walk",
-      "from": "node_9",
-      "to": "node_10",
-      "distance": 0.08,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          40.78833,
-          -4.004366
-        ],
-        [
-          40.788214,
-          -4.005249
-        ]
-      ]
-    },
-    {
-      "id": "summit_access_node_4_node_11",
-      "name": "Piste Access: Guarramillas (Summit / Top) ➔ Junction: A",
-      "type": "slope",
-      "difficulty": "blue",
-      "from": "node_4",
-      "to": "node_11",
-      "distance": 0.53,
-      "duration": 1,
-      "elevation": -20,
-      "geometry": [
-        [
-          40.78537,
-          -3.989968
-        ],
-        [
-          40.786803,
-          -3.995925
-        ]
-      ]
-    },
-    {
-      "id": "base_access_node_2_node_5",
-      "name": "Piste Access to Bosque (Base)",
-      "type": "slope",
-      "difficulty": "blue",
-      "from": "node_2",
-      "to": "node_5",
-      "distance": 0.59,
-      "duration": 1,
-      "elevation": -15,
-      "geometry": [
-        [
-          40.790608,
-          -4.009047
-        ],
-        [
-          40.79019,
-          -4.016058
-        ]
-      ]
-    },
-    {
-      "id": "piste_el_bosque",
-      "name": "Pista El Bosque",
-      "type": "slope",
-      "difficulty": "red",
-      "from": "node_6",
-      "to": "node_5",
-      "distance": 0.72,
-      "duration": 3,
-      "elevation": -170,
-      "bidirectional": false,
-      "geometry": [
-        [
-          40.787735,
-          -4.00818
-        ],
-        [
-          40.79019,
-          -4.016058
-        ]
-      ]
-    },
-    {
-      "id": "piste_telegrafo",
-      "name": "Pista Telégrafo",
-      "type": "slope",
-      "difficulty": "blue",
-      "from": "node_1",
-      "to": "node_0",
-      "distance": 0.31,
-      "duration": 2,
-      "elevation": -60,
-      "bidirectional": false,
-      "geometry": [
-        [
-          40.788447,
-          -4.008084
-        ],
-        [
-          40.78878,
-          -4.004389
-        ]
-      ]
-    },
-    {
-      "id": "walk_sector_node_9_node_3",
-      "name": "Walk: Cinta Alquiler (Base) ↔ Guarramillas (Base)",
-      "type": "walk",
-      "from": "node_9",
-      "to": "node_3",
-      "distance": 0.21,
-      "duration": 3,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          40.78833,
-          -4.004366
-        ],
-        [
-          40.788154,
-          -4.001848
         ]
       ]
     }

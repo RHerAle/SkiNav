@@ -2,7 +2,14 @@
   "id": "boitaull",
   "name": "Boí Taüll",
   "country": "Spain",
+  "countryCode": "ES",
   "flag": "🇪🇸",
+  "timezone": "Europe/Madrid",
+  "season": {
+    "start": "12-01",
+    "end": "04-15",
+    "source": "Ventana genérica del 1 de diciembre al 15 de abril, sin fechas propias de la estación"
+  },
   "bounds": [
     [
       42.4546,
@@ -15,13 +22,19 @@
   ],
   "center": [
     42.4719,
-    0.8748
+    0.8746
   ],
   "stats": {
-    "slopes": "33.9 km",
+    "slopes": "33.2 km",
     "lifts": 9,
-    "elevation": "2035m - 2751m",
-    "drop": "716m"
+    "elevation": "2039m - 2744m",
+    "drop": "705m"
+  },
+  "sources": {
+    "osm": "2026-11-23T02:15:18Z",
+    "elevation": "Copernicus GLO-30",
+    "elevationNotice": "produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.",
+    "generated": "2026-12-03"
   },
   "nodes": [
     {
@@ -29,595 +42,696 @@
       "name": "Telecadira Vaques (Base)",
       "lat": 42.477948,
       "lng": 0.868094,
-      "type": "station"
+      "type": "station",
+      "ele": 2051
     },
     {
       "id": "node_1",
       "name": "Telecadira Vaques (Summit / Top)",
       "lat": 42.472889,
       "lng": 0.86048,
-      "type": "station"
+      "type": "station",
+      "ele": 2309
     },
     {
       "id": "node_2",
       "name": "Telecadira Roies (Base)",
       "lat": 42.471331,
       "lng": 0.87401,
-      "type": "station"
+      "type": "station",
+      "ele": 2177
     },
     {
       "id": "node_3",
       "name": "Telecadira Roies (Summit / Top)",
       "lat": 42.470519,
       "lng": 0.887471,
-      "type": "station"
+      "type": "station",
+      "ele": 2550
     },
     {
       "id": "node_4",
       "name": "Telecadira Junior (Base)",
       "lat": 42.477614,
       "lng": 0.86836,
-      "type": "station"
+      "type": "station",
+      "ele": 2050
     },
     {
       "id": "node_5",
       "name": "Telecadira Junior (Summit / Top)",
       "lat": 42.466974,
       "lng": 0.869766,
-      "type": "station"
+      "type": "station",
+      "ele": 2278
     },
     {
       "id": "node_6",
       "name": "Telecadira Mulleres (Base)",
       "lat": 42.477419,
       "lng": 0.869631,
-      "type": "station"
+      "type": "station",
+      "ele": 2043
     },
     {
       "id": "node_7",
       "name": "Telecadira Mulleres (Summit / Top)",
       "lat": 42.46805,
       "lng": 0.871014,
-      "type": "station"
+      "type": "station",
+      "ele": 2266
     },
     {
       "id": "node_8",
       "name": "Telecadira Resort Exprés (Base)",
       "lat": 42.478203,
       "lng": 0.870466,
-      "type": "station"
+      "type": "station",
+      "ele": 2039
     },
     {
       "id": "node_9",
       "name": "Telecadira Resort Exprés (Summit / Top)",
       "lat": 42.459618,
       "lng": 0.878832,
-      "type": "station"
+      "type": "station",
+      "ele": 2536
     },
     {
       "id": "node_10",
       "name": "Telesquí Transfer (Base)",
       "lat": 42.471329,
       "lng": 0.872993,
-      "type": "station"
+      "type": "station",
+      "ele": 2169
     },
     {
       "id": "node_11",
       "name": "Telesquí Transfer (Summit / Top)",
       "lat": 42.468998,
       "lng": 0.871127,
-      "type": "station"
+      "type": "station",
+      "ele": 2265
     },
     {
       "id": "node_12",
       "name": "Telecadira Puig Falcó (Base)",
       "lat": 42.471603,
       "lng": 0.887337,
-      "type": "station"
+      "type": "station",
+      "ele": 2543
     },
     {
       "id": "node_13",
       "name": "Telecadira Puig Falcó (Summit / Top)",
       "lat": 42.476862,
       "lng": 0.889516,
-      "type": "station"
+      "type": "station",
+      "ele": 2744
     },
     {
       "id": "node_14",
-      "name": "Cinta Irgo (Summit / Top)",
-      "lat": 42.476518,
-      "lng": 0.869455,
-      "type": "station"
+      "name": "Junction: Vaques",
+      "lat": 42.475465,
+      "lng": 0.865297,
+      "type": "intersection",
+      "ele": 2154
     },
     {
       "id": "node_15",
-      "name": "Telesquí Edelweis (Base)",
-      "lat": 42.467745,
-      "lng": 0.868787,
-      "type": "station"
+      "name": "Cinta Irgo (Summit / Top)",
+      "lat": 42.476518,
+      "lng": 0.869455,
+      "type": "station",
+      "ele": 2062
     },
     {
       "id": "node_16",
-      "name": "Junction: Vaques",
-      "lat": 42.47534,
-      "lng": 0.86539,
-      "type": "intersection"
+      "name": "Telesquí Edelweis (Base)",
+      "lat": 42.467745,
+      "lng": 0.868787,
+      "type": "station",
+      "ele": 2256
     },
     {
       "id": "node_17",
       "name": "Junction: Vista Aran - Collbirrós",
       "lat": 42.4824,
       "lng": 0.891007,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2564
     },
     {
       "id": "node_18",
       "name": "Junction: Vista Aran - Collbirrós",
       "lat": 42.483369,
       "lng": 0.880935,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2286
     },
     {
       "id": "node_19",
       "name": "Junction: Vista Aran - Collbirrós",
       "lat": 42.482693,
       "lng": 0.880032,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2262
     },
     {
       "id": "node_20",
       "name": "Junction: Vista Aran - Collbirrós",
       "lat": 42.48227,
       "lng": 0.879297,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2247
     },
     {
       "id": "node_21",
       "name": "Junction: Vista Aran - Collbirrós",
       "lat": 42.478931,
       "lng": 0.870973,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2056
     },
     {
       "id": "node_22",
       "name": "Junction: Vista Pallars",
       "lat": 42.476689,
       "lng": 0.88932,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2742
     },
     {
       "id": "node_23",
       "name": "Junction: Vista Pallars",
       "lat": 42.47317,
       "lng": 0.888621,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2588
     },
     {
       "id": "node_24",
       "name": "Junction: Vista Cerví",
       "lat": 42.473769,
       "lng": 0.879347,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2282
     },
     {
       "id": "node_25",
       "name": "Junction: Carena",
       "lat": 42.476084,
       "lng": 0.861741,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2233
     },
     {
       "id": "node_26",
       "name": "Junction: Carena",
       "lat": 42.476448,
       "lng": 0.861912,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2225
     },
     {
       "id": "node_27",
       "name": "Junction: Carena",
       "lat": 42.477275,
       "lng": 0.864919,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2162
     },
     {
       "id": "node_28",
       "name": "Junction: Carena",
-      "lat": 42.47625,
-      "lng": 0.865031,
-      "type": "intersection"
+      "lat": 42.47624,
+      "lng": 0.865026,
+      "type": "intersection",
+      "ele": 2159
     },
     {
       "id": "node_29",
-      "name": "Junction: Carena",
-      "lat": 42.475526,
-      "lng": 0.865233,
-      "type": "intersection"
+      "name": "Junction: Regalèssia",
+      "lat": 42.460086,
+      "lng": 0.876439,
+      "type": "intersection",
+      "ele": 2483
     },
     {
       "id": "node_30",
       "name": "Junction: Regalèssia",
-      "lat": 42.460086,
-      "lng": 0.876439,
-      "type": "intersection"
+      "lat": 42.461749,
+      "lng": 0.87948,
+      "type": "intersection",
+      "ele": 2425
     },
     {
       "id": "node_31",
       "name": "Junction: Regalèssia",
-      "lat": 42.461749,
-      "lng": 0.87948,
-      "type": "intersection"
+      "lat": 42.462704,
+      "lng": 0.879697,
+      "type": "intersection",
+      "ele": 2384
     },
     {
       "id": "node_32",
       "name": "Junction: Regalèssia",
-      "lat": 42.462704,
-      "lng": 0.879697,
-      "type": "intersection"
+      "lat": 42.463468,
+      "lng": 0.877838,
+      "type": "intersection",
+      "ele": 2324
     },
     {
       "id": "node_33",
       "name": "Junction: Regalèssia",
-      "lat": 42.463468,
-      "lng": 0.877838,
-      "type": "intersection"
+      "lat": 42.463619,
+      "lng": 0.877043,
+      "type": "intersection",
+      "ele": 2307
     },
     {
       "id": "node_34",
       "name": "Junction: Regalèssia",
-      "lat": 42.463619,
-      "lng": 0.877043,
-      "type": "intersection"
+      "lat": 42.467459,
+      "lng": 0.874462,
+      "type": "intersection",
+      "ele": 2221
     },
     {
       "id": "node_35",
       "name": "Junction: Regalèssia",
-      "lat": 42.467459,
-      "lng": 0.874462,
-      "type": "intersection"
+      "lat": 42.469007,
+      "lng": 0.874275,
+      "type": "intersection",
+      "ele": 2200
     },
     {
       "id": "node_36",
       "name": "Junction: Regalèssia",
-      "lat": 42.469007,
-      "lng": 0.874275,
-      "type": "intersection"
+      "lat": 42.470152,
+      "lng": 0.874146,
+      "type": "intersection",
+      "ele": 2188
     },
     {
       "id": "node_37",
-      "name": "Junction: Regalèssia",
-      "lat": 42.470152,
-      "lng": 0.874146,
-      "type": "intersection"
-    },
-    {
-      "id": "node_38",
       "name": "Junction: Mulleres",
       "lat": 42.471051,
       "lng": 0.873607,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2174
+    },
+    {
+      "id": "node_38",
+      "name": "Junction: Tobogan",
+      "lat": 42.471707,
+      "lng": 0.862722,
+      "type": "intersection",
+      "ele": 2270
     },
     {
       "id": "node_39",
       "name": "Junction: Tobogan",
-      "lat": 42.471707,
-      "lng": 0.862722,
-      "type": "intersection"
+      "lat": 42.469646,
+      "lng": 0.866283,
+      "type": "intersection",
+      "ele": 2238
     },
     {
       "id": "node_40",
-      "name": "Junction: Tobogan",
-      "lat": 42.469646,
-      "lng": 0.866283,
-      "type": "intersection"
+      "name": "Junction: Tuc",
+      "lat": 42.46879,
+      "lng": 0.885354,
+      "type": "intersection",
+      "ele": 2501
     },
     {
       "id": "node_41",
       "name": "Junction: Tuc",
-      "lat": 42.46879,
-      "lng": 0.885354,
-      "type": "intersection"
+      "lat": 42.46916,
+      "lng": 0.883549,
+      "type": "intersection",
+      "ele": 2434
     },
     {
       "id": "node_42",
       "name": "Junction: Tuc",
-      "lat": 42.46916,
-      "lng": 0.883549,
-      "type": "intersection"
+      "lat": 42.468962,
+      "lng": 0.885722,
+      "type": "intersection",
+      "ele": 2510
     },
     {
       "id": "node_43",
-      "name": "Junction: Tuc",
-      "lat": 42.468962,
-      "lng": 0.885722,
-      "type": "intersection"
+      "name": "Junction: Volta Tuc",
+      "lat": 42.468214,
+      "lng": 0.882132,
+      "type": "intersection",
+      "ele": 2477
     },
     {
       "id": "node_44",
       "name": "Junction: Volta Tuc",
-      "lat": 42.468214,
-      "lng": 0.882132,
-      "type": "intersection"
+      "lat": 42.468926,
+      "lng": 0.882235,
+      "type": "intersection",
+      "ele": 2444
     },
     {
       "id": "node_45",
       "name": "Junction: Volta Tuc",
-      "lat": 42.468926,
-      "lng": 0.882235,
-      "type": "intersection"
+      "lat": 42.468161,
+      "lng": 0.882428,
+      "type": "intersection",
+      "ele": 2480
     },
     {
       "id": "node_46",
-      "name": "Junction: Volta Tuc",
-      "lat": 42.468161,
-      "lng": 0.882428,
-      "type": "intersection"
+      "name": "Junction: Tuc",
+      "lat": 42.471298,
+      "lng": 0.88116,
+      "type": "intersection",
+      "ele": 2339
     },
     {
       "id": "node_47",
       "name": "Junction: Tuc",
-      "lat": 42.471298,
-      "lng": 0.88116,
-      "type": "intersection"
+      "lat": 42.471987,
+      "lng": 0.881063,
+      "type": "intersection",
+      "ele": 2318
     },
     {
       "id": "node_48",
       "name": "Junction: Tuc",
-      "lat": 42.471987,
-      "lng": 0.881063,
-      "type": "intersection"
+      "lat": 42.471864,
+      "lng": 0.878376,
+      "type": "intersection",
+      "ele": 2258
     },
     {
       "id": "node_49",
-      "name": "Junction: Tuc",
-      "lat": 42.471864,
-      "lng": 0.878376,
-      "type": "intersection"
-    },
-    {
-      "id": "node_50",
       "name": "Junction: Volta Tuc",
       "lat": 42.46892,
       "lng": 0.882544,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2442
+    },
+    {
+      "id": "node_50",
+      "name": "Junction: Falconera",
+      "lat": 42.471084,
+      "lng": 0.887091,
+      "type": "intersection",
+      "ele": 2541
     },
     {
       "id": "node_51",
       "name": "Junction: Falconera",
-      "lat": 42.471084,
-      "lng": 0.887091,
-      "type": "intersection"
+      "lat": 42.47202,
+      "lng": 0.881536,
+      "type": "intersection",
+      "ele": 2326
     },
     {
       "id": "node_52",
-      "name": "Junction: Falconera",
-      "lat": 42.47202,
-      "lng": 0.881536,
-      "type": "intersection"
-    },
-    {
-      "id": "node_53",
       "name": "Junction: Marmotes",
       "lat": 42.474428,
       "lng": 0.873009,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2108
+    },
+    {
+      "id": "node_53",
+      "name": "Junction: Gran Diagonal",
+      "lat": 42.472341,
+      "lng": 0.881251,
+      "type": "intersection",
+      "ele": 2319
     },
     {
       "id": "node_54",
       "name": "Junction: Gran Diagonal",
-      "lat": 42.472341,
-      "lng": 0.881251,
-      "type": "intersection"
+      "lat": 42.476127,
+      "lng": 0.876244,
+      "type": "intersection",
+      "ele": 2178
     },
     {
       "id": "node_55",
       "name": "Junction: Gran Diagonal",
-      "lat": 42.476127,
-      "lng": 0.876244,
-      "type": "intersection"
+      "lat": 42.474454,
+      "lng": 0.872526,
+      "type": "intersection",
+      "ele": 2099
     },
     {
       "id": "node_56",
       "name": "Junction: Gran Diagonal",
-      "lat": 42.474454,
-      "lng": 0.872526,
-      "type": "intersection"
+      "lat": 42.474587,
+      "lng": 0.871759,
+      "type": "intersection",
+      "ele": 2090
     },
     {
       "id": "node_57",
-      "name": "Junction: Gran Diagonal",
-      "lat": 42.474587,
-      "lng": 0.871759,
-      "type": "intersection"
-    },
-    {
-      "id": "node_58",
       "name": "Junction: Vista Aran - Collbiros",
       "lat": 42.477865,
       "lng": 0.870923,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2041
+    },
+    {
+      "id": "node_58",
+      "name": "Junction: Gran Diagonal",
+      "lat": 42.47859,
+      "lng": 0.871754,
+      "type": "intersection",
+      "ele": 2067
     },
     {
       "id": "node_59",
       "name": "Junction: Gran Diagonal",
-      "lat": 42.47859,
-      "lng": 0.871754,
-      "type": "intersection"
+      "lat": 42.47914,
+      "lng": 0.871209,
+      "type": "intersection",
+      "ele": 2061
     },
     {
       "id": "node_60",
-      "name": "Junction: Gran Diagonal",
-      "lat": 42.47914,
-      "lng": 0.871209,
-      "type": "intersection"
+      "name": "Junction: Junior",
+      "lat": 42.467407,
+      "lng": 0.870191,
+      "type": "intersection",
+      "ele": 2273
     },
     {
       "id": "node_61",
       "name": "Junction: Junior",
-      "lat": 42.467407,
-      "lng": 0.870191,
-      "type": "intersection"
+      "lat": 42.469684,
+      "lng": 0.86882,
+      "type": "intersection",
+      "ele": 2231
     },
     {
       "id": "node_62",
-      "name": "Junction: Junior",
-      "lat": 42.469684,
-      "lng": 0.86882,
-      "type": "intersection"
-    },
-    {
-      "id": "node_63",
       "name": "Junction: Tobogan",
       "lat": 42.470234,
       "lng": 0.867202,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2214
     },
     {
-      "id": "node_64",
+      "id": "node_63",
       "name": "Junction: Junior",
       "lat": 42.473972,
       "lng": 0.868716,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2126
     },
     {
-      "id": "node_65",
+      "id": "node_64",
       "name": "Junction: Basseta",
       "lat": 42.473308,
       "lng": 0.869495,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2137
+    },
+    {
+      "id": "node_65",
+      "name": "Junction: Boulevard",
+      "lat": 42.466611,
+      "lng": 0.872934,
+      "type": "intersection",
+      "ele": 2255
     },
     {
       "id": "node_66",
       "name": "Junction: Boulevard",
       "lat": 42.466841,
       "lng": 0.874028,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2233
     },
     {
       "id": "node_67",
       "name": "Junction: Boulevard",
       "lat": 42.472779,
       "lng": 0.869967,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2143
     },
     {
       "id": "node_68",
       "name": "Junction: Boulevard",
       "lat": 42.473579,
       "lng": 0.869323,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2133
     },
     {
       "id": "node_69",
       "name": "Junction: Tub de Llevata",
       "lat": 42.46432,
       "lng": 0.87574,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2284
     },
     {
       "id": "node_70",
       "name": "Junction: Tub de Llevata",
       "lat": 42.464865,
       "lng": 0.874653,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2272
     },
     {
       "id": "node_71",
       "name": "Junction: Tub de Llevata",
       "lat": 42.465208,
       "lng": 0.874377,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2265
     },
     {
       "id": "node_72",
       "name": "Junction: Tub de Llevata",
       "lat": 42.465875,
       "lng": 0.87387,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2253
     },
     {
       "id": "node_73",
       "name": "Junction: Cerví",
       "lat": 42.461539,
       "lng": 0.872687,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2447
     },
     {
       "id": "node_74",
       "name": "Junction: Cerví",
       "lat": 42.461897,
       "lng": 0.872567,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2440
     },
     {
       "id": "node_75",
       "name": "Junction: Cerví",
       "lat": 42.462483,
       "lng": 0.871517,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2409
     },
     {
       "id": "node_76",
       "name": "Junction: Directa",
       "lat": 42.468145,
       "lng": 0.870497,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2264
     },
     {
       "id": "node_77",
       "name": "Junction: Vista Aneto",
       "lat": 42.477621,
       "lng": 0.887708,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2681
     },
     {
       "id": "node_78",
       "name": "Junction: Ginebrell",
       "lat": 42.478391,
       "lng": 0.866643,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2076
     },
     {
       "id": "node_79",
       "name": "Junction: Ginebrell",
       "lat": 42.478262,
       "lng": 0.867123,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2068
     },
     {
       "id": "node_80",
-      "name": "Junction: Forcall",
-      "lat": 42.471482,
-      "lng": 0.87342,
-      "type": "intersection"
+      "name": "Junction: Carreterres",
+      "lat": 42.475508,
+      "lng": 0.865137,
+      "type": "intersection",
+      "ele": 2158
     },
     {
       "id": "node_81",
       "name": "Junction: Forcall",
-      "lat": 42.47483,
-      "lng": 0.871418,
-      "type": "intersection"
+      "lat": 42.471482,
+      "lng": 0.87342,
+      "type": "intersection",
+      "ele": 2174
     },
     {
       "id": "node_82",
       "name": "Junction: Forcall",
-      "lat": 42.477259,
-      "lng": 0.869995,
-      "type": "intersection"
+      "lat": 42.47483,
+      "lng": 0.871418,
+      "type": "intersection",
+      "ele": 2080
     },
     {
       "id": "node_83",
-      "name": "Junction: Bassada",
-      "lat": 42.471538,
-      "lng": 0.886836,
-      "type": "intersection"
+      "name": "Junction: Forcall",
+      "lat": 42.477259,
+      "lng": 0.869995,
+      "type": "intersection",
+      "ele": 2043
     },
     {
       "id": "node_84",
+      "name": "Junction: Bassada",
+      "lat": 42.471538,
+      "lng": 0.886836,
+      "type": "intersection",
+      "ele": 2532
+    },
+    {
+      "id": "node_85",
       "name": "Junction: Amateur",
       "lat": 42.477471,
       "lng": 0.869073,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2046
+    },
+    {
+      "id": "node_86",
+      "name": "Junction: Carena",
+      "lat": 42.475732,
+      "lng": 0.865203,
+      "type": "intersection",
+      "ele": 2157
     }
   ],
   "edges": [
@@ -629,7 +743,7 @@
       "to": "node_1",
       "distance": 0.83,
       "duration": 3,
-      "elevation": 182,
+      "elevation": 258,
       "geometry": [
         [
           42.477889,
@@ -687,7 +801,7 @@
       "to": "node_3",
       "distance": 1.09,
       "duration": 4,
-      "elevation": 239,
+      "elevation": 373,
       "geometry": [
         [
           42.471437,
@@ -756,8 +870,8 @@
       "from": "node_4",
       "to": "node_5",
       "distance": 1.15,
-      "duration": 4,
-      "elevation": 252,
+      "duration": 5,
+      "elevation": 228,
       "geometry": [
         [
           42.477385,
@@ -831,7 +945,7 @@
       "to": "node_7",
       "distance": 1.05,
       "duration": 4,
-      "elevation": 231,
+      "elevation": 223,
       "geometry": [
         [
           42.477403,
@@ -904,8 +1018,8 @@
       "from": "node_8",
       "to": "node_9",
       "distance": 2.17,
-      "duration": 8,
-      "elevation": 477,
+      "duration": 9,
+      "elevation": 497,
       "geometry": [
         [
           42.478203,
@@ -1007,7 +1121,7 @@
       "to": "node_11",
       "distance": 0.29,
       "duration": 2,
-      "elevation": 63,
+      "elevation": 96,
       "geometry": [
         [
           42.471257,
@@ -1045,7 +1159,7 @@
       "to": "node_13",
       "distance": 0.62,
       "duration": 2,
-      "elevation": 136,
+      "elevation": 201,
       "geometry": [
         [
           42.471561,
@@ -1088,58 +1202,14 @@
       "operatingHours": "08:45-16:45"
     },
     {
-      "id": "lift_259950465",
-      "name": "Cinta Irgo",
-      "type": "lift",
-      "from": "node_6",
-      "to": "node_14",
-      "distance": 0.11,
-      "duration": 2,
-      "elevation": 24,
-      "geometry": [
-        [
-          42.477478,
-          0.869289
-        ],
-        [
-          42.476518,
-          0.869455
-        ]
-      ],
-      "subtype": "magic_carpet",
-      "operatingHours": "08:45-16:45"
-    },
-    {
-      "id": "lift_259954684",
-      "name": "Telesquí Edelweis",
-      "type": "lift",
-      "from": "node_15",
-      "to": "node_5",
-      "distance": 0.11,
-      "duration": 2,
-      "elevation": 24,
-      "geometry": [
-        [
-          42.467745,
-          0.868787
-        ],
-        [
-          42.466836,
-          0.869418
-        ]
-      ],
-      "subtype": "platter",
-      "operatingHours": "08:45-16:45"
-    },
-    {
       "id": "piste_221449967_1",
       "name": "Vaques",
       "type": "slope",
       "from": "node_1",
-      "to": "node_16",
+      "to": "node_14",
       "distance": 0.5,
       "duration": 1,
-      "elevation": -80,
+      "elevation": -155,
       "geometry": [
         [
           42.472645,
@@ -1173,6 +1243,50 @@
       "difficulty": "red"
     },
     {
+      "id": "lift_259950465",
+      "name": "Cinta Irgo",
+      "type": "lift",
+      "from": "node_6",
+      "to": "node_15",
+      "distance": 0.11,
+      "duration": 2,
+      "elevation": 19,
+      "geometry": [
+        [
+          42.477478,
+          0.869289
+        ],
+        [
+          42.476518,
+          0.869455
+        ]
+      ],
+      "subtype": "magic_carpet",
+      "operatingHours": "08:45-16:45"
+    },
+    {
+      "id": "lift_259954684",
+      "name": "Telesquí Edelweis",
+      "type": "lift",
+      "from": "node_16",
+      "to": "node_5",
+      "distance": 0.11,
+      "duration": 2,
+      "elevation": 22,
+      "geometry": [
+        [
+          42.467745,
+          0.868787
+        ],
+        [
+          42.466836,
+          0.869418
+        ]
+      ],
+      "subtype": "platter",
+      "operatingHours": "08:45-16:45"
+    },
+    {
       "id": "piste_297356289_1",
       "name": "Vista Aran - Collbirrós",
       "type": "slope",
@@ -1180,7 +1294,7 @@
       "to": "node_17",
       "distance": 0.8,
       "duration": 1,
-      "elevation": -128,
+      "elevation": -180,
       "geometry": [
         [
           42.476949,
@@ -1325,7 +1439,7 @@
       "to": "node_18",
       "distance": 1.32,
       "duration": 2,
-      "elevation": -211,
+      "elevation": -278,
       "geometry": [
         [
           42.482587,
@@ -1486,7 +1600,7 @@
       "to": "node_19",
       "distance": 0.08,
       "duration": 1,
-      "elevation": -12,
+      "elevation": -24,
       "geometry": [
         [
           42.483294,
@@ -1509,9 +1623,9 @@
       "type": "slope",
       "from": "node_19",
       "to": "node_20",
-      "distance": 0.05,
+      "distance": 0.04,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -15,
       "geometry": [
         [
           42.482526,
@@ -1535,8 +1649,8 @@
       "from": "node_20",
       "to": "node_21",
       "distance": 0.96,
-      "duration": 1,
-      "elevation": -153,
+      "duration": 2,
+      "elevation": -191,
       "geometry": [
         [
           42.48235,
@@ -1671,9 +1785,9 @@
       "type": "slope",
       "from": "node_13",
       "to": "node_22",
-      "distance": 0.05,
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -2,
       "geometry": [
         [
           42.476772,
@@ -1694,7 +1808,7 @@
       "to": "node_23",
       "distance": 0.35,
       "duration": 1,
-      "elevation": -56,
+      "elevation": -154,
       "geometry": [
         [
           42.476512,
@@ -1734,8 +1848,8 @@
       "from": "node_22",
       "to": "node_24",
       "distance": 0.98,
-      "duration": 1,
-      "elevation": -156,
+      "duration": 2,
+      "elevation": -460,
       "geometry": [
         [
           42.476772,
@@ -1824,7 +1938,7 @@
       "to": "node_12",
       "distance": 0.17,
       "duration": 1,
-      "elevation": -27,
+      "elevation": -45,
       "geometry": [
         [
           42.473002,
@@ -1965,7 +2079,7 @@
       "to": "node_25",
       "distance": 0.33,
       "duration": 1,
-      "elevation": -52,
+      "elevation": -76,
       "geometry": [
         [
           42.473182,
@@ -2032,7 +2146,7 @@
       "type": "slope",
       "from": "node_25",
       "to": "node_26",
-      "distance": 0.05,
+      "distance": 0.04,
       "duration": 1,
       "elevation": -8,
       "geometry": [
@@ -2055,7 +2169,7 @@
       "to": "node_27",
       "distance": 0.28,
       "duration": 1,
-      "elevation": -44,
+      "elevation": -63,
       "geometry": [
         [
           42.476283,
@@ -2100,7 +2214,7 @@
       "to": "node_28",
       "distance": 0.06,
       "duration": 1,
-      "elevation": -9,
+      "elevation": -3,
       "geometry": [
         [
           42.477114,
@@ -2122,97 +2236,19 @@
       "difficulty": "red"
     },
     {
-      "id": "piste_423216613_5",
-      "name": "Carena",
-      "type": "slope",
-      "from": "node_28",
-      "to": "node_29",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": -9,
-      "geometry": [
-        [
-          42.476068,
-          0.865121
-        ],
-        [
-          42.476019,
-          0.865132
-        ],
-        [
-          42.475975,
-          0.865146
-        ],
-        [
-          42.475936,
-          0.865155
-        ],
-        [
-          42.475887,
-          0.865169
-        ],
-        [
-          42.475861,
-          0.865176
-        ],
-        [
-          42.475783,
-          0.865201
-        ],
-        [
-          42.475721,
-          0.865215
-        ],
-        [
-          42.475654,
-          0.865223
-        ],
-        [
-          42.475608,
-          0.865223
-        ],
-        [
-          42.47559,
-          0.865223
-        ],
-        [
-          42.475543,
-          0.865229
-        ]
-      ],
-      "difficulty": "red"
-    },
-    {
-      "id": "piste_423216613_7",
-      "name": "Carena",
-      "type": "slope",
-      "from": "node_29",
-      "to": "node_16",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": -8,
-      "geometry": [
-        [
-          42.475508,
-          0.865236
-        ],
-        [
-          42.475464,
-          0.865259
-        ]
-      ],
-      "difficulty": "red"
-    },
-    {
-      "id": "piste_423216615_2",
+      "id": "piste_423216615_1",
       "name": "Vaques",
       "type": "slope",
-      "from": "node_16",
+      "from": "node_14",
       "to": "node_4",
-      "distance": 0.32,
+      "distance": 0.34,
       "duration": 1,
-      "elevation": -51,
+      "elevation": -104,
       "geometry": [
+        [
+          42.475299,
+          0.865583
+        ],
         [
           42.475388,
           0.865746
@@ -2261,14 +2297,14 @@
       "difficulty": "red"
     },
     {
-      "id": "piste_423216615_3",
+      "id": "piste_423216615_2",
       "name": "Vaques",
       "type": "slope",
       "from": "node_4",
       "to": "node_0",
-      "distance": 0.05,
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": 1,
       "geometry": [
         [
           42.477594,
@@ -2289,7 +2325,7 @@
       "to": "node_0",
       "distance": 0.23,
       "duration": 1,
-      "elevation": -36,
+      "elevation": -111,
       "geometry": [
         [
           42.477318,
@@ -2331,10 +2367,10 @@
       "name": "Regalèssia",
       "type": "slope",
       "from": "node_9",
-      "to": "node_30",
+      "to": "node_29",
       "distance": 0.16,
       "duration": 1,
-      "elevation": -25,
+      "elevation": -53,
       "geometry": [
         [
           42.459617,
@@ -2379,11 +2415,11 @@
       "id": "piste_423216617_6",
       "name": "Regalèssia",
       "type": "slope",
-      "from": "node_30",
-      "to": "node_31",
+      "from": "node_29",
+      "to": "node_30",
       "distance": 0.3,
       "duration": 1,
-      "elevation": -48,
+      "elevation": -58,
       "geometry": [
         [
           42.460131,
@@ -2448,11 +2484,11 @@
       "id": "piste_423216617_10",
       "name": "Regalèssia",
       "type": "slope",
-      "from": "node_31",
-      "to": "node_32",
+      "from": "node_30",
+      "to": "node_31",
       "distance": 0.12,
       "duration": 1,
-      "elevation": -19,
+      "elevation": -41,
       "geometry": [
         [
           42.461899,
@@ -2513,11 +2549,11 @@
       "id": "piste_423216617_14",
       "name": "Regalèssia",
       "type": "slope",
-      "from": "node_32",
-      "to": "node_33",
+      "from": "node_31",
+      "to": "node_32",
       "distance": 0.16,
       "duration": 1,
-      "elevation": -25,
+      "elevation": -60,
       "geometry": [
         [
           42.462716,
@@ -2538,11 +2574,11 @@
       "id": "piste_423216617_15",
       "name": "Regalèssia",
       "type": "slope",
-      "from": "node_33",
-      "to": "node_34",
+      "from": "node_32",
+      "to": "node_33",
       "distance": 0.08,
       "duration": 1,
-      "elevation": -12,
+      "elevation": -17,
       "geometry": [
         [
           42.463468,
@@ -2559,11 +2595,11 @@
       "id": "piste_423216617_16",
       "name": "Regalèssia",
       "type": "slope",
-      "from": "node_34",
-      "to": "node_35",
+      "from": "node_33",
+      "to": "node_34",
       "distance": 0.46,
       "duration": 1,
-      "elevation": -73,
+      "elevation": -86,
       "geometry": [
         [
           42.46386,
@@ -2608,11 +2644,11 @@
       "id": "piste_423216617_17",
       "name": "Regalèssia",
       "type": "slope",
-      "from": "node_35",
-      "to": "node_36",
+      "from": "node_34",
+      "to": "node_35",
       "distance": 0.16,
       "duration": 1,
-      "elevation": -25,
+      "elevation": -21,
       "geometry": [
         [
           42.467512,
@@ -2633,11 +2669,11 @@
       "id": "piste_423216617_18",
       "name": "Regalèssia",
       "type": "slope",
-      "from": "node_36",
-      "to": "node_37",
+      "from": "node_35",
+      "to": "node_36",
       "distance": 0.14,
       "duration": 1,
-      "elevation": -22,
+      "elevation": -12,
       "geometry": [
         [
           42.468922,
@@ -2659,10 +2695,10 @@
       "name": "Mulleres",
       "type": "slope",
       "from": "node_7",
-      "to": "node_38",
+      "to": "node_37",
       "distance": 0.37,
       "duration": 1,
-      "elevation": -59,
+      "elevation": -92,
       "geometry": [
         [
           42.468143,
@@ -2712,10 +2748,10 @@
       "name": "Tobogan",
       "type": "slope",
       "from": "node_1",
-      "to": "node_39",
+      "to": "node_38",
       "distance": 0.2,
       "duration": 1,
-      "elevation": -32,
+      "elevation": -39,
       "geometry": [
         [
           42.472533,
@@ -2836,11 +2872,11 @@
       "id": "piste_423216619_13",
       "name": "Tobogan",
       "type": "slope",
-      "from": "node_39",
-      "to": "node_40",
+      "from": "node_38",
+      "to": "node_39",
       "distance": 0.36,
       "duration": 1,
-      "elevation": -57,
+      "elevation": -32,
       "geometry": [
         [
           42.471705,
@@ -3005,11 +3041,11 @@
       "id": "piste_423216620_1",
       "name": "Tuc",
       "type": "slope",
-      "from": "node_41",
-      "to": "node_42",
+      "from": "node_40",
+      "to": "node_41",
       "distance": 0.14,
       "duration": 1,
-      "elevation": -22,
+      "elevation": -67,
       "geometry": [
         [
           42.4688,
@@ -3031,10 +3067,10 @@
       "name": "Tuc",
       "type": "slope",
       "from": "node_3",
-      "to": "node_43",
+      "to": "node_42",
       "distance": 0.22,
       "duration": 1,
-      "elevation": -35,
+      "elevation": -40,
       "geometry": [
         [
           42.470325,
@@ -3131,11 +3167,11 @@
       "id": "piste_423216621_4",
       "name": "Tuc",
       "type": "slope",
-      "from": "node_43",
-      "to": "node_41",
-      "distance": 0.05,
+      "from": "node_42",
+      "to": "node_40",
+      "distance": 0.01,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -9,
       "geometry": [
         [
           42.468962,
@@ -3152,11 +3188,11 @@
       "id": "piste_423216623_1",
       "name": "Volta Tuc",
       "type": "slope",
-      "from": "node_44",
-      "to": "node_45",
+      "from": "node_43",
+      "to": "node_44",
       "distance": 0.08,
       "duration": 1,
-      "elevation": -12,
+      "elevation": -33,
       "geometry": [
         [
           42.46831,
@@ -3189,11 +3225,11 @@
       "id": "piste_423216624_4",
       "name": "Volta Tuc",
       "type": "slope",
-      "from": "node_41",
-      "to": "node_46",
+      "from": "node_40",
+      "to": "node_45",
       "distance": 0.24,
       "duration": 1,
-      "elevation": -38,
+      "elevation": -21,
       "geometry": [
         [
           42.468665,
@@ -3322,11 +3358,11 @@
       "id": "piste_423216624_5",
       "name": "Volta Tuc",
       "type": "slope",
-      "from": "node_46",
-      "to": "node_44",
-      "distance": 0.05,
+      "from": "node_45",
+      "to": "node_43",
+      "distance": 0.01,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -3,
       "geometry": [
         [
           42.468161,
@@ -3343,11 +3379,11 @@
       "id": "piste_423216626_0",
       "name": "Tuc",
       "type": "slope",
-      "from": "node_42",
-      "to": "node_47",
+      "from": "node_41",
+      "to": "node_46",
       "distance": 0.31,
       "duration": 1,
-      "elevation": -49,
+      "elevation": -95,
       "geometry": [
         [
           42.46925,
@@ -3376,11 +3412,11 @@
       "id": "piste_423216626_1",
       "name": "Tuc",
       "type": "slope",
-      "from": "node_47",
-      "to": "node_48",
+      "from": "node_46",
+      "to": "node_47",
       "distance": 0.07,
       "duration": 1,
-      "elevation": -11,
+      "elevation": -21,
       "geometry": [
         [
           42.471298,
@@ -3397,11 +3433,11 @@
       "id": "piste_423216626_2",
       "name": "Tuc",
       "type": "slope",
-      "from": "node_48",
-      "to": "node_49",
+      "from": "node_47",
+      "to": "node_48",
       "distance": 0.21,
       "duration": 1,
-      "elevation": -33,
+      "elevation": -60,
       "geometry": [
         [
           42.471871,
@@ -3434,11 +3470,11 @@
       "id": "piste_423216626_3",
       "name": "Tuc",
       "type": "slope",
-      "from": "node_49",
+      "from": "node_48",
       "to": "node_2",
       "distance": 0.38,
       "duration": 1,
-      "elevation": -60,
+      "elevation": -81,
       "geometry": [
         [
           42.471864,
@@ -3479,11 +3515,11 @@
       "id": "piste_423216627_3",
       "name": "Volta Tuc",
       "type": "slope",
-      "from": "node_45",
-      "to": "node_50",
-      "distance": 0.05,
+      "from": "node_44",
+      "to": "node_49",
+      "distance": 0.01,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -2,
       "geometry": [
         [
           42.468923,
@@ -3500,11 +3536,11 @@
       "id": "piste_423216627_4",
       "name": "Volta Tuc",
       "type": "slope",
-      "from": "node_50",
-      "to": "node_42",
+      "from": "node_49",
+      "to": "node_41",
       "distance": 0.08,
       "duration": 1,
-      "elevation": -12,
+      "elevation": -8,
       "geometry": [
         [
           42.46892,
@@ -3557,11 +3593,11 @@
       "id": "piste_423216628_0",
       "name": "Muntanyó",
       "type": "slope",
-      "from": "node_44",
-      "to": "node_48",
+      "from": "node_43",
+      "to": "node_47",
       "distance": 0.47,
       "duration": 1,
-      "elevation": -75,
+      "elevation": -159,
       "geometry": [
         [
           42.468217,
@@ -3611,10 +3647,10 @@
       "name": "Falconera",
       "type": "slope",
       "from": "node_3",
-      "to": "node_51",
-      "distance": 0.05,
+      "to": "node_50",
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -9,
       "geometry": [
         [
           42.470706,
@@ -3631,11 +3667,11 @@
       "id": "piste_423216629_5",
       "name": "Falconera",
       "type": "slope",
-      "from": "node_51",
-      "to": "node_52",
+      "from": "node_50",
+      "to": "node_51",
       "distance": 0.46,
       "duration": 1,
-      "elevation": -73,
+      "elevation": -215,
       "geometry": [
         [
           42.471171,
@@ -3696,9 +3732,9 @@
       "id": "piste_423216629_6",
       "name": "Falconera",
       "type": "slope",
-      "from": "node_52",
-      "to": "node_48",
-      "distance": 0.05,
+      "from": "node_51",
+      "to": "node_47",
+      "distance": 0.03,
       "duration": 1,
       "elevation": -8,
       "geometry": [
@@ -3717,11 +3753,11 @@
       "id": "piste_423216630_0",
       "name": "Marmotes",
       "type": "slope",
-      "from": "node_49",
-      "to": "node_53",
+      "from": "node_48",
+      "to": "node_52",
       "distance": 0.54,
       "duration": 1,
-      "elevation": -86,
+      "elevation": -150,
       "geometry": [
         [
           42.471864,
@@ -3770,11 +3806,11 @@
       "id": "piste_423216631_0",
       "name": "Gran Diagonal",
       "type": "slope",
-      "from": "node_47",
-      "to": "node_48",
+      "from": "node_46",
+      "to": "node_47",
       "distance": 0.08,
       "duration": 1,
-      "elevation": -12,
+      "elevation": -21,
       "geometry": [
         [
           42.471298,
@@ -3791,11 +3827,11 @@
       "id": "piste_423216631_2",
       "name": "Gran Diagonal",
       "type": "slope",
-      "from": "node_48",
-      "to": "node_54",
-      "distance": 0.05,
+      "from": "node_47",
+      "to": "node_53",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": 1,
       "geometry": [
         [
           42.472083,
@@ -3812,11 +3848,11 @@
       "id": "piste_423216631_3",
       "name": "Gran Diagonal",
       "type": "slope",
-      "from": "node_54",
+      "from": "node_53",
       "to": "node_24",
       "distance": 0.21,
       "duration": 1,
-      "elevation": -33,
+      "elevation": -37,
       "geometry": [
         [
           42.47237,
@@ -3846,10 +3882,10 @@
       "name": "Gran Diagonal",
       "type": "slope",
       "from": "node_24",
-      "to": "node_55",
+      "to": "node_54",
       "distance": 0.35,
       "duration": 1,
-      "elevation": -56,
+      "elevation": -104,
       "geometry": [
         [
           42.473833,
@@ -3886,11 +3922,11 @@
       "id": "piste_423216631_8",
       "name": "Gran Diagonal",
       "type": "slope",
-      "from": "node_55",
-      "to": "node_53",
+      "from": "node_54",
+      "to": "node_52",
       "distance": 0.38,
       "duration": 1,
-      "elevation": -60,
+      "elevation": -70,
       "geometry": [
         [
           42.476185,
@@ -3955,11 +3991,11 @@
       "id": "piste_423216631_10",
       "name": "Gran Diagonal",
       "type": "slope",
-      "from": "node_53",
-      "to": "node_56",
-      "distance": 0.05,
+      "from": "node_52",
+      "to": "node_55",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -9,
       "geometry": [
         [
           42.474409,
@@ -3976,11 +4012,11 @@
       "id": "piste_423216631_11",
       "name": "Gran Diagonal",
       "type": "slope",
-      "from": "node_56",
-      "to": "node_57",
+      "from": "node_55",
+      "to": "node_56",
       "distance": 0.05,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -9,
       "geometry": [
         [
           42.474454,
@@ -3998,10 +4034,10 @@
       "name": "Vista Aran - Collbiros",
       "type": "slope",
       "from": "node_21",
-      "to": "node_58",
+      "to": "node_57",
       "distance": 0.07,
       "duration": 1,
-      "elevation": -11,
+      "elevation": -15,
       "geometry": [
         [
           42.478706,
@@ -4066,11 +4102,11 @@
       "id": "piste_423216633_6",
       "name": "Gran Diagonal",
       "type": "slope",
-      "from": "node_59",
-      "to": "node_60",
+      "from": "node_58",
+      "to": "node_59",
       "distance": 0.06,
       "duration": 1,
-      "elevation": -9,
+      "elevation": -6,
       "geometry": [
         [
           42.478686,
@@ -4131,11 +4167,11 @@
       "id": "piste_423216633_8",
       "name": "Gran Diagonal",
       "type": "slope",
-      "from": "node_60",
+      "from": "node_59",
       "to": "node_21",
-      "distance": 0.05,
+      "distance": 0.01,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -5,
       "geometry": [
         [
           42.47914,
@@ -4152,11 +4188,11 @@
       "id": "piste_423216635_0",
       "name": "Pala Gran",
       "type": "slope",
-      "from": "node_55",
-      "to": "node_58",
+      "from": "node_54",
+      "to": "node_57",
       "distance": 0.47,
       "duration": 1,
-      "elevation": -75,
+      "elevation": -137,
       "geometry": [
         [
           42.476132,
@@ -4206,10 +4242,10 @@
       "name": "Junior",
       "type": "slope",
       "from": "node_5",
-      "to": "node_61",
-      "distance": 0.05,
+      "to": "node_60",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -5,
       "geometry": [
         [
           42.467115,
@@ -4226,11 +4262,11 @@
       "id": "piste_424362559_3",
       "name": "Junior",
       "type": "slope",
-      "from": "node_61",
-      "to": "node_62",
+      "from": "node_60",
+      "to": "node_61",
       "distance": 0.27,
       "duration": 1,
-      "elevation": -43,
+      "elevation": -42,
       "geometry": [
         [
           42.467525,
@@ -4267,11 +4303,11 @@
       "id": "piste_424362560_1",
       "name": "Tobogan",
       "type": "slope",
-      "from": "node_40",
-      "to": "node_63",
+      "from": "node_39",
+      "to": "node_62",
       "distance": 0.12,
       "duration": 1,
-      "elevation": -19,
+      "elevation": -24,
       "geometry": [
         [
           42.469549,
@@ -4304,11 +4340,11 @@
       "id": "piste_424362561_0",
       "name": "Junior",
       "type": "slope",
-      "from": "node_62",
-      "to": "node_64",
+      "from": "node_61",
+      "to": "node_63",
       "distance": 0.5,
       "duration": 1,
-      "elevation": -80,
+      "elevation": -105,
       "geometry": [
         [
           42.469684,
@@ -4373,11 +4409,11 @@
       "id": "piste_424362561_2",
       "name": "Junior",
       "type": "slope",
-      "from": "node_64",
+      "from": "node_63",
       "to": "node_4",
       "distance": 0.44,
       "duration": 1,
-      "elevation": -70,
+      "elevation": -76,
       "geometry": [
         [
           42.473954,
@@ -4454,11 +4490,11 @@
       "id": "piste_424362562_0",
       "name": "Basseta",
       "type": "slope",
-      "from": "node_62",
-      "to": "node_63",
+      "from": "node_61",
+      "to": "node_62",
       "distance": 0.13,
       "duration": 1,
-      "elevation": -20,
+      "elevation": -17,
       "geometry": [
         [
           42.469684,
@@ -4483,11 +4519,11 @@
       "id": "piste_424362562_2",
       "name": "Basseta",
       "type": "slope",
-      "from": "node_63",
-      "to": "node_65",
+      "from": "node_62",
+      "to": "node_64",
       "distance": 0.5,
       "duration": 1,
-      "elevation": -80,
+      "elevation": -77,
       "geometry": [
         [
           42.470335,
@@ -4553,10 +4589,10 @@
       "name": "Boulevard",
       "type": "slope",
       "from": "node_7",
-      "to": "node_66",
-      "distance": 0.32,
+      "to": "node_65",
+      "distance": 0.23,
       "duration": 1,
-      "elevation": -51,
+      "elevation": -11,
       "geometry": [
         [
           42.467963,
@@ -4581,6 +4617,23 @@
         [
           42.466611,
           0.872934
+        ]
+      ],
+      "difficulty": "green"
+    },
+    {
+      "id": "piste_424362563_1",
+      "name": "Boulevard",
+      "type": "slope",
+      "from": "node_65",
+      "to": "node_66",
+      "distance": 0.09,
+      "duration": 1,
+      "elevation": -22,
+      "geometry": [
+        [
+          42.466611,
+          0.872934
         ],
         [
           42.466632,
@@ -4602,14 +4655,14 @@
       "difficulty": "green"
     },
     {
-      "id": "piste_424362563_1",
+      "id": "piste_424362563_2",
       "name": "Boulevard",
       "type": "slope",
       "from": "node_66",
-      "to": "node_35",
+      "to": "node_34",
       "distance": 0.07,
       "duration": 1,
-      "elevation": -11,
+      "elevation": -12,
       "geometry": [
         [
           42.466944,
@@ -4627,14 +4680,14 @@
       "difficulty": "green"
     },
     {
-      "id": "piste_424362563_2",
+      "id": "piste_424362563_3",
       "name": "Boulevard",
       "type": "slope",
-      "from": "node_35",
-      "to": "node_36",
+      "from": "node_34",
+      "to": "node_35",
       "distance": 0.18,
       "duration": 1,
-      "elevation": -28,
+      "elevation": -21,
       "geometry": [
         [
           42.467531,
@@ -4656,14 +4709,14 @@
       "difficulty": "green"
     },
     {
-      "id": "piste_424362563_3",
+      "id": "piste_424362563_4",
       "name": "Boulevard",
       "type": "slope",
-      "from": "node_36",
-      "to": "node_37",
+      "from": "node_35",
+      "to": "node_36",
       "distance": 0.11,
       "duration": 1,
-      "elevation": -17,
+      "elevation": -12,
       "geometry": [
         [
           42.469135,
@@ -4681,14 +4734,14 @@
       "difficulty": "green"
     },
     {
-      "id": "piste_424362563_4",
+      "id": "piste_424362563_5",
       "name": "Boulevard",
       "type": "slope",
-      "from": "node_37",
-      "to": "node_38",
+      "from": "node_36",
+      "to": "node_37",
       "distance": 0.11,
       "duration": 1,
-      "elevation": -17,
+      "elevation": -14,
       "geometry": [
         [
           42.470152,
@@ -4706,14 +4759,14 @@
       "difficulty": "green"
     },
     {
-      "id": "piste_424362563_6",
+      "id": "piste_424362563_7",
       "name": "Boulevard",
       "type": "slope",
-      "from": "node_38",
+      "from": "node_37",
       "to": "node_10",
-      "distance": 0.05,
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -5,
       "geometry": [
         [
           42.471212,
@@ -4727,14 +4780,14 @@
       "difficulty": "green"
     },
     {
-      "id": "piste_424362563_8",
+      "id": "piste_424362563_9",
       "name": "Boulevard",
       "type": "slope",
       "from": "node_10",
       "to": "node_67",
       "distance": 0.28,
       "duration": 1,
-      "elevation": -44,
+      "elevation": -26,
       "geometry": [
         [
           42.471367,
@@ -4768,14 +4821,14 @@
       "difficulty": "green"
     },
     {
-      "id": "piste_424362563_10",
+      "id": "piste_424362563_11",
       "name": "Boulevard",
       "type": "slope",
       "from": "node_67",
-      "to": "node_65",
-      "distance": 0.05,
+      "to": "node_64",
+      "distance": 0.04,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -6,
       "geometry": [
         [
           42.47282,
@@ -4789,14 +4842,14 @@
       "difficulty": "green"
     },
     {
-      "id": "piste_424362563_13",
+      "id": "piste_424362563_14",
       "name": "Boulevard",
       "type": "slope",
-      "from": "node_65",
+      "from": "node_64",
       "to": "node_68",
-      "distance": 0.05,
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -4,
       "geometry": [
         [
           42.473366,
@@ -4810,14 +4863,14 @@
       "difficulty": "green"
     },
     {
-      "id": "piste_424362563_14",
+      "id": "piste_424362563_15",
       "name": "Boulevard",
       "type": "slope",
       "from": "node_68",
-      "to": "node_64",
+      "to": "node_63",
       "distance": 0.06,
       "duration": 1,
-      "elevation": -9,
+      "elevation": -7,
       "geometry": [
         [
           42.473579,
@@ -4831,14 +4884,14 @@
       "difficulty": "green"
     },
     {
-      "id": "piste_424362563_16",
+      "id": "piste_424362563_17",
       "name": "Boulevard",
       "type": "slope",
-      "from": "node_64",
+      "from": "node_63",
       "to": "node_4",
       "distance": 0.35,
       "duration": 1,
-      "elevation": -56,
+      "elevation": -76,
       "geometry": [
         [
           42.474248,
@@ -4871,11 +4924,11 @@
       "id": "piste_424362564_0",
       "name": "Tub de Llevata",
       "type": "slope",
-      "from": "node_33",
-      "to": "node_34",
+      "from": "node_32",
+      "to": "node_33",
       "distance": 0.06,
       "duration": 1,
-      "elevation": -9,
+      "elevation": -17,
       "geometry": [
         [
           42.463468,
@@ -4892,11 +4945,11 @@
       "id": "piste_424362564_3",
       "name": "Tub de Llevata",
       "type": "slope",
-      "from": "node_34",
+      "from": "node_33",
       "to": "node_69",
       "distance": 0.1,
       "duration": 1,
-      "elevation": -16,
+      "elevation": -23,
       "geometry": [
         [
           42.463698,
@@ -4921,7 +4974,7 @@
       "to": "node_70",
       "distance": 0.09,
       "duration": 1,
-      "elevation": -14,
+      "elevation": -12,
       "geometry": [
         [
           42.464394,
@@ -4944,9 +4997,9 @@
       "type": "slope",
       "from": "node_70",
       "to": "node_71",
-      "distance": 0.05,
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -7,
       "geometry": [
         [
           42.464983,
@@ -4967,7 +5020,7 @@
       "to": "node_72",
       "distance": 0.07,
       "duration": 1,
-      "elevation": -11,
+      "elevation": -12,
       "geometry": [
         [
           42.465208,
@@ -4992,7 +5045,7 @@
       "to": "node_66",
       "distance": 0.1,
       "duration": 1,
-      "elevation": -16,
+      "elevation": -20,
       "geometry": [
         [
           42.465986,
@@ -5014,10 +5067,10 @@
       "name": "Tub de Llevata",
       "type": "slope",
       "from": "node_66",
-      "to": "node_35",
+      "to": "node_34",
       "distance": 0.06,
       "duration": 1,
-      "elevation": -9,
+      "elevation": -12,
       "geometry": [
         [
           42.466859,
@@ -5038,11 +5091,11 @@
       "id": "piste_424362565_1",
       "name": "Llevata",
       "type": "slope",
-      "from": "node_32",
-      "to": "node_36",
+      "from": "node_31",
+      "to": "node_35",
       "distance": 0.86,
-      "duration": 1,
-      "elevation": -137,
+      "duration": 2,
+      "elevation": -184,
       "geometry": [
         [
           42.462851,
@@ -5160,10 +5213,10 @@
       "name": "Cerví",
       "type": "slope",
       "from": "node_9",
-      "to": "node_30",
+      "to": "node_29",
       "distance": 0.16,
       "duration": 1,
-      "elevation": -25,
+      "elevation": -53,
       "geometry": [
         [
           42.459597,
@@ -5260,11 +5313,11 @@
       "id": "piste_424500897_17",
       "name": "Cerví",
       "type": "slope",
-      "from": "node_30",
+      "from": "node_29",
       "to": "node_73",
       "distance": 0.3,
       "duration": 1,
-      "elevation": -48,
+      "elevation": -36,
       "geometry": [
         [
           42.46013,
@@ -5491,9 +5544,9 @@
       "type": "slope",
       "from": "node_73",
       "to": "node_74",
-      "distance": 0.05,
+      "distance": 0.01,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -7,
       "geometry": [
         [
           42.4618,
@@ -5514,7 +5567,7 @@
       "to": "node_75",
       "distance": 0.09,
       "duration": 1,
-      "elevation": -14,
+      "elevation": -31,
       "geometry": [
         [
           42.461912,
@@ -5583,7 +5636,7 @@
       "to": "node_5",
       "distance": 0.54,
       "duration": 1,
-      "elevation": -86,
+      "elevation": -131,
       "geometry": [
         [
           42.462521,
@@ -5757,10 +5810,10 @@
       "name": "Cerví",
       "type": "slope",
       "from": "node_5",
-      "to": "node_61",
+      "to": "node_60",
       "distance": 0.06,
       "duration": 1,
-      "elevation": -9,
+      "elevation": -5,
       "geometry": [
         [
           42.466845,
@@ -5778,10 +5831,10 @@
       "name": "Erta",
       "type": "slope",
       "from": "node_75",
-      "to": "node_66",
-      "distance": 0.68,
+      "to": "node_65",
+      "distance": 0.58,
       "duration": 1,
-      "elevation": -108,
+      "elevation": -154,
       "geometry": [
         [
           42.462642,
@@ -5866,6 +5919,23 @@
         [
           42.466611,
           0.872934
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
+      "id": "piste_424500901_2",
+      "name": "Erta",
+      "type": "slope",
+      "from": "node_65",
+      "to": "node_66",
+      "distance": 0.1,
+      "duration": 1,
+      "elevation": -22,
+      "geometry": [
+        [
+          42.466611,
+          0.872934
         ],
         [
           42.466568,
@@ -5896,9 +5966,9 @@
       "type": "slope",
       "from": "node_7",
       "to": "node_76",
-      "distance": 0.05,
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -2,
       "geometry": [
         [
           42.468046,
@@ -5919,7 +5989,7 @@
       "to": "node_67",
       "distance": 0.52,
       "duration": 1,
-      "elevation": -83,
+      "elevation": -121,
       "geometry": [
         [
           42.468145,
@@ -5980,7 +6050,7 @@
       "to": "node_77",
       "distance": 0.16,
       "duration": 1,
-      "elevation": -25,
+      "elevation": -61,
       "geometry": [
         [
           42.476772,
@@ -6002,10 +6072,10 @@
       "name": "Vista Aneto",
       "type": "slope",
       "from": "node_77",
-      "to": "node_59",
+      "to": "node_58",
       "distance": 1.39,
       "duration": 2,
-      "elevation": -222,
+      "elevation": -614,
       "geometry": [
         [
           42.477615,
@@ -6076,7 +6146,7 @@
       "type": "slope",
       "from": "node_25",
       "to": "node_26",
-      "distance": 0.05,
+      "distance": 0.02,
       "duration": 1,
       "elevation": -8,
       "geometry": [
@@ -6099,7 +6169,7 @@
       "to": "node_78",
       "distance": 0.97,
       "duration": 2,
-      "elevation": -155,
+      "elevation": -149,
       "geometry": [
         [
           42.476463,
@@ -6274,7 +6344,7 @@
       "type": "slope",
       "from": "node_78",
       "to": "node_79",
-      "distance": 0.05,
+      "distance": 0.03,
       "duration": 1,
       "elevation": -8,
       "geometry": [
@@ -6297,7 +6367,7 @@
       "to": "node_0",
       "distance": 0.07,
       "duration": 1,
-      "elevation": -11,
+      "elevation": -17,
       "geometry": [
         [
           42.478262,
@@ -6330,7 +6400,7 @@
       "to": "node_78",
       "distance": 0.45,
       "duration": 1,
-      "elevation": -72,
+      "elevation": -149,
       "geometry": [
         [
           42.47659,
@@ -6392,10 +6462,10 @@
       "name": "Carreterres",
       "type": "slope",
       "from": "node_1",
-      "to": "node_16",
+      "to": "node_80",
       "distance": 0.45,
       "duration": 1,
-      "elevation": -72,
+      "elevation": -151,
       "geometry": [
         [
           42.473208,
@@ -6460,15 +6530,36 @@
       "id": "piste_1371218607_6",
       "name": "Carreterres",
       "type": "slope",
-      "from": "node_16",
-      "to": "node_4",
-      "distance": 0.38,
+      "from": "node_80",
+      "to": "node_14",
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -60,
+      "elevation": -4,
       "geometry": [
         [
           42.47535,
           0.865064
+        ],
+        [
+          42.475488,
+          0.865242
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
+      "id": "piste_1371218607_7",
+      "name": "Carreterres",
+      "type": "slope",
+      "from": "node_14",
+      "to": "node_4",
+      "distance": 0.36,
+      "duration": 1,
+      "elevation": -104,
+      "geometry": [
+        [
+          42.475488,
+          0.865242
         ],
         [
           42.475805,
@@ -6501,11 +6592,11 @@
       "id": "piste_1371218608_3",
       "name": "Boarder Cross",
       "type": "slope",
-      "from": "node_39",
-      "to": "node_64",
+      "from": "node_38",
+      "to": "node_63",
       "distance": 0.72,
       "duration": 1,
-      "elevation": -115,
+      "elevation": -144,
       "geometry": [
         [
           42.471886,
@@ -6691,10 +6782,10 @@
       "name": "La Pala",
       "type": "slope",
       "from": "node_9",
-      "to": "node_31",
+      "to": "node_30",
       "distance": 0.26,
       "duration": 1,
-      "elevation": -41,
+      "elevation": -111,
       "geometry": [
         [
           42.459714,
@@ -6759,11 +6850,11 @@
       "id": "piste_1371218610_1",
       "name": "Pica",
       "type": "slope",
-      "from": "node_31",
-      "to": "node_34",
+      "from": "node_30",
+      "to": "node_33",
       "distance": 0.28,
       "duration": 1,
-      "elevation": -44,
+      "elevation": -118,
       "geometry": [
         [
           42.461841,
@@ -6832,11 +6923,11 @@
       "id": "piste_1371218611_1",
       "name": "L'Embut",
       "type": "slope",
-      "from": "node_30",
+      "from": "node_29",
       "to": "node_69",
       "distance": 0.46,
       "duration": 1,
-      "elevation": -73,
+      "elevation": -199,
       "geometry": [
         [
           42.460225,
@@ -6901,7 +6992,7 @@
       "to": "node_70",
       "distance": 0.39,
       "duration": 1,
-      "elevation": -62,
+      "elevation": -175,
       "geometry": [
         [
           42.461711,
@@ -6952,9 +7043,9 @@
       "type": "slope",
       "from": "node_73",
       "to": "node_74",
-      "distance": 0.05,
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -7,
       "geometry": [
         [
           42.461725,
@@ -6975,7 +7066,7 @@
       "to": "node_72",
       "distance": 0.49,
       "duration": 1,
-      "elevation": -78,
+      "elevation": -187,
       "geometry": [
         [
           42.461882,
@@ -7052,11 +7143,11 @@
       "id": "piste_1371218614_0",
       "name": "Forcall",
       "type": "slope",
-      "from": "node_80",
-      "to": "node_57",
+      "from": "node_81",
+      "to": "node_56",
       "distance": 0.36,
       "duration": 1,
-      "elevation": -57,
+      "elevation": -84,
       "geometry": [
         [
           42.471482,
@@ -7097,11 +7188,11 @@
       "id": "piste_1371218614_2",
       "name": "Forcall",
       "type": "slope",
-      "from": "node_57",
-      "to": "node_81",
-      "distance": 0.05,
+      "from": "node_56",
+      "to": "node_82",
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -10,
       "geometry": [
         [
           42.474671,
@@ -7118,11 +7209,11 @@
       "id": "piste_1371218614_3",
       "name": "Forcall",
       "type": "slope",
-      "from": "node_81",
-      "to": "node_82",
+      "from": "node_82",
+      "to": "node_83",
       "distance": 0.3,
       "duration": 1,
-      "elevation": -48,
+      "elevation": -37,
       "geometry": [
         [
           42.47483,
@@ -7175,11 +7266,11 @@
       "id": "piste_1371218614_4",
       "name": "Forcall",
       "type": "slope",
-      "from": "node_82",
+      "from": "node_83",
       "to": "node_6",
-      "distance": 0.05,
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": 0,
       "geometry": [
         [
           42.477259,
@@ -7196,11 +7287,11 @@
       "id": "piste_1371218615_1",
       "name": "Mulleres",
       "type": "slope",
-      "from": "node_65",
+      "from": "node_64",
       "to": "node_6",
       "distance": 0.45,
       "duration": 1,
-      "elevation": -72,
+      "elevation": -94,
       "geometry": [
         [
           42.473514,
@@ -7249,11 +7340,11 @@
       "id": "piste_1371218616_0",
       "name": "Bassada",
       "type": "slope",
-      "from": "node_51",
-      "to": "node_83",
-      "distance": 0.05,
+      "from": "node_50",
+      "to": "node_84",
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -9,
       "geometry": [
         [
           42.471268,
@@ -7270,11 +7361,11 @@
       "id": "piste_1371218616_2",
       "name": "Bassada",
       "type": "slope",
-      "from": "node_83",
-      "to": "node_54",
+      "from": "node_84",
+      "to": "node_53",
       "distance": 0.5,
       "duration": 1,
-      "elevation": -80,
+      "elevation": -213,
       "geometry": [
         [
           42.471609,
@@ -7335,11 +7426,11 @@
       "id": "piste_1371218616_3",
       "name": "Bassada",
       "type": "slope",
-      "from": "node_54",
-      "to": "node_48",
-      "distance": 0.05,
+      "from": "node_53",
+      "to": "node_47",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -1,
       "geometry": [
         [
           42.472311,
@@ -7359,8 +7450,8 @@
       "from": "node_17",
       "to": "node_18",
       "distance": 0.92,
-      "duration": 1,
-      "elevation": -147,
+      "duration": 2,
+      "elevation": -278,
       "geometry": [
         [
           42.482199,
@@ -7472,8 +7563,8 @@
       "from": "node_77",
       "to": "node_20",
       "distance": 0.92,
-      "duration": 1,
-      "elevation": -147,
+      "duration": 2,
+      "elevation": -434,
       "geometry": [
         [
           42.477625,
@@ -7542,7 +7633,7 @@
       "to": "node_19",
       "distance": 1.26,
       "duration": 2,
-      "elevation": -201,
+      "elevation": -480,
       "geometry": [
         [
           42.476875,
@@ -7635,11 +7726,11 @@
       "id": "piste_1475016998_0",
       "name": "Amateur",
       "type": "slope",
-      "from": "node_64",
-      "to": "node_84",
+      "from": "node_63",
+      "to": "node_85",
       "distance": 0.41,
       "duration": 1,
-      "elevation": -65,
+      "elevation": -80,
       "geometry": [
         [
           42.474015,
@@ -7681,25 +7772,87 @@
       "difficulty": "green"
     },
     {
-      "id": "walk_node_0_node_4",
-      "name": "Walk: Telecadira Vaques (Base) ↔ Telecadira Junior (Base)",
-      "type": "walk",
-      "from": "node_0",
-      "to": "node_4",
-      "distance": 0.04,
+      "id": "piste_1581943379_6",
+      "name": "Carena",
+      "type": "slope",
+      "from": "node_28",
+      "to": "node_86",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
+      "elevation": -2,
       "geometry": [
         [
-          42.477948,
-          0.868094
+          42.47603,
+          0.865121
         ],
         [
-          42.477614,
-          0.86836
+          42.475986,
+          0.865134
+        ],
+        [
+          42.475947,
+          0.865143
+        ],
+        [
+          42.475898,
+          0.865157
+        ],
+        [
+          42.475872,
+          0.865164
+        ],
+        [
+          42.475794,
+          0.865189
+        ],
+        [
+          42.475732,
+          0.865203
         ]
-      ]
+      ],
+      "difficulty": "red"
+    },
+    {
+      "id": "piste_1581943379_7",
+      "name": "Carena",
+      "type": "slope",
+      "from": "node_86",
+      "to": "node_80",
+      "distance": 0.01,
+      "duration": 1,
+      "elevation": 1,
+      "geometry": [
+        [
+          42.475732,
+          0.865203
+        ],
+        [
+          42.475665,
+          0.865211
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
+      "id": "piste_1581943379_8",
+      "name": "Carena",
+      "type": "slope",
+      "from": "node_80",
+      "to": "node_14",
+      "distance": 0.01,
+      "duration": 1,
+      "elevation": -4,
+      "geometry": [
+        [
+          42.475665,
+          0.865211
+        ],
+        [
+          42.475619,
+          0.865211
+        ]
+      ],
+      "difficulty": "red"
     },
     {
       "id": "walk_node_0_node_6",
@@ -7709,7 +7862,7 @@
       "to": "node_6",
       "distance": 0.14,
       "duration": 2,
-      "elevation": 0,
+      "elevation": -8,
       "bidirectional": true,
       "geometry": [
         [
@@ -7730,7 +7883,7 @@
       "to": "node_10",
       "distance": 0.08,
       "duration": 1,
-      "elevation": 0,
+      "elevation": -8,
       "bidirectional": true,
       "geometry": [
         [
@@ -7744,14 +7897,14 @@
       ]
     },
     {
-      "id": "walk_node_2_node_38",
+      "id": "walk_node_2_node_37",
       "name": "Walk: Telecadira Roies (Base) ↔ Junction: Mulleres",
       "type": "walk",
       "from": "node_2",
-      "to": "node_38",
+      "to": "node_37",
       "distance": 0.05,
       "duration": 1,
-      "elevation": 0,
+      "elevation": -3,
       "bidirectional": true,
       "geometry": [
         [
@@ -7765,14 +7918,14 @@
       ]
     },
     {
-      "id": "walk_node_2_node_80",
+      "id": "walk_node_2_node_81",
       "name": "Walk: Telecadira Roies (Base) ↔ Junction: Forcall",
       "type": "walk",
       "from": "node_2",
-      "to": "node_80",
+      "to": "node_81",
       "distance": 0.05,
       "duration": 1,
-      "elevation": 0,
+      "elevation": -3,
       "bidirectional": true,
       "geometry": [
         [
@@ -7793,7 +7946,7 @@
       "to": "node_12",
       "distance": 0.12,
       "duration": 2,
-      "elevation": 0,
+      "elevation": -7,
       "bidirectional": true,
       "geometry": [
         [
@@ -7814,7 +7967,7 @@
       "to": "node_6",
       "distance": 0.11,
       "duration": 1,
-      "elevation": 0,
+      "elevation": -7,
       "bidirectional": true,
       "geometry": [
         [
@@ -7828,14 +7981,14 @@
       ]
     },
     {
-      "id": "walk_node_4_node_84",
+      "id": "walk_node_4_node_85",
       "name": "Walk: Telecadira Junior (Base) ↔ Junction: Amateur",
       "type": "walk",
       "from": "node_4",
-      "to": "node_84",
+      "to": "node_85",
       "distance": 0.06,
       "duration": 1,
-      "elevation": 0,
+      "elevation": -4,
       "bidirectional": true,
       "geometry": [
         [
@@ -7849,44 +8002,23 @@
       ]
     },
     {
-      "id": "walk_node_5_node_15",
-      "name": "Walk: Telecadira Junior (Summit / Top) ↔ Telesquí Edelweis (Base)",
+      "id": "walk_node_6_node_85",
+      "name": "Walk: Telecadira Mulleres (Base) ↔ Junction: Amateur",
       "type": "walk",
-      "from": "node_5",
-      "to": "node_15",
-      "distance": 0.12,
+      "from": "node_6",
+      "to": "node_85",
+      "distance": 0.05,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 3,
       "bidirectional": true,
       "geometry": [
         [
-          42.466974,
-          0.869766
+          42.477419,
+          0.869631
         ],
         [
-          42.467745,
-          0.868787
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_5_node_61",
-      "name": "Walk: Telecadira Junior (Summit / Top) ↔ Junction: Junior",
-      "type": "walk",
-      "from": "node_5",
-      "to": "node_61",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.466974,
-          0.869766
-        ],
-        [
-          42.467407,
-          0.870191
+          42.477471,
+          0.869073
         ]
       ]
     },
@@ -7898,7 +8030,7 @@
       "to": "node_8",
       "distance": 0.11,
       "duration": 1,
-      "elevation": 0,
+      "elevation": -4,
       "bidirectional": true,
       "geometry": [
         [
@@ -7912,69 +8044,6 @@
       ]
     },
     {
-      "id": "walk_node_6_node_14",
-      "name": "Walk: Telecadira Mulleres (Base) ↔ Cinta Irgo (Summit / Top)",
-      "type": "walk",
-      "from": "node_6",
-      "to": "node_14",
-      "distance": 0.1,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.477419,
-          0.869631
-        ],
-        [
-          42.476518,
-          0.869455
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_6_node_82",
-      "name": "Walk: Telecadira Mulleres (Base) ↔ Junction: Forcall",
-      "type": "walk",
-      "from": "node_6",
-      "to": "node_82",
-      "distance": 0.03,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.477419,
-          0.869631
-        ],
-        [
-          42.477259,
-          0.869995
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_6_node_84",
-      "name": "Walk: Telecadira Mulleres (Base) ↔ Junction: Amateur",
-      "type": "walk",
-      "from": "node_6",
-      "to": "node_84",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.477419,
-          0.869631
-        ],
-        [
-          42.477471,
-          0.869073
-        ]
-      ]
-    },
-    {
       "id": "walk_node_7_node_11",
       "name": "Walk: Telecadira Mulleres (Summit / Top) ↔ Telesquí Transfer (Summit / Top)",
       "type": "walk",
@@ -7982,7 +8051,7 @@
       "to": "node_11",
       "distance": 0.11,
       "duration": 1,
-      "elevation": 0,
+      "elevation": -1,
       "bidirectional": true,
       "geometry": [
         [
@@ -7996,35 +8065,14 @@
       ]
     },
     {
-      "id": "walk_node_7_node_76",
-      "name": "Walk: Telecadira Mulleres (Summit / Top) ↔ Junction: Directa",
-      "type": "walk",
-      "from": "node_7",
-      "to": "node_76",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.46805,
-          0.871014
-        ],
-        [
-          42.468145,
-          0.870497
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_8_node_58",
+      "id": "walk_node_8_node_57",
       "name": "Walk: Telecadira Resort Exprés (Base) ↔ Junction: Vista Aran - Collbiros",
       "type": "walk",
       "from": "node_8",
-      "to": "node_58",
+      "to": "node_57",
       "distance": 0.05,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 2,
       "bidirectional": true,
       "geometry": [
         [
@@ -8038,35 +8086,14 @@
       ]
     },
     {
-      "id": "walk_node_10_node_38",
-      "name": "Walk: Telesquí Transfer (Base) ↔ Junction: Mulleres",
-      "type": "walk",
-      "from": "node_10",
-      "to": "node_38",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.471329,
-          0.872993
-        ],
-        [
-          42.471051,
-          0.873607
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_10_node_80",
+      "id": "walk_node_10_node_81",
       "name": "Walk: Telesquí Transfer (Base) ↔ Junction: Forcall",
       "type": "walk",
       "from": "node_10",
-      "to": "node_80",
+      "to": "node_81",
       "distance": 0.04,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 5,
       "bidirectional": true,
       "geometry": [
         [
@@ -8080,14 +8107,14 @@
       ]
     },
     {
-      "id": "walk_node_12_node_51",
+      "id": "walk_node_12_node_50",
       "name": "Walk: Telecadira Puig Falcó (Base) ↔ Junction: Falconera",
       "type": "walk",
       "from": "node_12",
-      "to": "node_51",
+      "to": "node_50",
       "distance": 0.06,
       "duration": 1,
-      "elevation": 0,
+      "elevation": -2,
       "bidirectional": true,
       "geometry": [
         [
@@ -8101,14 +8128,14 @@
       ]
     },
     {
-      "id": "walk_node_12_node_83",
+      "id": "walk_node_12_node_84",
       "name": "Walk: Telecadira Puig Falcó (Base) ↔ Junction: Bassada",
       "type": "walk",
       "from": "node_12",
-      "to": "node_83",
+      "to": "node_84",
       "distance": 0.04,
       "duration": 1,
-      "elevation": 0,
+      "elevation": -11,
       "bidirectional": true,
       "geometry": [
         [
@@ -8122,116 +8149,32 @@
       ]
     },
     {
-      "id": "walk_node_13_node_22",
-      "name": "Walk: Telecadira Puig Falcó (Summit / Top) ↔ Junction: Vista Pallars",
-      "type": "walk",
-      "from": "node_13",
-      "to": "node_22",
-      "distance": 0.03,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.476862,
-          0.889516
-        ],
-        [
-          42.476689,
-          0.88932
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_16_node_29",
+      "id": "walk_node_14_node_86",
       "name": "Walk: Junction: Vaques ↔ Junction: Carena",
       "type": "walk",
-      "from": "node_16",
-      "to": "node_29",
-      "distance": 0.02,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.47534,
-          0.86539
-        ],
-        [
-          42.475526,
-          0.865233
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_21_node_60",
-      "name": "Walk: Junction: Vista Aran - Collbirrós ↔ Junction: Gran Diagonal",
-      "type": "walk",
-      "from": "node_21",
-      "to": "node_60",
+      "from": "node_14",
+      "to": "node_86",
       "distance": 0.03,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 3,
       "bidirectional": true,
       "geometry": [
         [
-          42.478931,
-          0.870973
+          42.475465,
+          0.865297
         ],
         [
-          42.47914,
-          0.871209
+          42.475732,
+          0.865203
         ]
       ]
     },
     {
-      "id": "walk_node_25_node_26",
-      "name": "Walk: Junction: Carena ↔ Junction: Carena",
-      "type": "walk",
-      "from": "node_25",
-      "to": "node_26",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.476084,
-          0.861741
-        ],
-        [
-          42.476448,
-          0.861912
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_33_node_34",
-      "name": "Walk: Junction: Regalèssia ↔ Junction: Regalèssia",
-      "type": "walk",
-      "from": "node_33",
-      "to": "node_34",
-      "distance": 0.07,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.463468,
-          0.877838
-        ],
-        [
-          42.463619,
-          0.877043
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_38_node_80",
+      "id": "walk_node_37_node_81",
       "name": "Walk: Junction: Mulleres ↔ Junction: Forcall",
       "type": "walk",
-      "from": "node_38",
-      "to": "node_80",
+      "from": "node_37",
+      "to": "node_81",
       "distance": 0.05,
       "duration": 1,
       "elevation": 0,
@@ -8248,140 +8191,14 @@
       ]
     },
     {
-      "id": "walk_node_41_node_43",
-      "name": "Walk: Junction: Tuc ↔ Junction: Tuc",
-      "type": "walk",
-      "from": "node_41",
-      "to": "node_43",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.46879,
-          0.885354
-        ],
-        [
-          42.468962,
-          0.885722
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_44_node_46",
-      "name": "Walk: Junction: Volta Tuc ↔ Junction: Volta Tuc",
-      "type": "walk",
-      "from": "node_44",
-      "to": "node_46",
-      "distance": 0.02,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.468214,
-          0.882132
-        ],
-        [
-          42.468161,
-          0.882428
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_45_node_50",
-      "name": "Walk: Junction: Volta Tuc ↔ Junction: Volta Tuc",
-      "type": "walk",
-      "from": "node_45",
-      "to": "node_50",
-      "distance": 0.03,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.468926,
-          0.882235
-        ],
-        [
-          42.46892,
-          0.882544
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_48_node_52",
-      "name": "Walk: Junction: Tuc ↔ Junction: Falconera",
-      "type": "walk",
-      "from": "node_48",
-      "to": "node_52",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.471987,
-          0.881063
-        ],
-        [
-          42.47202,
-          0.881536
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_48_node_54",
-      "name": "Walk: Junction: Tuc ↔ Junction: Gran Diagonal",
-      "type": "walk",
-      "from": "node_48",
-      "to": "node_54",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.471987,
-          0.881063
-        ],
-        [
-          42.472341,
-          0.881251
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_51_node_83",
-      "name": "Walk: Junction: Falconera ↔ Junction: Bassada",
-      "type": "walk",
-      "from": "node_51",
-      "to": "node_83",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.471084,
-          0.887091
-        ],
-        [
-          42.471538,
-          0.886836
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_52_node_54",
+      "id": "walk_node_51_node_53",
       "name": "Walk: Junction: Falconera ↔ Junction: Gran Diagonal",
       "type": "walk",
-      "from": "node_52",
-      "to": "node_54",
+      "from": "node_51",
+      "to": "node_53",
       "distance": 0.04,
       "duration": 1,
-      "elevation": 0,
+      "elevation": -7,
       "bidirectional": true,
       "geometry": [
         [
@@ -8391,174 +8208,6 @@
         [
           42.472341,
           0.881251
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_53_node_56",
-      "name": "Walk: Junction: Marmotes ↔ Junction: Gran Diagonal",
-      "type": "walk",
-      "from": "node_53",
-      "to": "node_56",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.474428,
-          0.873009
-        ],
-        [
-          42.474454,
-          0.872526
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_56_node_57",
-      "name": "Walk: Junction: Gran Diagonal ↔ Junction: Gran Diagonal",
-      "type": "walk",
-      "from": "node_56",
-      "to": "node_57",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.474454,
-          0.872526
-        ],
-        [
-          42.474587,
-          0.871759
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_57_node_81",
-      "name": "Walk: Junction: Gran Diagonal ↔ Junction: Forcall",
-      "type": "walk",
-      "from": "node_57",
-      "to": "node_81",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.474587,
-          0.871759
-        ],
-        [
-          42.47483,
-          0.871418
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_64_node_68",
-      "name": "Walk: Junction: Junior ↔ Junction: Boulevard",
-      "type": "walk",
-      "from": "node_64",
-      "to": "node_68",
-      "distance": 0.07,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.473972,
-          0.868716
-        ],
-        [
-          42.473579,
-          0.869323
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_65_node_68",
-      "name": "Walk: Junction: Basseta ↔ Junction: Boulevard",
-      "type": "walk",
-      "from": "node_65",
-      "to": "node_68",
-      "distance": 0.03,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.473308,
-          0.869495
-        ],
-        [
-          42.473579,
-          0.869323
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_70_node_71",
-      "name": "Walk: Junction: Tub de Llevata ↔ Junction: Tub de Llevata",
-      "type": "walk",
-      "from": "node_70",
-      "to": "node_71",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.464865,
-          0.874653
-        ],
-        [
-          42.465208,
-          0.874377
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_73_node_74",
-      "name": "Walk: Junction: Cerví ↔ Junction: Cerví",
-      "type": "walk",
-      "from": "node_73",
-      "to": "node_74",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.461539,
-          0.872687
-        ],
-        [
-          42.461897,
-          0.872567
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_78_node_79",
-      "name": "Walk: Junction: Ginebrell ↔ Junction: Ginebrell",
-      "type": "walk",
-      "from": "node_78",
-      "to": "node_79",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.478391,
-          0.866643
-        ],
-        [
-          42.478262,
-          0.867123
         ]
       ]
     }

@@ -2,7 +2,14 @@
   "id": "espot",
   "name": "Espot Esquí",
   "country": "Spain",
+  "countryCode": "ES",
   "flag": "🇪🇸",
+  "timezone": "Europe/Madrid",
+  "season": {
+    "start": "12-01",
+    "end": "04-15",
+    "source": "Ventana genérica del 1 de diciembre al 15 de abril, sin fechas propias de la estación"
+  },
   "bounds": [
     [
       42.5332,
@@ -14,14 +21,20 @@
     ]
   ],
   "center": [
-    42.5497,
-    1.0806
+    42.5496,
+    1.0803
   ],
   "stats": {
-    "slopes": "19.4 km",
+    "slopes": "19.2 km",
     "lifts": 6,
-    "elevation": "1500m - 2500m",
-    "drop": "1000m"
+    "elevation": "1512m - 2286m",
+    "drop": "774m"
+  },
+  "sources": {
+    "osm": "2026-11-23T02:15:18Z",
+    "elevation": "Copernicus GLO-30",
+    "elevationNotice": "produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.",
+    "generated": "2026-12-03"
   },
   "nodes": [
     {
@@ -29,280 +42,336 @@
       "name": "Cinta Debutants I (Base)",
       "lat": 42.55315,
       "lng": 1.083472,
-      "type": "station"
+      "type": "station",
+      "ele": 1877
     },
     {
       "id": "node_1",
       "name": "Cinta Debutants I (Summit / Top)",
       "lat": 42.552117,
       "lng": 1.081803,
-      "type": "station"
+      "type": "station",
+      "ele": 1911
     },
     {
       "id": "node_2",
       "name": "Cinta Debutants II (Base)",
       "lat": 42.551909,
       "lng": 1.082055,
-      "type": "station"
+      "type": "station",
+      "ele": 1910
     },
     {
       "id": "node_3",
       "name": "Cinta Debutants II (Summit / Top)",
       "lat": 42.550805,
       "lng": 1.081104,
-      "type": "station"
+      "type": "station",
+      "ele": 1929
     },
     {
       "id": "node_4",
       "name": "Telecadira Bosc (Base)",
       "lat": 42.550549,
       "lng": 1.078696,
-      "type": "station"
+      "type": "station",
+      "ele": 1911
     },
     {
       "id": "node_5",
       "name": "Telecadira Bosc (Summit / Top)",
       "lat": 42.543138,
       "lng": 1.069981,
-      "type": "station"
+      "type": "station",
+      "ele": 2286
     },
     {
       "id": "node_6",
       "name": "Telecadira la Roca (Base)",
       "lat": 42.563537,
       "lng": 1.09384,
-      "type": "station"
+      "type": "station",
+      "ele": 1512
     },
     {
       "id": "node_7",
       "name": "Telecadira la Roca (Summit / Top)",
       "lat": 42.549558,
       "lng": 1.080863,
-      "type": "station"
+      "type": "station",
+      "ele": 1933
     },
     {
       "id": "node_8",
       "name": "Telecadira la Bassa (Base)",
       "lat": 42.550109,
       "lng": 1.078676,
-      "type": "station"
+      "type": "station",
+      "ele": 1921
     },
     {
       "id": "node_9",
       "name": "Telecadira la Bassa (Summit / Top)",
       "lat": 42.538184,
       "lng": 1.075258,
-      "type": "station"
+      "type": "station",
+      "ele": 2152
     },
     {
       "id": "node_10",
-      "name": "Telesquí La Font (Base)",
-      "lat": 42.552111,
-      "lng": 1.079442,
-      "type": "station"
-    },
-    {
-      "id": "node_11",
-      "name": "Telesquí La Font (Summit / Top)",
-      "lat": 42.548568,
-      "lng": 1.080087,
-      "type": "station"
-    },
-    {
-      "id": "node_12",
       "name": "Junction: Bruseres",
       "lat": 42.538396,
       "lng": 1.075585,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2145
+    },
+    {
+      "id": "node_11",
+      "name": "Junction: Accés Camí del Llop",
+      "lat": 42.553073,
+      "lng": 1.083594,
+      "type": "intersection",
+      "ele": 1875
+    },
+    {
+      "id": "node_12",
+      "name": "Junction: Accés Camí del Llop",
+      "lat": 42.553317,
+      "lng": 1.082817,
+      "type": "intersection",
+      "ele": 1882
     },
     {
       "id": "node_13",
       "name": "Junction: Accés Camí del Llop",
-      "lat": 42.553073,
-      "lng": 1.083594,
-      "type": "intersection"
+      "lat": 42.553537,
+      "lng": 1.080155,
+      "type": "intersection",
+      "ele": 1862
     },
     {
       "id": "node_14",
-      "name": "Junction: Accés Camí del Llop",
-      "lat": 42.553317,
-      "lng": 1.082817,
-      "type": "intersection"
+      "name": "Telesquí La Font (Summit / Top)",
+      "lat": 42.548568,
+      "lng": 1.080087,
+      "type": "station",
+      "ele": 1964
     },
     {
       "id": "node_15",
-      "name": "Junction: Accés Camí del Llop",
-      "lat": 42.553537,
-      "lng": 1.080155,
-      "type": "intersection"
+      "name": "Junction: la Font",
+      "lat": 42.549688,
+      "lng": 1.079381,
+      "type": "intersection",
+      "ele": 1931
     },
     {
       "id": "node_16",
-      "name": "Junction: Debutants",
-      "lat": 42.550164,
-      "lng": 1.080671,
-      "type": "intersection"
+      "name": "Telesquí La Font (Base)",
+      "lat": 42.552111,
+      "lng": 1.079442,
+      "type": "station",
+      "ele": 1888
     },
     {
       "id": "node_17",
       "name": "Junction: Debutants",
-      "lat": 42.552814,
-      "lng": 1.083176,
-      "type": "intersection"
+      "lat": 42.550164,
+      "lng": 1.080671,
+      "type": "intersection",
+      "ele": 1934
     },
     {
       "id": "node_18",
-      "name": "Junction: la Rampa",
-      "lat": 42.557179,
-      "lng": 1.087291,
-      "type": "intersection"
+      "name": "Junction: Debutants",
+      "lat": 42.552814,
+      "lng": 1.083176,
+      "type": "intersection",
+      "ele": 1885
     },
     {
       "id": "node_19",
       "name": "Junction: la Rampa",
-      "lat": 42.557583,
-      "lng": 1.087777,
-      "type": "intersection"
+      "lat": 42.557179,
+      "lng": 1.087291,
+      "type": "intersection",
+      "ele": 1712
     },
     {
       "id": "node_20",
       "name": "Junction: la Rampa",
-      "lat": 42.560798,
-      "lng": 1.090607,
-      "type": "intersection"
+      "lat": 42.557583,
+      "lng": 1.087777,
+      "type": "intersection",
+      "ele": 1698
     },
     {
       "id": "node_21",
-      "name": "Junction: l'Obaga",
-      "lat": 42.54905,
-      "lng": 1.084006,
-      "type": "intersection"
+      "name": "Junction: la Rampa",
+      "lat": 42.560798,
+      "lng": 1.090607,
+      "type": "intersection",
+      "ele": 1560
     },
     {
       "id": "node_22",
       "name": "Junction: l'Obaga",
-      "lat": 42.550508,
-      "lng": 1.082876,
-      "type": "intersection"
+      "lat": 42.54905,
+      "lng": 1.084006,
+      "type": "intersection",
+      "ele": 1925
     },
     {
       "id": "node_23",
-      "name": "Junction: la Solana",
-      "lat": 42.54319,
-      "lng": 1.079686,
-      "type": "intersection"
+      "name": "Junction: l'Obaga",
+      "lat": 42.550508,
+      "lng": 1.082876,
+      "type": "intersection",
+      "ele": 1896
     },
     {
       "id": "node_24",
       "name": "Junction: la Solana",
-      "lat": 42.545454,
-      "lng": 1.081216,
-      "type": "intersection"
+      "lat": 42.54319,
+      "lng": 1.079686,
+      "type": "intersection",
+      "ele": 2034
     },
     {
       "id": "node_25",
-      "name": "Junction: Camí del Llop",
-      "lat": 42.556649,
-      "lng": 1.086297,
-      "type": "intersection"
+      "name": "Junction: la Solana",
+      "lat": 42.545454,
+      "lng": 1.081216,
+      "type": "intersection",
+      "ele": 1997
     },
     {
       "id": "node_26",
-      "name": "Junction: Estadi",
-      "lat": 42.545057,
-      "lng": 1.077466,
-      "type": "intersection"
+      "name": "Junction: Camí del Llop",
+      "lat": 42.556649,
+      "lng": 1.086297,
+      "type": "intersection",
+      "ele": 1727
     },
     {
       "id": "node_27",
-      "name": "Junction: La Dos",
-      "lat": 42.544866,
-      "lng": 1.073341,
-      "type": "intersection"
+      "name": "Junction: Estadi",
+      "lat": 42.545057,
+      "lng": 1.077466,
+      "type": "intersection",
+      "ele": 2117
     },
     {
       "id": "node_28",
       "name": "Junction: La Dos",
-      "lat": 42.549485,
-      "lng": 1.078063,
-      "type": "intersection"
+      "lat": 42.544866,
+      "lng": 1.073341,
+      "type": "intersection",
+      "ele": 2198
     },
     {
       "id": "node_29",
-      "name": "Junction: La Quatre",
-      "lat": 42.544885,
-      "lng": 1.072612,
-      "type": "intersection"
+      "name": "Junction: La Dos",
+      "lat": 42.549485,
+      "lng": 1.078063,
+      "type": "intersection",
+      "ele": 1937
     },
     {
       "id": "node_30",
       "name": "Junction: La Quatre",
-      "lat": 42.544748,
-      "lng": 1.075077,
-      "type": "intersection"
+      "lat": 42.544885,
+      "lng": 1.072612,
+      "type": "intersection",
+      "ele": 2209
     },
     {
       "id": "node_31",
-      "name": "Junction: Pala d'Eixe",
-      "lat": 42.545756,
-      "lng": 1.068191,
-      "type": "intersection"
+      "name": "Junction: La Quatre",
+      "lat": 42.544748,
+      "lng": 1.075077,
+      "type": "intersection",
+      "ele": 2174
     },
     {
       "id": "node_32",
       "name": "Junction: Pala d'Eixe",
-      "lat": 42.548111,
-      "lng": 1.071091,
-      "type": "intersection"
+      "lat": 42.545756,
+      "lng": 1.068191,
+      "type": "intersection",
+      "ele": 2184
     },
     {
       "id": "node_33",
-      "name": "Junction: l'Obaga",
-      "lat": 42.547429,
-      "lng": 1.084562,
-      "type": "intersection"
+      "name": "Junction: Pala d'Eixe",
+      "lat": 42.548111,
+      "lng": 1.071091,
+      "type": "intersection",
+      "ele": 2051
     },
     {
       "id": "node_34",
-      "name": "Junction: la Solana",
-      "lat": 42.546611,
-      "lng": 1.082226,
-      "type": "intersection"
+      "name": "Junction: Pletillo",
+      "lat": 42.545234,
+      "lng": 1.070503,
+      "type": "intersection",
+      "ele": 2203
     },
     {
       "id": "node_35",
-      "name": "Junction: Accés Cota 2000",
-      "lat": 42.548653,
-      "lng": 1.080565,
-      "type": "intersection"
+      "name": "Junction: l'Obaga",
+      "lat": 42.547429,
+      "lng": 1.084562,
+      "type": "intersection",
+      "ele": 1950
     },
     {
       "id": "node_36",
-      "name": "Junction: Accés Cota 2000",
-      "lat": 42.549495,
-      "lng": 1.080405,
-      "type": "intersection"
+      "name": "Junction: la Solana",
+      "lat": 42.546611,
+      "lng": 1.082226,
+      "type": "intersection",
+      "ele": 1963
     },
     {
       "id": "node_37",
-      "name": "Junction: La Roca",
-      "lat": 42.550795,
-      "lng": 1.08315,
-      "type": "intersection"
+      "name": "Junction: Accés Cota 2000",
+      "lat": 42.548653,
+      "lng": 1.080565,
+      "type": "intersection",
+      "ele": 1954
     },
     {
       "id": "node_38",
-      "name": "Junction: La Roca",
-      "lat": 42.557184,
-      "lng": 1.087896,
-      "type": "intersection"
+      "name": "Junction: Accés Cota 2000",
+      "lat": 42.549495,
+      "lng": 1.080405,
+      "type": "intersection",
+      "ele": 1944
     },
     {
       "id": "node_39",
+      "name": "Junction: La Roca",
+      "lat": 42.550795,
+      "lng": 1.08315,
+      "type": "intersection",
+      "ele": 1891
+    },
+    {
+      "id": "node_40",
+      "name": "Junction: La Roca",
+      "lat": 42.557184,
+      "lng": 1.087896,
+      "type": "intersection",
+      "ele": 1711
+    },
+    {
+      "id": "node_41",
       "name": "Junction: La Pista",
       "lat": 42.539693,
       "lng": 1.077144,
-      "type": "intersection"
+      "type": "intersection",
+      "ele": 2106
     }
   ],
   "edges": [
@@ -314,7 +383,7 @@
       "to": "node_1",
       "distance": 0.15,
       "duration": 2,
-      "elevation": 33,
+      "elevation": 34,
       "geometry": [
         [
           42.55318,
@@ -336,7 +405,7 @@
       "to": "node_3",
       "distance": 0.16,
       "duration": 2,
-      "elevation": 35,
+      "elevation": 19,
       "geometry": [
         [
           42.551925,
@@ -358,7 +427,7 @@
       "to": "node_5",
       "distance": 1.09,
       "duration": 4,
-      "elevation": 239,
+      "elevation": 375,
       "geometry": [
         [
           42.550485,
@@ -427,8 +496,8 @@
       "from": "node_6",
       "to": "node_7",
       "distance": 1.9,
-      "duration": 7,
-      "elevation": 418,
+      "duration": 8,
+      "elevation": 421,
       "geometry": [
         [
           42.563613,
@@ -554,7 +623,7 @@
       "to": "node_9",
       "distance": 1.34,
       "duration": 5,
-      "elevation": 294,
+      "elevation": 231,
       "geometry": [
         [
           42.549937,
@@ -629,28 +698,6 @@
       "operatingHours": "08:45-16:45"
     },
     {
-      "id": "lift_259967237",
-      "name": "Telesquí La Font",
-      "type": "lift",
-      "from": "node_10",
-      "to": "node_11",
-      "distance": 0.4,
-      "duration": 2,
-      "elevation": 88,
-      "geometry": [
-        [
-          42.552188,
-          1.07962
-        ],
-        [
-          42.548609,
-          1.080263
-        ]
-      ],
-      "subtype": "platter",
-      "operatingHours": "08:45-16:45"
-    },
-    {
       "id": "piste_176563128_1",
       "name": "Bruseres",
       "type": "slope",
@@ -658,7 +705,7 @@
       "to": "node_9",
       "distance": 1.16,
       "duration": 2,
-      "elevation": -185,
+      "elevation": -134,
       "geometry": [
         [
           42.542834,
@@ -848,10 +895,10 @@
       "name": "Bruseres",
       "type": "slope",
       "from": "node_9",
-      "to": "node_12",
-      "distance": 0.05,
+      "to": "node_10",
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -7,
       "geometry": [
         [
           42.538206,
@@ -868,11 +915,11 @@
       "id": "piste_179949412_0",
       "name": "Accés Camí del Llop",
       "type": "slope",
-      "from": "node_13",
+      "from": "node_11",
       "to": "node_0",
-      "distance": 0.05,
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": 2,
       "geometry": [
         [
           42.553073,
@@ -890,10 +937,10 @@
       "name": "Accés Camí del Llop",
       "type": "slope",
       "from": "node_0",
-      "to": "node_14",
+      "to": "node_12",
       "distance": 0.05,
       "duration": 1,
-      "elevation": -8,
+      "elevation": 5,
       "geometry": [
         [
           42.553168,
@@ -910,11 +957,11 @@
       "id": "piste_179949412_2",
       "name": "Accés Camí del Llop",
       "type": "slope",
-      "from": "node_14",
-      "to": "node_15",
+      "from": "node_12",
+      "to": "node_13",
       "distance": 0.22,
       "duration": 1,
-      "elevation": -35,
+      "elevation": -20,
       "geometry": [
         [
           42.553376,
@@ -947,16 +994,33 @@
       "id": "piste_179949413_0",
       "name": "la Font",
       "type": "slope",
-      "from": "node_11",
-      "to": "node_10",
-      "distance": 0.39,
+      "from": "node_14",
+      "to": "node_15",
+      "distance": 0.12,
       "duration": 1,
-      "elevation": -62,
+      "elevation": -33,
       "geometry": [
         [
           42.548691,
           1.079999
         ],
+        [
+          42.549688,
+          1.079381
+        ]
+      ],
+      "difficulty": "blue"
+    },
+    {
+      "id": "piste_179949413_1",
+      "name": "la Font",
+      "type": "slope",
+      "from": "node_15",
+      "to": "node_16",
+      "distance": 0.27,
+      "duration": 1,
+      "elevation": -43,
+      "geometry": [
         [
           42.549688,
           1.079381
@@ -973,14 +1037,14 @@
       "difficulty": "blue"
     },
     {
-      "id": "piste_179949413_1",
+      "id": "piste_179949413_2",
       "name": "la Font",
       "type": "slope",
-      "from": "node_10",
-      "to": "node_15",
+      "from": "node_16",
+      "to": "node_13",
       "distance": 0.18,
       "duration": 1,
-      "elevation": -28,
+      "elevation": -26,
       "geometry": [
         [
           42.552072,
@@ -1001,11 +1065,11 @@
       "id": "piste_179949414_1",
       "name": "Debutants",
       "type": "slope",
-      "from": "node_16",
+      "from": "node_17",
       "to": "node_3",
-      "distance": 0.05,
+      "distance": 0.04,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -5,
       "geometry": [
         [
           42.55034,
@@ -1052,10 +1116,10 @@
       "name": "Debutants",
       "type": "slope",
       "from": "node_2",
-      "to": "node_17",
+      "to": "node_18",
       "distance": 0.14,
       "duration": 1,
-      "elevation": -22,
+      "elevation": -25,
       "geometry": [
         [
           42.551901,
@@ -1081,10 +1145,10 @@
       "name": "la Rampa",
       "type": "slope",
       "from": "node_0",
-      "to": "node_18",
+      "to": "node_19",
       "distance": 0.54,
       "duration": 1,
-      "elevation": -86,
+      "elevation": -165,
       "geometry": [
         [
           42.553195,
@@ -1109,11 +1173,11 @@
       "id": "piste_179949415_2",
       "name": "la Rampa",
       "type": "slope",
-      "from": "node_18",
-      "to": "node_19",
+      "from": "node_19",
+      "to": "node_20",
       "distance": 0.05,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -14,
       "geometry": [
         [
           42.55722,
@@ -1130,11 +1194,11 @@
       "id": "piste_179949415_3",
       "name": "la Rampa",
       "type": "slope",
-      "from": "node_19",
-      "to": "node_20",
+      "from": "node_20",
+      "to": "node_21",
       "distance": 0.44,
       "duration": 1,
-      "elevation": -70,
+      "elevation": -138,
       "geometry": [
         [
           42.557583,
@@ -1163,11 +1227,11 @@
       "id": "piste_179949420_0",
       "name": "l'Obaga",
       "type": "slope",
-      "from": "node_21",
-      "to": "node_22",
+      "from": "node_22",
+      "to": "node_23",
       "distance": 0.16,
       "duration": 1,
-      "elevation": -25,
+      "elevation": -29,
       "geometry": [
         [
           42.549188,
@@ -1200,11 +1264,11 @@
       "id": "piste_179949424_1",
       "name": "Mushing",
       "type": "slope",
-      "from": "node_16",
+      "from": "node_17",
       "to": "node_7",
       "distance": 0.05,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -1,
       "geometry": [
         [
           42.550021,
@@ -1222,10 +1286,10 @@
       "name": "Mushing",
       "type": "slope",
       "from": "node_7",
-      "to": "node_22",
+      "to": "node_23",
       "distance": 0.31,
       "duration": 1,
-      "elevation": -49,
+      "elevation": -37,
       "geometry": [
         [
           42.549569,
@@ -1267,14 +1331,36 @@
       "difficulty": "green"
     },
     {
+      "id": "lift_259967237",
+      "name": "Telesquí La Font",
+      "type": "lift",
+      "from": "node_16",
+      "to": "node_14",
+      "distance": 0.4,
+      "duration": 2,
+      "elevation": 76,
+      "geometry": [
+        [
+          42.552188,
+          1.07962
+        ],
+        [
+          42.548609,
+          1.080263
+        ]
+      ],
+      "subtype": "platter",
+      "operatingHours": "08:45-16:45"
+    },
+    {
       "id": "piste_339884445_1",
       "name": "la Solana",
       "type": "slope",
-      "from": "node_12",
-      "to": "node_23",
+      "from": "node_10",
+      "to": "node_24",
       "distance": 0.65,
       "duration": 1,
-      "elevation": -104,
+      "elevation": -111,
       "geometry": [
         [
           42.538578,
@@ -1319,11 +1405,11 @@
       "id": "piste_339884445_2",
       "name": "la Solana",
       "type": "slope",
-      "from": "node_23",
-      "to": "node_24",
+      "from": "node_24",
+      "to": "node_25",
       "distance": 0.27,
       "duration": 1,
-      "elevation": -43,
+      "elevation": -37,
       "geometry": [
         [
           42.54319,
@@ -1352,11 +1438,11 @@
       "id": "piste_339884447_0",
       "name": "Camí del Llop",
       "type": "slope",
-      "from": "node_25",
-      "to": "node_18",
+      "from": "node_26",
+      "to": "node_19",
       "distance": 0.07,
       "duration": 1,
-      "elevation": -11,
+      "elevation": -15,
       "geometry": [
         [
           42.556663,
@@ -1373,11 +1459,11 @@
       "id": "piste_339884448_1",
       "name": "Camí del Llop",
       "type": "slope",
-      "from": "node_15",
-      "to": "node_25",
+      "from": "node_13",
+      "to": "node_26",
       "distance": 0.63,
       "duration": 1,
-      "elevation": -100,
+      "elevation": -135,
       "geometry": [
         [
           42.553608,
@@ -1422,11 +1508,11 @@
       "id": "piste_339884448_3",
       "name": "Camí del Llop",
       "type": "slope",
-      "from": "node_25",
-      "to": "node_20",
+      "from": "node_26",
+      "to": "node_21",
       "distance": 1.0,
       "duration": 2,
-      "elevation": -160,
+      "elevation": -167,
       "geometry": [
         [
           42.556628,
@@ -1491,11 +1577,11 @@
       "id": "piste_339884448_5",
       "name": "Camí del Llop",
       "type": "slope",
-      "from": "node_20",
+      "from": "node_21",
       "to": "node_6",
       "distance": 0.39,
       "duration": 1,
-      "elevation": -62,
+      "elevation": -48,
       "geometry": [
         [
           42.560846,
@@ -1560,11 +1646,11 @@
       "id": "piste_339884449_0",
       "name": "Estadi",
       "type": "slope",
-      "from": "node_26",
-      "to": "node_8",
-      "distance": 0.63,
+      "from": "node_27",
+      "to": "node_15",
+      "distance": 0.55,
       "duration": 1,
-      "elevation": -100,
+      "elevation": -186,
       "geometry": [
         [
           42.545036,
@@ -1589,6 +1675,23 @@
         [
           42.549688,
           1.079381
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
+      "id": "piste_339884449_1",
+      "name": "Estadi",
+      "type": "slope",
+      "from": "node_15",
+      "to": "node_8",
+      "distance": 0.08,
+      "duration": 1,
+      "elevation": -10,
+      "geometry": [
+        [
+          42.549688,
+          1.079381
         ],
         [
           42.55027,
@@ -1601,11 +1704,11 @@
       "id": "piste_339884450_0",
       "name": "La Dos",
       "type": "slope",
-      "from": "node_27",
-      "to": "node_28",
+      "from": "node_28",
+      "to": "node_29",
       "distance": 0.64,
       "duration": 1,
-      "elevation": -102,
+      "elevation": -261,
       "geometry": [
         [
           42.544852,
@@ -1638,11 +1741,11 @@
       "id": "piste_339884450_1",
       "name": "La Dos",
       "type": "slope",
-      "from": "node_28",
+      "from": "node_29",
       "to": "node_8",
       "distance": 0.07,
       "duration": 1,
-      "elevation": -11,
+      "elevation": -16,
       "geometry": [
         [
           42.549485,
@@ -1660,10 +1763,10 @@
       "name": "La Quatre",
       "type": "slope",
       "from": "node_5",
-      "to": "node_29",
+      "to": "node_30",
       "distance": 0.28,
       "duration": 1,
-      "elevation": -44,
+      "elevation": -77,
       "geometry": [
         [
           42.543071,
@@ -1692,11 +1795,11 @@
       "id": "piste_339884451_3",
       "name": "La Quatre",
       "type": "slope",
-      "from": "node_29",
-      "to": "node_27",
-      "distance": 0.05,
+      "from": "node_30",
+      "to": "node_28",
+      "distance": 0.04,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -11,
       "geometry": [
         [
           42.544897,
@@ -1713,11 +1816,11 @@
       "id": "piste_339884451_5",
       "name": "La Quatre",
       "type": "slope",
-      "from": "node_27",
-      "to": "node_30",
+      "from": "node_28",
+      "to": "node_31",
       "distance": 0.13,
       "duration": 1,
-      "elevation": -20,
+      "elevation": -24,
       "geometry": [
         [
           42.544852,
@@ -1738,11 +1841,11 @@
       "id": "piste_339884451_6",
       "name": "La Quatre",
       "type": "slope",
-      "from": "node_30",
-      "to": "node_26",
+      "from": "node_31",
+      "to": "node_27",
       "distance": 0.19,
       "duration": 1,
-      "elevation": -30,
+      "elevation": -57,
       "geometry": [
         [
           42.544748,
@@ -1763,11 +1866,11 @@
       "id": "piste_339884451_8",
       "name": "La Quatre",
       "type": "slope",
-      "from": "node_26",
-      "to": "node_11",
+      "from": "node_27",
+      "to": "node_14",
       "distance": 0.47,
       "duration": 1,
-      "elevation": -75,
+      "elevation": -153,
       "geometry": [
         [
           42.545088,
@@ -1804,11 +1907,11 @@
       "id": "piste_339884452_0",
       "name": "La Tres",
       "type": "slope",
-      "from": "node_30",
-      "to": "node_28",
+      "from": "node_31",
+      "to": "node_29",
       "distance": 0.61,
       "duration": 1,
-      "elevation": -97,
+      "elevation": -237,
       "geometry": [
         [
           42.544748,
@@ -1850,10 +1953,10 @@
       "name": "Pala d'Eixe",
       "type": "slope",
       "from": "node_5",
-      "to": "node_31",
+      "to": "node_32",
       "distance": 0.41,
       "duration": 1,
-      "elevation": -65,
+      "elevation": -102,
       "geometry": [
         [
           42.54327,
@@ -1894,11 +1997,11 @@
       "id": "piste_339884453_1",
       "name": "Pala d'Eixe",
       "type": "slope",
-      "from": "node_31",
-      "to": "node_32",
+      "from": "node_32",
+      "to": "node_33",
       "distance": 0.37,
       "duration": 1,
-      "elevation": -59,
+      "elevation": -133,
       "geometry": [
         [
           42.545756,
@@ -1927,11 +2030,11 @@
       "id": "piste_339884453_2",
       "name": "Pala d'Eixe",
       "type": "slope",
-      "from": "node_32",
+      "from": "node_33",
       "to": "node_4",
       "distance": 0.67,
       "duration": 1,
-      "elevation": -107,
+      "elevation": -140,
       "geometry": [
         [
           42.548111,
@@ -1973,10 +2076,10 @@
       "name": "Pletillo",
       "type": "slope",
       "from": "node_5",
-      "to": "node_31",
-      "distance": 0.58,
+      "to": "node_34",
+      "distance": 0.37,
       "duration": 1,
-      "elevation": -92,
+      "elevation": -83,
       "geometry": [
         [
           42.543302,
@@ -2002,6 +2105,23 @@
           42.545198,
           1.070872
         ],
+        [
+          42.545234,
+          1.070503
+        ]
+      ],
+      "difficulty": "red"
+    },
+    {
+      "id": "piste_339884454_2",
+      "name": "Pletillo",
+      "type": "slope",
+      "from": "node_34",
+      "to": "node_32",
+      "distance": 0.2,
+      "duration": 1,
+      "elevation": -19,
+      "geometry": [
         [
           42.545234,
           1.070503
@@ -2034,10 +2154,10 @@
       "name": "Tub de la Pala",
       "type": "slope",
       "from": "node_5",
-      "to": "node_32",
-      "distance": 0.54,
+      "to": "node_34",
+      "distance": 0.22,
       "duration": 1,
-      "elevation": -86,
+      "elevation": -83,
       "geometry": [
         [
           42.54335,
@@ -2047,6 +2167,23 @@
           42.543862,
           1.069941
         ],
+        [
+          42.545234,
+          1.070503
+        ]
+      ],
+      "difficulty": "black"
+    },
+    {
+      "id": "piste_339884455_2",
+      "name": "Tub de la Pala",
+      "type": "slope",
+      "from": "node_34",
+      "to": "node_33",
+      "distance": 0.32,
+      "duration": 1,
+      "elevation": -152,
+      "geometry": [
         [
           42.545234,
           1.070503
@@ -2066,11 +2203,11 @@
       "id": "piste_339884456_0",
       "name": "La U",
       "type": "slope",
-      "from": "node_29",
+      "from": "node_30",
       "to": "node_8",
       "distance": 0.75,
       "duration": 1,
-      "elevation": -120,
+      "elevation": -288,
       "geometry": [
         [
           42.544897,
@@ -2113,9 +2250,9 @@
       "type": "slope",
       "from": "node_8",
       "to": "node_4",
-      "distance": 0.05,
+      "distance": 0.02,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -10,
       "geometry": [
         [
           42.55027,
@@ -2132,11 +2269,11 @@
       "id": "piste_406520525_0",
       "name": "l'Obaga",
       "type": "slope",
-      "from": "node_12",
-      "to": "node_33",
+      "from": "node_10",
+      "to": "node_35",
       "distance": 1.32,
-      "duration": 2,
-      "elevation": -211,
+      "duration": 3,
+      "elevation": -195,
       "geometry": [
         [
           42.538305,
@@ -2209,11 +2346,11 @@
       "id": "piste_422495421_1",
       "name": "la Solana",
       "type": "slope",
-      "from": "node_24",
-      "to": "node_34",
+      "from": "node_25",
+      "to": "node_36",
       "distance": 0.13,
       "duration": 1,
-      "elevation": -20,
+      "elevation": -34,
       "geometry": [
         [
           42.54557,
@@ -2234,11 +2371,11 @@
       "id": "piste_422495421_3",
       "name": "la Solana",
       "type": "slope",
-      "from": "node_34",
-      "to": "node_22",
+      "from": "node_36",
+      "to": "node_23",
       "distance": 0.43,
       "duration": 1,
-      "elevation": -68,
+      "elevation": -67,
       "geometry": [
         [
           42.546756,
@@ -2279,11 +2416,11 @@
       "id": "piste_422495422_0",
       "name": "Accés Cota 2000",
       "type": "slope",
-      "from": "node_24",
-      "to": "node_35",
+      "from": "node_25",
+      "to": "node_37",
       "distance": 0.38,
       "duration": 1,
-      "elevation": -60,
+      "elevation": -43,
       "geometry": [
         [
           42.545376,
@@ -2336,11 +2473,11 @@
       "id": "piste_422495422_2",
       "name": "Accés Cota 2000",
       "type": "slope",
-      "from": "node_35",
-      "to": "node_36",
+      "from": "node_37",
+      "to": "node_38",
       "distance": 0.08,
       "duration": 1,
-      "elevation": -12,
+      "elevation": -10,
       "geometry": [
         [
           42.548783,
@@ -2361,11 +2498,11 @@
       "id": "piste_422495422_3",
       "name": "Accés Cota 2000",
       "type": "slope",
-      "from": "node_36",
-      "to": "node_16",
+      "from": "node_38",
+      "to": "node_17",
       "distance": 0.07,
       "duration": 1,
-      "elevation": -11,
+      "elevation": -10,
       "geometry": [
         [
           42.549495,
@@ -2386,11 +2523,11 @@
       "id": "piste_422495423_0",
       "name": "Clots de la Bassa",
       "type": "slope",
-      "from": "node_23",
-      "to": "node_34",
+      "from": "node_24",
+      "to": "node_36",
       "distance": 0.45,
       "duration": 1,
-      "elevation": -72,
+      "elevation": -71,
       "geometry": [
         [
           42.54319,
@@ -2432,10 +2569,10 @@
       "name": "Orri",
       "type": "slope",
       "from": "node_3",
-      "to": "node_14",
+      "to": "node_12",
       "distance": 0.37,
       "duration": 1,
-      "elevation": -59,
+      "elevation": -47,
       "geometry": [
         [
           42.550942,
@@ -2484,11 +2621,11 @@
       "id": "piste_422495426_0",
       "name": "La Roca",
       "type": "slope",
-      "from": "node_22",
-      "to": "node_37",
-      "distance": 0.05,
+      "from": "node_23",
+      "to": "node_39",
+      "distance": 0.03,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -5,
       "geometry": [
         [
           42.550587,
@@ -2505,11 +2642,11 @@
       "id": "piste_422495426_1",
       "name": "La Roca",
       "type": "slope",
-      "from": "node_37",
-      "to": "node_38",
+      "from": "node_39",
+      "to": "node_40",
       "distance": 0.84,
       "duration": 1,
-      "elevation": -134,
+      "elevation": -180,
       "geometry": [
         [
           42.550795,
@@ -2590,11 +2727,11 @@
       "id": "piste_422495428_0",
       "name": "La Pista",
       "type": "slope",
-      "from": "node_12",
-      "to": "node_39",
+      "from": "node_10",
+      "to": "node_41",
       "distance": 0.19,
       "duration": 1,
-      "elevation": -30,
+      "elevation": -39,
       "geometry": [
         [
           42.538305,
@@ -2623,11 +2760,11 @@
       "id": "piste_422495429_4",
       "name": "La Pista",
       "type": "slope",
-      "from": "node_39",
-      "to": "node_33",
+      "from": "node_41",
+      "to": "node_35",
       "distance": 1.14,
       "duration": 2,
-      "elevation": -182,
+      "elevation": -156,
       "geometry": [
         [
           42.539741,
@@ -2872,11 +3009,11 @@
       "id": "piste_422495430_4",
       "name": "l'Obaga",
       "type": "slope",
-      "from": "node_33",
-      "to": "node_21",
+      "from": "node_35",
+      "to": "node_22",
       "distance": 0.15,
       "duration": 1,
-      "elevation": -24,
+      "elevation": -25,
       "geometry": [
         [
           42.547639,
@@ -2957,9 +3094,9 @@
       "id": "piste_422495432_0",
       "name": "Debutants",
       "type": "slope",
-      "from": "node_17",
+      "from": "node_18",
       "to": "node_0",
-      "distance": 0.05,
+      "distance": 0.04,
       "duration": 1,
       "elevation": -8,
       "geometry": [
@@ -2978,11 +3115,11 @@
       "id": "piste_422495433_0",
       "name": "Mushing",
       "type": "slope",
-      "from": "node_22",
-      "to": "node_17",
+      "from": "node_23",
+      "to": "node_18",
       "distance": 0.24,
       "duration": 1,
-      "elevation": -38,
+      "elevation": -11,
       "geometry": [
         [
           42.55065,
@@ -3023,11 +3160,11 @@
       "id": "piste_422623179_0",
       "name": "La Roca",
       "type": "slope",
-      "from": "node_38",
-      "to": "node_19",
-      "distance": 0.05,
+      "from": "node_40",
+      "to": "node_20",
+      "distance": 0.04,
       "duration": 1,
-      "elevation": -8,
+      "elevation": -13,
       "geometry": [
         [
           42.557227,
@@ -3041,69 +3178,6 @@
       "difficulty": "red"
     },
     {
-      "id": "walk_node_0_node_13",
-      "name": "Walk: Cinta Debutants I (Base) ↔ Junction: Accés Camí del Llop",
-      "type": "walk",
-      "from": "node_0",
-      "to": "node_13",
-      "distance": 0.01,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.55315,
-          1.083472
-        ],
-        [
-          42.553073,
-          1.083594
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_0_node_14",
-      "name": "Walk: Cinta Debutants I (Base) ↔ Junction: Accés Camí del Llop",
-      "type": "walk",
-      "from": "node_0",
-      "to": "node_14",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.55315,
-          1.083472
-        ],
-        [
-          42.553317,
-          1.082817
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_0_node_17",
-      "name": "Walk: Cinta Debutants I (Base) ↔ Junction: Debutants",
-      "type": "walk",
-      "from": "node_0",
-      "to": "node_17",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.55315,
-          1.083472
-        ],
-        [
-          42.552814,
-          1.083176
-        ]
-      ]
-    },
-    {
       "id": "walk_node_1_node_2",
       "name": "Walk: Cinta Debutants I (Summit / Top) ↔ Cinta Debutants II (Base)",
       "type": "walk",
@@ -3111,7 +3185,7 @@
       "to": "node_2",
       "distance": 0.03,
       "duration": 1,
-      "elevation": 0,
+      "elevation": -1,
       "bidirectional": true,
       "geometry": [
         [
@@ -3125,35 +3199,14 @@
       ]
     },
     {
-      "id": "walk_node_4_node_8",
-      "name": "Walk: Telecadira Bosc (Base) ↔ Telecadira la Bassa (Base)",
-      "type": "walk",
-      "from": "node_4",
-      "to": "node_8",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.550549,
-          1.078696
-        ],
-        [
-          42.550109,
-          1.078676
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_7_node_11",
+      "id": "walk_node_7_node_14",
       "name": "Walk: Telecadira la Roca (Summit / Top) ↔ Telesquí La Font (Summit / Top)",
       "type": "walk",
       "from": "node_7",
-      "to": "node_11",
+      "to": "node_14",
       "distance": 0.13,
       "duration": 2,
-      "elevation": 0,
+      "elevation": 31,
       "bidirectional": true,
       "geometry": [
         [
@@ -3167,35 +3220,14 @@
       ]
     },
     {
-      "id": "walk_node_7_node_16",
-      "name": "Walk: Telecadira la Roca (Summit / Top) ↔ Junction: Debutants",
-      "type": "walk",
-      "from": "node_7",
-      "to": "node_16",
-      "distance": 0.07,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.549558,
-          1.080863
-        ],
-        [
-          42.550164,
-          1.080671
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_7_node_36",
+      "id": "walk_node_7_node_38",
       "name": "Walk: Telecadira la Roca (Summit / Top) ↔ Junction: Accés Cota 2000",
       "type": "walk",
       "from": "node_7",
-      "to": "node_36",
+      "to": "node_38",
       "distance": 0.04,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 11,
       "bidirectional": true,
       "geometry": [
         [
@@ -3209,35 +3241,77 @@
       ]
     },
     {
-      "id": "walk_node_9_node_12",
-      "name": "Walk: Telecadira la Bassa (Summit / Top) ↔ Junction: Bruseres",
+      "id": "walk_node_11_node_12",
+      "name": "Walk: Junction: Accés Camí del Llop ↔ Junction: Accés Camí del Llop",
       "type": "walk",
-      "from": "node_9",
+      "from": "node_11",
       "to": "node_12",
-      "distance": 0.04,
+      "distance": 0.07,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 7,
       "bidirectional": true,
       "geometry": [
         [
-          42.538184,
-          1.075258
+          42.553073,
+          1.083594
         ],
         [
-          42.538396,
-          1.075585
+          42.553317,
+          1.082817
         ]
       ]
     },
     {
-      "id": "walk_node_11_node_35",
-      "name": "Walk: Telesquí La Font (Summit / Top) ↔ Junction: Accés Cota 2000",
+      "id": "walk_node_11_node_18",
+      "name": "Walk: Junction: Accés Camí del Llop ↔ Junction: Debutants",
       "type": "walk",
       "from": "node_11",
-      "to": "node_35",
+      "to": "node_18",
       "distance": 0.04,
       "duration": 1,
-      "elevation": 0,
+      "elevation": 10,
+      "bidirectional": true,
+      "geometry": [
+        [
+          42.553073,
+          1.083594
+        ],
+        [
+          42.552814,
+          1.083176
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_12_node_18",
+      "name": "Walk: Junction: Accés Camí del Llop ↔ Junction: Debutants",
+      "type": "walk",
+      "from": "node_12",
+      "to": "node_18",
+      "distance": 0.06,
+      "duration": 1,
+      "elevation": 3,
+      "bidirectional": true,
+      "geometry": [
+        [
+          42.553317,
+          1.082817
+        ],
+        [
+          42.552814,
+          1.083176
+        ]
+      ]
+    },
+    {
+      "id": "walk_node_14_node_37",
+      "name": "Walk: Telesquí La Font (Summit / Top) ↔ Junction: Accés Cota 2000",
+      "type": "walk",
+      "from": "node_14",
+      "to": "node_37",
+      "distance": 0.04,
+      "duration": 1,
+      "elevation": -10,
       "bidirectional": true,
       "geometry": [
         [
@@ -3251,191 +3325,23 @@
       ]
     },
     {
-      "id": "walk_node_13_node_14",
-      "name": "Walk: Junction: Accés Camí del Llop ↔ Junction: Accés Camí del Llop",
-      "type": "walk",
-      "from": "node_13",
-      "to": "node_14",
-      "distance": 0.07,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.553073,
-          1.083594
-        ],
-        [
-          42.553317,
-          1.082817
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_13_node_17",
-      "name": "Walk: Junction: Accés Camí del Llop ↔ Junction: Debutants",
-      "type": "walk",
-      "from": "node_13",
-      "to": "node_17",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.553073,
-          1.083594
-        ],
-        [
-          42.552814,
-          1.083176
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_14_node_17",
-      "name": "Walk: Junction: Accés Camí del Llop ↔ Junction: Debutants",
-      "type": "walk",
-      "from": "node_14",
-      "to": "node_17",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.553317,
-          1.082817
-        ],
-        [
-          42.552814,
-          1.083176
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_18_node_19",
-      "name": "Walk: Junction: la Rampa ↔ Junction: la Rampa",
-      "type": "walk",
-      "from": "node_18",
-      "to": "node_19",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.557179,
-          1.087291
-        ],
-        [
-          42.557583,
-          1.087777
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_18_node_38",
-      "name": "Walk: Junction: la Rampa ↔ Junction: La Roca",
-      "type": "walk",
-      "from": "node_18",
-      "to": "node_38",
-      "distance": 0.05,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.557179,
-          1.087291
-        ],
-        [
-          42.557184,
-          1.087896
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_19_node_38",
+      "id": "walk_node_19_node_40",
       "name": "Walk: Junction: la Rampa ↔ Junction: La Roca",
       "type": "walk",
       "from": "node_19",
-      "to": "node_38",
+      "to": "node_40",
       "distance": 0.05,
       "duration": 1,
-      "elevation": 0,
+      "elevation": -1,
       "bidirectional": true,
       "geometry": [
         [
-          42.557583,
-          1.087777
+          42.557179,
+          1.087291
         ],
         [
           42.557184,
           1.087896
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_22_node_37",
-      "name": "Walk: Junction: l'Obaga ↔ Junction: La Roca",
-      "type": "walk",
-      "from": "node_22",
-      "to": "node_37",
-      "distance": 0.04,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.550508,
-          1.082876
-        ],
-        [
-          42.550795,
-          1.08315
-        ]
-      ]
-    },
-    {
-      "id": "walk_node_27_node_29",
-      "name": "Walk: Junction: La Dos ↔ Junction: La Quatre",
-      "type": "walk",
-      "from": "node_27",
-      "to": "node_29",
-      "distance": 0.06,
-      "duration": 1,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.544866,
-          1.073341
-        ],
-        [
-          42.544885,
-          1.072612
-        ]
-      ]
-    },
-    {
-      "id": "walk_connect_node_16_node_4",
-      "name": "Walk: Junction: Debutants ↔ Telecadira Bosc (Base)",
-      "type": "walk",
-      "from": "node_16",
-      "to": "node_4",
-      "distance": 0.17,
-      "duration": 2,
-      "elevation": 0,
-      "bidirectional": true,
-      "geometry": [
-        [
-          42.550164,
-          1.080671
-        ],
-        [
-          42.550549,
-          1.078696
         ]
       ]
     }
