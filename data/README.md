@@ -105,4 +105,4 @@ Each release tag of SkiApp offers the copy of the Derivative Database under sect
 | `valldenuria` | Vall de Núria | Spain | 5.6 km | 7 | 1964m - 2253m | 2026-11-23 |
 | `leitariegos` | Valle Laciana - Leitariegos | Spain | 6.0 km | 6 | 1513m - 1790m | 2026-12-03 |
 | `vallter2000` | Vallter 2000 | Spain | 12.7 km | 9 | 2009m - 2494m | 2026-11-23 |
-| `alpine` | Alpine Valley Resort | Demo | 60 km | 15 | 1550m - 2400m | synthetic |
+| `alpine` | Alpine Valley Resort | Demo | 22 km | 5 | 1550m - 2400m | synthetic |

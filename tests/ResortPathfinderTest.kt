@@ -187,4 +187,107 @@ class ResortPathfinderTest {
         assertFalse(samePoint.isNaN())
         assertEquals(0.0, samePoint, 1e-9)
     }
+
+    @Test
+    fun testHeuristicAdmissibilityAcrossAllResortsAndOptimalityVsDijkstra() {
+        val summaries = loadSummaries()
+        assertEquals(83, summaries.size)
+        for (summary in summaries) {
+            val resort = loadResort(summary.id)
+            for (edge in resort.edges) {
+                val baseDuration = if (edge.duration > 0) edge.duration else 2.0
+                val h = ResortPathfinder.heuristic(resort, edge.from, edge.to)
+                assertTrue(
+                    "Inadmissible heuristic in ${resort.id} edge ${edge.id}: $h > $baseDuration",
+                    h <= baseDuration + 1e-9
+                )
+            }
+        }
+
+        val representativeResorts = listOf("valgardena", "baqueira", "alpine")
+        for (resortId in representativeResorts) {
+            val resort = loadResort(resortId)
+            val locations = resort.getSelectableLocations()
+            assertTrue("Expected selectable locations in $resortId", locations.size >= 4)
+
+            val pairs = buildList {
+                add(locations.first().id to locations.last().id)
+                add(locations.last().id to locations.first().id)
+                add(locations[0].id to locations[locations.size / 2].id)
+                add(locations[locations.size / 3].id to locations[(locations.size * 2) / 3].id)
+            }
+
+            for ((startId, endId) in pairs) {
+                for (fastest in listOf(true, false)) {
+                    val filters = RouteFilters(fastestRoute = fastest)
+                    val aStarPath = ResortPathfinder.findPath(resort, startId, endId, filters)
+                    val dijkstraCost = dijkstraOptimalCost(resort, startId, endId, filters)
+                    if (dijkstraCost == null) {
+                        assertNull("A* found path when Dijkstra did not in $resortId ($startId -> $endId)", aStarPath)
+                    } else {
+                        assertNotNull("A* missed path in $resortId ($startId -> $endId)", aStarPath)
+                        val aStarCost = pathCost(aStarPath!!, filters)
+                        assertEquals(
+                            "A* cost != Dijkstra cost in $resortId ($startId -> $endId, fastest=$fastest)",
+                            dijkstraCost,
+                            aStarCost,
+                            1e-6
+                        )
+                    }
+                }
+            }
+        }
+    }
+
+    private fun pathCost(path: List<RouteStep>, filters: RouteFilters): Double =
+        path.sumOf { step -> edgeCost(step.edge, filters, step.waitMinutes) }
+
+    private fun edgeCost(edge: ResortEdge, filters: RouteFilters, busWait: Int): Double {
+        val base = if (edge.duration > 0) edge.duration else 2.0
+        if (filters.fastestRoute) return base + busWait
+        val penalty = when (edge.type) {
+            "slope" -> when (edge.difficulty) {
+                "green" -> 0.0
+                "blue" -> 2.0
+                "red" -> 7.0
+                else -> 18.0
+            }
+            "bus" -> 6.0
+            "walk" -> 2.0
+            else -> 0.0
+        }
+        return base + busWait + penalty
+    }
+
+    private fun dijkstraOptimalCost(
+        resort: SkiResort,
+        startId: String,
+        endId: String,
+        filters: RouteFilters
+    ): Double? {
+        if (startId == endId) return 0.0
+        val dist = HashMap<String, Double>()
+        val visited = HashSet<String>()
+        val pq = java.util.PriorityQueue<Pair<String, Double>>(compareBy { it.second })
+        dist[startId] = 0.0
+        pq.add(startId to 0.0)
+        while (pq.isNotEmpty()) {
+            val (u, d) = pq.poll()!!
+            if (u == endId) return d
+            if (!visited.add(u)) continue
+            for (neighbor in resort.getOutgoingNeighbors(u)) {
+                if (neighbor.nodeId in visited) continue
+                if (!filters.includeBus && neighbor.edge.type == "bus") continue
+                val busWait = if (neighbor.edge.type == "bus") {
+                    ResortPathfinder.calculateBusWait(neighbor.edge, filters.departureTimeMinutes).first
+                } else 0
+                val nd = d + edgeCost(neighbor.edge, filters, busWait)
+                if (nd < (dist[neighbor.nodeId] ?: Double.POSITIVE_INFINITY)) {
+                    dist[neighbor.nodeId] = nd
+                    pq.add(neighbor.nodeId to nd)
+                }
+            }
+        }
+        return null
+    }
 }

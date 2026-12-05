@@ -73,9 +73,10 @@ data class SkiResort(
     val timezone: String? = null,
     val season: Season? = null
 ) {
-    @Transient private var nodeMapCache: Map<String, ResortNode>? = null
-    @Transient private var outgoingCache: Map<String, List<RouteNeighbor>>? = null
-    @Transient private var selectableLocationsCache: List<ResortNode>? = null
+    @Transient @Volatile private var nodeMapCache: Map<String, ResortNode>? = null
+    @Transient @Volatile private var outgoingCache: Map<String, List<RouteNeighbor>>? = null
+    @Transient @Volatile private var selectableLocationsCache: List<ResortNode>? = null
+    @Transient @Volatile private var maxSpeedCache: Double? = null
 
     // ponytail: lazy cache map lookup
     fun getNode(nodeId: String): ResortNode? =
@@ -104,6 +105,18 @@ data class SkiResort(
             nodes.filter { it.type == "station" }.sortedBy { it.name } +
                 nodes.filter { it.type == "intersection" && it.name.isNotBlank() && !it.name.startsWith("Junction #") }.sortedBy { it.name }
         ).also { selectableLocationsCache = it }
+
+    fun maxImpliedSpeedKmh(): Double = maxSpeedCache ?: run {
+        var maxFound = 0.0
+        for (e in edges) {
+            val from = getNode(e.from) ?: continue
+            val to = getNode(e.to) ?: continue
+            val dur = if (e.duration > 0) e.duration else 2.0
+            val speed = ResortPathfinder.haversineKm(from.lat, from.lng, to.lat, to.lng) / (dur / 60.0)
+            if (speed > maxFound) maxFound = speed
+        }
+        maxOf(60.0, maxFound).also { maxSpeedCache = it }
+    }
 }
 
 val BIDIRECTIONAL_LIFTS = setOf("gondola", "cable_car", "mixed_lift", "funicular")

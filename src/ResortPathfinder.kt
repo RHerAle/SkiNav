@@ -127,7 +127,20 @@ object ResortPathfinder {
         return 6371.0 * (2 * atan2(sqrt(a), sqrt(1.0 - a)))
     }
 
-    private fun heuristicNode(resort: SkiResort, n1Id: String, endLatRad: Double, endLngRad: Double, cosEndLat: Double): Double {
+    internal fun heuristic(resort: SkiResort, fromId: String, toId: String): Double {
+        val endNode = resort.getNode(toId) ?: return 0.0
+        val endLatRad = Math.toRadians(endNode.lat)
+        return heuristicNode(resort, fromId, endLatRad, Math.toRadians(endNode.lng), cos(endLatRad), resort.maxImpliedSpeedKmh())
+    }
+
+    private fun heuristicNode(
+        resort: SkiResort,
+        n1Id: String,
+        endLatRad: Double,
+        endLngRad: Double,
+        cosEndLat: Double,
+        maxSpeedKmh: Double
+    ): Double {
         val n1 = resort.getNode(n1Id) ?: return 0.0
         val n1LatRad = Math.toRadians(n1.lat)
         val dLat = endLatRad - n1LatRad
@@ -136,7 +149,7 @@ object ResortPathfinder {
         val sLng = sin(dLng * 0.5)
         val a = (sLat * sLat + cos(n1LatRad) * cosEndLat * sLng * sLng).coerceIn(0.0, 1.0)
         val distKm = 6371.0 * (2 * atan2(sqrt(a), sqrt(1.0 - a)))
-        return (distKm / 20.0) * 60.0
+        return (distKm / maxSpeedKmh) * 60.0
     }
 
     private fun calculateEdgeCost(edge: ResortEdge, filters: RouteFilters, busWait: Int): Double {
@@ -170,6 +183,7 @@ object ResortPathfinder {
         val endLatRad = Math.toRadians(endNode.lat)
         val endLngRad = Math.toRadians(endNode.lng)
         val cosEndLat = cos(endLatRad)
+        val maxSpeedKmh = resort.maxImpliedSpeedKmh()
         val maxDiffIdx = if (filters.maxDifficulty.isNotEmpty()) difficultyIndex(filters.maxDifficulty) else 3
 
         val openSet = PriorityQueue<HeapItem>()
@@ -178,7 +192,7 @@ object ResortPathfinder {
         val gScore = HashMap<String, Double>(resort.nodes.size)
 
         gScore[startId] = 0.0
-        openSet.add(HeapItem(startId, heuristicNode(resort, startId, endLatRad, endLngRad, cosEndLat)))
+        openSet.add(HeapItem(startId, heuristicNode(resort, startId, endLatRad, endLngRad, cosEndLat, maxSpeedKmh)))
 
         while (!openSet.isEmpty()) {
             val current = openSet.poll()?.nodeId ?: break
@@ -204,7 +218,12 @@ object ResortPathfinder {
                 if (tentativeG < (gScore[neighbor.nodeId] ?: Double.POSITIVE_INFINITY)) {
                     cameFrom[neighbor.nodeId] = RouteStep(current, neighbor.nodeId, neighbor.edge, neighbor.reverse, busWait, nextDepartureTime)
                     gScore[neighbor.nodeId] = tentativeG
-                    openSet.add(HeapItem(neighbor.nodeId, tentativeG + heuristicNode(resort, neighbor.nodeId, endLatRad, endLngRad, cosEndLat)))
+                    openSet.add(
+                        HeapItem(
+                            neighbor.nodeId,
+                            tentativeG + heuristicNode(resort, neighbor.nodeId, endLatRad, endLngRad, cosEndLat, maxSpeedKmh)
+                        )
+                    )
                 }
             }
         }
